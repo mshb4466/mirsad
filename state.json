@@ -159,160 +159,160 @@
       "name": "ES",
       "short": "ES",
       "w": 60,
-      "v": 0.14,
+      "v": 0.21,
       "th": 0.45,
-      "ratio": 0.32,
-      "val": "+0.14%",
+      "ratio": 0.48,
+      "val": "+0.21%",
       "thr": "±0.45%",
-      "c15": "-0.08%",
-      "c60": "+0.14%",
-      "c180": "+0.19%",
+      "c15": "-0.01%",
+      "c60": "+0.21%",
+      "c180": "+0.14%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "bull",
-      "eff": null,
-      "z": 1.4,
-      "volx": 0.8
+      "eff": 0.47,
+      "z": 1.6,
+      "volx": 0.6
     },
     {
       "key": "nq",
       "name": "ناسداك",
       "short": "NQ",
-      "w": 15,
-      "v": -0.19,
-      "th": 0.4,
-      "ratio": 0.47,
-      "val": "-0.19%",
-      "thr": "±0.4%",
-      "c15": "-0.19%",
-      "c60": "+0.26%",
-      "c180": "+0.46%",
+      "w": 60,
+      "v": 0.41,
+      "th": 0.6,
+      "ratio": 0.68,
+      "val": "+0.41%",
+      "thr": "±0.6%",
+      "c15": "-0.04%",
+      "c60": "+0.41%",
+      "c180": "+0.36%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
-      "tone": "bear",
-      "eff": null,
-      "z": 1.2,
-      "volx": 1.0
+      "tone": "bull",
+      "eff": 0.42,
+      "z": 1.5,
+      "volx": 0.6
     },
     {
       "key": "oil",
       "name": "النفط",
       "short": "نفط",
-      "w": 180,
-      "v": 0.91,
-      "th": 2.4,
-      "ratio": 0.38,
-      "val": "+0.91%",
-      "thr": "±2.4%",
-      "c15": "+0.01%",
-      "c60": "+0.45%",
-      "c180": "+0.91%",
+      "w": 60,
+      "v": 1.03,
+      "th": 1.3,
+      "ratio": 0.79,
+      "val": "+1.03%",
+      "thr": "±1.3%",
+      "c15": "-0.01%",
+      "c60": "+1.03%",
+      "c180": "+1.03%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": null,
-      "z": 2.1,
-      "volx": 0.7
+      "eff": 0.72,
+      "z": 4.0,
+      "volx": 0.6
     },
     {
       "key": "gold",
       "name": "الذهب",
       "short": "ذهب",
       "w": 15,
-      "v": -0.31,
+      "v": -0.26,
       "th": 0.45,
-      "ratio": 0.69,
-      "val": "-0.31%",
+      "ratio": 0.57,
+      "val": "-0.26%",
       "thr": "±0.45%",
-      "c15": "-0.31%",
-      "c60": "-0.24%",
+      "c15": "-0.26%",
+      "c60": "-0.28%",
       "c180": "-0.22%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": null,
-      "z": 0.7,
-      "volx": 0.2
+      "eff": 0.3,
+      "z": 0.6,
+      "volx": 0.9
     },
     {
       "key": "dxy",
       "name": "الدولار DXY",
       "short": "دولار",
       "w": 60,
-      "v": -0.03,
+      "v": -0.01,
       "th": 0.28,
-      "ratio": 0.12,
-      "val": "-0.03%",
+      "ratio": 0.03,
+      "val": "-0.01%",
       "thr": "±0.28%",
       "c15": "+0.00%",
-      "c60": "-0.03%",
-      "c180": "-0.03%",
+      "c60": "-0.01%",
+      "c180": "-0.01%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": null,
-      "z": 1.0,
+      "eff": 0.1,
+      "z": 0.2,
       "volx": null
     },
     {
       "key": "jpy",
       "name": "الدولار/الين",
       "short": "ين",
-      "w": 60,
-      "v": 0.06,
-      "th": 0.4,
+      "w": 180,
+      "v": 0.1,
+      "th": 0.7,
       "ratio": 0.14,
-      "val": "+0.06%",
-      "thr": "±0.4%",
-      "c15": "-0.00%",
-      "c60": "+0.06%",
-      "c180": "+0.09%",
+      "val": "+0.10%",
+      "thr": "±0.7%",
+      "c15": "+0.01%",
+      "c60": "+0.05%",
+      "c180": "+0.10%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.43,
-      "z": 1.2,
+      "eff": 0.53,
+      "z": 1.1,
       "volx": null
     }
   ],
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-11-30T05:30:41.064869+00:00",
-        "ok_at": "2026-11-30T05:30:41.064869+00:00"
+        "last_try": "2026-11-30T05:45:36.784987+00:00",
+        "ok_at": "2026-11-30T05:45:36.784987+00:00"
       },
       "fred": {
-        "last_try": "2026-11-30T05:30:41.064869+00:00",
-        "ok_at": "2026-11-30T05:30:41.064869+00:00"
+        "last_try": "2026-11-30T05:45:36.784987+00:00",
+        "ok_at": "2026-11-30T05:45:36.784987+00:00"
       },
       "calendar": {
-        "last_try": "2026-11-30T05:30:41.064869+00:00",
-        "ok_at": "2026-11-30T05:30:41.064869+00:00"
+        "last_try": "2026-11-30T05:45:36.784987+00:00",
+        "ok_at": "2026-11-30T05:45:36.784987+00:00"
       },
       "auctions": {
-        "last_try": "2026-11-30T05:30:41.064869+00:00",
-        "ok_at": "2026-11-30T05:30:41.064869+00:00"
+        "last_try": "2026-11-30T05:45:36.784987+00:00",
+        "ok_at": "2026-11-30T05:45:36.784987+00:00"
       },
       "oil": {
-        "last_try": "2026-11-30T05:30:41.064869+00:00",
-        "ok_at": "2026-11-30T05:30:41.064869+00:00"
+        "last_try": "2026-11-30T05:45:36.784987+00:00",
+        "ok_at": "2026-11-30T05:45:36.784987+00:00"
       },
       "news": {
-        "last_try": "2026-11-30T05:30:41.064869+00:00",
-        "ok_at": "2026-11-30T05:30:41.064869+00:00"
+        "last_try": "2026-11-30T05:45:36.784987+00:00",
+        "ok_at": "2026-11-30T05:45:36.784987+00:00"
       },
       "cot": {
-        "last_try": "2026-11-30T05:30:41.064869+00:00",
-        "ok_at": "2026-11-30T05:30:41.064869+00:00"
+        "last_try": "2026-11-30T05:45:36.784987+00:00",
+        "ok_at": "2026-11-30T05:45:36.784987+00:00"
       },
       "indicators": {
-        "last_try": "2026-11-30T05:30:41.064869+00:00",
-        "ok_at": "2026-11-30T05:30:41.064869+00:00"
+        "last_try": "2026-11-30T05:45:36.784987+00:00",
+        "ok_at": "2026-11-30T05:45:36.784987+00:00"
       }
     },
     "last": {
       "state": "ok",
-      "at": "2026-11-30T05:30:41.064869+00:00"
+      "at": "2026-11-30T05:45:36.784987+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 5.8% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -320,36 +320,36 @@
     }
   },
   "week_news": {
-    "at": "2026-11-30T04:30:42.498703+00:00",
+    "at": "2026-11-30T05:45:36.784987+00:00",
     "asset": "es",
     "data": {
       "fed": {
         "label": "الفدرالي والفائدة",
         "items": [
           {
-            "t": "2026-11-30T04:15:00+00:00",
-            "title": "Speech by BOJ’s Ueda reinforces December rate hike bets",
-            "src": "The Japan Times"
+            "t": "2026-11-30T03:07:00+00:00",
+            "title": "BOJ’s Ueda Gives Speech That Reinforces December Rate Hike View",
+            "src": "Bloomberg"
           },
           {
-            "t": "2026-11-30T04:07:52+00:00",
-            "title": "Fed’s Warsh says emerging technologies to have ‘significant impact,’ but there are risks",
-            "src": "Arizona Digital Free Press"
+            "t": "2026-11-30T03:03:00+00:00",
+            "title": "Fed up with 'unnecessary talk,' Juszczyk, 49ers confront Seahawks after game",
+            "src": "ESPN"
           },
           {
-            "t": "2026-11-30T03:31:32+00:00",
-            "title": "Fridley residents fed up with dirty tap water",
-            "src": "FOX 9 Minneapolis-St. Paul"
+            "t": "2026-11-30T02:35:00+00:00",
+            "title": "BOJ Governor Signals Possible December Rate Hike",
+            "src": "WSJ"
           },
           {
-            "t": "2026-11-30T03:25:00+00:00",
-            "title": "Fed Enters Blackout Period as Market Bets on Three More Rate Hikes, U.S. Stock Rally Faces Test",
-            "src": "BigGo Finance"
+            "t": "2026-11-30T02:14:03+00:00",
+            "title": "Week Ahead for FX, Bonds: Key Labor Data in Focus Ahead of Fed’s December Rate Decision",
+            "src": "WSJ"
           },
           {
-            "t": "2026-11-30T03:21:00+00:00",
-            "title": "He made a promise to feed others as he’d been fed",
-            "src": "Deseret News"
+            "t": "2026-11-30T01:26:00+00:00",
+            "title": "BOJ chief signals strong chance of December rate hike",
+            "src": "Reuters"
           }
         ]
       },
@@ -357,29 +357,29 @@
         "label": "الأسهم الأمريكية و S&P 500",
         "items": [
           {
-            "t": "2026-11-30T03:47:13+00:00",
-            "title": "New Zealand Election Ends in Deadlock, Turns Outsider Into Kingmaker",
+            "t": "2026-11-30T04:37:50+00:00",
+            "title": "Why Karl Marx’s Ideas Are Making a Comeback in Europe",
             "src": "WSJ"
           },
           {
-            "t": "2026-11-30T03:01:04+00:00",
-            "title": "Why Karl Marx’s Ideas Are Making a Comeback in Europe",
-            "src": "WSJ"
+            "t": "2026-11-30T04:15:00+00:00",
+            "title": "Brazil’s Wall Street Revels in Getting Its Banker on the Inside",
+            "src": "Bloomberg"
+          },
+          {
+            "t": "2026-11-30T04:11:03+00:00",
+            "title": "Asian markets advance following last week’s rally on Wall Street",
+            "src": "KWKT - FOX 44"
+          },
+          {
+            "t": "2026-11-30T04:00:53+00:00",
+            "title": "Wall Street's Most Reluctant Bull: JPMorgan Says Buy the AI Wreckage — But Keep One Eye on Credit",
+            "src": "The Dark Side Of The Boom"
           },
           {
             "t": "2026-11-30T01:51:00+00:00",
             "title": "Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus",
             "src": "Yahoo Finance"
-          },
-          {
-            "t": "2026-11-30T00:41:20+00:00",
-            "title": "The Week Ahead: Jobs Report Tests S&P 500 Index Rebound",
-            "src": "FXEmpire"
-          },
-          {
-            "t": "2026-11-29T23:15:00+00:00",
-            "title": "Word on Wall Street: Stock Market Corrections Are A Normal Occurrence In A Bull Market | Wyncote Wealth Management Group",
-            "src": "Glenside Local"
           }
         ]
       },
@@ -387,29 +387,29 @@
         "label": "الشركات الكبرى والأرباح",
         "items": [
           {
-            "t": "2026-11-30T03:05:22+00:00",
-            "title": "Republicans demand probe into Trump's Nvidia CEO reinstatement",
-            "src": "Inshorts"
+            "t": "2026-11-29T17:17:02+00:00",
+            "title": "Republicans plan aggressive probe of Nvidia CEO Jensen Huang over Chinese spy breach",
+            "src": "Washington Times"
           },
           {
-            "t": "2026-11-29T23:21:59+00:00",
-            "title": "Nvidia CEO Faces US Congress Probe Over Alleged Affair With Suspected Chinese Spy",
-            "src": "Sahara Reporters"
+            "t": "2026-11-29T10:04:02+00:00",
+            "title": "Prediction: This Will Be Nvidia’s Stock Price by the End of 2028",
+            "src": "Yahoo Finance"
           },
           {
-            "t": "2026-11-29T20:41:58+00:00",
-            "title": "Khanna Defends Family's Nvidia Stock Sales While Calling for Probe Into Alleged China Chip Smuggling",
-            "src": "Belaaz"
+            "t": "2026-11-28T22:00:00+00:00",
+            "title": "Hertz’s 100,000-Tesla Bet Already Cost It $245 Million. Now an Antitrust Suit Says Tesla Sold It Those Model 3s Below Cost",
+            "src": "Yahoo Finance"
           },
           {
-            "t": "2026-11-29T18:27:21+00:00",
-            "title": "Alice Huang is 'really the key person' in Nvidia-China chip probe, says incoming House intel chair | Hindustan Times",
-            "src": "Hindustan Times"
+            "t": "2026-11-28T19:44:53+00:00",
+            "title": "Democrats probe Trump ahead of Nvidia CEO testimony before Congress",
+            "src": "The Black Chronicle"
           },
           {
-            "t": "2026-11-29T18:23:48+00:00",
-            "title": "House Intel Chair Says Nvidia Chip Probe Should Focus on Alice Huang, Not Jensen Huang",
-            "src": "Times Now"
+            "t": "2026-11-28T13:09:39+00:00",
+            "title": "Jensen Huang Is Back. Nvidia’s (NVDA) Bull Case Remains",
+            "src": "The Globe and Mail"
           }
         ]
       },
@@ -417,29 +417,29 @@
         "label": "الاقتصاد والبيانات",
         "items": [
           {
-            "t": "2026-11-30T01:37:00+00:00",
-            "title": "Bank of Japan flags core inflation could exceed 3% in 2027",
-            "src": "CNBC"
-          },
-          {
-            "t": "2026-11-29T19:00:00+00:00",
-            "title": "Jobs Report, Huang’s Testimony, Salesforce Earnings, and More to Watch This Week",
-            "src": "Barron's"
-          },
-          {
-            "t": "2026-11-29T16:54:14+00:00",
-            "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
+            "t": "2026-11-30T05:00:00+00:00",
+            "title": "Diesel Prices Are the Thing to Watch for Signs of Hidden Inflation",
             "src": "Bloomberg"
           },
           {
-            "t": "2026-11-29T08:12:37+00:00",
-            "title": "New measure of county-level GDP gives insight into local-level U.S. economic growth",
-            "src": "Equitable Growth"
+            "t": "2026-11-30T04:56:07+00:00",
+            "title": "Holiday shoppers keep spending despite inflation concerns",
+            "src": "cbs19.tv"
           },
           {
-            "t": "2026-11-29T08:12:37+00:00",
-            "title": "GDP growth has outpaced growth in antitrust appropriations",
-            "src": "Equitable Growth"
+            "t": "2026-11-30T04:41:00+00:00",
+            "title": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets",
+            "src": "CNBC"
+          },
+          {
+            "t": "2026-11-30T03:24:15+00:00",
+            "title": "Black Friday shoppers undeterred by inflation and bad weather",
+            "src": "WPLG Local 10"
+          },
+          {
+            "t": "2026-11-30T03:01:00+00:00",
+            "title": "RBA Interest Rate Forecast: Inflation Rises as Australian Growth Slows",
+            "src": "FXEmpire"
           }
         ]
       },
@@ -447,24 +447,24 @@
         "label": "السياسة التجارية والمالية",
         "items": [
           {
-            "t": "2026-11-29T20:46:00+00:00",
-            "title": "Inflation has eased, but tariffs continue to impact everyday goods, expert weighs in",
-            "src": "WUSA9"
-          },
-          {
-            "t": "2026-11-29T20:39:09+00:00",
-            "title": "Can the Tariffs, Not the Competition",
-            "src": "Substack"
-          },
-          {
             "t": "2026-11-29T19:32:00+00:00",
             "title": "Ohio farms weigh tariffs, SNAP cuts and rising business costs post election",
             "src": "Spectrum News"
           },
           {
-            "t": "2026-11-29T18:07:22+00:00",
-            "title": "How New Tariffs Could Hit Arista, HPE, And Super Micro Stock",
-            "src": "Yahoo Finance"
+            "t": "2026-11-29T14:32:07+00:00",
+            "title": "Supreme Court invalidates most of Trump's tariffs",
+            "src": "ABC News - Breaking News, Latest News and Videos"
+          },
+          {
+            "t": "2026-11-29T09:39:28+00:00",
+            "title": "EU Inks Trade Deal With Indonesia to Cut Tariffs, Catalyze Investment",
+            "src": "WSJ"
+          },
+          {
+            "t": "2026-11-28T15:36:32+00:00",
+            "title": "The Macroeconomic Effects of Tariffs: Evidence From U.S. Historical Data",
+            "src": "Equitable Growth"
           }
         ]
       },
@@ -472,24 +472,24 @@
         "label": "الجيوسياسة والنفط",
         "items": [
           {
-            "t": "2026-11-30T04:01:59+00:00",
+            "t": "2026-11-30T05:07:28+00:00",
+            "title": "OPEC+ postpones 2027 oil production decisions amid internal disagreements and market uncertainty",
+            "src": "IranOilGas"
+          },
+          {
+            "t": "2026-11-30T04:34:24+00:00",
             "title": "OPEC+ fails to agree on 2027 output targets amid infighting over quotas",
             "src": "The Washington Post"
           },
           {
-            "t": "2026-11-29T22:48:46+00:00",
-            "title": "SpaceX says Washington Post reporting Iran used Starlink to attack US forces is 'patently false'",
-            "src": "Al-Monitor"
-          },
-          {
-            "t": "2026-11-29T22:45:00+00:00",
-            "title": "Israel says it will accept international force in Gaza",
-            "src": "Politico"
-          },
-          {
-            "t": "2026-11-29T21:21:05+00:00",
-            "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+            "t": "2026-11-30T04:05:37+00:00",
+            "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
             "src": "Al Jazeera"
+          },
+          {
+            "t": "2026-11-30T04:01:00+00:00",
+            "title": "Ukraine war briefing: Russian attacks kill five as teenager pulled alive from rubble",
+            "src": "The Guardian"
           }
         ]
       }
@@ -497,7 +497,7 @@
     "failed": []
   },
   "cal_cache": {
-    "at": "2026-11-30T05:30:41.064869+00:00",
+    "at": "2026-11-30T05:45:36.784987+00:00",
     "events": [
       {
         "title": "Chicago PMI",
@@ -8545,10 +8545,10 @@
       "note": "المصدر: FRED/ALFRED (A191RL1Q225SBEA، فترة 2026-07-01، نسخة 2026-11-25) — التقدير الثاني (Second/Preliminary)؛ المرحلة من عنوان الحدث وتوافق جدول BEA (دون دليل نسخ مستقل)؛ محسوب من سلسلة FRED ولم يُقارَن بنشرة الإصدار، وقد يختلف عنها بكسر ع"
     }
   ],
-  "last_publish_ok": "2026-11-30T05:30:41.064869+00:00",
+  "last_publish_ok": "2026-11-30T05:45:36.784987+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-11-30T05:31:07.132774+00:00"
+    "at": "2026-11-30T05:46:02.609081+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -8695,12 +8695,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-11-30T05:30:41.064869+00:00",
-    "ok_at": "2026-11-30T05:30:41.064869+00:00",
+    "at": "2026-11-30T05:45:36.784987+00:00",
+    "ok_at": "2026-11-30T05:45:36.784987+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-11-30T05:30:41.064869+00:00",
+    "at": "2026-11-30T05:45:36.784987+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
