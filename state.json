@@ -158,41 +158,41 @@
       "key": "es",
       "name": "ES",
       "short": "ES",
-      "w": 60,
-      "v": -0.29,
-      "th": 0.45,
-      "ratio": 0.64,
-      "val": "-0.29%",
-      "thr": "±0.45%",
-      "c15": "-0.11%",
-      "c60": "-0.29%",
-      "c180": "-0.26%",
+      "w": 15,
+      "v": 0.15,
+      "th": 0.3,
+      "ratio": 0.49,
+      "val": "+0.15%",
+      "thr": "±0.3%",
+      "c15": "+0.15%",
+      "c60": "-0.10%",
+      "c180": "-0.04%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
-      "tone": "bear",
-      "eff": 0.87,
-      "z": 2.0,
-      "volx": 1.1
+      "tone": "bull",
+      "eff": 0.24,
+      "z": 0.7,
+      "volx": 1.7
     },
     {
       "key": "nq",
       "name": "ناسداك",
       "short": "NQ",
-      "w": 60,
-      "v": -0.4,
-      "th": 0.6,
-      "ratio": 0.66,
-      "val": "-0.40%",
-      "thr": "±0.6%",
-      "c15": "-0.15%",
-      "c60": "-0.40%",
-      "c180": "-0.29%",
+      "w": 15,
+      "v": 0.23,
+      "th": 0.4,
+      "ratio": 0.58,
+      "val": "+0.23%",
+      "thr": "±0.4%",
+      "c15": "+0.23%",
+      "c60": "-0.22%",
+      "c180": "-0.06%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
-      "tone": "bear",
-      "eff": 0.87,
-      "z": 1.4,
-      "volx": 1.0
+      "tone": "bull",
+      "eff": 0.31,
+      "z": 0.8,
+      "volx": 1.2
     },
     {
       "key": "vix",
@@ -204,13 +204,13 @@
       "ratio": 0.17,
       "val": "+1.32%",
       "thr": "±8%",
-      "c15": "+0.72%",
+      "c15": "-0.34%",
       "c60": "+1.32%",
-      "c180": "+1.54%",
+      "c180": "+1.06%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.54,
+      "eff": 0.35,
       "z": 0.6,
       "volx": null
     },
@@ -218,121 +218,121 @@
       "key": "oil",
       "name": "النفط",
       "short": "نفط",
-      "w": 60,
-      "v": -0.36,
-      "th": 1.3,
-      "ratio": 0.28,
-      "val": "-0.36%",
-      "thr": "±1.3%",
-      "c15": "-0.13%",
-      "c60": "-0.36%",
-      "c180": "-0.41%",
+      "w": 15,
+      "v": -0.28,
+      "th": 0.9,
+      "ratio": 0.31,
+      "val": "-0.28%",
+      "thr": "±0.9%",
+      "c15": "-0.28%",
+      "c60": "-0.39%",
+      "c180": "-0.71%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.31,
-      "z": 0.8,
-      "volx": 1.7
+      "eff": 0.36,
+      "z": 0.9,
+      "volx": 2.3
     },
     {
       "key": "gold",
       "name": "الذهب",
       "short": "ذهب",
       "w": 60,
-      "v": -0.47,
+      "v": -0.44,
       "th": 0.65,
-      "ratio": 0.72,
-      "val": "-0.47%",
+      "ratio": 0.67,
+      "val": "-0.44%",
       "thr": "±0.65%",
-      "c15": "-0.20%",
-      "c60": "-0.47%",
-      "c180": "-0.17%",
+      "c15": "+0.06%",
+      "c60": "-0.44%",
+      "c180": "-0.30%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.8,
-      "z": 1.2,
-      "volx": 1.1
+      "eff": 0.6,
+      "z": 1.1,
+      "volx": 2.2
     },
     {
       "key": "dxy",
       "name": "الدولار DXY",
       "short": "دولار",
       "w": 180,
-      "v": 0.11,
+      "v": 0.12,
       "th": 0.5,
-      "ratio": 0.22,
-      "val": "+0.11%",
+      "ratio": 0.23,
+      "val": "+0.12%",
       "thr": "±0.5%",
-      "c15": "+0.00%",
-      "c60": "-0.01%",
-      "c180": "+0.11%",
+      "c15": "+0.01%",
+      "c60": "-0.04%",
+      "c180": "+0.12%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.05,
-      "z": 0.2,
+      "eff": 0.29,
+      "z": 0.7,
       "volx": null
     },
     {
       "key": "jpy",
       "name": "الدولار/الين",
       "short": "ين",
-      "w": 60,
-      "v": -0.02,
-      "th": 0.4,
+      "w": 180,
+      "v": -0.04,
+      "th": 0.7,
       "ratio": 0.05,
-      "val": "-0.02%",
-      "thr": "±0.4%",
-      "c15": "+0.01%",
+      "val": "-0.04%",
+      "thr": "±0.7%",
+      "c15": "-0.00%",
       "c60": "-0.02%",
       "c180": "-0.04%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.2,
-      "z": 0.5,
+      "eff": 0.17,
+      "z": 0.4,
       "volx": null
     }
   ],
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-11-30T12:15:38.422318+00:00",
-        "ok_at": "2026-11-30T12:15:38.422318+00:00"
+        "last_try": "2026-11-30T12:30:43.261237+00:00",
+        "ok_at": "2026-11-30T12:30:43.261237+00:00"
       },
       "fred": {
-        "last_try": "2026-11-30T12:15:38.422318+00:00",
-        "ok_at": "2026-11-30T12:15:38.422318+00:00"
+        "last_try": "2026-11-30T12:30:43.261237+00:00",
+        "ok_at": "2026-11-30T12:30:43.261237+00:00"
       },
       "calendar": {
-        "last_try": "2026-11-30T12:15:38.422318+00:00",
-        "ok_at": "2026-11-30T12:15:38.422318+00:00"
+        "last_try": "2026-11-30T12:30:43.261237+00:00",
+        "ok_at": "2026-11-30T12:30:43.261237+00:00"
       },
       "auctions": {
-        "last_try": "2026-11-30T12:15:38.422318+00:00",
-        "ok_at": "2026-11-30T12:15:38.422318+00:00"
+        "last_try": "2026-11-30T12:30:43.261237+00:00",
+        "ok_at": "2026-11-30T12:30:43.261237+00:00"
       },
       "oil": {
-        "last_try": "2026-11-30T12:15:38.422318+00:00",
-        "ok_at": "2026-11-30T12:15:38.422318+00:00"
+        "last_try": "2026-11-30T12:30:43.261237+00:00",
+        "ok_at": "2026-11-30T12:30:43.261237+00:00"
       },
       "news": {
-        "last_try": "2026-11-30T12:15:38.422318+00:00",
-        "ok_at": "2026-11-30T12:15:38.422318+00:00"
+        "last_try": "2026-11-30T12:30:43.261237+00:00",
+        "ok_at": "2026-11-30T12:30:43.261237+00:00"
       },
       "cot": {
-        "last_try": "2026-11-30T12:15:38.422318+00:00",
-        "ok_at": "2026-11-30T12:15:38.422318+00:00"
+        "last_try": "2026-11-30T12:30:43.261237+00:00",
+        "ok_at": "2026-11-30T12:30:43.261237+00:00"
       },
       "indicators": {
-        "last_try": "2026-11-30T12:15:38.422318+00:00",
-        "ok_at": "2026-11-30T12:15:38.422318+00:00"
+        "last_try": "2026-11-30T12:30:43.261237+00:00",
+        "ok_at": "2026-11-30T12:30:43.261237+00:00"
       }
     },
     "last": {
       "state": "warn",
-      "at": "2026-11-30T12:15:38.422318+00:00"
+      "at": "2026-11-30T12:30:43.261237+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 5.8% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -340,36 +340,36 @@
     }
   },
   "week_news": {
-    "at": "2026-11-30T11:15:44.896614+00:00",
+    "at": "2026-11-30T12:30:43.261237+00:00",
     "asset": "es",
     "data": {
       "fed": {
         "label": "الفدرالي والفائدة",
         "items": [
           {
-            "t": "2026-11-30T11:09:26+00:00",
-            "title": "Gold eyes third consecutive monthly decline as Fed rate hike bets weigh",
-            "src": "FXStreet"
+            "t": "2026-11-30T11:43:14+00:00",
+            "title": "Behind Fed Policy Divergence Sits a Resilient U.S. Jobs Market",
+            "src": "StoneX"
           },
           {
-            "t": "2026-11-30T10:53:42+00:00",
-            "title": "Bond traders eye US jobs data for clues on further Fed rate hikes",
-            "src": "Hedgeweek"
+            "t": "2026-11-30T11:37:51+00:00",
+            "title": "Nifty Bulls Hedge Bets as India Rate Hike, AI Trade Revival Risks Loom",
+            "src": "Bloomberg.com"
           },
           {
-            "t": "2026-11-30T10:52:33+00:00",
-            "title": "Fed divisions over inflation cloud mortgage rate outlook for 2027",
-            "src": "Mortgage Professional America"
+            "t": "2026-11-30T11:33:32+00:00",
+            "title": "Monday Memories: Stranger’s generosity fed homeless man’s spirit in 2001",
+            "src": "Toledo Blade"
           },
           {
-            "t": "2026-11-30T10:45:00+00:00",
-            "title": "UBS Sets $65 Silver Target, Betting Fed's Rate-Hike Cycle Has Peaked",
-            "src": "BigGo Finance"
+            "t": "2026-11-30T11:30:52+00:00",
+            "title": "Almost All Fed Officials See Another Rate Hike Ahead. What It Means If You Have a HELOC",
+            "src": "Money Talks News"
           },
           {
-            "t": "2026-11-30T10:18:45+00:00",
-            "title": "Cicero kidnapping: Chicago man Daniel Powell-Williams arrested in Minnesota for kidnapping, sex assault in March, police say",
-            "src": "ABC7 Chicago"
+            "t": "2026-11-30T11:21:42+00:00",
+            "title": "Polish Inflation Slows on Price Cap, Easing Rate Hike Chance",
+            "src": "Bloomberg.com"
           }
         ]
       },
@@ -377,29 +377,29 @@
         "label": "الأسهم الأمريكية و S&P 500",
         "items": [
           {
-            "t": "2026-11-30T10:50:00+00:00",
-            "title": "Wall Street is in a tug-of-war over where stocks go next",
-            "src": "Business Insider"
+            "t": "2026-11-30T12:26:00+00:00",
+            "title": "Stocks just had their best Thanksgiving week since 2008. Back then, the S&P 500 plunged on Cyber Monday.",
+            "src": "MarketWatch"
           },
           {
-            "t": "2026-11-30T10:48:02+00:00",
-            "title": "Here's How Much a $9,000 Investment in Nvidia Stock Could Be Worth Following Jensen Huang's Return as CEO, According to Wall Street",
+            "t": "2026-11-30T12:21:00+00:00",
+            "title": "S&P 500: 11 Stocks Turn $100,000 Into $44.9 Million In 11 Months",
+            "src": "Investor's Business Daily"
+          },
+          {
+            "t": "2026-11-30T12:15:01+00:00",
+            "title": "This ETF Has Nearly Quadrupled the S&P 500's Return in 2026. Could Buying It Today Set You Up for Life?",
             "src": "The Motley Fool"
           },
           {
-            "t": "2026-11-30T10:41:35+00:00",
-            "title": "Why Karl Marx’s Ideas Are Making a Comeback in Europe",
-            "src": "WSJ"
-          },
-          {
-            "t": "2026-11-30T10:41:21+00:00",
-            "title": "Tradeoffs Hires Former Wall Street Journal Reporter Nidhi Subbaraman",
+            "t": "2026-11-30T12:11:15+00:00",
+            "title": "The Wall Street Journal Hires Kate Duguid as U.S. Markets Editor",
             "src": "citybiz"
           },
           {
-            "t": "2026-11-30T10:39:34+00:00",
-            "title": "Wall Street Says the Stock Market's Return Will Crush the Long-Term Average in the Next Year",
-            "src": "The Globe and Mail"
+            "t": "2026-11-30T12:09:24+00:00",
+            "title": "Nasdaq futures rise as Wall Street tries to build on last week’s bounce",
+            "src": "CNBC"
           }
         ]
       },
@@ -407,29 +407,29 @@
         "label": "الشركات الكبرى والأرباح",
         "items": [
           {
-            "t": "2026-11-30T10:22:52+00:00",
-            "title": "Nasdaq Futures Gain 1.1% as AI Stocks Recover, Nvidia Faces Congressional Scrutiny and SpaceX-Tesla Merger Talks Continue: Dow Jones, S&P, Wall Street",
-            "src": "Yahoo Finance UK"
+            "t": "2026-11-30T12:03:44+00:00",
+            "title": "Nvidia faces SEC probe over chip sales to China amid CEO Jensen Huang's return and AI growth plans.",
+            "src": "Pluang"
           },
           {
-            "t": "2026-11-30T10:05:22+00:00",
+            "t": "2026-11-30T11:15:01+00:00",
+            "title": "Prediction: Here's What Nvidia Stock Will Do in the Next 12 Months",
+            "src": "Yahoo Finance"
+          },
+          {
+            "t": "2026-11-30T11:00:00+00:00",
+            "title": "Weekly Recap: Q3 earnings outlook and NVIDIA data-center partnership",
+            "src": "TradingView"
+          },
+          {
+            "t": "2026-11-30T10:22:53+00:00",
             "title": "Is Now the Perfect Time to Buy Alphabet Stock? Here’s What History Says",
             "src": "The Globe and Mail"
           },
           {
-            "t": "2026-11-30T09:29:00+00:00",
-            "title": "Amazon’s earnings call had CEO Andy Jassy share details about the business that Jeff Bezos said will like",
-            "src": "The Times of India"
-          },
-          {
-            "t": "2026-11-30T09:21:46+00:00",
-            "title": "Constant Guidance Financial LLC Purchases New Stake in Tesla, Inc. $TSLA",
-            "src": "MarketBeat"
-          },
-          {
-            "t": "2026-11-30T08:56:26+00:00",
-            "title": "Hassett Defends Nvidia as Huang Faces Congressional Probe",
-            "src": "cwibc.co.id"
+            "t": "2026-11-30T10:22:52+00:00",
+            "title": "Nasdaq Futures Gain 1.1% as AI Stocks Recover, Nvidia Faces Congressional Scrutiny and SpaceX-Tesla Merger Talks Continue: Dow Jones, S&P, Wall Street",
+            "src": "Yahoo Finance UK"
           }
         ]
       },
@@ -437,29 +437,54 @@
         "label": "الاقتصاد والبيانات",
         "items": [
           {
-            "t": "2026-11-30T10:37:34+00:00",
-            "title": "India’s economy expands 7.9% in the second quarter, beating estimates",
-            "src": "CNBC"
+            "t": "2026-11-30T12:25:58+00:00",
+            "title": "Holiday shoppers keep spending despite inflation and economic worries",
+            "src": "kens5.com"
           },
           {
-            "t": "2026-11-30T06:09:59+00:00",
-            "title": "CPI excluding energy commodities",
-            "src": "Federal Reserve Bank of St. Louis"
+            "t": "2026-11-30T12:22:16+00:00",
+            "title": "Italian inflation holds at 5.5%, but underlying pressures ease",
+            "src": "ING Think"
           },
           {
-            "t": "2026-11-30T01:37:00+00:00",
-            "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-            "src": "CNBC"
+            "t": "2026-11-30T12:00:25+00:00",
+            "title": "Canada’s GDP Growth Likely Cooled In The Third Quarter",
+            "src": "Finimize"
           },
           {
-            "t": "2026-11-29T19:00:00+00:00",
-            "title": "Jobs Report, Huang’s Testimony, Salesforce Earnings, and More to Watch This Week",
-            "src": "Barron's"
-          },
-          {
-            "t": "2026-11-29T16:54:14+00:00",
-            "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
+            "t": "2026-11-30T11:53:52+00:00",
+            "title": "India Economy Powers Ahead as RBI Prepares to Raise Rates",
             "src": "Bloomberg.com"
+          },
+          {
+            "t": "2026-11-30T11:50:55+00:00",
+            "title": "Inflation-Linked Bond Bets Sour as Returns Lag Most Since 2022",
+            "src": "Bloomberg.com"
+          }
+        ]
+      },
+      "policy": {
+        "label": "السياسة التجارية والمالية",
+        "items": [
+          {
+            "t": "2026-11-30T12:00:01+00:00",
+            "title": "Timing of Trump’s Tariffs Tests Fed, Congress on Inflation Tolerance",
+            "src": "Bloomberg.com"
+          },
+          {
+            "t": "2026-11-30T11:56:00+00:00",
+            "title": "New Tariffs Test U.S.-China Trade Truce",
+            "src": "WSJ"
+          },
+          {
+            "t": "2026-11-30T11:55:51+00:00",
+            "title": "Opinion | Democrats have a chance to end Trump’s tariffs",
+            "src": "The Washington Post"
+          },
+          {
+            "t": "2026-11-30T11:29:01+00:00",
+            "title": "D.C. businesses are betting against Washington — literally",
+            "src": "Axios"
           }
         ]
       },
@@ -467,9 +492,14 @@
         "label": "الجيوسياسة والنفط",
         "items": [
           {
-            "t": "2026-11-30T11:02:14+00:00",
-            "title": "Trump says Israel should not attack Iran before new government forms, Axios reports",
-            "src": "Arab News"
+            "t": "2026-11-30T12:02:32+00:00",
+            "title": "EXCLUSIVE: Iraq considers suspending OPEC membership amid capacity clash, sources say",
+            "src": "Reuters"
+          },
+          {
+            "t": "2026-11-30T11:46:12+00:00",
+            "title": "Backing Trump, Eisenkot's party says Iran strike shouldn't happen before government in place",
+            "src": "The Times of Israel"
           },
           {
             "t": "2026-11-30T10:57:34+00:00",
@@ -477,24 +507,17 @@
             "src": "Al Jazeera"
           },
           {
-            "t": "2026-11-30T10:41:29+00:00",
-            "title": "Trump to Axios: Israel shouldn't attack Iran before new government is formed",
-            "src": "Axios"
-          },
-          {
-            "t": "2026-11-30T10:27:14+00:00",
-            "title": "Iran live updates: CENTCOM claims strike on Iranian minelaying drone",
-            "src": "KVNU News Talk"
+            "t": "2026-11-30T10:54:00+00:00",
+            "title": "Netanyahu sought Eisenkot's backing for immediate Iran strike, but was rebuffed",
+            "src": "Ynetnews"
           }
         ]
       }
     },
-    "failed": [
-      "السياسة التجارية والمالية"
-    ]
+    "failed": []
   },
   "cal_cache": {
-    "at": "2026-11-30T12:15:38.422318+00:00",
+    "at": "2026-11-30T12:30:43.261237+00:00",
     "events": [
       {
         "title": "Chicago PMI",
@@ -8542,10 +8565,10 @@
       "note": "المصدر: FRED/ALFRED (A191RL1Q225SBEA، فترة 2026-07-01، نسخة 2026-11-25) — التقدير الثاني (Second/Preliminary)؛ المرحلة من عنوان الحدث وتوافق جدول BEA (دون دليل نسخ مستقل)؛ محسوب من سلسلة FRED ولم يُقارَن بنشرة الإصدار، وقد يختلف عنها بكسر ع"
     }
   ],
-  "last_publish_ok": "2026-11-30T12:15:38.422318+00:00",
+  "last_publish_ok": "2026-11-30T12:30:43.261237+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-11-30T12:16:07.987564+00:00"
+    "at": "2026-11-30T12:31:12.878156+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -8692,12 +8715,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-11-30T12:15:38.422318+00:00",
-    "ok_at": "2026-11-30T12:15:38.422318+00:00",
+    "at": "2026-11-30T12:30:43.261237+00:00",
+    "ok_at": "2026-11-30T12:30:43.261237+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-11-30T12:15:38.422318+00:00",
+    "at": "2026-11-30T12:30:43.261237+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
