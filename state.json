@@ -223,40 +223,40 @@
       "key": "es",
       "name": "ES",
       "short": "ES",
-      "w": 15,
-      "v": -0.04,
-      "th": 0.3,
-      "ratio": 0.15,
-      "val": "-0.04%",
-      "thr": "±0.3%",
-      "c15": "-0.04%",
-      "c60": "+0.06%",
-      "c180": "+0.08%",
+      "w": 180,
+      "v": 0.16,
+      "th": 0.8,
+      "ratio": 0.2,
+      "val": "+0.16%",
+      "thr": "±0.8%",
+      "c15": "-0.02%",
+      "c60": "-0.02%",
+      "c180": "+0.16%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
-      "tone": "flat",
-      "eff": 0.12,
-      "z": 0.3,
+      "tone": "bull",
+      "eff": 0.04,
+      "z": 0.1,
       "volx": 1.0
     },
     {
       "key": "nq",
       "name": "ناسداك",
       "short": "NQ",
-      "w": 60,
-      "v": 0.12,
-      "th": 0.6,
-      "ratio": 0.2,
-      "val": "+0.12%",
-      "thr": "±0.6%",
-      "c15": "-0.07%",
-      "c60": "+0.12%",
-      "c180": "+0.03%",
+      "w": 180,
+      "v": 0.15,
+      "th": 1.0,
+      "ratio": 0.15,
+      "val": "+0.15%",
+      "thr": "±1%",
+      "c15": "-0.04%",
+      "c60": "-0.04%",
+      "c180": "+0.15%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "bull",
-      "eff": 0.16,
-      "z": 0.4,
+      "eff": 0.07,
+      "z": 0.1,
       "volx": 0.6
     },
     {
@@ -264,19 +264,19 @@
       "name": "VIX",
       "short": "VIX",
       "w": 60,
-      "v": -2.74,
+      "v": -2.51,
       "th": 8.0,
-      "ratio": 0.34,
-      "val": "-2.74%",
+      "ratio": 0.31,
+      "val": "-2.51%",
       "thr": "±8%",
-      "c15": "-0.05%",
-      "c60": "-2.74%",
-      "c180": "-2.74%",
+      "c15": "+0.19%",
+      "c60": "-2.51%",
+      "c180": "-2.51%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.74,
-      "z": 1.8,
+      "eff": 0.64,
+      "z": 1.6,
       "volx": null
     },
     {
@@ -284,40 +284,40 @@
       "name": "النفط",
       "short": "نفط",
       "w": 15,
-      "v": -0.11,
+      "v": -0.17,
       "th": 0.9,
-      "ratio": 0.12,
-      "val": "-0.11%",
+      "ratio": 0.19,
+      "val": "-0.17%",
       "thr": "±0.9%",
-      "c15": "-0.11%",
-      "c60": "-0.06%",
-      "c180": "-0.06%",
+      "c15": "-0.17%",
+      "c60": "-0.18%",
+      "c180": "-0.38%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.04,
-      "z": 0.1,
-      "volx": 1.9
+      "eff": 0.13,
+      "z": 0.4,
+      "volx": 1.7
     },
     {
       "key": "gold",
       "name": "الذهب",
       "short": "ذهب",
       "w": 180,
-      "v": 0.43,
+      "v": 0.54,
       "th": 1.2,
-      "ratio": 0.36,
-      "val": "+0.43%",
+      "ratio": 0.45,
+      "val": "+0.54%",
       "thr": "±1.2%",
-      "c15": "-0.01%",
-      "c60": "+0.05%",
-      "c180": "+0.43%",
+      "c15": "+0.06%",
+      "c60": "+0.08%",
+      "c180": "+0.54%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.09,
+      "eff": 0.13,
       "z": 0.2,
-      "volx": 0.6
+      "volx": 0.7
     },
     {
       "key": "dxy",
@@ -326,17 +326,17 @@
       "w": 180,
       "v": -0.2,
       "th": 0.5,
-      "ratio": 0.39,
+      "ratio": 0.4,
       "val": "-0.20%",
       "thr": "±0.5%",
-      "c15": "-0.01%",
-      "c60": "-0.04%",
+      "c15": "+0.01%",
+      "c60": "-0.01%",
       "c180": "-0.20%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "bull",
-      "eff": 0.31,
-      "z": 0.8,
+      "eff": 0.06,
+      "z": 0.1,
       "volx": null
     },
     {
@@ -349,55 +349,55 @@
       "ratio": 0.1,
       "val": "-0.07%",
       "thr": "±0.7%",
-      "c15": "-0.01%",
-      "c60": "+0.00%",
+      "c15": "-0.02%",
+      "c60": "-0.01%",
       "c180": "-0.07%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.01,
-      "z": 0.0,
+      "eff": 0.08,
+      "z": 0.2,
       "volx": null
     }
   ],
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-01T09:00:45.500259+00:00",
-        "ok_at": "2026-12-01T09:00:45.500259+00:00"
+        "last_try": "2026-12-01T09:05:44.187455+00:00",
+        "ok_at": "2026-12-01T09:05:44.187455+00:00"
       },
       "fred": {
-        "last_try": "2026-12-01T09:00:45.500259+00:00",
-        "ok_at": "2026-12-01T09:00:45.500259+00:00"
+        "last_try": "2026-12-01T09:05:44.187455+00:00",
+        "ok_at": "2026-12-01T09:05:44.187455+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-01T09:00:45.500259+00:00",
-        "ok_at": "2026-12-01T09:00:45.500259+00:00"
+        "last_try": "2026-12-01T09:05:44.187455+00:00",
+        "ok_at": "2026-12-01T09:05:44.187455+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-01T09:00:45.500259+00:00",
-        "ok_at": "2026-12-01T09:00:45.500259+00:00"
+        "last_try": "2026-12-01T09:05:44.187455+00:00",
+        "ok_at": "2026-12-01T09:05:44.187455+00:00"
       },
       "oil": {
-        "last_try": "2026-12-01T09:00:45.500259+00:00",
-        "ok_at": "2026-12-01T09:00:45.500259+00:00"
+        "last_try": "2026-12-01T09:05:44.187455+00:00",
+        "ok_at": "2026-12-01T09:05:44.187455+00:00"
       },
       "news": {
-        "last_try": "2026-12-01T09:00:45.500259+00:00",
-        "ok_at": "2026-12-01T09:00:45.500259+00:00"
+        "last_try": "2026-12-01T09:05:44.187455+00:00",
+        "ok_at": "2026-12-01T09:05:44.187455+00:00"
       },
       "cot": {
-        "last_try": "2026-12-01T09:00:45.500259+00:00",
-        "ok_at": "2026-12-01T09:00:45.500259+00:00"
+        "last_try": "2026-12-01T09:05:44.187455+00:00",
+        "ok_at": "2026-12-01T09:05:44.187455+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-01T09:00:45.500259+00:00",
-        "ok_at": "2026-12-01T09:00:45.500259+00:00"
+        "last_try": "2026-12-01T09:05:44.187455+00:00",
+        "ok_at": "2026-12-01T09:05:44.187455+00:00"
       }
     },
     "last": {
       "state": "ok",
-      "at": "2026-12-01T09:00:45.500259+00:00"
+      "at": "2026-12-01T09:05:44.187455+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 5.8% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -405,42 +405,82 @@
     }
   },
   "week_news": {
-    "at": "2026-12-01T08:00:59.130264+00:00",
+    "at": "2026-12-01T09:05:44.187455+00:00",
     "asset": "es",
     "data": {
+      "fed": {
+        "label": "الفدرالي والفائدة",
+        "items": [
+          {
+            "t": "2026-12-01T07:17:00+00:00",
+            "title": "U.S. Treasury Yields Rise Amid Wall Street Optimism, Fed Rate Hike Expectations",
+            "src": "WSJ"
+          },
+          {
+            "t": "2026-12-01T04:55:00+00:00",
+            "title": "Gold prices slip as strong dollar, Fed hike bets weigh",
+            "src": "CNBC"
+          },
+          {
+            "t": "2026-12-01T04:15:00+00:00",
+            "title": "Gold Holds Drop as Rate-Hike Bets Offset Equity-Driven Recovery",
+            "src": "Bloomberg.com"
+          },
+          {
+            "t": "2026-12-01T02:03:00+00:00",
+            "title": "Asia tech shares edge higher, dollar supported with AI, Fed risks in focus",
+            "src": "Reuters"
+          },
+          {
+            "t": "2026-11-30T22:54:16+00:00",
+            "title": "What a wobbling stock market means for Fed rate hikes",
+            "src": "Axios"
+          }
+        ]
+      },
       "stocks": {
         "label": "الأسهم الأمريكية و S&P 500",
         "items": [
           {
-            "t": "2026-12-01T06:20:00+00:00",
-            "title": "Prediction: These 2 Consumer Stocks Will Beat the S&P 500 in 2027. Here's Why I'd Buy Them Now.",
-            "src": "Yahoo Finance"
-          },
-          {
-            "t": "2026-12-01T06:09:07+00:00",
-            "title": "Nvidia Tells Partners to Pause Shipments to Southeast Asia",
+            "t": "2026-12-01T09:01:09+00:00",
+            "title": "Biology Is Outsmarting Investors Betting Billions on AI Drugs",
             "src": "WSJ"
           },
           {
-            "t": "2026-12-01T05:33:00+00:00",
-            "title": "Asian Stocks Mixed as Call for AI Development Slowdown Cools Tech Rally",
+            "t": "2026-12-01T08:49:47+00:00",
+            "title": "The Blue Goo Causing Flight School Planes to Lose Power in Midair",
             "src": "WSJ"
           },
           {
-            "t": "2026-12-01T05:11:00+00:00",
-            "title": "Asian shares trade mixed after technology stocks led gains on Wall Street",
-            "src": "Yahoo Finance"
+            "t": "2026-12-01T08:49:37+00:00",
+            "title": "5 Stocks In The Spotlight Last Month: Wall Street's Most Accurate Analysts Weigh In",
+            "src": "Benzinga"
           },
           {
-            "t": "2026-12-01T03:33:36+00:00",
-            "title": "Moving Averages of the Ivy Portfolio and S&P 500: November 2026",
-            "src": "Advisor Perspectives"
+            "t": "2026-12-01T08:39:40+00:00",
+            "title": "Immigration Crackdown Is Choking Off the White-Collar Worker Pipeline",
+            "src": "WSJ"
+          },
+          {
+            "t": "2026-12-01T08:09:49+00:00",
+            "title": "Wall Street Says AI Will Kill Adobe—Yet Shares Trade at 12x Earnings",
+            "src": "Yahoo Finance Singapore"
           }
         ]
       },
       "companies": {
         "label": "الشركات الكبرى والأرباح",
         "items": [
+          {
+            "t": "2026-12-01T08:26:29+00:00",
+            "title": "NVIDIA's November Earnings and NVDAUSDT",
+            "src": "Phemex"
+          },
+          {
+            "t": "2026-12-01T07:15:00+00:00",
+            "title": "Could Nvidia and Anthropic cause a stock market crash in 2027? 3 ways I’m preparing today",
+            "src": "Yahoo Finance UK"
+          },
           {
             "t": "2026-12-01T04:50:08+00:00",
             "title": "Nvidia CEO Jensen Huang’s Probe Takes Political Turn as House Intelligence Panel Gets Shut Out — Democrat",
@@ -455,16 +495,6 @@
             "t": "2026-12-01T02:56:19+00:00",
             "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 5 Pick.",
             "src": "The Globe and Mail"
-          },
-          {
-            "t": "2026-12-01T02:44:00+00:00",
-            "title": "Google-Apple Deal Hurt Consumers, Antitrust Redo Suit Says",
-            "src": "Law360"
-          },
-          {
-            "t": "2026-12-01T02:43:35+00:00",
-            "title": "California AG suggests he’ll call Jensen Huang to testify in Nvidia probe",
-            "src": "CNN"
           }
         ]
       },
@@ -472,29 +502,29 @@
         "label": "الاقتصاد والبيانات",
         "items": [
           {
-            "t": "2026-12-01T06:43:15+00:00",
-            "title": "India’s fiscal Q2 GDP expansion quickens to 7.9%; full-year growth to exceed 7.0%",
-            "src": "ICIS"
+            "t": "2026-11-30T18:57:50+00:00",
+            "title": "China’s GDP Is Expected to Increase 4.5% in 2027 as Export Growth Remains Solid",
+            "src": "Goldman Sachs"
           },
           {
-            "t": "2026-12-01T06:41:00+00:00",
-            "title": "South African rand edges up ahead of GDP data",
+            "t": "2026-11-30T18:31:35+00:00",
+            "title": "Fed Rate Hike Expected December 9 As Inflation Stays High",
+            "src": "Forbes"
+          },
+          {
+            "t": "2026-11-30T16:04:01+00:00",
+            "title": "German inflation eases slightly in November on slower energy price rises",
             "src": "Reuters"
           },
           {
-            "t": "2026-12-01T06:00:00+00:00",
-            "title": "How Scam Centers Distort Frontier Economies Along the Mekong",
-            "src": "Global Finance Magazine"
+            "t": "2026-11-30T15:30:32+00:00",
+            "title": "Consumer sentiment surges following midterm elections: Conference Board",
+            "src": "Retail Dive"
           },
           {
-            "t": "2026-12-01T05:59:00+00:00",
-            "title": "Top Economists See Bigger India Rate Hike on Growth, Inflation",
-            "src": "Bloomberg.com"
-          },
-          {
-            "t": "2026-12-01T04:48:57+00:00",
-            "title": "Holiday shopping sees billions change hands online, even as inflation concerns remain",
-            "src": "CBS17.com"
+            "t": "2026-11-30T14:35:26+00:00",
+            "title": "Canada's third quarter GDP grows 2.2% led by government, business spending",
+            "src": "Reuters"
           }
         ]
       },
@@ -502,24 +532,24 @@
         "label": "السياسة التجارية والمالية",
         "items": [
           {
-            "t": "2026-12-01T07:17:00+00:00",
-            "title": "U.S. Treasury Yields Rise Amid Wall Street Optimism, Fed Rate Hike Expectations",
-            "src": "WSJ"
-          },
-          {
-            "t": "2026-12-01T05:01:00+00:00",
-            "title": "Trump auto tariffs on pace to crack $100B in charges by year's end",
-            "src": "The Detroit News"
-          },
-          {
-            "t": "2026-12-01T05:01:00+00:00",
-            "title": "Democrats Weigh Trump Tariff Clawback But Signal Some Will Stay",
-            "src": "Bloomberg.com"
-          },
-          {
             "t": "2026-12-01T05:00:47+00:00",
             "title": "Treasury Yields Snapshot: November 27, 2026",
             "src": "Advisor Perspectives"
+          },
+          {
+            "t": "2026-12-01T04:18:45+00:00",
+            "title": "Latest tariffs reflect Trump’s legal scars",
+            "src": "Liberty Justice Center"
+          },
+          {
+            "t": "2026-11-30T19:51:29+00:00",
+            "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+            "src": "CNBC"
+          },
+          {
+            "t": "2026-11-30T19:45:00+00:00",
+            "title": "Opinion | Should Democrats end Trump’s tariffs? It’s an easy decision.",
+            "src": "The Washington Post"
           }
         ]
       },
@@ -527,9 +557,9 @@
         "label": "الجيوسياسة والنفط",
         "items": [
           {
-            "t": "2026-12-01T04:23:55+00:00",
-            "title": "Iran calls seized Starlink gear ‘lawful spoils’ of war",
-            "src": "The Washington Post"
+            "t": "2026-12-01T08:02:22+00:00",
+            "title": "OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty",
+            "src": "WSJ"
           },
           {
             "t": "2026-12-01T04:06:00+00:00",
@@ -549,12 +579,10 @@
         ]
       }
     },
-    "failed": [
-      "الفدرالي والفائدة"
-    ]
+    "failed": []
   },
   "cal_cache": {
-    "at": "2026-12-01T09:00:45.500259+00:00",
+    "at": "2026-12-01T09:05:44.187455+00:00",
     "events": [
       {
         "title": "Chicago PMI",
@@ -8556,10 +8584,10 @@
       "note": "المصدر: FRED/ALFRED (A191RL1Q225SBEA، فترة 2026-07-01، نسخة 2026-11-25) — التقدير الثاني (Second/Preliminary)؛ المرحلة من عنوان الحدث وتوافق جدول BEA (دون دليل نسخ مستقل)؛ محسوب من سلسلة FRED ولم يُقارَن بنشرة الإصدار، وقد يختلف عنها بكسر ع"
     }
   ],
-  "last_publish_ok": "2026-12-01T09:00:45.500259+00:00",
+  "last_publish_ok": "2026-12-01T09:05:44.187455+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-01T09:01:22.183110+00:00"
+    "at": "2026-12-01T09:06:11.289363+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -8706,12 +8734,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-01T09:00:45.500259+00:00",
-    "ok_at": "2026-12-01T09:00:45.500259+00:00",
+    "at": "2026-12-01T09:05:44.187455+00:00",
+    "ok_at": "2026-12-01T09:05:44.187455+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-01T09:00:45.500259+00:00",
+    "at": "2026-12-01T09:05:44.187455+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
