@@ -356,79 +356,79 @@
       "name": "ES",
       "short": "ES",
       "w": 180,
-      "v": 0.4,
+      "v": 0.45,
       "th": 0.8,
-      "ratio": 0.49,
-      "val": "+0.40%",
+      "ratio": 0.57,
+      "val": "+0.45%",
       "thr": "±0.8%",
-      "c15": "-0.03%",
-      "c60": "+0.04%",
-      "c180": "+0.40%",
+      "c15": "+0.03%",
+      "c60": "+0.03%",
+      "c180": "+0.45%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "bull",
-      "eff": 0.19,
-      "z": 0.2,
-      "volx": 0.5
+      "eff": 0.14,
+      "z": 0.1,
+      "volx": 0.6
     },
     {
       "key": "nq",
       "name": "ناسداك",
       "short": "NQ",
       "w": 180,
-      "v": 0.85,
+      "v": 1.03,
       "th": 1.0,
-      "ratio": 0.85,
-      "val": "+0.85%",
+      "ratio": 1.03,
+      "val": "+1.03%",
       "thr": "±1%",
-      "c15": "+0.05%",
-      "c60": "+0.14%",
-      "c180": "+0.85%",
+      "c15": "+0.14%",
+      "c60": "+0.23%",
+      "c180": "+1.03%",
       "confirmed": false,
-      "why": "لم يتجاوز الحد",
+      "why": "الحركة ضمن تقلب الأصل المعتاد",
       "tone": "bull",
-      "eff": 0.29,
-      "z": 0.5,
-      "volx": 0.6
+      "eff": 0.44,
+      "z": 0.7,
+      "volx": 0.8
     },
     {
       "key": "oil",
       "name": "النفط",
       "short": "نفط",
       "w": 60,
-      "v": 0.2,
+      "v": 0.24,
       "th": 1.3,
-      "ratio": 0.15,
-      "val": "+0.20%",
+      "ratio": 0.19,
+      "val": "+0.24%",
       "thr": "±1.3%",
-      "c15": "+0.08%",
-      "c60": "+0.20%",
-      "c180": "-0.10%",
+      "c15": "-0.01%",
+      "c60": "+0.24%",
+      "c180": "-0.23%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.28,
-      "z": 0.4,
-      "volx": 0.5
+      "eff": 0.54,
+      "z": 0.5,
+      "volx": 0.6
     },
     {
       "key": "gold",
       "name": "الذهب",
       "short": "ذهب",
       "w": 180,
-      "v": 0.7,
+      "v": 0.74,
       "th": 1.2,
-      "ratio": 0.59,
-      "val": "+0.70%",
+      "ratio": 0.62,
+      "val": "+0.74%",
       "thr": "±1.2%",
-      "c15": "+0.21%",
-      "c60": "+0.17%",
-      "c180": "+0.70%",
+      "c15": "-0.01%",
+      "c60": "-0.09%",
+      "c180": "+0.74%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.13,
-      "z": 0.5,
+      "eff": 0.09,
+      "z": 0.3,
       "volx": 0.8
     },
     {
@@ -438,78 +438,78 @@
       "w": 180,
       "v": 0.16,
       "th": 0.5,
-      "ratio": 0.32,
+      "ratio": 0.33,
       "val": "+0.16%",
       "thr": "±0.5%",
-      "c15": "+0.00%",
+      "c15": "+0.02%",
       "c60": "+0.07%",
       "c180": "+0.16%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "bear",
-      "eff": 0.67,
-      "z": 1.1,
+      "eff": 0.68,
+      "z": 1.2,
       "volx": null
     },
     {
       "key": "jpy",
       "name": "الدولار/الين",
       "short": "ين",
-      "w": 60,
-      "v": 0.04,
-      "th": 0.4,
+      "w": 15,
+      "v": -0.02,
+      "th": 0.25,
       "ratio": 0.1,
-      "val": "+0.04%",
-      "thr": "±0.4%",
-      "c15": "-0.01%",
-      "c60": "+0.04%",
-      "c180": "+0.03%",
+      "val": "-0.02%",
+      "thr": "±0.25%",
+      "c15": "-0.02%",
+      "c60": "+0.02%",
+      "c180": "-0.03%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.27,
-      "z": 0.5,
+      "eff": 0.16,
+      "z": 0.3,
       "volx": null
     }
   ],
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-03T03:45:35.862953+00:00",
-        "ok_at": "2026-12-03T03:45:35.862953+00:00"
+        "last_try": "2026-12-03T04:00:48.489510+00:00",
+        "ok_at": "2026-12-03T04:00:48.489510+00:00"
       },
       "fred": {
-        "last_try": "2026-12-03T03:45:35.862953+00:00",
-        "ok_at": "2026-12-03T03:45:35.862953+00:00"
+        "last_try": "2026-12-03T04:00:48.489510+00:00",
+        "ok_at": "2026-12-03T04:00:48.489510+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-03T03:45:35.862953+00:00",
-        "ok_at": "2026-12-03T03:45:35.862953+00:00"
+        "last_try": "2026-12-03T04:00:48.489510+00:00",
+        "ok_at": "2026-12-03T04:00:48.489510+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-03T03:45:35.862953+00:00",
-        "ok_at": "2026-12-03T03:45:35.862953+00:00"
+        "last_try": "2026-12-03T04:00:48.489510+00:00",
+        "ok_at": "2026-12-03T04:00:48.489510+00:00"
       },
       "oil": {
-        "last_try": "2026-12-03T03:45:35.862953+00:00",
-        "ok_at": "2026-12-03T03:45:35.862953+00:00"
+        "last_try": "2026-12-03T04:00:48.489510+00:00",
+        "ok_at": "2026-12-03T04:00:48.489510+00:00"
       },
       "news": {
-        "last_try": "2026-12-03T03:45:35.862953+00:00",
-        "ok_at": "2026-12-03T03:45:35.862953+00:00"
+        "last_try": "2026-12-03T04:00:48.489510+00:00",
+        "ok_at": "2026-12-03T04:00:48.489510+00:00"
       },
       "cot": {
-        "last_try": "2026-12-03T03:45:35.862953+00:00",
-        "ok_at": "2026-12-03T03:45:35.862953+00:00"
+        "last_try": "2026-12-03T04:00:48.489510+00:00",
+        "ok_at": "2026-12-03T04:00:48.489510+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-03T03:45:35.862953+00:00",
-        "ok_at": "2026-12-03T03:45:35.862953+00:00"
+        "last_try": "2026-12-03T04:00:48.489510+00:00",
+        "ok_at": "2026-12-03T04:00:48.489510+00:00"
       }
     },
     "last": {
       "state": "ok",
-      "at": "2026-12-03T03:45:35.862953+00:00"
+      "at": "2026-12-03T04:00:48.489510+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 5.8% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -517,7 +517,7 @@
     }
   },
   "week_news": {
-    "at": "2026-12-03T02:45:42.334225+00:00",
+    "at": "2026-12-03T04:00:48.489510+00:00",
     "asset": "es",
     "data": {
       "fed": {
@@ -534,19 +534,19 @@
             "src": "Reuters"
           },
           {
-            "t": "2026-12-03T02:19:47+00:00",
-            "title": "As FOMC voters rotate, uncertainty remains on some seats",
-            "src": "American Banker"
+            "t": "2026-12-02T23:31:07+00:00",
+            "title": "Gold Defies a Hawkish Fed as December’s Strongest Window Nears",
+            "src": "StoneX"
           },
           {
-            "t": "2026-12-03T02:11:09+00:00",
-            "title": "U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook",
-            "src": "Moomoo"
+            "t": "2026-12-02T23:30:29+00:00",
+            "title": "'Real' rates at zero show Fed has room to hike",
+            "src": "Reuters"
           },
           {
-            "t": "2026-12-03T02:00:00+00:00",
-            "title": "She Brought Meta and Trump Together—Just in Time for the Democratic Onslaught",
-            "src": "WSJ"
+            "t": "2026-12-02T23:04:23+00:00",
+            "title": "Interview with Lars Peter Hansen",
+            "src": "Federal Reserve Bank of Richmond"
           }
         ]
       },
@@ -554,59 +554,59 @@
         "label": "الأسهم الأمريكية و S&P 500",
         "items": [
           {
+            "t": "2026-12-03T02:17:00+00:00",
+            "title": "Justice Department Weighs in on New York City Pied-a-Terre Tax Case",
+            "src": "WSJ"
+          },
+          {
+            "t": "2026-12-03T02:00:00+00:00",
+            "title": "She Brought Meta and Trump Together—Just in Time for the Democratic Onslaught",
+            "src": "WSJ"
+          },
+          {
+            "t": "2026-12-03T01:13:25+00:00",
+            "title": "Asia Bucks Wall Street's AI Blues",
+            "src": "The Dark Side Of The Boom"
+          },
+          {
+            "t": "2026-12-03T00:56:13+00:00",
+            "title": "Asia stock market open: Stocks hold up as Wall Street's tech trade wobbles again",
+            "src": "investingLive"
+          },
+          {
             "t": "2026-12-03T00:45:00+00:00",
             "title": "Citigroup Says S&P 500 to Climb 12% by End of Next Year to 8,300",
             "src": "Bloomberg.com"
-          },
-          {
-            "t": "2026-12-03T00:33:33+00:00",
-            "title": "Wall Street is preparing for 23-hour trading. What could go wrong?",
-            "src": "Northeastern Global News"
-          },
-          {
-            "t": "2026-12-02T23:14:44+00:00",
-            "title": "S&P 500 futures price on December 3, 2026",
-            "src": "Robinhood"
-          },
-          {
-            "t": "2026-12-02T21:45:00+00:00",
-            "title": "U.S. Stocks Mixed as AI Rebound Stalls",
-            "src": "WSJ"
-          },
-          {
-            "t": "2026-12-02T21:31:52+00:00",
-            "title": "Buffett was an icon on Wall Street, but kept his heart and home in Omaha, Nebraska",
-            "src": "ABC News - Breaking News, Latest News and Videos"
           }
         ]
       },
-      "macro": {
-        "label": "الاقتصاد والبيانات",
+      "companies": {
+        "label": "الشركات الكبرى والأرباح",
         "items": [
           {
-            "t": "2026-12-03T02:35:45+00:00",
-            "title": "NEC Director Kevin Hassett Makes the Case for Ending the Inflation Tax on Capital Gains",
-            "src": "Americans for Tax Reform"
+            "t": "2026-12-03T03:53:00+00:00",
+            "title": "Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing",
+            "src": "Investor's Business Daily"
           },
           {
-            "t": "2026-12-03T01:41:13+00:00",
-            "title": "BOE’s Bailey Sees Lower Peak for Inflation if Energy Prices Stay Where They Are",
-            "src": "WSJ"
+            "t": "2026-12-03T03:46:13+00:00",
+            "title": "Jensen Huang faces widening probe as livid lawmakers demand answers",
+            "src": "1News"
           },
           {
-            "t": "2026-12-03T01:05:00+00:00",
-            "title": "Inflation is latest buzzkill for Japan's year-end party season",
-            "src": "Reuters"
+            "t": "2026-12-03T02:19:58+00:00",
+            "title": "Lawmaker compares Ilhan Omar raid to Nvidia probe, accuses White House of 'interference'",
+            "src": "Fox News"
           },
           {
-            "t": "2026-12-03T00:00:40+00:00",
-            "title": "Euro FX futures hit 21-month low as eurozone inflation cools.",
-            "src": "CME Group"
+            "t": "2026-12-03T02:12:00+00:00",
+            "title": "Nvidia’s top lawyer contradicts CEO Jensen Huang testimony in widening inquiry",
+            "src": "AP News"
           },
           {
-            "t": "2026-12-02T21:17:49+00:00",
-            "title": "Trump Offers No Evidence to Support His Claims of ‘Fake’ GDP Figures",
-            "src": "FactCheck.org"
+            "t": "2026-12-03T02:02:26+00:00",
+            "title": "Cathie Wood Trims Nvidia as Chip-Smuggling Probe Draws Subpoenas: Ark Also Dumps Palantir, CrowdStrike Shares",
+            "src": "Benzinga"
           }
         ]
       },
@@ -634,15 +634,39 @@
             "src": "Alliance for American Manufacturing"
           }
         ]
+      },
+      "geo": {
+        "label": "الجيوسياسة والنفط",
+        "items": [
+          {
+            "t": "2026-12-03T02:06:22+00:00",
+            "title": "US Army probe assigns no blame over deadly Iran strike in Kuwait",
+            "src": "Al-Monitor"
+          },
+          {
+            "t": "2026-12-03T01:33:00+00:00",
+            "title": "Army made ‘every effort’ to prevent deaths from Iranian drone in Kuwait, report obtained by AP says",
+            "src": "AP News"
+          },
+          {
+            "t": "2026-12-03T01:22:00+00:00",
+            "title": "Ret. 4-Star General Barry McCaffrey discusses Iran attack on US troops",
+            "src": "KING5.com"
+          },
+          {
+            "t": "2026-12-02T23:49:33+00:00",
+            "title": "Russian drone attack kills orchestra member, Ukrainian opera suspends activity",
+            "src": "Reuters"
+          }
+        ]
       }
     },
     "failed": [
-      "الشركات الكبرى والأرباح",
-      "الجيوسياسة والنفط"
+      "الاقتصاد والبيانات"
     ]
   },
   "cal_cache": {
-    "at": "2026-12-03T03:45:35.862953+00:00",
+    "at": "2026-12-03T04:00:48.489510+00:00",
     "events": [
       {
         "title": "Chicago PMI",
@@ -1065,52 +1089,6 @@
     "kept": 0
   },
   "actuals_log": [
-    {
-      "id": "US|retail|mm|2026-10|-|2026-11-17",
-      "title": "Retail Sales m/m",
-      "release_time": "2026-11-17T13:30:00+00:00",
-      "fetched_at": "2026-11-19T03:45:49.419764+00:00",
-      "source": "FRED",
-      "tier": "secondary",
-      "value": "0.2%",
-      "period": "2026-10-01",
-      "series": "RSAFS",
-      "method": "(مؤشر الشهر ÷ مؤشر الشهر السابق − 1) × 100",
-      "raw": 0.21201735247515785,
-      "stage": "",
-      "stage_ok": null,
-      "prev_revised": "",
-      "basis": "محسوب من سلسلة ثانوية",
-      "forecast": "0.1%",
-      "previous": "0.8%",
-      "period_check": "مطابقة فترة التقرير",
-      "bulletin_check": "لم تُقارَن بنشرة الإصدار",
-      "match": "مطابقة فترة التقرير",
-      "note": "المصدر: FRED (RSAFS، فترة 2026-10-01) — مبيعات التجزئة شهرياً؛ محسوب من سلسلة FRED ولم يُقارَن بنشرة الإصدار، وقد يختلف عنها بكسر عشري"
-    },
-    {
-      "id": "US|indpro|mm|2026-10|-|2026-11-17",
-      "title": "Industrial Production m/m",
-      "release_time": "2026-11-17T14:15:00+00:00",
-      "fetched_at": "2026-11-19T03:45:49.419764+00:00",
-      "source": "FRED",
-      "tier": "secondary",
-      "value": "-0.4%",
-      "period": "2026-10-01",
-      "series": "INDPRO",
-      "method": "(مؤشر الشهر ÷ مؤشر الشهر السابق − 1) × 100",
-      "raw": -0.43371999637924485,
-      "stage": "",
-      "stage_ok": null,
-      "prev_revised": "",
-      "basis": "محسوب من سلسلة ثانوية",
-      "forecast": "0.0%",
-      "previous": "0.7%",
-      "period_check": "مطابقة فترة التقرير",
-      "bulletin_check": "لم تُقارَن بنشرة الإصدار",
-      "match": "مطابقة فترة التقرير",
-      "note": "المصدر: FRED (INDPRO، فترة 2026-10-01) — الإنتاج الصناعي شهرياً؛ محسوب من سلسلة FRED ولم يُقارَن بنشرة الإصدار، وقد يختلف عنها بكسر عشري"
-    },
     {
       "id": "US|oil:crude-oil-inventories|2026-11-18|1530",
       "title": "Crude Oil Inventories",
@@ -7437,10 +7415,10 @@
       "note": "BLS لم يُحدَّث بعد (CES0000000001: آخر قراءة 2026-10-01) | FRED: FRED لم يُحدَّث بعد (PAYEMS: آخر قراءة 2026-10-01)"
     }
   ],
-  "last_publish_ok": "2026-12-03T03:45:35.862953+00:00",
+  "last_publish_ok": "2026-12-03T04:00:48.489510+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-03T03:46:04.097290+00:00"
+    "at": "2026-12-03T04:01:19.048836+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -7587,12 +7565,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-03T03:45:35.862953+00:00",
-    "ok_at": "2026-12-03T03:45:35.862953+00:00",
+    "at": "2026-12-03T04:00:48.489510+00:00",
+    "ok_at": "2026-12-03T04:00:48.489510+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-03T03:45:35.862953+00:00",
+    "at": "2026-12-03T04:00:48.489510+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
