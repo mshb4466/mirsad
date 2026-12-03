@@ -581,19 +581,19 @@
       "name": "ES",
       "short": "ES",
       "w": 180,
-      "v": -0.25,
+      "v": -0.17,
       "th": 0.8,
-      "ratio": 0.31,
-      "val": "-0.25%",
+      "ratio": 0.21,
+      "val": "-0.17%",
       "thr": "±0.8%",
       "c15": "+0.01%",
-      "c60": "-0.08%",
-      "c180": "-0.25%",
+      "c60": "-0.03%",
+      "c180": "-0.17%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "bear",
-      "eff": 0.13,
-      "z": 0.4,
+      "eff": 0.05,
+      "z": 0.2,
       "volx": 0.6
     },
     {
@@ -601,39 +601,39 @@
       "name": "ناسداك",
       "short": "NQ",
       "w": 180,
-      "v": -0.47,
+      "v": -0.22,
       "th": 1.0,
-      "ratio": 0.47,
-      "val": "-0.47%",
+      "ratio": 0.22,
+      "val": "-0.22%",
       "thr": "±1%",
-      "c15": "+0.04%",
-      "c60": "-0.02%",
-      "c180": "-0.47%",
+      "c15": "+0.06%",
+      "c60": "+0.06%",
+      "c180": "-0.22%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "bear",
-      "eff": 0.02,
-      "z": 0.1,
-      "volx": 0.4
+      "eff": 0.05,
+      "z": 0.2,
+      "volx": 0.5
     },
     {
       "key": "vix",
       "name": "VIX",
       "short": "VIX",
-      "w": 180,
-      "v": 2.37,
-      "th": 14.0,
-      "ratio": 0.17,
-      "val": "+2.37%",
-      "thr": "±14%",
-      "c15": "-0.26%",
-      "c60": "+0.69%",
-      "c180": "+2.37%",
+      "w": 15,
+      "v": -1.16,
+      "th": 6.0,
+      "ratio": 0.19,
+      "val": "-1.16%",
+      "thr": "±6%",
+      "c15": "-1.16%",
+      "c60": "+0.05%",
+      "c180": "+1.46%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.12,
-      "z": 0.3,
+      "eff": 0.01,
+      "z": 0.0,
       "volx": null
     },
     {
@@ -641,58 +641,58 @@
       "name": "النفط",
       "short": "نفط",
       "w": 180,
-      "v": -1.54,
+      "v": -1.25,
       "th": 2.4,
-      "ratio": 0.64,
-      "val": "-1.54%",
+      "ratio": 0.52,
+      "val": "-1.25%",
       "thr": "±2.4%",
-      "c15": "+0.12%",
-      "c60": "+0.08%",
-      "c180": "-1.54%",
+      "c15": "-0.04%",
+      "c60": "-0.15%",
+      "c180": "-1.25%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.1,
-      "z": 0.2,
-      "volx": 0.4
+      "eff": 0.26,
+      "z": 0.3,
+      "volx": 0.2
     },
     {
       "key": "gold",
       "name": "الذهب",
       "short": "ذهب",
-      "w": 15,
-      "v": -0.18,
-      "th": 0.45,
-      "ratio": 0.39,
-      "val": "-0.18%",
-      "thr": "±0.45%",
-      "c15": "-0.18%",
-      "c60": "-0.14%",
-      "c180": "+0.35%",
+      "w": 60,
+      "v": -0.17,
+      "th": 0.65,
+      "ratio": 0.26,
+      "val": "-0.17%",
+      "thr": "±0.65%",
+      "c15": "-0.08%",
+      "c60": "-0.17%",
+      "c180": "+0.27%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.14,
-      "z": 0.4,
-      "volx": 0.4
+      "eff": 0.19,
+      "z": 0.5,
+      "volx": 0.5
     },
     {
       "key": "dxy",
       "name": "الدولار DXY",
       "short": "دولار",
-      "w": 15,
-      "v": 0.04,
-      "th": 0.18,
-      "ratio": 0.24,
-      "val": "+0.04%",
-      "thr": "±0.18%",
-      "c15": "+0.04%",
+      "w": 60,
+      "v": 0.06,
+      "th": 0.28,
+      "ratio": 0.21,
+      "val": "+0.06%",
+      "thr": "±0.28%",
+      "c15": "-0.00%",
       "c60": "+0.06%",
-      "c180": "+0.02%",
+      "c180": "+0.04%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.51,
+      "eff": 0.57,
       "z": 0.9,
       "volx": null
     },
@@ -701,19 +701,19 @@
       "name": "الدولار/الين",
       "short": "ين",
       "w": 60,
-      "v": 0.05,
+      "v": 0.06,
       "th": 0.4,
-      "ratio": 0.13,
-      "val": "+0.05%",
+      "ratio": 0.14,
+      "val": "+0.06%",
       "thr": "±0.4%",
-      "c15": "+0.02%",
-      "c60": "+0.05%",
-      "c180": "+0.00%",
+      "c15": "-0.01%",
+      "c60": "+0.06%",
+      "c180": "-0.00%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.35,
-      "z": 0.6,
+      "eff": 0.37,
+      "z": 0.7,
       "volx": null
     },
     {
@@ -786,7 +786,7 @@
       "ratio": 0.04,
       "val": "+0.02%",
       "thr": "±0.45%",
-      "c15": "+0.01%",
+      "c15": "+0.00%",
       "c60": "-0.01%",
       "c180": "+0.02%",
       "confirmed": false,
@@ -794,25 +794,25 @@
       "tone": "flat",
       "eff": 0.04,
       "z": 0.1,
-      "volx": 0.7
+      "volx": 0.3
     },
     {
       "key": "kre",
       "name": "البنوك الإقليمية KRE",
       "short": "KRE",
-      "w": 180,
-      "v": 0.1,
-      "th": 1.9,
-      "ratio": 0.05,
-      "val": "+0.10%",
-      "thr": "±1.9%",
-      "c15": "+0.04%",
+      "w": 15,
+      "v": 0.09,
+      "th": 0.7,
+      "ratio": 0.13,
+      "val": "+0.09%",
+      "thr": "±0.7%",
+      "c15": "+0.09%",
       "c60": "+0.01%",
-      "c180": "+0.10%",
+      "c180": "+0.11%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.04,
+      "eff": 0.02,
       "z": 0.0,
       "volx": 0.2
     }
@@ -820,41 +820,41 @@
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-03T20:15:39.175130+00:00",
-        "ok_at": "2026-12-03T20:15:39.175130+00:00"
+        "last_try": "2026-12-03T20:30:48.629203+00:00",
+        "ok_at": "2026-12-03T20:30:48.629203+00:00"
       },
       "fred": {
-        "last_try": "2026-12-03T20:15:39.175130+00:00",
-        "ok_at": "2026-12-03T20:15:39.175130+00:00"
+        "last_try": "2026-12-03T20:30:48.629203+00:00",
+        "ok_at": "2026-12-03T20:30:48.629203+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-03T20:15:39.175130+00:00",
-        "ok_at": "2026-12-03T20:15:39.175130+00:00"
+        "last_try": "2026-12-03T20:30:48.629203+00:00",
+        "ok_at": "2026-12-03T20:30:48.629203+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-03T20:15:39.175130+00:00",
-        "ok_at": "2026-12-03T20:15:39.175130+00:00"
+        "last_try": "2026-12-03T20:30:48.629203+00:00",
+        "ok_at": "2026-12-03T20:30:48.629203+00:00"
       },
       "oil": {
-        "last_try": "2026-12-03T20:15:39.175130+00:00",
-        "ok_at": "2026-12-03T20:15:39.175130+00:00"
+        "last_try": "2026-12-03T20:30:48.629203+00:00",
+        "ok_at": "2026-12-03T20:30:48.629203+00:00"
       },
       "news": {
-        "last_try": "2026-12-03T20:15:39.175130+00:00",
-        "ok_at": "2026-12-03T20:15:39.175130+00:00"
+        "last_try": "2026-12-03T20:30:48.629203+00:00",
+        "ok_at": "2026-12-03T20:30:48.629203+00:00"
       },
       "cot": {
-        "last_try": "2026-12-03T20:15:39.175130+00:00",
-        "ok_at": "2026-12-03T20:15:39.175130+00:00"
+        "last_try": "2026-12-03T20:30:48.629203+00:00",
+        "ok_at": "2026-12-03T20:30:48.629203+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-03T20:15:39.175130+00:00",
-        "ok_at": "2026-12-03T20:15:39.175130+00:00"
+        "last_try": "2026-12-03T20:30:48.629203+00:00",
+        "ok_at": "2026-12-03T20:30:48.629203+00:00"
       }
     },
     "last": {
       "state": "ok",
-      "at": "2026-12-03T20:15:39.175130+00:00"
+      "at": "2026-12-03T20:30:48.629203+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 5.8% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -862,42 +862,47 @@
     }
   },
   "week_news": {
-    "at": "2026-12-03T19:30:41.702982+00:00",
+    "at": "2026-12-03T20:30:48.629203+00:00",
     "asset": "es",
     "data": {
       "fed": {
         "label": "الفدرالي والفائدة",
         "items": [
           {
-            "t": "2026-12-03T19:20:10+00:00",
-            "title": "KMOR - Jobs report to provide snapshot of hiring as Fed weighs interest rate hike",
-            "src": "Rural Radio Network"
+            "t": "2026-12-03T20:28:56+00:00",
+            "title": "President Erwin Live from US Capitol Demanding Fed Pay Increase",
+            "src": "National Federation of Federal Employees"
           },
           {
-            "t": "2026-12-03T19:08:16+00:00",
-            "title": "Fed rate decisions since the 1980s: What happened to stocks next?",
-            "src": "KRDO"
+            "t": "2026-12-03T20:25:00+00:00",
+            "title": "US jobless claims drop to 181,000, lowest since 1969, as Fed rate hike looms",
+            "src": "finance.biggo.com"
           },
           {
-            "t": "2026-12-03T18:22:59+00:00",
-            "title": "Hawkish Fed guidance poses bigger rate risk than Dec. hike",
-            "src": "American Banker"
+            "t": "2026-12-03T20:07:11+00:00",
+            "title": "Trump says US should lower interest rates, spoke with Fed Chair Warsh",
+            "src": "Reuters"
           },
           {
-            "t": "2026-12-03T18:21:02+00:00",
-            "title": "Colorado regulators hear public pushback on Black Hills Energy's proposed 8.8% rate hike",
-            "src": "KOAA News 5"
+            "t": "2026-12-03T20:03:28+00:00",
+            "title": "Dollar climbs on Fed rate hike expectations, safe-haven boost",
+            "src": "Reuters"
           },
           {
-            "t": "2026-12-03T18:12:20+00:00",
-            "title": "Big Banks See Treasury Rebound in 2027 as Fed Concludes Hikes",
-            "src": "Bloomberg"
+            "t": "2026-12-03T19:26:44+00:00",
+            "title": "Strong Jobs Data Clears the Way for Another Fed Rate Hike",
+            "src": "The South Shore Press"
           }
         ]
       },
       "stocks": {
         "label": "الأسهم الأمريكية و S&P 500",
         "items": [
+          {
+            "t": "2026-12-03T19:30:09+00:00",
+            "title": "Wall Street mixed after senators grill Nvidia CEO",
+            "src": "Reuters"
+          },
           {
             "t": "2026-12-03T18:18:46+00:00",
             "title": "Rocket’s S&P 500 Debut Sets Stage for Bigger Broker Push",
@@ -917,17 +922,22 @@
             "t": "2026-12-03T17:38:00+00:00",
             "title": "Exclusive | Rubio Told NATO Officials Russia Isn’t Serious About Peace in Ukraine",
             "src": "WSJ"
-          },
-          {
-            "t": "2026-12-03T17:22:00+00:00",
-            "title": "U.S. Stocks Mixed as Bitcoin Slides on Worries AI Could Crack Crypto",
-            "src": "WSJ"
           }
         ]
       },
       "companies": {
         "label": "الشركات الكبرى والأرباح",
         "items": [
+          {
+            "t": "2026-12-03T19:10:06+00:00",
+            "title": "Trump Says Nvidia Investigation Should End If ‘Nothing Is Found’",
+            "src": "Bloomberg"
+          },
+          {
+            "t": "2026-12-03T19:07:18+00:00",
+            "title": "Where is Alice Huang amid Nvidia CEO Jensen Huang’s congressional probe?",
+            "src": "NewsNation"
+          },
           {
             "t": "2026-12-03T19:05:00+00:00",
             "title": "Van Hollen Questions Nvidia CEO Over Trump Ties and China Probe",
@@ -939,19 +949,9 @@
             "src": "Floridian Press"
           },
           {
-            "t": "2026-12-03T18:33:34+00:00",
-            "title": "DOJ subpoenas Nvidia in its probe of Megaspeed; Nvidia is reportedly a potential witness, not an investigation target.",
-            "src": "Pluang"
-          },
-          {
-            "t": "2026-12-03T18:08:00+00:00",
-            "title": "DOJ sent Nvidia subpoenas as part of probe into China chip smuggling: reports",
-            "src": "New York Post"
-          },
-          {
-            "t": "2026-12-03T18:00:57+00:00",
-            "title": "Trump backs Nvidia CEO Jensen Huang, says probe should end if ‘nothing is found’",
-            "src": "Livemint"
+            "t": "2026-12-03T18:40:58+00:00",
+            "title": "Tom Cotton: I’m Willing to Follow Nvidia Probe Wherever It Leads",
+            "src": "Breitbart"
           }
         ]
       },
@@ -959,29 +959,29 @@
         "label": "الاقتصاد والبيانات",
         "items": [
           {
-            "t": "2026-12-03T17:05:49+00:00",
-            "title": "What To Expect From the November Jobs Report on Friday",
-            "src": "Investopedia"
+            "t": "2026-12-03T20:16:32+00:00",
+            "title": "Friday's jobs report is expected to show a labor market that's back to slow growth",
+            "src": "Yahoo Finance Singapore"
           },
           {
-            "t": "2026-12-03T17:04:47+00:00",
-            "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off",
+            "t": "2026-12-03T19:33:40+00:00",
+            "title": "Kalshi Delays CPI Futures Launch as It Seeks More Institutions",
+            "src": "Bloomberg"
+          },
+          {
+            "t": "2026-12-03T19:20:10+00:00",
+            "title": "KMOR - Jobs report to provide snapshot of hiring as Fed weighs interest rate hike",
+            "src": "Rural Radio Network"
+          },
+          {
+            "t": "2026-12-03T19:15:00+00:00",
+            "title": "US labor market resilient as weekly jobless claims drop to 57-1/2-year low",
             "src": "Reuters"
           },
           {
-            "t": "2026-12-03T16:32:07+00:00",
-            "title": "AI Will Help With Inflation—One Way or Another",
-            "src": "The Dispatch"
-          },
-          {
-            "t": "2026-12-03T16:26:59+00:00",
-            "title": "Economic outlook 2027: The world economy between AI investments, inflation pressures and higher interest rates",
-            "src": "Munich Re"
-          },
-          {
-            "t": "2026-12-03T15:31:48+00:00",
-            "title": "Total Nonfarm Payrolls for November 2026 Are Projected to Rise By 90,000",
-            "src": "FactSet Insight"
+            "t": "2026-12-03T19:04:08+00:00",
+            "title": "Jobs report and Michigan sentiment among key economic data due Friday",
+            "src": "Investing.com"
           }
         ]
       },
@@ -989,24 +989,24 @@
         "label": "السياسة التجارية والمالية",
         "items": [
           {
-            "t": "2026-12-03T18:56:15+00:00",
-            "title": "USTR Proposes Section 301 Excess Capacity Tariffs on 14 Economies With Comments Due January 5; TPEB Spot Rates Fall for 8 Straight Weeks",
-            "src": "Flexport"
+            "t": "2026-12-03T19:52:00+00:00",
+            "title": "Treasury Yields Stabilize at High Levels",
+            "src": "WSJ"
           },
           {
-            "t": "2026-12-03T17:41:02+00:00",
-            "title": "Capacity For More Tariffs? New Section 301 Tariffs Proposed To Address Structural Excess Capacity",
-            "src": "JD Supra"
+            "t": "2026-12-03T19:46:37+00:00",
+            "title": "Toasts Not Tariffs Coalition Launches Campaign Urging USTR to Exempt Wine and Spirits from Tariffs",
+            "src": "Distilled Spirits Council of the United States"
           },
           {
-            "t": "2026-12-03T17:23:10+00:00",
-            "title": "MSW tariffs prompt concerns for Canadian provinces, US landfills",
-            "src": "Waste Dive"
+            "t": "2026-12-03T19:05:51+00:00",
+            "title": "Lawsuit seeks $31 billion in refunds from US for expired global tariffs",
+            "src": "Reuters"
           },
           {
-            "t": "2026-12-03T17:13:56+00:00",
-            "title": "The Latest on Southeast Asia: Another Round of Tariffs for Southeast Asia",
-            "src": "CSIS | Center for Strategic and International Studies"
+            "t": "2026-12-03T17:59:43+00:00",
+            "title": "Aviation groups call lawmakers to avoid third US partial government shutdown",
+            "src": "Reuters"
           }
         ]
       },
@@ -1014,8 +1014,8 @@
         "label": "الجيوسياسة والنفط",
         "items": [
           {
-            "t": "2026-12-03T18:34:47+00:00",
-            "title": "‘Shchedryk’ echoes through Kyiv opera house after Russian attack",
+            "t": "2026-12-03T18:44:04+00:00",
+            "title": "Four killed in Russian attack on Kyiv shopping centre",
             "src": "Al Jazeera"
           },
           {
@@ -1029,9 +1029,9 @@
             "src": "ACLED"
           },
           {
-            "t": "2026-12-03T17:38:39+00:00",
-            "title": "U.S.-backed deal for assets of Russia's Lukoil may take year",
-            "src": "Transport Topics"
+            "t": "2026-12-03T16:48:52+00:00",
+            "title": "China’s Expanding Counter-Sanctions Regime Is Blunting US Economic Power",
+            "src": "The Diplomat – Asia-Pacific Current Affairs Magazine"
           }
         ]
       }
@@ -1039,7 +1039,7 @@
     "failed": []
   },
   "cal_cache": {
-    "at": "2026-12-03T20:15:39.175130+00:00",
+    "at": "2026-12-03T20:30:48.629203+00:00",
     "events": [
       {
         "title": "Chicago PMI",
@@ -8190,10 +8190,10 @@
       "note": "المصدر: EIA (واجهة رسمية)"
     }
   ],
-  "last_publish_ok": "2026-12-03T20:15:39.175130+00:00",
+  "last_publish_ok": "2026-12-03T20:30:48.629203+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-03T20:16:05.233851+00:00"
+    "at": "2026-12-03T20:31:17.561826+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -8340,12 +8340,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-03T20:15:39.175130+00:00",
-    "ok_at": "2026-12-03T20:15:39.175130+00:00",
+    "at": "2026-12-03T20:30:48.629203+00:00",
+    "ok_at": "2026-12-03T20:30:48.629203+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-03T20:15:39.175130+00:00",
+    "at": "2026-12-03T20:30:48.629203+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
