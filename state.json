@@ -18,7 +18,10 @@
     "PPI m/m|2026-11-13T13:30:00+00:00",
     "Retail Sales m/m|2026-11-17T13:30:00+00:00",
     "Core PCE Price Index m/m|2026-11-25T13:30:00+00:00",
-    "Prelim GDP q/q|2026-11-25T13:30:00+00:00"
+    "Prelim GDP q/q|2026-11-25T13:30:00+00:00",
+    "Average Hourly Earnings m/m|2026-12-04T13:30:00+00:00",
+    "Non-Farm Employment Change|2026-12-04T13:30:00+00:00",
+    "Unemployment Rate|2026-12-04T13:30:00+00:00"
   ],
   "last_shock": "2026-11-20T19:45:37.283455+00:00",
   "last_move": {
@@ -769,6 +772,117 @@
         "Petronas and Staatsolie come up trumps again off Suriname - Upstream Online"
       ],
       "rev": 0
+    },
+    {
+      "id": "US|ahe|mm|2026-11|-|2026-12-04",
+      "t": "2026-12-04T13:31:15.979897+00:00",
+      "kind": "release",
+      "important": true,
+      "icon": "📥",
+      "title": "نمو الأجور",
+      "ev_title": "Average Hourly Earnings m/m",
+      "event_time": "2026-12-04T13:30:00+00:00",
+      "what": "صدر نمو الأجور: الفعلي 0.2% مقابل المتوقع 0.3%",
+      "surprise": "أقل من المتوقع بـ 0.1 نقطة مئوية",
+      "why": "يخفف ضغط الفائدة وتنخفض العوائد، والمعتاد دعم لـ ES.",
+      "numbers": {
+        "actual": "0.2%",
+        "forecast": "0.3%",
+        "previous": "0.4%",
+        "revised_from": "",
+        "prev_revised": "0.4%"
+      },
+      "source": "BLS",
+      "trust": "official",
+      "period": "2026-11-01",
+      "status": "verified_official",
+      "verification": "رسمي ومتحقق",
+      "reaction": -0.020343810395684336,
+      "assessment": {
+        "before": "مختلط",
+        "after": "مختلط",
+        "changed": false,
+        "text": "الخبر (Non-Farm Employment Change) داعم، لكن التقييم العام ما زال مختلطًا لأن الدولار +3.6% خلال 20 يوماً؛ ميل الفدرالي متشدد (+0.53).",
+        "market": "تقييم أولي — تأكيد السوق غير متاح بعد",
+        "market_key": "na"
+      },
+      "rows": [],
+      "headlines": [],
+      "rev": 0
+    },
+    {
+      "id": "US|payems|diff_k|2026-11|-|2026-12-04",
+      "t": "2026-12-04T13:31:15.979897+00:00",
+      "kind": "release",
+      "important": true,
+      "icon": "📥",
+      "title": "الوظائف غير الزراعية NFP",
+      "ev_title": "Non-Farm Employment Change",
+      "event_time": "2026-12-04T13:30:00+00:00",
+      "what": "صدر الوظائف غير الزراعية NFP: الفعلي -6K مقابل المتوقع 92K",
+      "surprise": "أقل من المتوقع بـ 98K",
+      "why": "تُرجَّح الفائدة الأقل فيرتاح ES أولاً، لكن الضعف الكبير يثير قلق الركود فينقلب الاتجاه.",
+      "numbers": {
+        "actual": "-6K",
+        "forecast": "92K",
+        "previous": "165K",
+        "revised_from": "",
+        "prev_revised": "144K"
+      },
+      "source": "BLS",
+      "trust": "official",
+      "period": "2026-11-01",
+      "status": "verified_official",
+      "verification": "رسمي ومتحقق",
+      "reaction": -0.020343810395684336,
+      "assessment": {
+        "before": "مختلط",
+        "after": "مختلط",
+        "changed": false,
+        "text": "الخبر (Non-Farm Employment Change) داعم، لكن التقييم العام ما زال مختلطًا لأن الدولار +3.6% خلال 20 يوماً؛ ميل الفدرالي متشدد (+0.53).",
+        "market": "تقييم أولي — تأكيد السوق غير متاح بعد",
+        "market_key": "na"
+      },
+      "rows": [],
+      "headlines": [],
+      "rev": 0
+    },
+    {
+      "id": "US|unrate|level_pct|2026-11|-|2026-12-04",
+      "t": "2026-12-04T13:31:15.979897+00:00",
+      "kind": "release",
+      "important": true,
+      "icon": "📥",
+      "title": "معدل البطالة",
+      "ev_title": "Unemployment Rate",
+      "event_time": "2026-12-04T13:30:00+00:00",
+      "what": "صدر معدل البطالة: الفعلي 4.0% مقابل المتوقع 4.1%",
+      "surprise": "أقل من المتوقع بـ 0.1 نقطة مئوية",
+      "why": "سوق عمل متماسك، عوائد أعلى وفائدة أعلى لفترة أطول، وقد يضغط على ES إن كان الفدرالي متشدداً.",
+      "numbers": {
+        "actual": "4.0%",
+        "forecast": "4.1%",
+        "previous": "4.1%",
+        "revised_from": "",
+        "prev_revised": "4.1%"
+      },
+      "source": "BLS",
+      "trust": "official",
+      "period": "2026-11-01",
+      "status": "verified_official",
+      "verification": "رسمي ومتحقق",
+      "reaction": -0.020343810395684336,
+      "assessment": {
+        "before": "مختلط",
+        "after": "مختلط",
+        "changed": false,
+        "text": "الخبر (Non-Farm Employment Change) داعم، لكن التقييم العام ما زال مختلطًا لأن الدولار +3.6% خلال 20 يوماً؛ ميل الفدرالي متشدد (+0.53).",
+        "market": "تقييم أولي — تأكيد السوق غير متاح بعد",
+        "market_key": "na"
+      },
+      "rows": [],
+      "headlines": [],
+      "rev": 0
     }
   ],
   "pulse": [
@@ -777,19 +891,19 @@
       "name": "ES",
       "short": "ES",
       "w": 180,
-      "v": 0.31,
+      "v": 0.2,
       "th": 0.8,
-      "ratio": 0.38,
-      "val": "+0.31%",
+      "ratio": 0.25,
+      "val": "+0.20%",
       "thr": "±0.8%",
-      "c15": "-0.11%",
-      "c60": "-0.03%",
-      "c180": "+0.31%",
+      "c15": "+0.01%",
+      "c60": "-0.06%",
+      "c180": "+0.20%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "bull",
-      "eff": 0.08,
-      "z": 0.1,
+      "eff": 0.19,
+      "z": 0.3,
       "volx": 1.4
     },
     {
@@ -797,38 +911,38 @@
       "name": "ناسداك",
       "short": "NQ",
       "w": 15,
-      "v": -0.17,
+      "v": 0.1,
       "th": 0.4,
-      "ratio": 0.42,
-      "val": "-0.17%",
+      "ratio": 0.24,
+      "val": "+0.10%",
       "thr": "±0.4%",
-      "c15": "-0.17%",
-      "c60": "+0.08%",
-      "c180": "+0.39%",
+      "c15": "+0.10%",
+      "c60": "+0.04%",
+      "c180": "+0.22%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
-      "tone": "bear",
-      "eff": 0.14,
-      "z": 0.2,
-      "volx": 1.3
+      "tone": "flat",
+      "eff": 0.06,
+      "z": 0.1,
+      "volx": 1.7
     },
     {
       "key": "vix",
       "name": "VIX",
       "short": "VIX",
       "w": 180,
-      "v": -4.45,
+      "v": -2.52,
       "th": 14.0,
-      "ratio": 0.32,
-      "val": "-4.45%",
+      "ratio": 0.18,
+      "val": "-2.52%",
       "thr": "±14%",
-      "c15": "+0.40%",
-      "c60": "-0.50%",
-      "c180": "-4.45%",
+      "c15": "+0.30%",
+      "c60": "+0.55%",
+      "c180": "-2.52%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
-      "tone": "bull",
-      "eff": 0.16,
+      "tone": "flat",
+      "eff": 0.18,
       "z": 0.1,
       "volx": null
     },
@@ -837,58 +951,58 @@
       "name": "النفط",
       "short": "نفط",
       "w": 60,
-      "v": 0.33,
+      "v": 0.29,
       "th": 1.3,
-      "ratio": 0.25,
-      "val": "+0.33%",
+      "ratio": 0.22,
+      "val": "+0.29%",
       "thr": "±1.3%",
-      "c15": "+0.15%",
-      "c60": "+0.33%",
-      "c180": "-0.35%",
+      "c15": "+0.06%",
+      "c60": "+0.29%",
+      "c180": "-0.51%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.39,
-      "z": 0.8,
-      "volx": 1.1
+      "eff": 0.32,
+      "z": 0.7,
+      "volx": 1.4
     },
     {
       "key": "gold",
       "name": "الذهب",
       "short": "ذهب",
-      "w": 15,
-      "v": -0.35,
-      "th": 0.45,
-      "ratio": 0.77,
-      "val": "-0.35%",
-      "thr": "±0.45%",
-      "c15": "-0.35%",
-      "c60": "-0.39%",
-      "c180": "+0.07%",
+      "w": 60,
+      "v": -0.28,
+      "th": 0.65,
+      "ratio": 0.42,
+      "val": "-0.28%",
+      "thr": "±0.65%",
+      "c15": "+0.02%",
+      "c60": "-0.28%",
+      "c180": "-0.17%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.5,
-      "z": 1.0,
-      "volx": 1.2
+      "eff": 0.28,
+      "z": 0.7,
+      "volx": 2.2
     },
     {
       "key": "dxy",
       "name": "الدولار DXY",
       "short": "دولار",
       "w": 180,
-      "v": -0.04,
+      "v": -0.03,
       "th": 0.5,
-      "ratio": 0.08,
-      "val": "-0.04%",
+      "ratio": 0.07,
+      "val": "-0.03%",
       "thr": "±0.5%",
-      "c15": "+0.01%",
-      "c60": "+0.01%",
-      "c180": "-0.04%",
+      "c15": "-0.01%",
+      "c60": "-0.01%",
+      "c180": "-0.03%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.05,
+      "eff": 0.08,
       "z": 0.1,
       "volx": null
     },
@@ -897,60 +1011,60 @@
       "name": "الدولار/الين",
       "short": "ين",
       "w": 15,
-      "v": 0.01,
+      "v": -0.0,
       "th": 0.25,
-      "ratio": 0.04,
-      "val": "+0.01%",
+      "ratio": 0.02,
+      "val": "-0.00%",
       "thr": "±0.25%",
-      "c15": "+0.01%",
-      "c60": "+0.01%",
-      "c180": "-0.01%",
+      "c15": "-0.00%",
+      "c60": "+0.00%",
+      "c180": "+0.01%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.14,
-      "z": 0.1,
+      "eff": 0.05,
+      "z": 0.0,
       "volx": null
     }
   ],
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-04T13:15:39.661822+00:00",
-        "ok_at": "2026-12-04T13:15:39.661822+00:00"
+        "last_try": "2026-12-04T13:31:15.979897+00:00",
+        "ok_at": "2026-12-04T13:31:15.979897+00:00"
       },
       "fred": {
-        "last_try": "2026-12-04T13:15:39.661822+00:00",
-        "ok_at": "2026-12-04T13:15:39.661822+00:00"
+        "last_try": "2026-12-04T13:31:15.979897+00:00",
+        "ok_at": "2026-12-04T13:31:15.979897+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-04T13:15:39.661822+00:00",
-        "ok_at": "2026-12-04T13:15:39.661822+00:00"
+        "last_try": "2026-12-04T13:31:15.979897+00:00",
+        "ok_at": "2026-12-04T13:31:15.979897+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-04T13:15:39.661822+00:00",
-        "ok_at": "2026-12-04T13:15:39.661822+00:00"
+        "last_try": "2026-12-04T13:31:15.979897+00:00",
+        "ok_at": "2026-12-04T13:31:15.979897+00:00"
       },
       "oil": {
-        "last_try": "2026-12-04T13:15:39.661822+00:00",
-        "ok_at": "2026-12-04T13:15:39.661822+00:00"
+        "last_try": "2026-12-04T13:31:15.979897+00:00",
+        "ok_at": "2026-12-04T13:31:15.979897+00:00"
       },
       "news": {
-        "last_try": "2026-12-04T13:15:39.661822+00:00",
-        "ok_at": "2026-12-04T13:15:39.661822+00:00"
+        "last_try": "2026-12-04T13:31:15.979897+00:00",
+        "ok_at": "2026-12-04T13:31:15.979897+00:00"
       },
       "cot": {
-        "last_try": "2026-12-04T13:15:39.661822+00:00",
-        "ok_at": "2026-12-04T13:15:39.661822+00:00"
+        "last_try": "2026-12-04T13:31:15.979897+00:00",
+        "ok_at": "2026-12-04T13:31:15.979897+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-04T13:15:39.661822+00:00",
-        "ok_at": "2026-12-04T13:15:39.661822+00:00"
+        "last_try": "2026-12-04T13:31:15.979897+00:00",
+        "ok_at": "2026-12-04T13:31:15.979897+00:00"
       }
     },
     "last": {
       "state": "ok",
-      "at": "2026-12-04T13:15:39.661822+00:00"
+      "at": "2026-12-04T13:31:15.979897+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 5.8% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -958,95 +1072,35 @@
     }
   },
   "week_news": {
-    "at": "2026-12-04T12:30:44.170863+00:00",
+    "at": "2026-12-04T13:30:45.979700+00:00",
     "asset": "es",
     "data": {
-      "fed": {
-        "label": "الفدرالي والفائدة",
-        "items": [
-          {
-            "t": "2026-12-04T11:20:00+00:00",
-            "title": "The Fed Could Hike Interest Rates Yet Again in December. Here's What That Means for Bitcoin.",
-            "src": "Nasdaq"
-          },
-          {
-            "t": "2026-12-04T10:43:29+00:00",
-            "title": "Solid Labor Market Gives Fed Flexibility to Focus on Inflation",
-            "src": "The New York Times"
-          },
-          {
-            "t": "2026-12-04T10:12:00+00:00",
-            "title": "Traders Eye Jobs Data as Test for Rate Volatility And Fed Path",
-            "src": "Bloomberg.com"
-          },
-          {
-            "t": "2026-12-04T10:02:26+00:00",
-            "title": "Wall St Week Ahead Fed interest rate outlook set to test US stock market's rebound",
-            "src": "Reuters"
-          },
-          {
-            "t": "2026-12-04T08:54:54+00:00",
-            "title": "Fed holds interest rates steady as inflation hits 3-year high",
-            "src": "ABC News - Breaking News, Latest News and Videos"
-          }
-        ]
-      },
       "stocks": {
         "label": "الأسهم الأمريكية و S&P 500",
         "items": [
           {
-            "t": "2026-12-04T10:49:30+00:00",
-            "title": "Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms",
-            "src": "Yahoo Finance"
-          },
-          {
-            "t": "2026-12-04T09:42:35+00:00",
-            "title": "US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin Sell-Off Weigh on Markets Ahead of Jobs Report: Dow Jones, S&P, Nasdaq, Wall Street",
-            "src": "Yahoo Finance"
-          },
-          {
-            "t": "2026-12-04T09:41:00+00:00",
-            "title": "Stock Market Today: Dow Jones, S&P 500 Futures Fall as Trump Calls for Lower Interest Rates Ahead of November's Jobs Data — VEEV, ULTA, DOCU in Focus",
-            "src": "TradingView"
-          },
-          {
-            "t": "2026-12-04T09:32:00+00:00",
-            "title": "Stock Futures Lower as Tech Jitters Return on OpenAI Revenue Concerns",
-            "src": "WSJ"
-          },
-          {
-            "t": "2026-12-04T08:25:34+00:00",
-            "title": "20 S&P 500 Stocks Hit 52-Week Highs On Thursday",
-            "src": "Trefis"
-          }
-        ]
-      },
-      "companies": {
-        "label": "الشركات الكبرى والأرباح",
-        "items": [
-          {
-            "t": "2026-12-04T12:24:00+00:00",
-            "title": "What a Threatened DOJ Probe of Jensen Huang Could Mean for Nvidia Stock",
-            "src": "24/7 Wall St."
+            "t": "2026-12-04T12:42:00+00:00",
+            "title": "The S&P 500's 7-Day Losing Streak Has Happened 25 Times Since 1970. Here's What Came Next.",
+            "src": "Nasdaq"
           },
           {
             "t": "2026-12-04T12:10:00+00:00",
-            "title": "Sen. Coons: We're 'willing to SUBPOENA’' Marco Rubio in expanding Nvidia probe",
-            "src": "Modern Ghana"
+            "title": "Jensen Huang was in the hot seat. Why a strong jobs report could make Wall Street sweat.",
+            "src": "MarketWatch"
           },
           {
-            "t": "2026-12-04T10:11:47+00:00",
-            "title": "Shanghai investor Kang Wei draws scrutiny in Nvidia chip export probe",
-            "src": "Crypto Briefing"
+            "t": "2026-12-04T11:30:00+00:00",
+            "title": "Potato Chips Are Trouncing Microchips. Don’t Overpay.",
+            "src": "WSJ"
           },
           {
-            "t": "2026-12-04T09:30:25+00:00",
-            "title": "Elon Musk Mocks Jensen Huang Senate Hearing Amid Nvidia Probe",
-            "src": "Forbes Middle East"
+            "t": "2026-12-04T11:25:00+00:00",
+            "title": "Eurozone Retail Sales Rise Despite Cost-of-Living Concerns",
+            "src": "WSJ"
           },
           {
-            "t": "2026-12-04T09:25:02+00:00",
-            "title": "Is Nvidia Still a Millionaire-Maker Stock?",
+            "t": "2026-12-04T10:49:30+00:00",
+            "title": "Stock Futures Slide As AI Fears Rattle Tech — NVDA, S, AMZN In Focus, While Jobs Data Looms",
             "src": "Yahoo Finance"
           }
         ]
@@ -1055,64 +1109,66 @@
         "label": "الاقتصاد والبيانات",
         "items": [
           {
-            "t": "2026-12-04T12:10:00+00:00",
-            "title": "Jensen Huang was in the hot seat. Why a strong jobs report could make Wall Street sweat.",
-            "src": "MarketWatch"
-          },
-          {
-            "t": "2026-12-04T12:04:46+00:00",
-            "title": "Chamber Chat: Will inflation curb Christmas shopping?",
-            "src": "WMDT"
-          },
-          {
-            "t": "2026-12-04T12:02:29+00:00",
-            "title": "Asia FX Weekly",
-            "src": "MUFG Research"
-          },
-          {
-            "t": "2026-12-04T12:00:57+00:00",
-            "title": "Takeaways from Jensen Huang’s hearing and November jobs report could seal Fed rate hike: Morning Rundown",
-            "src": "NBC News"
-          },
-          {
-            "t": "2026-12-04T11:49:54+00:00",
-            "title": "India’s Growth Boom Gives RBI Room to Get Tough on Inflation",
+            "t": "2026-12-04T13:04:02+00:00",
+            "title": "Watch Stocks Fall After OpenAI Slowdown Report; Huang's Bruising Testimony; Jobs Report",
             "src": "Bloomberg.com"
+          },
+          {
+            "t": "2026-12-04T12:56:29+00:00",
+            "title": "US futures mixed as cryptocurrencies extend losses ahead of November jobs report",
+            "src": "Union-Bulletin"
+          },
+          {
+            "t": "2026-12-04T12:50:19+00:00",
+            "title": "Wall St set for cautious open before payrolls data as AI fears dominate",
+            "src": "Reuters"
+          },
+          {
+            "t": "2026-12-04T12:48:33+00:00",
+            "title": "Why softer US payrolls may not derail the US Dollar rally",
+            "src": "FXStreet"
+          },
+          {
+            "t": "2026-12-04T12:30:00+00:00",
+            "title": "Will US NFP gains continue in November after massive October print?",
+            "src": "FXStreet"
           }
         ]
       },
-      "geo": {
-        "label": "الجيوسياسة والنفط",
+      "policy": {
+        "label": "السياسة التجارية والمالية",
         "items": [
           {
-            "t": "2026-12-04T12:05:38+00:00",
-            "title": "Why are attacks intensifying in the Strait of Hormuz and what’s next?",
-            "src": "Al Jazeera"
+            "t": "2026-12-04T10:02:00+00:00",
+            "title": "Global Bond Yields Fall on Crypto Concerns Ahead of U.S. Jobs Report",
+            "src": "WSJ"
           },
           {
-            "t": "2026-12-04T12:02:35+00:00",
-            "title": "Oil extends decline as rising US inventories offset Middle East disruptions",
+            "t": "2026-12-04T09:51:03+00:00",
+            "title": "Treasury yields move lower as investors await jobs data",
+            "src": "CNBC"
+          },
+          {
+            "t": "2026-12-04T08:06:55+00:00",
+            "title": "Clock ticking, US senators see path to deal to avoid government shutdown",
             "src": "Reuters"
           },
           {
-            "t": "2026-12-04T11:54:53+00:00",
-            "title": "Kyiv will not be broken by Russia's winter assault, mayor says",
-            "src": "Reuters"
-          },
-          {
-            "t": "2026-12-04T11:14:15+00:00",
-            "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions",
-            "src": "The Herald Journal"
+            "t": "2026-12-04T08:00:27+00:00",
+            "title": "Trump set to impose sweeping tariffs on 60 trade partners",
+            "src": "ABC News - Breaking News, Latest News and Videos"
           }
         ]
       }
     },
     "failed": [
-      "السياسة التجارية والمالية"
+      "الفدرالي والفائدة",
+      "الشركات الكبرى والأرباح",
+      "الجيوسياسة والنفط"
     ]
   },
   "cal_cache": {
-    "at": "2026-12-04T13:15:39.661822+00:00",
+    "at": "2026-12-04T13:30:45.979700+00:00",
     "events": [
       {
         "title": "Chicago PMI",
@@ -1505,7 +1561,7 @@
       "source": "FRED",
       "period": "2026-11-28",
       "received_at": "2026-12-03T15:45:39.645284+00:00",
-      "last_attempt": "2026-12-04T10:15:40.893590+00:00",
+      "last_attempt": "2026-12-04T13:30:45.979700+00:00",
       "attempts": 3,
       "title": "Unemployment Claims",
       "time": "2026-12-03T13:30:00+00:00",
@@ -1530,11 +1586,80 @@
         }
       ],
       "prev_revised": ""
+    },
+    "US|ahe|mm|2026-11|-|2026-12-04": {
+      "actual": "0.2%",
+      "note": "المصدر: BLS (CES0500000003، فترة 2026-11-01) — متوسط الأجور بالساعة (سلسلة رسمية من BLS)؛ محسوب من السلسلة ولم يُقارَن بنشرة الإصدار، وقد يختلف عنها بكسر عشري",
+      "status": "verified_official",
+      "trust": "official",
+      "source": "BLS",
+      "period": "2026-11-01",
+      "received_at": "2026-12-04T13:31:15.979897+00:00",
+      "last_attempt": "2026-12-04T13:31:15.979897+00:00",
+      "attempts": 2,
+      "title": "Average Hourly Earnings m/m",
+      "time": "2026-12-04T13:30:00+00:00",
+      "series": "CES0500000003",
+      "method": "(مؤشر الشهر ÷ مؤشر الشهر السابق − 1) × 100",
+      "raw": 0.2104155707522315,
+      "stage": "",
+      "stage_ok": null,
+      "impact": "High",
+      "forecast": "0.3%",
+      "previous": "0.4%",
+      "country": "USD",
+      "prev_revised": "0.4%"
+    },
+    "US|payems|diff_k|2026-11|-|2026-12-04": {
+      "actual": "-6K",
+      "note": "المصدر: BLS (CES0000000001، فترة 2026-11-01) — الوظائف غير الزراعية (سلسلة رسمية من BLS)؛ محسوب من السلسلة ولم يُقارَن بنشرة الإصدار، وقد يختلف عنها بكسر عشري",
+      "status": "verified_official",
+      "trust": "official",
+      "source": "BLS",
+      "period": "2026-11-01",
+      "received_at": "2026-12-04T13:31:15.979897+00:00",
+      "last_attempt": "2026-12-04T13:31:15.979897+00:00",
+      "attempts": 2,
+      "title": "Non-Farm Employment Change",
+      "time": "2026-12-04T13:30:00+00:00",
+      "series": "CES0000000001",
+      "method": "فرق المستوى عن الشهر السابق في السلسلة نفسها",
+      "raw": -6.0,
+      "stage": "",
+      "stage_ok": null,
+      "impact": "High",
+      "forecast": "92K",
+      "previous": "165K",
+      "country": "USD",
+      "prev_revised": "144K"
+    },
+    "US|unrate|level_pct|2026-11|-|2026-12-04": {
+      "actual": "4.0%",
+      "note": "المصدر: BLS (LNS14000000، فترة 2026-11-01) — معدل البطالة (سلسلة رسمية من BLS)؛ محسوب من السلسلة ولم يُقارَن بنشرة الإصدار، وقد يختلف عنها بكسر عشري",
+      "status": "verified_official",
+      "trust": "official",
+      "source": "BLS",
+      "period": "2026-11-01",
+      "received_at": "2026-12-04T13:31:15.979897+00:00",
+      "last_attempt": "2026-12-04T13:31:15.979897+00:00",
+      "attempts": 2,
+      "title": "Unemployment Rate",
+      "time": "2026-12-04T13:30:00+00:00",
+      "series": "LNS14000000",
+      "method": "القيمة المنشورة كما هي (نسبة)",
+      "raw": 4.0,
+      "stage": "",
+      "stage_ok": null,
+      "impact": "High",
+      "forecast": "4.1%",
+      "previous": "4.1%",
+      "country": "USD",
+      "prev_revised": "4.1%"
     }
   },
   "stats": {
     "date": "2026-12-04",
-    "sent": 4
+    "sent": 7
   },
   "schema_version": 2,
   "migration": {
@@ -8260,12 +8385,173 @@
       "bulletin_check": "لم تُقارَن بنشرة الإصدار",
       "match": "مطابقة فترة التقرير",
       "note": "المصدر: EIA (واجهة رسمية)"
+    },
+    {
+      "id": "US|claims|claims_k|w2026-11-29|-|2026-12-03",
+      "title": "Unemployment Claims",
+      "release_time": "2026-12-03T13:30:00+00:00",
+      "fetched_at": "2026-12-04T13:30:45.979700+00:00",
+      "source": "FRED",
+      "tier": "secondary",
+      "value": "181K",
+      "period": "2026-11-28",
+      "series": "ICSA",
+      "method": "القيمة المنشورة مقسومة على 1000",
+      "raw": 181.0,
+      "stage": "",
+      "stage_ok": null,
+      "prev_revised": "",
+      "basis": "محسوب من سلسلة ثانوية",
+      "forecast": "192K",
+      "previous": "189K",
+      "period_check": "مطابقة فترة التقرير",
+      "bulletin_check": "لم تُقارَن بنشرة الإصدار",
+      "match": "مطابقة فترة التقرير",
+      "note": "المصدر: FRED (ICSA، فترة 2026-11-28) — طلبات إعانة البطالة الأولية؛ محسوب من سلسلة FRED ولم يُقارَن بنشرة الإصدار، وقد يختلف عنها بكسر عشري"
+    },
+    {
+      "id": "US|ahe|mm|2026-11|-|2026-12-04",
+      "title": "Average Hourly Earnings m/m",
+      "release_time": "2026-12-04T13:30:00+00:00",
+      "fetched_at": "2026-12-04T13:30:45.979700+00:00",
+      "source": "",
+      "tier": "",
+      "value": "",
+      "period": "",
+      "series": "",
+      "method": "",
+      "raw": null,
+      "stage": "",
+      "stage_ok": null,
+      "prev_revised": "",
+      "basis": "",
+      "forecast": "0.3%",
+      "previous": "0.4%",
+      "period_check": "لا رقم",
+      "bulletin_check": "",
+      "match": "لا رقم",
+      "note": "BLS: تعذّر الاتصال (HTTPError) | FRED: FRED لم يُحدَّث بعد (CES0500000003: آخر قراءة 2026-10-01)"
+    },
+    {
+      "id": "US|payems|diff_k|2026-11|-|2026-12-04",
+      "title": "Non-Farm Employment Change",
+      "release_time": "2026-12-04T13:30:00+00:00",
+      "fetched_at": "2026-12-04T13:30:45.979700+00:00",
+      "source": "",
+      "tier": "",
+      "value": "",
+      "period": "",
+      "series": "",
+      "method": "",
+      "raw": null,
+      "stage": "",
+      "stage_ok": null,
+      "prev_revised": "",
+      "basis": "",
+      "forecast": "92K",
+      "previous": "165K",
+      "period_check": "لا رقم",
+      "bulletin_check": "",
+      "match": "لا رقم",
+      "note": "BLS: تعذّر الاتصال (HTTPError) | FRED: FRED لم يُحدَّث بعد (PAYEMS: آخر قراءة 2026-10-01)"
+    },
+    {
+      "id": "US|unrate|level_pct|2026-11|-|2026-12-04",
+      "title": "Unemployment Rate",
+      "release_time": "2026-12-04T13:30:00+00:00",
+      "fetched_at": "2026-12-04T13:30:45.979700+00:00",
+      "source": "",
+      "tier": "",
+      "value": "",
+      "period": "",
+      "series": "",
+      "method": "",
+      "raw": null,
+      "stage": "",
+      "stage_ok": null,
+      "prev_revised": "",
+      "basis": "",
+      "forecast": "4.1%",
+      "previous": "4.1%",
+      "period_check": "لا رقم",
+      "bulletin_check": "",
+      "match": "لا رقم",
+      "note": "BLS: تعذّر الاتصال (HTTPError) | FRED: FRED لم يُحدَّث بعد (UNRATE: آخر قراءة 2026-10-01)"
+    },
+    {
+      "id": "US|ahe|mm|2026-11|-|2026-12-04",
+      "title": "Average Hourly Earnings m/m",
+      "release_time": "2026-12-04T13:30:00+00:00",
+      "fetched_at": "2026-12-04T13:31:15.979897+00:00",
+      "source": "BLS",
+      "tier": "official",
+      "value": "0.2%",
+      "period": "2026-11-01",
+      "series": "CES0500000003",
+      "method": "(مؤشر الشهر ÷ مؤشر الشهر السابق − 1) × 100",
+      "raw": 0.2104155707522315,
+      "stage": "",
+      "stage_ok": null,
+      "prev_revised": "0.4%",
+      "basis": "محسوب من سلسلة رسمية",
+      "forecast": "0.3%",
+      "previous": "0.4%",
+      "period_check": "مطابقة فترة التقرير",
+      "bulletin_check": "لم تُقارَن بنشرة الإصدار",
+      "match": "مطابقة فترة التقرير",
+      "note": "المصدر: BLS (CES0500000003، فترة 2026-11-01) — متوسط الأجور بالساعة (سلسلة رسمية من BLS)؛ محسوب من السلسلة ولم يُقارَن بنشرة الإصدار، وقد يختلف عنها بكسر عشري"
+    },
+    {
+      "id": "US|payems|diff_k|2026-11|-|2026-12-04",
+      "title": "Non-Farm Employment Change",
+      "release_time": "2026-12-04T13:30:00+00:00",
+      "fetched_at": "2026-12-04T13:31:15.979897+00:00",
+      "source": "BLS",
+      "tier": "official",
+      "value": "-6K",
+      "period": "2026-11-01",
+      "series": "CES0000000001",
+      "method": "فرق المستوى عن الشهر السابق في السلسلة نفسها",
+      "raw": -6.0,
+      "stage": "",
+      "stage_ok": null,
+      "prev_revised": "144K",
+      "basis": "محسوب من سلسلة رسمية",
+      "forecast": "92K",
+      "previous": "165K",
+      "period_check": "مطابقة فترة التقرير",
+      "bulletin_check": "لم تُقارَن بنشرة الإصدار",
+      "match": "مطابقة فترة التقرير",
+      "note": "المصدر: BLS (CES0000000001، فترة 2026-11-01) — الوظائف غير الزراعية (سلسلة رسمية من BLS)؛ محسوب من السلسلة ولم يُقارَن بنشرة الإصدار، وقد يختلف عنها بكسر عشري"
+    },
+    {
+      "id": "US|unrate|level_pct|2026-11|-|2026-12-04",
+      "title": "Unemployment Rate",
+      "release_time": "2026-12-04T13:30:00+00:00",
+      "fetched_at": "2026-12-04T13:31:15.979897+00:00",
+      "source": "BLS",
+      "tier": "official",
+      "value": "4.0%",
+      "period": "2026-11-01",
+      "series": "LNS14000000",
+      "method": "القيمة المنشورة كما هي (نسبة)",
+      "raw": 4.0,
+      "stage": "",
+      "stage_ok": null,
+      "prev_revised": "4.1%",
+      "basis": "محسوب من سلسلة رسمية",
+      "forecast": "4.1%",
+      "previous": "4.1%",
+      "period_check": "مطابقة فترة التقرير",
+      "bulletin_check": "لم تُقارَن بنشرة الإصدار",
+      "match": "مطابقة فترة التقرير",
+      "note": "المصدر: BLS (LNS14000000، فترة 2026-11-01) — معدل البطالة (سلسلة رسمية من BLS)؛ محسوب من السلسلة ولم يُقارَن بنشرة الإصدار، وقد يختلف عنها بكسر عشري"
     }
   ],
-  "last_publish_ok": "2026-12-04T13:15:39.661822+00:00",
+  "last_publish_ok": "2026-12-04T13:31:15.979897+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-04T13:16:10.242716+00:00"
+    "at": "2026-12-04T13:32:23.802989+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -8381,18 +8667,36 @@
       "kind": "late",
       "title": "Prelim GDP q/q",
       "at": "2026-11-25T13:30:00+00:00"
+    },
+    "US|ahe|mm|2026-11|-|2026-12-04": {
+      "value": "0.2%",
+      "kind": "release",
+      "title": "Average Hourly Earnings m/m",
+      "at": "2026-12-04T13:30:00+00:00"
+    },
+    "US|payems|diff_k|2026-11|-|2026-12-04": {
+      "value": "-6K",
+      "kind": "release",
+      "title": "Non-Farm Employment Change",
+      "at": "2026-12-04T13:30:00+00:00"
+    },
+    "US|unrate|level_pct|2026-11|-|2026-12-04": {
+      "value": "4.0%",
+      "kind": "release",
+      "title": "Unemployment Rate",
+      "at": "2026-12-04T13:30:00+00:00"
     }
   },
   "source_status": {
     "bls": {
-      "ok": false,
-      "detail": "BLS: اقتربت الحصة اليومية (25 استعلاماً بلا مفتاح). أضف BLS_API_KEY أو انتظر الغد",
-      "at": "2026-12-03T18:30:43.708401+00:00"
+      "ok": true,
+      "detail": "3 سلسلة",
+      "at": "2026-12-04T13:31:15.979897+00:00"
     },
     "fred": {
       "ok": true,
-      "detail": "1 سلسلة",
-      "at": "2026-12-04T10:15:40.893590+00:00"
+      "detail": "4 سلسلة",
+      "at": "2026-12-04T13:30:45.979700+00:00"
     },
     "alfred": {
       "ok": false,
@@ -8406,23 +8710,23 @@
     }
   },
   "bls_calls": {
-    "2026-12-03": 20
+    "2026-12-04": 1
   },
   "verdict_sig": {
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-04T13:15:39.661822+00:00",
-    "ok_at": "2026-12-04T13:15:39.661822+00:00",
+    "at": "2026-12-04T13:31:15.979897+00:00",
+    "ok_at": "2026-12-04T13:31:15.979897+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-04T13:15:39.661822+00:00",
+    "at": "2026-12-04T13:30:45.979700+00:00",
     "limit_s": 330,
-    "polls": 0,
-    "budget": 0,
-    "waited_s": 0.0,
-    "reason": "لا حدث مدعوم ينتظر رقمه"
+    "polls": 1,
+    "budget": 10,
+    "waited_s": 31.3,
+    "reason": "وصل الرقم"
   },
   "fred_stale": null,
   "fred_cache": {
