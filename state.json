@@ -1205,41 +1205,41 @@
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-05T03:45:38.543383+00:00",
-        "ok_at": "2026-12-05T03:45:38.543383+00:00"
+        "last_try": "2026-12-05T03:53:22.878338+00:00",
+        "ok_at": "2026-12-05T03:53:22.878338+00:00"
       },
       "fred": {
-        "last_try": "2026-12-05T03:45:38.543383+00:00",
-        "ok_at": "2026-12-05T03:45:38.543383+00:00"
+        "last_try": "2026-12-05T03:53:22.878338+00:00",
+        "ok_at": "2026-12-05T03:53:22.878338+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-05T03:45:38.543383+00:00",
-        "ok_at": "2026-12-05T03:45:38.543383+00:00"
+        "last_try": "2026-12-05T03:53:22.878338+00:00",
+        "ok_at": "2026-12-05T03:53:22.878338+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-05T03:45:38.543383+00:00",
-        "ok_at": "2026-12-05T03:45:38.543383+00:00"
+        "last_try": "2026-12-05T03:53:22.878338+00:00",
+        "ok_at": "2026-12-05T03:53:22.878338+00:00"
       },
       "oil": {
-        "last_try": "2026-12-05T03:45:38.543383+00:00",
-        "ok_at": "2026-12-05T03:45:38.543383+00:00"
+        "last_try": "2026-12-05T03:53:22.878338+00:00",
+        "ok_at": "2026-12-05T03:53:22.878338+00:00"
       },
       "news": {
-        "last_try": "2026-12-05T03:45:38.543383+00:00",
-        "ok_at": "2026-12-05T03:45:38.543383+00:00"
+        "last_try": "2026-12-05T03:53:22.878338+00:00",
+        "ok_at": "2026-12-05T03:53:22.878338+00:00"
       },
       "cot": {
-        "last_try": "2026-12-05T03:45:38.543383+00:00",
-        "ok_at": "2026-12-05T03:45:38.543383+00:00"
+        "last_try": "2026-12-05T03:53:22.878338+00:00",
+        "ok_at": "2026-12-05T03:53:22.878338+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-05T03:45:38.543383+00:00",
+        "last_try": "2026-12-05T03:53:22.878338+00:00",
         "ok_at": "2026-12-04T14:45:39.862297+00:00"
       }
     },
     "last": {
       "state": "warn",
-      "at": "2026-12-05T03:45:38.543383+00:00"
+      "at": "2026-12-05T03:53:22.878338+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 5.8% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -1247,7 +1247,7 @@
     }
   },
   "week_news": {
-    "at": "2026-12-05T02:45:49.541498+00:00",
+    "at": "2026-12-05T03:53:22.878338+00:00",
     "asset": "es",
     "data": {
       "fed": {
@@ -1284,6 +1284,11 @@
         "label": "الأسهم الأمريكية و S&P 500",
         "items": [
           {
+            "t": "2026-12-05T00:33:42+00:00",
+            "title": "Watch Wall Street Week | Jensen's Second Term, Denver Housing Paradox, Buffett's Lasting Lessons",
+            "src": "Bloomberg.com"
+          },
+          {
             "t": "2026-12-05T00:03:00+00:00",
             "title": "Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat",
             "src": "WSJ"
@@ -1292,11 +1297,6 @@
             "t": "2026-12-04T23:38:00+00:00",
             "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
             "src": "MarketWatch"
-          },
-          {
-            "t": "2026-12-04T23:29:53+00:00",
-            "title": "S&P 500 futures price on December 7, 2026",
-            "src": "Robinhood"
           },
           {
             "t": "2026-12-04T23:19:37+00:00",
@@ -1310,9 +1310,44 @@
           }
         ]
       },
+      "companies": {
+        "label": "الشركات الكبرى والأرباح",
+        "items": [
+          {
+            "t": "2026-12-05T03:05:29+00:00",
+            "title": "Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts",
+            "src": "Reuters"
+          },
+          {
+            "t": "2026-12-05T02:07:01+00:00",
+            "title": "Budd says lawmakers need to continue probe into Nvidia, Huang — and what Trump administration knew",
+            "src": "WRAL"
+          },
+          {
+            "t": "2026-12-05T02:06:35+00:00",
+            "title": "Nvidia delays quarterly report, discloses probe of former executive’s Supermicro ties",
+            "src": "The Mercury News"
+          },
+          {
+            "t": "2026-12-05T01:29:00+00:00",
+            "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+            "src": "Yahoo Finance"
+          },
+          {
+            "t": "2026-12-05T01:19:00+00:00",
+            "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+            "src": "WSJ"
+          }
+        ]
+      },
       "macro": {
         "label": "الاقتصاد والبيانات",
         "items": [
+          {
+            "t": "2026-12-05T03:47:58+00:00",
+            "title": "Gold futures rally for 3rd session as November payrolls fall.",
+            "src": "CME Group"
+          },
           {
             "t": "2026-12-04T23:21:00+00:00",
             "title": "November jobs report shows fewer jobs and less unemployment",
@@ -1332,11 +1367,6 @@
             "t": "2026-12-04T21:56:54+00:00",
             "title": "November Jobs Report",
             "src": "Advancing American Freedom"
-          },
-          {
-            "t": "2026-12-04T21:55:55+00:00",
-            "title": "The number of part-time workers who want full-time jobs fell in November",
-            "src": "Marketplace.org"
           }
         ]
       },
@@ -1369,6 +1399,11 @@
         "label": "الجيوسياسة والنفط",
         "items": [
           {
+            "t": "2026-12-05T03:38:46+00:00",
+            "title": "Live - Trump vows to strike Iran again unless lasting deal is reached",
+            "src": "Iran International"
+          },
+          {
             "t": "2026-12-05T00:01:15+00:00",
             "title": "Pakistan pushes to revive US-Iran ceasefire during Tehran visit",
             "src": "The New Arab"
@@ -1382,21 +1417,14 @@
             "t": "2026-12-04T21:17:00+00:00",
             "title": "Russia’s war has transformed Ukraine into Europe’s newest middle power",
             "src": "Atlantic Council"
-          },
-          {
-            "t": "2026-12-04T20:52:03+00:00",
-            "title": "Iran’s Revolutionary Guard says oil tanker explodes east of Strait of Hormuz",
-            "src": "Anadolu Ajansı"
           }
         ]
       }
     },
-    "failed": [
-      "الشركات الكبرى والأرباح"
-    ]
+    "failed": []
   },
   "cal_cache": {
-    "at": "2026-12-05T03:45:38.543383+00:00",
+    "at": "2026-12-05T03:53:22.878338+00:00",
     "events": [
       {
         "title": "Chicago PMI",
@@ -9077,10 +9105,10 @@
       "note": "FRED لم يُحدَّث بعد (MICH: آخر قراءة 2026-10-01) | لم يُنشر الرقم في عناوين الأخبار بعد"
     }
   ],
-  "last_publish_ok": "2026-12-05T03:45:38.543383+00:00",
+  "last_publish_ok": "2026-12-05T03:53:22.878338+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-05T03:46:04.049385+00:00"
+    "at": "2026-12-05T03:53:52.375305+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -9245,12 +9273,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-05T03:45:38.543383+00:00",
-    "ok_at": "2026-12-05T03:45:38.543383+00:00",
+    "at": "2026-12-05T03:53:22.878338+00:00",
+    "ok_at": "2026-12-05T03:53:22.878338+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-05T03:45:38.543383+00:00",
+    "at": "2026-12-05T03:53:22.878338+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
