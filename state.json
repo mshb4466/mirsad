@@ -1205,41 +1205,41 @@
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-05T22:45:42.632260+00:00",
-        "ok_at": "2026-12-05T22:45:42.632260+00:00"
+        "last_try": "2026-12-05T23:00:50.688088+00:00",
+        "ok_at": "2026-12-05T23:00:50.688088+00:00"
       },
       "fred": {
-        "last_try": "2026-12-05T22:45:42.632260+00:00",
-        "ok_at": "2026-12-05T22:45:42.632260+00:00"
+        "last_try": "2026-12-05T23:00:50.688088+00:00",
+        "ok_at": "2026-12-05T23:00:50.688088+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-05T22:45:42.632260+00:00",
-        "ok_at": "2026-12-05T22:45:42.632260+00:00"
+        "last_try": "2026-12-05T23:00:50.688088+00:00",
+        "ok_at": "2026-12-05T23:00:50.688088+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-05T22:45:42.632260+00:00",
-        "ok_at": "2026-12-05T22:45:42.632260+00:00"
+        "last_try": "2026-12-05T23:00:50.688088+00:00",
+        "ok_at": "2026-12-05T23:00:50.688088+00:00"
       },
       "oil": {
-        "last_try": "2026-12-05T22:45:42.632260+00:00",
-        "ok_at": "2026-12-05T22:45:42.632260+00:00"
+        "last_try": "2026-12-05T23:00:50.688088+00:00",
+        "ok_at": "2026-12-05T23:00:50.688088+00:00"
       },
       "news": {
-        "last_try": "2026-12-05T22:45:42.632260+00:00",
-        "ok_at": "2026-12-05T22:45:42.632260+00:00"
+        "last_try": "2026-12-05T23:00:50.688088+00:00",
+        "ok_at": "2026-12-05T23:00:50.688088+00:00"
       },
       "cot": {
-        "last_try": "2026-12-05T22:45:42.632260+00:00",
-        "ok_at": "2026-12-05T22:45:42.632260+00:00"
+        "last_try": "2026-12-05T23:00:50.688088+00:00",
+        "ok_at": "2026-12-05T23:00:50.688088+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-05T22:45:42.632260+00:00",
-        "ok_at": "2026-12-05T22:45:42.632260+00:00"
+        "last_try": "2026-12-05T23:00:50.688088+00:00",
+        "ok_at": "2026-12-05T23:00:50.688088+00:00"
       }
     },
     "last": {
       "state": "ok",
-      "at": "2026-12-05T22:45:42.632260+00:00"
+      "at": "2026-12-05T23:00:50.688088+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 5.8% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -1247,12 +1247,17 @@
     }
   },
   "week_news": {
-    "at": "2026-12-05T22:00:46.424232+00:00",
+    "at": "2026-12-05T23:00:50.688088+00:00",
     "asset": "es",
     "data": {
       "fed": {
         "label": "الفدرالي والفائدة",
         "items": [
+          {
+            "t": "2026-12-05T17:40:00+00:00",
+            "title": "Federal Reserve: A December Rate Hike Looks Almost Certain. Here's How I'm Investing Through It.",
+            "src": "Nasdaq"
+          },
           {
             "t": "2026-12-05T14:15:49+00:00",
             "title": "Slower jobs growth won't thwart Fed's rate plans",
@@ -1272,11 +1277,6 @@
             "t": "2026-12-05T05:10:49+00:00",
             "title": "How AI Is Transforming the Economy",
             "src": "Federal Reserve Bank of San Francisco"
-          },
-          {
-            "t": "2026-12-05T03:47:58+00:00",
-            "title": "A 94.6% hike probability sets the stage for the Fed and CPI.",
-            "src": "CME Group"
           }
         ]
       },
@@ -1299,14 +1299,14 @@
             "src": "Nasdaq"
           },
           {
+            "t": "2026-12-05T15:21:07+00:00",
+            "title": "Nvidia, other AI stocks drag down Wall Street, even as most stocks rise",
+            "src": "Anchorage Daily News"
+          },
+          {
             "t": "2026-12-05T14:54:37+00:00",
             "title": "Trump and Semiconductors, Medicaid Cuts in Boston, Wall Street's New Trading Hours",
             "src": "NPR"
-          },
-          {
-            "t": "2026-12-05T14:05:00+00:00",
-            "title": "A Once-in-a-Decade Opportunity: 1 S&P 500 Dividend Stock Down 68% to Buy in 2027",
-            "src": "Nasdaq"
           }
         ]
       },
@@ -1317,6 +1317,11 @@
             "t": "2026-12-05T13:23:39+00:00",
             "title": "Six Takeaways from the November Jobs Report",
             "src": "Center for Economic and Policy Research"
+          },
+          {
+            "t": "2026-12-05T03:47:58+00:00",
+            "title": "A 94.6% hike probability sets the stage for the Fed and CPI.",
+            "src": "CME Group"
           },
           {
             "t": "2026-12-04T23:21:00+00:00",
@@ -1332,11 +1337,6 @@
             "t": "2026-12-04T22:49:56+00:00",
             "title": "Weak November jobs report reverses strong gains in October",
             "src": "CNN"
-          },
-          {
-            "t": "2026-12-04T22:41:00+00:00",
-            "title": "US loses 6,000 jobs but unemployment falls as retirements, immigration crackdown reshape job market",
-            "src": "AP News"
           }
         ]
       },
@@ -1369,6 +1369,11 @@
         "label": "الجيوسياسة والنفط",
         "items": [
           {
+            "t": "2026-12-05T21:11:35+00:00",
+            "title": "Live - Iran FM defends attacks on Arab states, threatens renewed crackdown at home",
+            "src": "Iran International"
+          },
+          {
             "t": "2026-12-05T20:35:20+00:00",
             "title": "At least 12 people killed in Russian attacks across Ukraine",
             "src": "Al Jazeera"
@@ -1382,11 +1387,6 @@
             "t": "2026-12-05T18:12:10+00:00",
             "title": "Iran’s FM acknowledges costly impact of US sanctions but shows no sign of backing down",
             "src": "The Times of Israel"
-          },
-          {
-            "t": "2026-12-05T16:52:57+00:00",
-            "title": "Iran’s Teachers Back Nationwide Truckers’ Strike as Parliamentary Pressure on Government Intensifies",
-            "src": "National Council of Resistance of Iran - NCRI"
           }
         ]
       }
@@ -1396,7 +1396,7 @@
     ]
   },
   "cal_cache": {
-    "at": "2026-12-05T22:45:42.632260+00:00",
+    "at": "2026-12-05T23:00:50.688088+00:00",
     "events": [
       {
         "title": "Chicago PMI",
@@ -9468,10 +9468,10 @@
       "note": "المصدر: BLS (LNS14000000، فترة 2026-11-01) — معدل البطالة (سلسلة رسمية من BLS)؛ محسوب من السلسلة ولم يُقارَن بنشرة الإصدار، وقد يختلف عنها بكسر عشري"
     }
   ],
-  "last_publish_ok": "2026-12-05T22:45:42.632260+00:00",
+  "last_publish_ok": "2026-12-05T23:00:50.688088+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-05T22:46:05.335822+00:00"
+    "at": "2026-12-05T23:01:30.663019+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -9636,12 +9636,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-05T22:45:42.632260+00:00",
-    "ok_at": "2026-12-05T22:45:42.632260+00:00",
+    "at": "2026-12-05T23:00:50.688088+00:00",
+    "ok_at": "2026-12-05T23:00:50.688088+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-05T22:45:42.632260+00:00",
+    "at": "2026-12-05T23:00:50.688088+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
