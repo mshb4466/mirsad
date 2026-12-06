@@ -1205,41 +1205,41 @@
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-06T06:45:43.457416+00:00",
-        "ok_at": "2026-12-06T06:45:43.457416+00:00"
+        "last_try": "2026-12-06T07:00:49.109091+00:00",
+        "ok_at": "2026-12-06T07:00:49.109091+00:00"
       },
       "fred": {
-        "last_try": "2026-12-06T06:45:43.457416+00:00",
-        "ok_at": "2026-12-06T06:45:43.457416+00:00"
+        "last_try": "2026-12-06T07:00:49.109091+00:00",
+        "ok_at": "2026-12-06T07:00:49.109091+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-06T06:45:43.457416+00:00",
-        "ok_at": "2026-12-06T06:45:43.457416+00:00"
+        "last_try": "2026-12-06T07:00:49.109091+00:00",
+        "ok_at": "2026-12-06T07:00:49.109091+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-06T06:45:43.457416+00:00",
-        "ok_at": "2026-12-06T06:45:43.457416+00:00"
+        "last_try": "2026-12-06T07:00:49.109091+00:00",
+        "ok_at": "2026-12-06T07:00:49.109091+00:00"
       },
       "oil": {
-        "last_try": "2026-12-06T06:45:43.457416+00:00",
-        "ok_at": "2026-12-06T06:45:43.457416+00:00"
+        "last_try": "2026-12-06T07:00:49.109091+00:00",
+        "ok_at": "2026-12-06T07:00:49.109091+00:00"
       },
       "news": {
-        "last_try": "2026-12-06T06:45:43.457416+00:00",
-        "ok_at": "2026-12-06T06:45:43.457416+00:00"
+        "last_try": "2026-12-06T07:00:49.109091+00:00",
+        "ok_at": "2026-12-06T07:00:49.109091+00:00"
       },
       "cot": {
-        "last_try": "2026-12-06T06:45:43.457416+00:00",
-        "ok_at": "2026-12-06T06:45:43.457416+00:00"
+        "last_try": "2026-12-06T07:00:49.109091+00:00",
+        "ok_at": "2026-12-06T07:00:49.109091+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-06T06:45:43.457416+00:00",
-        "ok_at": "2026-12-06T06:45:43.457416+00:00"
+        "last_try": "2026-12-06T07:00:49.109091+00:00",
+        "ok_at": "2026-12-06T07:00:49.109091+00:00"
       }
     },
     "last": {
       "state": "ok",
-      "at": "2026-12-06T06:45:43.457416+00:00"
+      "at": "2026-12-06T07:00:49.109091+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 5.8% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -1247,21 +1247,51 @@
     }
   },
   "week_news": {
-    "at": "2026-12-06T06:00:45.537792+00:00",
+    "at": "2026-12-06T07:00:49.109091+00:00",
     "asset": "es",
     "data": {
+      "fed": {
+        "label": "الفدرالي والفائدة",
+        "items": [
+          {
+            "t": "2026-12-06T01:54:23+00:00",
+            "title": "The Fed Could Spoil a Surprisingly Decent Year for Stocks",
+            "src": "WSJ"
+          },
+          {
+            "t": "2026-12-05T21:00:00+00:00",
+            "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
+            "src": "Bloomberg.com"
+          },
+          {
+            "t": "2026-12-05T11:35:50+00:00",
+            "title": "Fed holds interest rates steady as inflation hits 3-year high",
+            "src": "ABC News - Breaking News, Latest News and Videos"
+          },
+          {
+            "t": "2026-12-05T11:01:53+00:00",
+            "title": "The Fed is expected to raise interest rates Dec. 9. Here’s what you can do now.",
+            "src": "The Washington Post"
+          },
+          {
+            "t": "2026-12-05T05:10:49+00:00",
+            "title": "How AI Is Transforming the Economy",
+            "src": "Federal Reserve Bank of San Francisco"
+          }
+        ]
+      },
       "stocks": {
         "label": "الأسهم الأمريكية و S&P 500",
         "items": [
           {
+            "t": "2026-12-06T05:44:06+00:00",
+            "title": "Iranian Oil Is Trickling Through the U.S. Blockade of Hormuz",
+            "src": "WSJ"
+          },
+          {
             "t": "2026-12-05T23:49:32+00:00",
             "title": "M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.",
             "src": "The New York Times"
-          },
-          {
-            "t": "2026-12-05T22:03:00+00:00",
-            "title": "OpenAI revelation rattles Wall Street",
-            "src": "Yahoo Finance"
           },
           {
             "t": "2026-12-05T17:20:13+00:00",
@@ -1284,9 +1314,9 @@
         "label": "الشركات الكبرى والأرباح",
         "items": [
           {
-            "t": "2026-12-06T04:17:00+00:00",
+            "t": "2026-12-06T04:37:00+00:00",
             "title": "Tesla Stock Climbed About 23% From Nov. 20 to Dec. 3. Here's the Price at Which I Think It's a Buy.",
-            "src": "The Motley Fool"
+            "src": "Nasdaq"
           },
           {
             "t": "2026-12-05T19:38:00+00:00",
@@ -1319,11 +1349,6 @@
             "src": "Center for Economic and Policy Research"
           },
           {
-            "t": "2026-12-05T11:35:50+00:00",
-            "title": "Fed holds interest rates steady as inflation hits 3-year high",
-            "src": "ABC News - Breaking News, Latest News and Videos"
-          },
-          {
             "t": "2026-12-05T03:47:58+00:00",
             "title": "A 94.6% hike probability sets the stage for the Fed and CPI.",
             "src": "CME Group"
@@ -1337,6 +1362,11 @@
             "t": "2026-12-04T23:14:26+00:00",
             "title": "US suffers surprise job losses in November, but labor market not unraveling",
             "src": "Reuters"
+          },
+          {
+            "t": "2026-12-04T22:49:56+00:00",
+            "title": "Weak November jobs report reverses strong gains in October",
+            "src": "CNN"
           }
         ]
       },
@@ -1369,6 +1399,11 @@
         "label": "الجيوسياسة والنفط",
         "items": [
           {
+            "t": "2026-12-06T06:31:03+00:00",
+            "title": "Israel says it killed Hamas commander Nafez Sabih in Gaza attack",
+            "src": "Al Jazeera"
+          },
+          {
             "t": "2026-12-06T03:53:32+00:00",
             "title": "CIA chief warns Iran of oil revenue collapse, says Putin may delay Ukraine peace talks until spring",
             "src": "Anadolu Ajansı"
@@ -1382,21 +1417,14 @@
             "t": "2026-12-05T23:37:45+00:00",
             "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
             "src": "Al Jazeera"
-          },
-          {
-            "t": "2026-12-05T20:41:00+00:00",
-            "title": "Iran claims 5 oil tankers have exploded, and other Mideast news",
-            "src": "AP News"
           }
         ]
       }
     },
-    "failed": [
-      "الفدرالي والفائدة"
-    ]
+    "failed": []
   },
   "cal_cache": {
-    "at": "2026-12-06T06:45:43.457416+00:00",
+    "at": "2026-12-06T07:00:49.109091+00:00",
     "events": [
       {
         "title": "Consumer Credit m/m",
@@ -9715,10 +9743,10 @@
       "note": "المصدر: BLS (LNS14000000، فترة 2026-11-01) — معدل البطالة (سلسلة رسمية من BLS)؛ محسوب من السلسلة ولم يُقارَن بنشرة الإصدار، وقد يختلف عنها بكسر عشري"
     }
   ],
-  "last_publish_ok": "2026-12-06T06:45:43.457416+00:00",
+  "last_publish_ok": "2026-12-06T07:00:49.109091+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-06T06:46:04.620510+00:00"
+    "at": "2026-12-06T07:01:21.817958+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -9883,12 +9911,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-06T06:45:43.457416+00:00",
-    "ok_at": "2026-12-06T06:45:43.457416+00:00",
+    "at": "2026-12-06T07:00:49.109091+00:00",
+    "ok_at": "2026-12-06T07:00:49.109091+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-06T06:45:43.457416+00:00",
+    "at": "2026-12-06T07:00:49.109091+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
