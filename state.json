@@ -1205,41 +1205,41 @@
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-06T02:15:37.336242+00:00",
-        "ok_at": "2026-12-06T02:15:37.336242+00:00"
+        "last_try": "2026-12-06T02:30:39.269450+00:00",
+        "ok_at": "2026-12-06T02:30:39.269450+00:00"
       },
       "fred": {
-        "last_try": "2026-12-06T02:15:37.336242+00:00",
-        "ok_at": "2026-12-06T02:15:37.336242+00:00"
+        "last_try": "2026-12-06T02:30:39.269450+00:00",
+        "ok_at": "2026-12-06T02:30:39.269450+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-06T02:15:37.336242+00:00",
-        "ok_at": "2026-12-06T02:15:37.336242+00:00"
+        "last_try": "2026-12-06T02:30:39.269450+00:00",
+        "ok_at": "2026-12-06T02:30:39.269450+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-06T02:15:37.336242+00:00",
-        "ok_at": "2026-12-06T02:15:37.336242+00:00"
+        "last_try": "2026-12-06T02:30:39.269450+00:00",
+        "ok_at": "2026-12-06T02:30:39.269450+00:00"
       },
       "oil": {
-        "last_try": "2026-12-06T02:15:37.336242+00:00",
-        "ok_at": "2026-12-06T02:15:37.336242+00:00"
+        "last_try": "2026-12-06T02:30:39.269450+00:00",
+        "ok_at": "2026-12-06T02:30:39.269450+00:00"
       },
       "news": {
-        "last_try": "2026-12-06T02:15:37.336242+00:00",
-        "ok_at": "2026-12-06T02:15:37.336242+00:00"
+        "last_try": "2026-12-06T02:30:39.269450+00:00",
+        "ok_at": "2026-12-06T02:30:39.269450+00:00"
       },
       "cot": {
-        "last_try": "2026-12-06T02:15:37.336242+00:00",
-        "ok_at": "2026-12-06T02:15:37.336242+00:00"
+        "last_try": "2026-12-06T02:30:39.269450+00:00",
+        "ok_at": "2026-12-06T02:30:39.269450+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-06T02:15:37.336242+00:00",
-        "ok_at": "2026-12-06T02:15:37.336242+00:00"
+        "last_try": "2026-12-06T02:30:39.269450+00:00",
+        "ok_at": "2026-12-06T02:30:39.269450+00:00"
       }
     },
     "last": {
       "state": "ok",
-      "at": "2026-12-06T02:15:37.336242+00:00"
+      "at": "2026-12-06T02:30:39.269450+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 5.8% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -1247,12 +1247,17 @@
     }
   },
   "week_news": {
-    "at": "2026-12-06T01:15:41.915954+00:00",
+    "at": "2026-12-06T02:30:39.269450+00:00",
     "asset": "es",
     "data": {
       "fed": {
         "label": "الفدرالي والفائدة",
         "items": [
+          {
+            "t": "2026-12-05T21:00:00+00:00",
+            "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
+            "src": "Bloomberg.com"
+          },
           {
             "t": "2026-12-05T16:00:00+00:00",
             "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week",
@@ -1272,11 +1277,6 @@
             "t": "2026-12-05T11:01:53+00:00",
             "title": "The Fed is expected to raise interest rates Dec. 9. Here’s what you can do now.",
             "src": "The Washington Post"
-          },
-          {
-            "t": "2026-12-05T05:10:49+00:00",
-            "title": "How AI Is Transforming the Economy",
-            "src": "Federal Reserve Bank of San Francisco"
           }
         ]
       },
@@ -1287,11 +1287,6 @@
             "t": "2026-12-05T23:49:32+00:00",
             "title": "M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.",
             "src": "The New York Times"
-          },
-          {
-            "t": "2026-12-05T17:20:13+00:00",
-            "title": "U.S. Stocks Rise on Continued AI Strength",
-            "src": "WSJ"
           },
           {
             "t": "2026-12-05T17:20:00+00:00",
@@ -1307,6 +1302,11 @@
             "t": "2026-12-05T15:21:07+00:00",
             "title": "Nvidia, other AI stocks drag down Wall Street, even as most stocks rise",
             "src": "Anchorage Daily News"
+          },
+          {
+            "t": "2026-12-05T14:54:37+00:00",
+            "title": "Trump and Semiconductors, Medicaid Cuts in Boston, Wall Street's New Trading Hours",
+            "src": "NPR"
           }
         ]
       },
@@ -1324,11 +1324,6 @@
             "src": "Daily Tech News Show"
           },
           {
-            "t": "2026-12-05T11:57:15+00:00",
-            "title": "Nvidia stock closes lower after company opens probe into CEO Jensen Huang",
-            "src": "ABC News - Breaking News, Latest News and Videos"
-          },
-          {
             "t": "2026-12-05T11:50:53+00:00",
             "title": "Prediction: Apple Stock Will Be Worth This Much by the End of 2027",
             "src": "The Globe and Mail"
@@ -1337,6 +1332,11 @@
             "t": "2026-12-05T11:00:04+00:00",
             "title": "Nvidia finds control failures tied to Huang probe, delays quarterly report",
             "src": "Tech Xplore"
+          },
+          {
+            "t": "2026-12-05T07:52:43+00:00",
+            "title": "Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts",
+            "src": "Reuters"
           }
         ]
       },
@@ -1399,6 +1399,11 @@
         "label": "الجيوسياسة والنفط",
         "items": [
           {
+            "t": "2026-12-06T00:13:00+00:00",
+            "title": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
+            "src": "Bloomberg.com"
+          },
+          {
             "t": "2026-12-05T23:37:45+00:00",
             "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
             "src": "Al Jazeera"
@@ -1412,11 +1417,6 @@
             "t": "2026-12-05T19:19:22+00:00",
             "title": "Explosions, fires reported aboard 5 oil tankers in Strait of Hormuz: Iran",
             "src": "Anadolu Ajansı"
-          },
-          {
-            "t": "2026-12-05T18:00:00+00:00",
-            "title": "All sides of the Iran War are finding incentives to escalate",
-            "src": "The Hill"
           }
         ]
       }
@@ -1424,7 +1424,7 @@
     "failed": []
   },
   "cal_cache": {
-    "at": "2026-12-06T02:15:37.336242+00:00",
+    "at": "2026-12-06T02:30:39.269450+00:00",
     "events": [
       {
         "title": "Chicago PMI",
@@ -9565,10 +9565,10 @@
       "note": "المصدر: BLS (LNS14000000، فترة 2026-11-01) — معدل البطالة (سلسلة رسمية من BLS)؛ محسوب من السلسلة ولم يُقارَن بنشرة الإصدار، وقد يختلف عنها بكسر عشري"
     }
   ],
-  "last_publish_ok": "2026-12-06T02:15:37.336242+00:00",
+  "last_publish_ok": "2026-12-06T02:30:39.269450+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-06T02:16:04.349069+00:00"
+    "at": "2026-12-06T02:31:06.267810+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -9733,12 +9733,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-06T02:15:37.336242+00:00",
-    "ok_at": "2026-12-06T02:15:37.336242+00:00",
+    "at": "2026-12-06T02:30:39.269450+00:00",
+    "ok_at": "2026-12-06T02:30:39.269450+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-06T02:15:37.336242+00:00",
+    "at": "2026-12-06T02:30:39.269450+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
