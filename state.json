@@ -1082,164 +1082,64 @@
   ],
   "pulse": [
     {
-      "key": "es",
-      "name": "ES",
-      "short": "ES",
-      "w": 180,
-      "v": -0.09,
-      "th": 0.8,
-      "ratio": 0.11,
-      "val": "-0.09%",
-      "thr": "±0.8%",
-      "c15": "-0.02%",
-      "c60": "-0.04%",
-      "c180": "-0.09%",
-      "confirmed": false,
-      "why": "لم يتجاوز الحد",
-      "tone": "flat",
-      "eff": 0.07,
-      "z": 0.1,
-      "volx": 0.2
-    },
-    {
-      "key": "nq",
-      "name": "ناسداك",
-      "short": "NQ",
-      "w": 180,
-      "v": -0.17,
-      "th": 1.0,
-      "ratio": 0.17,
-      "val": "-0.17%",
-      "thr": "±1%",
-      "c15": "-0.03%",
-      "c60": "+0.00%",
-      "c180": "-0.17%",
-      "confirmed": false,
-      "why": "لم يتجاوز الحد",
-      "tone": "bear",
-      "eff": 0.0,
-      "z": 0.0,
-      "volx": 0.2
-    },
-    {
-      "key": "oil",
-      "name": "النفط",
-      "short": "نفط",
-      "w": 60,
-      "v": -0.22,
-      "th": 1.3,
-      "ratio": 0.17,
-      "val": "-0.22%",
-      "thr": "±1.3%",
-      "c15": "+0.01%",
-      "c60": "-0.22%",
-      "c180": "-0.29%",
-      "confirmed": false,
-      "why": "لم يتجاوز الحد",
-      "tone": "flat",
-      "eff": 0.56,
-      "z": 0.5,
-      "volx": 0.2
-    },
-    {
-      "key": "gold",
-      "name": "الذهب",
-      "short": "ذهب",
-      "w": 180,
-      "v": 0.76,
-      "th": 1.2,
-      "ratio": 0.63,
-      "val": "+0.76%",
-      "thr": "±1.2%",
-      "c15": "+0.14%",
-      "c60": "+0.24%",
-      "c180": "+0.76%",
-      "confirmed": false,
-      "why": "لم يتجاوز الحد",
-      "tone": "flat",
-      "eff": 0.38,
-      "z": 0.5,
-      "volx": 0.6
-    },
-    {
       "key": "dxy",
       "name": "الدولار DXY",
       "short": "دولار",
-      "w": 180,
-      "v": 0.05,
-      "th": 0.5,
-      "ratio": 0.1,
-      "val": "+0.05%",
-      "thr": "±0.5%",
-      "c15": "-0.01%",
-      "c60": "+0.02%",
-      "c180": "+0.05%",
+      "w": 15,
+      "v": 0.0,
+      "th": 0.18,
+      "ratio": 0.0,
+      "val": "+0.00%",
+      "thr": "±0.18%",
+      "c15": "+0.00%",
+      "c60": "+0.00%",
+      "c180": "+0.00%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.28,
-      "z": 0.3,
-      "volx": null
-    },
-    {
-      "key": "jpy",
-      "name": "الدولار/الين",
-      "short": "ين",
-      "w": 180,
-      "v": 0.06,
-      "th": 0.7,
-      "ratio": 0.09,
-      "val": "+0.06%",
-      "thr": "±0.7%",
-      "c15": "-0.02%",
-      "c60": "+0.02%",
-      "c180": "+0.06%",
-      "confirmed": false,
-      "why": "لم يتجاوز الحد",
-      "tone": "flat",
-      "eff": 0.17,
-      "z": 0.2,
+      "eff": null,
+      "z": 0.0,
       "volx": null
     }
   ],
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-06T22:00:50.946750+00:00",
-        "ok_at": "2026-12-06T22:00:50.946750+00:00"
+        "last_try": "2026-12-06T22:15:57.848590+00:00",
+        "ok_at": "2026-12-06T22:15:57.848590+00:00"
       },
       "fred": {
-        "last_try": "2026-12-06T22:00:50.946750+00:00",
-        "ok_at": "2026-12-06T22:00:50.946750+00:00"
+        "last_try": "2026-12-06T22:15:57.848590+00:00",
+        "ok_at": "2026-12-06T22:15:57.848590+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-06T22:00:50.946750+00:00",
-        "ok_at": "2026-12-06T22:00:50.946750+00:00"
+        "last_try": "2026-12-06T22:15:57.848590+00:00",
+        "ok_at": "2026-12-06T22:15:57.848590+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-06T22:00:50.946750+00:00",
-        "ok_at": "2026-12-06T22:00:50.946750+00:00"
+        "last_try": "2026-12-06T22:15:57.848590+00:00",
+        "ok_at": "2026-12-06T22:15:57.848590+00:00"
       },
       "oil": {
-        "last_try": "2026-12-06T22:00:50.946750+00:00",
-        "ok_at": "2026-12-06T22:00:50.946750+00:00"
+        "last_try": "2026-12-06T22:15:57.848590+00:00",
+        "ok_at": "2026-12-06T22:15:57.848590+00:00"
       },
       "news": {
-        "last_try": "2026-12-06T22:00:50.946750+00:00",
-        "ok_at": "2026-12-06T22:00:50.946750+00:00"
+        "last_try": "2026-12-06T22:15:57.848590+00:00",
+        "ok_at": "2026-12-06T22:15:57.848590+00:00"
       },
       "cot": {
-        "last_try": "2026-12-06T22:00:50.946750+00:00",
-        "ok_at": "2026-12-06T22:00:50.946750+00:00"
+        "last_try": "2026-12-06T22:15:57.848590+00:00",
+        "ok_at": "2026-12-06T22:15:57.848590+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-06T22:00:50.946750+00:00",
-        "ok_at": "2026-12-06T22:00:50.946750+00:00"
+        "last_try": "2026-12-06T22:15:57.848590+00:00",
+        "ok_at": "2026-12-06T22:15:57.848590+00:00"
       }
     },
     "last": {
       "state": "ok",
-      "at": "2026-12-06T22:00:50.946750+00:00"
+      "at": "2026-12-06T22:15:57.848590+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 5.8% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -1247,42 +1147,22 @@
     }
   },
   "week_news": {
-    "at": "2026-12-06T21:00:52.834489+00:00",
+    "at": "2026-12-06T22:15:57.848590+00:00",
     "asset": "es",
     "data": {
-      "fed": {
-        "label": "الفدرالي والفائدة",
-        "items": [
-          {
-            "t": "2026-12-06T18:09:29+00:00",
-            "title": "Trump demands ‘giant’ Fed rate cut, days before an expected hike",
-            "src": "NBC News"
-          },
-          {
-            "t": "2026-12-06T16:14:51+00:00",
-            "title": "Trump Demands Fed Make ‘Giant’ Rate Cut Ahead of Expected Hike",
-            "src": "Bloomberg"
-          },
-          {
-            "t": "2026-12-06T15:02:00+00:00",
-            "title": "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
-            "src": "The Detroit News"
-          },
-          {
-            "t": "2026-12-06T11:01:11+00:00",
-            "title": "Trump lashes out at Federal Reserve over interest rate hike expected this week",
-            "src": "The Washington Post"
-          },
-          {
-            "t": "2026-12-06T07:20:10+00:00",
-            "title": "Rice's Moody Center Names Amy L. Powell as Executive Director",
-            "src": "Glasstire"
-          }
-        ]
-      },
       "stocks": {
         "label": "الأسهم الأمريكية و S&P 500",
         "items": [
+          {
+            "t": "2026-12-06T19:01:39+00:00",
+            "title": "'The bubble is not bursting, it's deflating': Wall Street strategists weigh in on a volatile AI trade",
+            "src": "Yahoo Finance"
+          },
+          {
+            "t": "2026-12-06T18:41:11+00:00",
+            "title": "U.S. Stocks Mixed After Nvidia CEO’s Senate Testimony",
+            "src": "WSJ"
+          },
           {
             "t": "2026-12-06T18:35:00+00:00",
             "title": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
@@ -1297,22 +1177,22 @@
             "t": "2026-12-06T16:00:00+00:00",
             "title": "Will Anthropic Mint Cash or Torch It? Wall Street Can’t Agree.",
             "src": "The Information"
-          },
-          {
-            "t": "2026-12-06T15:05:00+00:00",
-            "title": "Micron Is the Most Divisive Stock in the S&P 500. Why That Could Be Bad News.",
-            "src": "Nasdaq"
-          },
-          {
-            "t": "2026-12-06T13:34:04+00:00",
-            "title": "Wall Street's 2027 outlook for the stock market 🔭",
-            "src": "TKer by Sam Ro"
           }
         ]
       },
       "companies": {
         "label": "الشركات الكبرى والأرباح",
         "items": [
+          {
+            "t": "2026-12-06T22:05:00+00:00",
+            "title": "Nvidia Trades at 9 Times Forward Earnings as Cramer Warns Against Outsmarting the Magnificent Seven",
+            "src": "BigGo Finance"
+          },
+          {
+            "t": "2026-12-06T21:03:34+00:00",
+            "title": "No Crime Found in Nvidia Probe—But Investigation Continues",
+            "src": "The Tech Buzz"
+          },
           {
             "t": "2026-12-06T20:12:30+00:00",
             "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
@@ -1327,22 +1207,17 @@
             "t": "2026-12-06T16:44:01+00:00",
             "title": "Microsoft Trades at 18x and Apple at 33x. Bloomberg Intelligence Says “the Delta Is Just Too Wide”",
             "src": "TIKR.com"
-          },
-          {
-            "t": "2026-12-06T15:25:00+00:00",
-            "title": "Nvidia's Q-10 Report Is Late. Here's What You Need to Know.",
-            "src": "Nasdaq"
-          },
-          {
-            "t": "2026-12-06T15:22:30+00:00",
-            "title": "Super Micro Has More Riding on Nvidia’s Probe of Its “Ex-Sales Chief” Than Nvidia Does",
-            "src": "TIKR.com"
           }
         ]
       },
       "macro": {
         "label": "الاقتصاد والبيانات",
         "items": [
+          {
+            "t": "2026-12-06T21:09:16+00:00",
+            "title": "The New, Productivity-Led Economy: Jobs, Wages, GDP Growth, and More",
+            "src": "Josh Bersin"
+          },
           {
             "t": "2026-12-05T13:23:39+00:00",
             "title": "Six Takeaways from the November Jobs Report",
@@ -1354,30 +1229,20 @@
             "src": "CME Group"
           },
           {
+            "t": "2026-12-05T03:47:58+00:00",
+            "title": "Gold futures rally for 3rd session as November payrolls fall.",
+            "src": "CME Group"
+          },
+          {
             "t": "2026-12-04T23:14:26+00:00",
             "title": "US suffers surprise job losses in November, but labor market not unraveling",
             "src": "Reuters"
-          },
-          {
-            "t": "2026-12-04T22:49:56+00:00",
-            "title": "Weak November jobs report reverses strong gains in October",
-            "src": "CNN"
-          },
-          {
-            "t": "2026-12-04T22:41:00+00:00",
-            "title": "US loses 6,000 jobs but unemployment falls as retirements, immigration crackdown reshape job market",
-            "src": "AP News"
           }
         ]
       },
       "policy": {
         "label": "السياسة التجارية والمالية",
         "items": [
-          {
-            "t": "2026-12-06T18:02:00+00:00",
-            "title": "Everyday Economics: Another government shutdown looms. What does it mean?",
-            "src": "The Center Square"
-          },
           {
             "t": "2026-12-06T16:26:00+00:00",
             "title": "Opinion | Trump’s Tariffs Don’t Work",
@@ -1392,12 +1257,27 @@
             "t": "2026-12-05T19:06:53+00:00",
             "title": "Majority of Americans disapprove of how Trump is handling tariffs: ABC/Post/Ipsos poll",
             "src": "ABC News - Breaking News, Latest News and Videos"
+          },
+          {
+            "t": "2026-12-05T17:38:50+00:00",
+            "title": "Trump administration pays out milestone $100 billion in tariff refunds",
+            "src": "ABC News - Breaking News, Latest News and Videos"
           }
         ]
       },
       "geo": {
         "label": "الجيوسياسة والنفط",
         "items": [
+          {
+            "t": "2026-12-06T20:19:00+00:00",
+            "title": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
+            "src": "The Guardian"
+          },
+          {
+            "t": "2026-12-06T19:44:40+00:00",
+            "title": "A skyscraper in Saudi Arabia’s capital is hit by Iran-backed Houthis as regional tensions rise",
+            "src": "ABC News - Breaking News, Latest News and Videos"
+          },
           {
             "t": "2026-12-06T18:34:55+00:00",
             "title": "Skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
@@ -1407,24 +1287,16 @@
             "t": "2026-12-06T17:11:00+00:00",
             "title": "Saudi Arabia’s landmark Faisaliah tower struck in drone attack by Iran-backed Houthis",
             "src": "New York Post"
-          },
-          {
-            "t": "2026-12-06T16:21:00+00:00",
-            "title": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
-            "src": "The Guardian"
-          },
-          {
-            "t": "2026-12-06T16:12:45+00:00",
-            "title": "Israeli strike kills Hamas military chief in Gaza",
-            "src": "Oregon Public Broadcasting - OPB"
           }
         ]
       }
     },
-    "failed": []
+    "failed": [
+      "الفدرالي والفائدة"
+    ]
   },
   "cal_cache": {
-    "at": "2026-12-06T22:00:50.946750+00:00",
+    "at": "2026-12-06T22:15:57.848590+00:00",
     "events": [
       {
         "title": "Consumer Credit m/m",
@@ -9858,10 +9730,10 @@
       "note": "FRED لم يُحدَّث بعد (MICH: آخر قراءة 2026-10-01) | لم يُنشر الرقم في عناوين الأخبار بعد"
     }
   ],
-  "last_publish_ok": "2026-12-06T22:00:50.946750+00:00",
+  "last_publish_ok": "2026-12-06T22:15:57.848590+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-06T22:01:39.821551+00:00"
+    "at": "2026-12-06T22:16:34.597359+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -10026,12 +9898,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-06T22:00:50.946750+00:00",
-    "ok_at": "2026-12-06T22:00:50.946750+00:00",
+    "at": "2026-12-06T22:15:57.848590+00:00",
+    "ok_at": "2026-12-06T22:15:57.848590+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-06T22:00:50.946750+00:00",
+    "at": "2026-12-06T22:15:57.848590+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
