@@ -226,20 +226,20 @@
       "key": "es",
       "name": "ES",
       "short": "ES",
-      "w": 60,
+      "w": 180,
       "v": 0.05,
-      "th": 0.45,
-      "ratio": 0.11,
+      "th": 0.8,
+      "ratio": 0.06,
       "val": "+0.05%",
-      "thr": "±0.45%",
-      "c15": "+0.01%",
-      "c60": "+0.05%",
-      "c180": "-0.08%",
+      "thr": "±0.8%",
+      "c15": "-0.02%",
+      "c60": "+0.02%",
+      "c180": "+0.05%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.12,
-      "z": 0.2,
+      "eff": 0.08,
+      "z": 0.1,
       "volx": 0.1
     },
     {
@@ -247,59 +247,39 @@
       "name": "ناسداك",
       "short": "NQ",
       "w": 180,
-      "v": -0.09,
+      "v": 0.08,
       "th": 1.0,
-      "ratio": 0.09,
-      "val": "-0.09%",
+      "ratio": 0.08,
+      "val": "+0.08%",
       "thr": "±1%",
-      "c15": "-0.02%",
-      "c60": "+0.05%",
-      "c180": "-0.09%",
+      "c15": "+0.00%",
+      "c60": "+0.00%",
+      "c180": "+0.08%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.09,
-      "z": 0.1,
-      "volx": 0.2
-    },
-    {
-      "key": "vix",
-      "name": "VIX",
-      "short": "VIX",
-      "w": 180,
-      "v": -2.64,
-      "th": 14.0,
-      "ratio": 0.19,
-      "val": "-2.64%",
-      "thr": "±14%",
-      "c15": "-0.21%",
-      "c60": "-1.02%",
-      "c180": "-2.64%",
-      "confirmed": false,
-      "why": "لم يتجاوز الحد",
-      "tone": "flat",
-      "eff": 0.4,
-      "z": 0.3,
-      "volx": null
+      "eff": 0.0,
+      "z": 0.0,
+      "volx": 0.1
     },
     {
       "key": "oil",
       "name": "النفط",
       "short": "نفط",
       "w": 180,
-      "v": -1.16,
+      "v": -0.99,
       "th": 2.4,
-      "ratio": 0.48,
-      "val": "-1.16%",
+      "ratio": 0.41,
+      "val": "-0.99%",
       "thr": "±2.4%",
-      "c15": "+0.01%",
-      "c60": "-0.02%",
-      "c180": "-1.16%",
+      "c15": "-0.07%",
+      "c60": "-0.10%",
+      "c180": "-0.99%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.06,
-      "z": 0.1,
+      "eff": 0.25,
+      "z": 0.2,
       "volx": 0.1
     },
     {
@@ -307,19 +287,19 @@
       "name": "الذهب",
       "short": "ذهب",
       "w": 180,
-      "v": 0.31,
+      "v": 0.51,
       "th": 1.2,
-      "ratio": 0.26,
-      "val": "+0.31%",
+      "ratio": 0.43,
+      "val": "+0.51%",
       "thr": "±1.2%",
-      "c15": "-0.02%",
-      "c60": "+0.06%",
-      "c180": "+0.31%",
+      "c15": "-0.00%",
+      "c60": "+0.01%",
+      "c180": "+0.51%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.16,
-      "z": 0.2,
+      "eff": 0.04,
+      "z": 0.0,
       "volx": 0.3
     },
     {
@@ -327,19 +307,19 @@
       "name": "الدولار DXY",
       "short": "دولار",
       "w": 180,
-      "v": 0.07,
+      "v": 0.04,
       "th": 0.5,
-      "ratio": 0.14,
-      "val": "+0.07%",
+      "ratio": 0.08,
+      "val": "+0.04%",
       "thr": "±0.5%",
-      "c15": "-0.00%",
-      "c60": "+0.02%",
-      "c180": "+0.07%",
+      "c15": "-0.01%",
+      "c60": "+0.00%",
+      "c180": "+0.04%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.38,
-      "z": 0.4,
+      "eff": 0.0,
+      "z": 0.0,
       "volx": null
     },
     {
@@ -347,60 +327,60 @@
       "name": "الدولار/الين",
       "short": "ين",
       "w": 15,
-      "v": -0.02,
+      "v": 0.02,
       "th": 0.25,
-      "ratio": 0.08,
-      "val": "-0.02%",
+      "ratio": 0.07,
+      "val": "+0.02%",
       "thr": "±0.25%",
-      "c15": "-0.02%",
-      "c60": "-0.00%",
-      "c180": "+0.02%",
+      "c15": "+0.02%",
+      "c60": "-0.01%",
+      "c180": "+0.01%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.03,
-      "z": 0.0,
+      "eff": 0.06,
+      "z": 0.1,
       "volx": null
     }
   ],
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-07T21:45:38.946876+00:00",
-        "ok_at": "2026-12-07T21:45:38.946876+00:00"
+        "last_try": "2026-12-07T22:01:02.635738+00:00",
+        "ok_at": "2026-12-07T22:01:02.635738+00:00"
       },
       "fred": {
-        "last_try": "2026-12-07T21:45:38.946876+00:00",
-        "ok_at": "2026-12-07T21:45:38.946876+00:00"
+        "last_try": "2026-12-07T22:01:02.635738+00:00",
+        "ok_at": "2026-12-07T22:01:02.635738+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-07T21:45:38.946876+00:00",
-        "ok_at": "2026-12-07T21:45:38.946876+00:00"
+        "last_try": "2026-12-07T22:01:02.635738+00:00",
+        "ok_at": "2026-12-07T22:01:02.635738+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-07T21:45:38.946876+00:00",
-        "ok_at": "2026-12-07T21:45:38.946876+00:00"
+        "last_try": "2026-12-07T22:01:02.635738+00:00",
+        "ok_at": "2026-12-07T22:01:02.635738+00:00"
       },
       "oil": {
-        "last_try": "2026-12-07T21:45:38.946876+00:00",
-        "ok_at": "2026-12-07T21:45:38.946876+00:00"
+        "last_try": "2026-12-07T22:01:02.635738+00:00",
+        "ok_at": "2026-12-07T22:01:02.635738+00:00"
       },
       "news": {
-        "last_try": "2026-12-07T21:45:38.946876+00:00",
-        "ok_at": "2026-12-07T21:45:38.946876+00:00"
+        "last_try": "2026-12-07T22:01:02.635738+00:00",
+        "ok_at": "2026-12-07T22:01:02.635738+00:00"
       },
       "cot": {
-        "last_try": "2026-12-07T21:45:38.946876+00:00",
-        "ok_at": "2026-12-07T21:45:38.946876+00:00"
+        "last_try": "2026-12-07T22:01:02.635738+00:00",
+        "ok_at": "2026-12-07T22:01:02.635738+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-07T21:45:38.946876+00:00",
-        "ok_at": "2026-12-07T21:45:38.946876+00:00"
+        "last_try": "2026-12-07T22:01:02.635738+00:00",
+        "ok_at": "2026-12-07T22:01:02.635738+00:00"
       }
     },
     "last": {
       "state": "warn",
-      "at": "2026-12-07T21:45:38.946876+00:00"
+      "at": "2026-12-07T22:01:02.635738+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 5.8% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -408,7 +388,7 @@
     }
   },
   "week_news": {
-    "at": "2026-12-07T21:00:47.969724+00:00",
+    "at": "2026-12-07T22:01:02.635738+00:00",
     "asset": "es",
     "data": {
       "fed": {
@@ -425,25 +405,40 @@
             "src": "Reuters"
           },
           {
-            "t": "2026-12-07T17:33:01+00:00",
-            "title": "Love-Powell and Fiebig Win Bronze in Innsbruck",
-            "src": "USA Bobsled"
+            "t": "2026-12-07T19:58:56+00:00",
+            "title": "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
+            "src": "WSJ"
           },
           {
-            "t": "2026-12-07T16:56:48+00:00",
-            "title": "Gold retreats from over two-week high; Fed rate decision in focus",
+            "t": "2026-12-07T19:12:22+00:00",
+            "title": "Gold retreats from over two-week high, Fed rate decision in focus",
             "src": "Reuters"
           },
           {
-            "t": "2026-12-07T16:53:00+00:00",
-            "title": "The Fed Is About To Make A 'Big Mistake.' Trump Isn't The Only Critic.",
-            "src": "Investor's Business Daily"
+            "t": "2026-12-07T17:33:01+00:00",
+            "title": "Love-Powell and Fiebig Win Bronze in Innsbruck",
+            "src": "USA Bobsled"
           }
         ]
       },
       "stocks": {
         "label": "الأسهم الأمريكية و S&P 500",
         "items": [
+          {
+            "t": "2026-12-07T21:57:35+00:00",
+            "title": "Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat",
+            "src": "WSJ"
+          },
+          {
+            "t": "2026-12-07T20:18:52+00:00",
+            "title": "Bitcoin Bust Is a Sideshow to Wall Street’s New Casino Economy",
+            "src": "Bloomberg.com"
+          },
+          {
+            "t": "2026-12-07T19:48:00+00:00",
+            "title": "GE Vernova Stock Downgraded Again. Wall Street Is Worried About the AI Boom.",
+            "src": "Barron's"
+          },
           {
             "t": "2026-12-07T19:46:29+00:00",
             "title": "Wall Street drops as AI growth worries mount, Tesla tumbles",
@@ -453,27 +448,17 @@
             "t": "2026-12-07T19:40:00+00:00",
             "title": "Wall Street Faces a New Class of Risks. It Isn’t Helping Stocks Find Their Way.",
             "src": "Barron's"
-          },
-          {
-            "t": "2026-12-07T19:34:46+00:00",
-            "title": "Stocks Decline, Tesla Shares Slide After SpaceX Merger Talks End",
-            "src": "WSJ"
-          },
-          {
-            "t": "2026-12-07T18:02:00+00:00",
-            "title": "GE Vernova Stock Downgraded Again. Wall Street Is Worried About the AI Boom.",
-            "src": "Barron's"
-          },
-          {
-            "t": "2026-12-07T17:02:30+00:00",
-            "title": "NYSE owner ICE turns to Circle’s USDC for futures collateral as Wall Street embraces longer hours",
-            "src": "CoinDesk"
           }
         ]
       },
       "companies": {
         "label": "الشركات الكبرى والأرباح",
         "items": [
+          {
+            "t": "2026-12-07T21:00:00+00:00",
+            "title": "‘Subpoenas are going to fly’: GOP Rep. Mike Turner on Nvidia probe",
+            "src": "Modern Ghana"
+          },
           {
             "t": "2026-12-07T20:08:00+00:00",
             "title": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
@@ -483,11 +468,6 @@
             "t": "2026-12-07T19:35:19+00:00",
             "title": "Lawmakers press forward with Nvidia probe",
             "src": "FOX 10 Phoenix"
-          },
-          {
-            "t": "2026-12-07T18:43:17+00:00",
-            "title": "Nvidia Admits Serious Oversight Failure Amid Jensen Huang Probe – Report",
-            "src": "Yahoo Finance"
           },
           {
             "t": "2026-12-07T18:41:35+00:00",
@@ -505,28 +485,28 @@
         "label": "الاقتصاد والبيانات",
         "items": [
           {
+            "t": "2026-12-07T21:04:00+00:00",
+            "title": "Consumers expect inflation to ease, but another concern is growing",
+            "src": "Fox Business"
+          },
+          {
             "t": "2026-12-07T20:29:00+00:00",
             "title": "Weld leads Colorado’s largest counties in GDP growth",
             "src": "KUNC News"
           },
           {
-            "t": "2026-12-07T17:23:55+00:00",
+            "t": "2026-12-07T17:55:10+00:00",
+            "title": "ECB Must Deliver ‘Worry-Free’ Inflation, Brunnermeier Says",
+            "src": "Bloomberg.com"
+          },
+          {
+            "t": "2026-12-07T17:08:05+00:00",
             "title": "Americans' inflation and employment outlooks improve",
             "src": "Axios"
           },
           {
-            "t": "2026-12-07T16:27:15+00:00",
-            "title": "Mexico hikes minimum wage for 2027 despite inflation concerns",
-            "src": "Reuters"
-          },
-          {
-            "t": "2026-12-07T16:08:40+00:00",
-            "title": "NY Fed finds moderating expected inflation and anxiety over finances",
-            "src": "Reuters"
-          },
-          {
-            "t": "2026-12-07T16:00:00+00:00",
-            "title": "Consumers’ Inflation Expectations Dip, New York Fed Survey Finds",
+            "t": "2026-12-07T16:42:00+00:00",
+            "title": "Watch What Matters More for Markets, CPI or Fed Decision?",
             "src": "Bloomberg.com"
           }
         ]
@@ -535,24 +515,24 @@
         "label": "السياسة التجارية والمالية",
         "items": [
           {
-            "t": "2026-12-07T20:54:33+00:00",
-            "title": "Sen. Dave McCormick shares thoughts on Nvidia, AI and a potential government shutdown",
-            "src": "Pennsylvania Capital-Star"
+            "t": "2026-12-07T21:56:15+00:00",
+            "title": "Congress Negotiating New Continuing Resolution to Avoid a Government Shutdown",
+            "src": "National League of Cities"
           },
           {
-            "t": "2026-12-07T20:43:00+00:00",
-            "title": "U.S. government shutdown could come before Christmas 2026",
-            "src": "Greenville Online"
+            "t": "2026-12-07T21:49:59+00:00",
+            "title": "Stock markets are tuning out Trump on tariffs",
+            "src": "The Economist"
           },
           {
-            "t": "2026-12-07T20:32:17+00:00",
-            "title": "Congress is running out of time for a deal to avoid a government shutdown",
-            "src": "The Washington Post"
+            "t": "2026-12-07T21:46:41+00:00",
+            "title": "Republicans Should Lift the Debt Ceiling While They Still Can",
+            "src": "American Enterprise Institute - AEI"
           },
           {
-            "t": "2026-12-07T19:27:00+00:00",
-            "title": "U.S. Treasury Yields Steady",
-            "src": "WSJ"
+            "t": "2026-12-07T21:23:31+00:00",
+            "title": "AFGE Urges Congress to Avert Government Shutdown, Overturn Federal Worker Pay Freeze",
+            "src": "AFGE"
           }
         ]
       },
@@ -560,24 +540,24 @@
         "label": "الجيوسياسة والنفط",
         "items": [
           {
+            "t": "2026-12-07T21:11:43+00:00",
+            "title": "NATO ally eyes helping Ukraine strike Russia as spy chief vows to make Moscow 'feel it'",
+            "src": "Fox News"
+          },
+          {
+            "t": "2026-12-07T20:17:17+00:00",
+            "title": "Katz claims Isaac Herzog urged Gadi Eisenkot to delay forming gov't to allow Iran strike",
+            "src": "The Jerusalem Post"
+          },
+          {
+            "t": "2026-12-07T19:56:00+00:00",
+            "title": "A 17 year old is indicted on murder charges in the Chinese chef's NYC subway beating death",
+            "src": "AP News"
+          },
+          {
             "t": "2026-12-07T19:39:41+00:00",
             "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
             "src": "UN News"
-          },
-          {
-            "t": "2026-12-07T18:08:00+00:00",
-            "title": "Analysis • Why Netanyahu might still order an Iran strike before Eisenkot takes power",
-            "src": "Haaretz"
-          },
-          {
-            "t": "2026-12-07T17:06:21+00:00",
-            "title": "OPEC’s Crude Production Slipped on Saudi Setback, Survey Shows",
-            "src": "Bloomberg.com"
-          },
-          {
-            "t": "2026-12-07T16:24:09+00:00",
-            "title": "Britain to supply Ukraine with more long-range missiles, Burnham says during Zelenskyy visit",
-            "src": "ABC News - Breaking News, Latest News and Videos"
           }
         ]
       }
@@ -585,7 +565,7 @@
     "failed": []
   },
   "cal_cache": {
-    "at": "2026-12-07T21:45:38.946876+00:00",
+    "at": "2026-12-07T22:01:02.635738+00:00",
     "events": [
       {
         "title": "Consumer Credit m/m",
@@ -8995,10 +8975,10 @@
       "note": "FRED لم يُحدَّث بعد (MICH: آخر قراءة 2026-10-01) | لم يُنشر الرقم في عناوين الأخبار بعد"
     }
   ],
-  "last_publish_ok": "2026-12-07T21:45:38.946876+00:00",
+  "last_publish_ok": "2026-12-07T22:01:02.635738+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-07T21:46:07.891854+00:00"
+    "at": "2026-12-07T22:02:15.302029+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -9163,12 +9143,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-07T21:45:38.946876+00:00",
-    "ok_at": "2026-12-07T21:45:38.946876+00:00",
+    "at": "2026-12-07T22:01:02.635738+00:00",
+    "ok_at": "2026-12-07T22:01:02.635738+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-07T21:45:38.946876+00:00",
+    "at": "2026-12-07T22:01:02.635738+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
