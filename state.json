@@ -31,7 +31,7 @@
     "y5_down": "2026-11-17T16:00:47.013647+00:00",
     "kre_up": "2026-10-08T17:44:38.039516+00:00",
     "nq_up": "2026-12-03T16:15:40.626319+00:00",
-    "es_down": "2026-12-07T01:30:45.183903+00:00",
+    "es_down": "2026-12-07T16:45:47.297155+00:00",
     "gold_down": "2026-12-04T06:00:52.908284+00:00",
     "dxy_up": "2026-11-10T13:45:38.893975+00:00",
     "y10_up": "2026-11-23T14:15:43.868615+00:00",
@@ -54,7 +54,7 @@
     "y5_down": 1.0444429185655382,
     "kre_up": 1.0885300566982083,
     "nq_up": 1.7745502197712058,
-    "es_down": 1.2303485987696434,
+    "es_down": 1.0030013475437933,
     "gold_down": 1.714966992291003,
     "dxy_up": 0.9404132954736267,
     "y10_up": 1.022232903374566,
@@ -71,575 +71,6 @@
     "hyg_up": 1.4927119154914514
   },
   "alerts": [
-    {
-      "id": "move|202612040245|nq",
-      "t": "2026-12-04T02:45:46.685877+00:00",
-      "kind": "move",
-      "important": true,
-      "icon": "📉",
-      "title": "حركة كبيرة في السوق (ناسداك)",
-      "what": "حركة كبيرة في السوق (ناسداك)",
-      "why": "",
-      "rows": [
-        {
-          "name": "ES",
-          "c60": "-0.42%",
-          "c180": "-0.37%",
-          "lead": false
-        },
-        {
-          "name": "ناسداك",
-          "c60": "-1.01%",
-          "c180": "-0.92%",
-          "lead": true
-        },
-        {
-          "name": "النفط",
-          "c60": "-0.51%",
-          "c180": "-0.56%",
-          "lead": false
-        },
-        {
-          "name": "الدولار DXY",
-          "c60": "-0.02%",
-          "c180": "+0.02%",
-          "lead": false
-        }
-      ],
-      "confirm": [
-        "ناسداك: كفاءة الاتجاه 0.67 | دلالة الحركة 2.9σ | التقلب اللحظي ×1.4 | الحجم ×1.4"
-      ],
-      "pattern": [],
-      "headlines": [
-        "Why Hormel Foods (HRL) Is Falling Out of Favor Despite Swing to Profits - Yahoo Finance",
-        "$40,000 in a TFSA: 3 Stocks I’d Buy for Meaningful Monthly Cash Flow - Yahoo! Finance Canada",
-        "Opinion | A sweetheart deal for Russian oil - The Washington Post",
-        "SMACNA Outlines U.S.-Canada Tariff Risks for Contractors - Construction Owners"
-      ],
-      "rev": 0
-    },
-    {
-      "id": "move|202612040300|nq",
-      "t": "2026-12-04T03:00:50.204758+00:00",
-      "kind": "move",
-      "important": true,
-      "icon": "📉",
-      "title": "حركة كبيرة في السوق (ناسداك)",
-      "what": "حركة كبيرة في السوق (ناسداك)",
-      "why": "",
-      "rows": [
-        {
-          "name": "ES",
-          "c60": "-0.71%",
-          "c180": "-0.59%",
-          "lead": false
-        },
-        {
-          "name": "ناسداك",
-          "c60": "-1.53%",
-          "c180": "-1.32%",
-          "lead": true
-        },
-        {
-          "name": "النفط",
-          "c60": "-0.60%",
-          "c180": "-0.68%",
-          "lead": false
-        },
-        {
-          "name": "الدولار DXY",
-          "c60": "-0.01%",
-          "c180": "+0.04%",
-          "lead": false
-        }
-      ],
-      "confirm": [
-        "ناسداك: كفاءة الاتجاه 0.93 | دلالة الحركة 4.4σ | التقلب اللحظي ×1.7 | الحجم ×1.8"
-      ],
-      "pattern": [],
-      "headlines": [
-        "Oil set for strongest weekly gain since October as Hormuz tensions persist - Investing.com",
-        "3 Quantum Computing Stocks That Could Help Make You a Millionaire - AOL.com",
-        "Most Asian stocks build on gains, bitcoin extends losses after rout - Yahoo Finance Singapore",
-        "Strategy Inc. (MSTR) is Losing Wall Street Confidence - Yahoo Finance"
-      ],
-      "rev": 0
-    },
-    {
-      "id": "move|202612040330|es-gold-nq",
-      "t": "2026-12-04T03:30:39.896550+00:00",
-      "kind": "move",
-      "important": true,
-      "icon": "📉",
-      "title": "حركة كبيرة في السوق (ES، ناسداك، الذهب)",
-      "what": "حركة كبيرة في السوق (ES، ناسداك، الذهب)",
-      "why": "",
-      "rows": [
-        {
-          "name": "ES",
-          "c60": "-0.61%",
-          "c180": "-0.70%",
-          "lead": true
-        },
-        {
-          "name": "ناسداك",
-          "c60": "-1.20%",
-          "c180": "-1.64%",
-          "lead": true
-        },
-        {
-          "name": "النفط",
-          "c60": "-0.30%",
-          "c180": "-0.73%",
-          "lead": false
-        },
-        {
-          "name": "الذهب",
-          "c60": "-0.80%",
-          "c180": "-1.20%",
-          "lead": true
-        },
-        {
-          "name": "الدولار DXY",
-          "c60": "-0.00%",
-          "c180": "+0.02%",
-          "lead": false
-        }
-      ],
-      "confirm": [
-        "ES: كفاءة الاتجاه 0.60 | دلالة الحركة 3.1σ | التقلب اللحظي ×1.8 | الحجم ×1.7",
-        "ناسداك: كفاءة الاتجاه 0.64 | دلالة الحركة 3.5σ | التقلب اللحظي ×1.9 | الحجم ×1.7",
-        "الذهب: كفاءة الاتجاه 0.68 | دلالة الحركة 2.1σ | التقلب اللحظي ×1.2 | الحجم ×1.8"
-      ],
-      "pattern": [],
-      "headlines": [
-        "US Stocks Rebound from Turbulence as Investors Prepare to Reallocate into Risk Assets - NAI500",
-        "KazTransOil boosts oil transportation volumes by 3% in 11 months - Qazinform",
-        "US firms sue for $31 billion in Trump tariff refunds - The Sun Malaysia",
-        "Asian Stocks Fall as Investors Weigh Nvidia Testimony, Crypto Slides - marketscreener.com"
-      ],
-      "rev": 0
-    },
-    {
-      "id": "move|202612040600|gold",
-      "t": "2026-12-04T06:00:52.908284+00:00",
-      "kind": "move",
-      "important": true,
-      "icon": "📉",
-      "title": "عامل مؤثر يتحرك بقوة (الذهب)",
-      "what": "عامل مؤثر يتحرك بقوة (الذهب)",
-      "why": "",
-      "rows": [
-        {
-          "name": "ES",
-          "c60": "-0.25%",
-          "c180": "-0.36%",
-          "lead": false
-        },
-        {
-          "name": "النفط",
-          "c60": "+0.16%",
-          "c180": "+0.05%",
-          "lead": false
-        },
-        {
-          "name": "الذهب",
-          "c60": "-1.11%",
-          "c180": "-1.43%",
-          "lead": true
-        },
-        {
-          "name": "الدولار DXY",
-          "c60": "+0.04%",
-          "c180": "+0.01%",
-          "lead": false
-        }
-      ],
-      "confirm": [
-        "الذهب: كفاءة الاتجاه 0.86 | دلالة الحركة 2.8σ | التقلب اللحظي ×1.7 | الحجم ×1.9"
-      ],
-      "pattern": [],
-      "headlines": [
-        "Intel: Brent Brennan discusses Arizona's 2027 class - On3",
-        "Natural Gas and Oil Forecast: Record US Output Hits WTI, Can $82.26 Support Hold? - FXEmpire",
-        "WTI Price Forecast: Gives up $83.00 as bears retain control below 200-day SMA - www.tmgm.com",
-        "Petronas and Staatsolie come up trumps again off Suriname - Upstream Online"
-      ],
-      "rev": 0
-    },
-    {
-      "id": "US|ahe|mm|2026-11|-|2026-12-04",
-      "t": "2026-12-04T13:31:15.979897+00:00",
-      "kind": "release",
-      "important": true,
-      "icon": "📥",
-      "title": "نمو الأجور",
-      "ev_title": "Average Hourly Earnings m/m",
-      "event_time": "2026-12-04T13:30:00+00:00",
-      "what": "صدر نمو الأجور: الفعلي 0.2% مقابل المتوقع 0.3%",
-      "surprise": "أقل من المتوقع بـ 0.1 نقطة مئوية",
-      "why": "يخفف ضغط الفائدة وتنخفض العوائد، والمعتاد دعم لـ ES.",
-      "numbers": {
-        "actual": "0.2%",
-        "forecast": "0.3%",
-        "previous": "0.4%",
-        "revised_from": "",
-        "prev_revised": "0.4%"
-      },
-      "source": "BLS",
-      "trust": "official",
-      "period": "2026-11-01",
-      "status": "verified_official",
-      "verification": "رسمي ومتحقق",
-      "reaction": -0.020343810395684336,
-      "assessment": {
-        "before": "مختلط",
-        "after": "مختلط",
-        "changed": false,
-        "text": "الخبر (Non-Farm Employment Change) داعم، لكن التقييم العام ما زال مختلطًا لأن الدولار +3.6% خلال 20 يوماً؛ ميل الفدرالي متشدد (+0.53).",
-        "market": "تقييم أولي — تأكيد السوق غير متاح بعد",
-        "market_key": "na"
-      },
-      "rows": [],
-      "headlines": [],
-      "rev": 0
-    },
-    {
-      "id": "US|payems|diff_k|2026-11|-|2026-12-04",
-      "t": "2026-12-04T13:31:15.979897+00:00",
-      "kind": "release",
-      "important": true,
-      "icon": "📥",
-      "title": "الوظائف غير الزراعية NFP",
-      "ev_title": "Non-Farm Employment Change",
-      "event_time": "2026-12-04T13:30:00+00:00",
-      "what": "صدر الوظائف غير الزراعية NFP: الفعلي -6K مقابل المتوقع 92K",
-      "surprise": "أقل من المتوقع بـ 98K",
-      "why": "تُرجَّح الفائدة الأقل فيرتاح ES أولاً، لكن الضعف الكبير يثير قلق الركود فينقلب الاتجاه.",
-      "numbers": {
-        "actual": "-6K",
-        "forecast": "92K",
-        "previous": "165K",
-        "revised_from": "",
-        "prev_revised": "144K"
-      },
-      "source": "BLS",
-      "trust": "official",
-      "period": "2026-11-01",
-      "status": "verified_official",
-      "verification": "رسمي ومتحقق",
-      "reaction": -0.020343810395684336,
-      "assessment": {
-        "before": "مختلط",
-        "after": "مختلط",
-        "changed": false,
-        "text": "الخبر (Non-Farm Employment Change) داعم، لكن التقييم العام ما زال مختلطًا لأن الدولار +3.6% خلال 20 يوماً؛ ميل الفدرالي متشدد (+0.53).",
-        "market": "تقييم أولي — تأكيد السوق غير متاح بعد",
-        "market_key": "na"
-      },
-      "rows": [],
-      "headlines": [],
-      "rev": 0
-    },
-    {
-      "id": "US|unrate|level_pct|2026-11|-|2026-12-04",
-      "t": "2026-12-04T13:31:15.979897+00:00",
-      "kind": "release",
-      "important": true,
-      "icon": "📥",
-      "title": "معدل البطالة",
-      "ev_title": "Unemployment Rate",
-      "event_time": "2026-12-04T13:30:00+00:00",
-      "what": "صدر معدل البطالة: الفعلي 4.0% مقابل المتوقع 4.1%",
-      "surprise": "أقل من المتوقع بـ 0.1 نقطة مئوية",
-      "why": "سوق عمل متماسك، عوائد أعلى وفائدة أعلى لفترة أطول، وقد يضغط على ES إن كان الفدرالي متشدداً.",
-      "numbers": {
-        "actual": "4.0%",
-        "forecast": "4.1%",
-        "previous": "4.1%",
-        "revised_from": "",
-        "prev_revised": "4.1%"
-      },
-      "source": "BLS",
-      "trust": "official",
-      "period": "2026-11-01",
-      "status": "verified_official",
-      "verification": "رسمي ومتحقق",
-      "reaction": -0.020343810395684336,
-      "assessment": {
-        "before": "مختلط",
-        "after": "مختلط",
-        "changed": false,
-        "text": "الخبر (Non-Farm Employment Change) داعم، لكن التقييم العام ما زال مختلطًا لأن الدولار +3.6% خلال 20 يوماً؛ ميل الفدرالي متشدد (+0.53).",
-        "market": "تقييم أولي — تأكيد السوق غير متاح بعد",
-        "market_key": "na"
-      },
-      "rows": [],
-      "headlines": [],
-      "rev": 0
-    },
-    {
-      "id": "move|202612041345|gold",
-      "t": "2026-12-04T13:45:40.291115+00:00",
-      "kind": "move",
-      "important": true,
-      "icon": "📈",
-      "title": "عامل مؤثر يتحرك بقوة (الذهب)",
-      "what": "عامل مؤثر يتحرك بقوة (الذهب)",
-      "why": "العوائد تنخفض بحدّة: عامل مؤثر على تسعير الفائدة والأسهم؛ الدولار يضعف: دعم للأسهم والسلع عادةً",
-      "rows": [
-        {
-          "name": "ES",
-          "c60": "+0.03%",
-          "c180": "+0.26%",
-          "lead": false
-        },
-        {
-          "name": "VIX",
-          "c60": "-0.55%",
-          "c180": "-2.69%",
-          "lead": false
-        },
-        {
-          "name": "النفط",
-          "c60": "+0.11%",
-          "c180": "-0.29%",
-          "lead": false
-        },
-        {
-          "name": "الذهب",
-          "c60": "+1.27%",
-          "c180": "+1.45%",
-          "lead": true
-        },
-        {
-          "name": "الدولار DXY",
-          "c60": "-0.46%",
-          "c180": "-0.54%",
-          "lead": false
-        },
-        {
-          "name": "عائد 10 سنوات",
-          "c60": "-5bp",
-          "c180": "-5bp",
-          "lead": false
-        },
-        {
-          "name": "عائد 30 سنة",
-          "c60": "-3bp",
-          "c180": "-3bp",
-          "lead": false
-        }
-      ],
-      "confirm": [
-        "الذهب: كفاءة الاتجاه 0.43 | دلالة الحركة 3.3σ | التقلب اللحظي ×4.9 | الحجم ×6.4"
-      ],
-      "pattern": [
-        "العوائد تنخفض بحدّة: عامل مؤثر على تسعير الفائدة والأسهم",
-        "الدولار يضعف: دعم للأسهم والسلع عادةً"
-      ],
-      "headlines": [
-        "Petronas Strikes More Oil offshore Suriname - Rigzone",
-        "Refiners Ruled 2026, and These 4 Energy Dividend Stocks Cashed In - 24/7 Wall St.",
-        "Wider Russian Urals discounts fail to stem India's Saudi oil buying - Reuters",
-        "Iran’s Untouchables: Oil, Power, Billions and Poverty - National Council of Resistance of Iran - NCRI"
-      ],
-      "rev": 0
-    },
-    {
-      "id": "move|202612041415|gold",
-      "t": "2026-12-04T14:15:40.560922+00:00",
-      "kind": "move",
-      "important": true,
-      "icon": "📈",
-      "title": "عامل مؤثر يتحرك بقوة (الذهب)",
-      "what": "عامل مؤثر يتحرك بقوة (الذهب)",
-      "why": "الدولار يضعف: دعم للأسهم والسلع عادةً",
-      "rows": [
-        {
-          "name": "ES",
-          "c60": "+0.13%",
-          "c180": "+0.19%",
-          "lead": false
-        },
-        {
-          "name": "VIX",
-          "c60": "-1.60%",
-          "c180": "-3.71%",
-          "lead": false
-        },
-        {
-          "name": "النفط",
-          "c60": "-0.06%",
-          "c180": "-0.41%",
-          "lead": false
-        },
-        {
-          "name": "الذهب",
-          "c60": "+2.20%",
-          "c180": "+1.83%",
-          "lead": true
-        },
-        {
-          "name": "الدولار DXY",
-          "c60": "-0.33%",
-          "c180": "-0.40%",
-          "lead": false
-        },
-        {
-          "name": "عائد 10 سنوات",
-          "c60": "-4bp",
-          "c180": "-4bp",
-          "lead": false
-        },
-        {
-          "name": "عائد 30 سنة",
-          "c60": "-3bp",
-          "c180": "-3bp",
-          "lead": false
-        }
-      ],
-      "confirm": [
-        "الذهب: كفاءة الاتجاه 0.81 | دلالة الحركة 5.7σ | التقلب اللحظي ×4.8 | الحجم ×2.9"
-      ],
-      "pattern": [
-        "الدولار يضعف: دعم للأسهم والسلع عادةً"
-      ],
-      "headlines": [
-        "VIEW Soft November jobs report complicates Fed math - Reuters",
-        "Stock Futures Under Pressure From AI Stocks, Jobs Report - Schaeffer's Investment Research",
-        "Oil extends decline as rising US inventories offset West Asia disruptions - Media Selangor",
-        "US loses jobs in November, missing expectations ahead of Fed meeting - France 24"
-      ],
-      "rev": 0
-    },
-    {
-      "id": "move|202612041500|es",
-      "t": "2026-12-04T15:00:53.542034+00:00",
-      "kind": "move",
-      "important": true,
-      "icon": "📉",
-      "title": "حركة كبيرة في السوق (ES)",
-      "what": "حركة كبيرة في السوق (ES)",
-      "why": "",
-      "rows": [
-        {
-          "name": "ES",
-          "c60": "-0.84%",
-          "c180": "-0.58%",
-          "lead": true
-        },
-        {
-          "name": "VIX",
-          "c60": "+4.21%",
-          "c180": "-0.25%",
-          "lead": false
-        },
-        {
-          "name": "النفط",
-          "c60": "-0.38%",
-          "c180": "-0.16%",
-          "lead": false
-        },
-        {
-          "name": "الدولار DXY",
-          "c60": "-0.01%",
-          "c180": "-0.31%",
-          "lead": false
-        },
-        {
-          "name": "عائد 10 سنوات",
-          "c60": "-3bp",
-          "c180": "-6bp",
-          "lead": false
-        },
-        {
-          "name": "عائد 30 سنة",
-          "c60": "-3bp",
-          "c180": "-5bp",
-          "lead": false
-        }
-      ],
-      "confirm": [
-        "ES: كفاءة الاتجاه 0.44 | دلالة الحركة 3.9σ | التقلب اللحظي ×3.5 | الحجم ×9.3"
-      ],
-      "pattern": [],
-      "headlines": [
-        "US stocks will begin 23-hour trading in three days, but Wall Street isn't ready. - 深潮TechFlow",
-        "Bitcoin slides to near $50,000, as Asian tech stocks tank - Naharnet",
-        "Asian investors have reason to be ‘very excited’ about Wall Street’s switch to 23/5 stock trading - Fortune",
-        "Trending Stocks Today | Everli Global Holdings Soars 239.72% - Moomoo"
-      ],
-      "rev": 0
-    },
-    {
-      "id": "move|202612041541|es-nq",
-      "t": "2026-12-04T15:41:34.621722+00:00",
-      "kind": "move",
-      "important": true,
-      "icon": "📉",
-      "title": "حركة كبيرة في السوق (ES، ناسداك)",
-      "what": "حركة كبيرة في السوق (ES، ناسداك)",
-      "why": "VIX يرتفع: زيادة الطلب على الحماية",
-      "rows": [
-        {
-          "name": "ES",
-          "c60": "-0.73%",
-          "c180": "-0.69%",
-          "lead": true
-        },
-        {
-          "name": "ناسداك",
-          "c60": "-1.19%",
-          "c180": "-0.96%",
-          "lead": true
-        },
-        {
-          "name": "VIX",
-          "c60": "+7.18%",
-          "c180": "+6.38%",
-          "lead": false
-        },
-        {
-          "name": "النفط",
-          "c60": "-0.70%",
-          "c180": "-0.34%",
-          "lead": false
-        },
-        {
-          "name": "الدولار DXY",
-          "c60": "-0.07%",
-          "c180": "-0.30%",
-          "lead": false
-        },
-        {
-          "name": "عائد 10 سنوات",
-          "c60": "-4bp",
-          "c180": "-8bp",
-          "lead": false
-        },
-        {
-          "name": "عائد 30 سنة",
-          "c60": "-3bp",
-          "c180": "-6bp",
-          "lead": false
-        }
-      ],
-      "confirm": [
-        "ES: كفاءة الاتجاه 0.37 | دلالة الحركة 3.1σ | التقلب اللحظي ×3.1 | الحجم ×4.9",
-        "ناسداك: كفاءة الاتجاه 0.40 | دلالة الحركة 2.8σ | التقلب اللحظي ×2.5 | الحجم ×3.9"
-      ],
-      "pattern": [
-        "VIX يرتفع: زيادة الطلب على الحماية"
-      ],
-      "headlines": [
-        "Oil Prices Fall as Brent Nears $90, and WTI Traders Watch $80 - FXEmpire",
-        "Ukraine Says Russia Shut Nearly 20,000 Oil Wells Amid Strikes on Refineries and Tankers - Kyiv Post",
-        "The 10-Year Treasury Now Yields 5.08%, Raising the Bar for Dividend Stocks - 24/7 Wall St.",
-        "Futures Slip on OpenAI Revenue Worries, Looming US Jobs Report - Bloomberg.com"
-      ],
-      "rev": 0
-    },
     {
       "id": "move|202612070115|nq",
       "t": "2026-12-07T01:15:43.398265+00:00",
@@ -727,6 +158,67 @@
         "OU football coach Brent Venables previews Citrus Bowl against Wisconsin - The Oklahoman"
       ],
       "rev": 0
+    },
+    {
+      "id": "move|202612071645|es",
+      "t": "2026-12-07T16:45:47.297155+00:00",
+      "kind": "move",
+      "important": true,
+      "icon": "📉",
+      "title": "حركة كبيرة في السوق (ES)",
+      "what": "حركة كبيرة في السوق (ES)",
+      "why": "VIX يرتفع: زيادة الطلب على الحماية",
+      "rows": [
+        {
+          "name": "ES",
+          "c60": "-0.45%",
+          "c180": "-0.60%",
+          "lead": true
+        },
+        {
+          "name": "VIX",
+          "c60": "+6.01%",
+          "c180": "+5.40%",
+          "lead": false
+        },
+        {
+          "name": "النفط",
+          "c60": "-0.82%",
+          "c180": "-1.39%",
+          "lead": false
+        },
+        {
+          "name": "الدولار DXY",
+          "c60": "+0.02%",
+          "c180": "+0.06%",
+          "lead": false
+        },
+        {
+          "name": "عائد 10 سنوات",
+          "c60": "-2bp",
+          "c180": "-1bp",
+          "lead": false
+        },
+        {
+          "name": "عائد 30 سنة",
+          "c60": "-2bp",
+          "c180": "-1bp",
+          "lead": false
+        }
+      ],
+      "confirm": [
+        "ES: كفاءة الاتجاه 0.49 | دلالة الحركة 2.1σ | التقلب اللحظي ×1.5 | الحجم ×1.4"
+      ],
+      "pattern": [
+        "VIX يرتفع: زيادة الطلب على الحماية"
+      ],
+      "headlines": [
+        "Bitmine Adds 8,600 ETH, Taking Treasury to 6.1 Million ETH - Bitcoin Foundation",
+        "Trump Demands ‘Giant’ Fed Rate Cut; Hike Expected - RVBusiness",
+        "Crude Prices Slip on Risk-Off Sentiment in Asset Markets - Barchart.com",
+        "Alaska Scraps Plans to Develop Arctic Refuge Oil and Gas Leases - Bloomberg Law News"
+      ],
+      "rev": 0
     }
   ],
   "pulse": [
@@ -735,59 +227,59 @@
       "name": "ES",
       "short": "ES",
       "w": 60,
-      "v": -0.33,
+      "v": -0.45,
       "th": 0.45,
-      "ratio": 0.74,
-      "val": "-0.33%",
+      "ratio": 1.0,
+      "val": "-0.45%",
       "thr": "±0.45%",
-      "c15": "-0.04%",
-      "c60": "-0.33%",
-      "c180": "-0.54%",
-      "confirmed": false,
-      "why": "لم يتجاوز الحد",
+      "c15": "-0.11%",
+      "c60": "-0.45%",
+      "c180": "-0.60%",
+      "confirmed": true,
+      "why": "مؤكَّدة",
       "tone": "bear",
-      "eff": 0.44,
-      "z": 1.6,
-      "volx": 1.6
+      "eff": 0.49,
+      "z": 2.1,
+      "volx": 1.4
     },
     {
       "key": "nq",
       "name": "ناسداك",
       "short": "NQ",
       "w": 60,
-      "v": -0.45,
+      "v": -0.59,
       "th": 0.6,
-      "ratio": 0.75,
-      "val": "-0.45%",
+      "ratio": 0.99,
+      "val": "-0.59%",
       "thr": "±0.6%",
-      "c15": "-0.08%",
-      "c60": "-0.45%",
-      "c180": "-0.52%",
+      "c15": "-0.09%",
+      "c60": "-0.59%",
+      "c180": "-0.56%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "bear",
-      "eff": 0.37,
-      "z": 1.1,
-      "volx": 1.1
+      "eff": 0.42,
+      "z": 1.5,
+      "volx": 0.9
     },
     {
       "key": "vix",
       "name": "VIX",
       "short": "VIX",
       "w": 60,
-      "v": 2.71,
+      "v": 6.01,
       "th": 8.0,
-      "ratio": 0.34,
-      "val": "+2.71%",
+      "ratio": 0.75,
+      "val": "+6.01%",
       "thr": "±8%",
-      "c15": "+0.38%",
-      "c60": "+2.71%",
-      "c180": "+3.48%",
+      "c15": "+1.74%",
+      "c60": "+6.01%",
+      "c180": "+5.40%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
-      "tone": "flat",
-      "eff": 0.3,
-      "z": 0.7,
+      "tone": "bear",
+      "eff": 0.67,
+      "z": 1.6,
       "volx": null
     },
     {
@@ -795,139 +287,139 @@
       "name": "النفط",
       "short": "نفط",
       "w": 60,
-      "v": -0.3,
+      "v": -0.82,
       "th": 1.3,
-      "ratio": 0.23,
-      "val": "-0.30%",
+      "ratio": 0.63,
+      "val": "-0.82%",
       "thr": "±1.3%",
-      "c15": "-0.07%",
-      "c60": "-0.30%",
-      "c180": "-0.54%",
+      "c15": "-0.40%",
+      "c60": "-0.82%",
+      "c180": "-1.39%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.27,
-      "z": 0.7,
-      "volx": 1.5
+      "eff": 0.54,
+      "z": 2.0,
+      "volx": 1.8
     },
     {
       "key": "gold",
       "name": "الذهب",
       "short": "ذهب",
       "w": 60,
-      "v": -0.42,
+      "v": -0.36,
       "th": 0.65,
-      "ratio": 0.65,
-      "val": "-0.42%",
+      "ratio": 0.55,
+      "val": "-0.36%",
       "thr": "±0.65%",
-      "c15": "+0.01%",
-      "c60": "-0.42%",
-      "c180": "-0.12%",
+      "c15": "-0.07%",
+      "c60": "-0.36%",
+      "c180": "+0.00%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.45,
-      "z": 1.1,
-      "volx": 0.8
+      "eff": 0.51,
+      "z": 0.9,
+      "volx": 0.7
     },
     {
       "key": "dxy",
       "name": "الدولار DXY",
       "short": "دولار",
-      "w": 15,
-      "v": 0.03,
-      "th": 0.18,
-      "ratio": 0.15,
-      "val": "+0.03%",
-      "thr": "±0.18%",
-      "c15": "+0.03%",
-      "c60": "-0.03%",
-      "c180": "-0.01%",
+      "w": 180,
+      "v": 0.06,
+      "th": 0.5,
+      "ratio": 0.12,
+      "val": "+0.06%",
+      "thr": "±0.5%",
+      "c15": "-0.00%",
+      "c60": "+0.02%",
+      "c180": "+0.06%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.11,
-      "z": 0.4,
+      "eff": 0.12,
+      "z": 0.3,
       "volx": null
     },
     {
       "key": "jpy",
       "name": "الدولار/الين",
       "short": "ين",
-      "w": 60,
-      "v": -0.07,
-      "th": 0.4,
-      "ratio": 0.18,
-      "val": "-0.07%",
-      "thr": "±0.4%",
-      "c15": "-0.04%",
-      "c60": "-0.07%",
-      "c180": "-0.07%",
+      "w": 15,
+      "v": 0.04,
+      "th": 0.25,
+      "ratio": 0.15,
+      "val": "+0.04%",
+      "thr": "±0.25%",
+      "c15": "+0.04%",
+      "c60": "-0.01%",
+      "c180": "-0.01%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.42,
-      "z": 0.8,
+      "eff": 0.08,
+      "z": 0.2,
       "volx": null
     },
     {
       "key": "y10",
       "name": "عائد 10 سنوات",
       "short": "10Y",
-      "w": 180,
-      "v": -1.0,
-      "th": 7.5,
-      "ratio": 0.13,
-      "val": "-1bp",
-      "thr": "±7.5bp",
-      "c15": "-0bp",
-      "c60": "-1bp",
+      "w": 60,
+      "v": -1.8,
+      "th": 4.5,
+      "ratio": 0.4,
+      "val": "-2bp",
+      "thr": "±4.5bp",
+      "c15": "-1bp",
+      "c60": "-2bp",
       "c180": "-1bp",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.14,
-      "z": 0.2,
+      "eff": 0.53,
+      "z": 0.7,
       "volx": null
     },
     {
       "key": "y5",
       "name": "عائد 5 سنوات",
       "short": "5Y",
-      "w": 180,
-      "v": -1.5,
-      "th": 7.5,
-      "ratio": 0.2,
+      "w": 60,
+      "v": -1.8,
+      "th": 4.5,
+      "ratio": 0.4,
       "val": "-2bp",
-      "thr": "±7.5bp",
-      "c15": "-0bp",
-      "c60": "-1bp",
-      "c180": "-2bp",
+      "thr": "±4.5bp",
+      "c15": "-1bp",
+      "c60": "-2bp",
+      "c180": "-0bp",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.14,
-      "z": 0.2,
+      "eff": 0.45,
+      "z": 0.6,
       "volx": null
     },
     {
       "key": "y30",
       "name": "عائد 30 سنة",
       "short": "30Y",
-      "w": 15,
-      "v": -0.3,
-      "th": 3.0,
-      "ratio": 0.1,
-      "val": "-0bp",
-      "thr": "±3bp",
-      "c15": "-0bp",
-      "c60": "-0bp",
-      "c180": "-0bp",
+      "w": 60,
+      "v": -1.7,
+      "th": 4.5,
+      "ratio": 0.38,
+      "val": "-2bp",
+      "thr": "±4.5bp",
+      "c15": "-1bp",
+      "c60": "-2bp",
+      "c180": "-1bp",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.08,
-      "z": 0.2,
+      "eff": 0.55,
+      "z": 1.0,
       "volx": null
     },
     {
@@ -935,80 +427,80 @@
       "name": "سندات عالية العائد HYG",
       "short": "HYG",
       "w": 180,
-      "v": -0.14,
+      "v": -0.2,
       "th": 0.45,
-      "ratio": 0.32,
-      "val": "-0.14%",
+      "ratio": 0.44,
+      "val": "-0.20%",
       "thr": "±0.45%",
-      "c15": "+0.00%",
-      "c60": "-0.01%",
-      "c180": "-0.14%",
+      "c15": "-0.04%",
+      "c60": "+0.00%",
+      "c180": "-0.20%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "bear",
-      "eff": 0.08,
-      "z": 0.2,
-      "volx": null
+      "eff": 0.0,
+      "z": 0.0,
+      "volx": 0.6
     },
     {
       "key": "kre",
       "name": "البنوك الإقليمية KRE",
       "short": "KRE",
       "w": 180,
-      "v": -0.79,
+      "v": -0.88,
       "th": 1.9,
-      "ratio": 0.41,
-      "val": "-0.79%",
+      "ratio": 0.46,
+      "val": "-0.88%",
       "thr": "±1.9%",
-      "c15": "-0.16%",
-      "c60": "-0.24%",
-      "c180": "-0.79%",
+      "c15": "-0.07%",
+      "c60": "-0.29%",
+      "c180": "-0.88%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "bear",
-      "eff": 0.31,
-      "z": 0.5,
-      "volx": null
+      "eff": 0.37,
+      "z": 0.6,
+      "volx": 0.3
     }
   ],
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-07T16:30:46.383117+00:00",
-        "ok_at": "2026-12-07T16:30:46.383117+00:00"
+        "last_try": "2026-12-07T16:45:47.297155+00:00",
+        "ok_at": "2026-12-07T16:45:47.297155+00:00"
       },
       "fred": {
-        "last_try": "2026-12-07T16:30:46.383117+00:00",
-        "ok_at": "2026-12-07T16:30:46.383117+00:00"
+        "last_try": "2026-12-07T16:45:47.297155+00:00",
+        "ok_at": "2026-12-07T16:45:47.297155+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-07T16:30:46.383117+00:00",
-        "ok_at": "2026-12-07T16:30:46.383117+00:00"
+        "last_try": "2026-12-07T16:45:47.297155+00:00",
+        "ok_at": "2026-12-07T16:45:47.297155+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-07T16:30:46.383117+00:00",
-        "ok_at": "2026-12-07T16:30:46.383117+00:00"
+        "last_try": "2026-12-07T16:45:47.297155+00:00",
+        "ok_at": "2026-12-07T16:45:47.297155+00:00"
       },
       "oil": {
-        "last_try": "2026-12-07T16:30:46.383117+00:00",
-        "ok_at": "2026-12-07T16:30:46.383117+00:00"
+        "last_try": "2026-12-07T16:45:47.297155+00:00",
+        "ok_at": "2026-12-07T16:45:47.297155+00:00"
       },
       "news": {
-        "last_try": "2026-12-07T16:30:46.383117+00:00",
-        "ok_at": "2026-12-07T16:30:46.383117+00:00"
+        "last_try": "2026-12-07T16:45:47.297155+00:00",
+        "ok_at": "2026-12-07T16:45:47.297155+00:00"
       },
       "cot": {
-        "last_try": "2026-12-07T16:30:46.383117+00:00",
-        "ok_at": "2026-12-07T16:30:46.383117+00:00"
+        "last_try": "2026-12-07T16:45:47.297155+00:00",
+        "ok_at": "2026-12-07T16:45:47.297155+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-07T16:30:46.383117+00:00",
-        "ok_at": "2026-12-07T16:30:46.383117+00:00"
+        "last_try": "2026-12-07T16:45:47.297155+00:00",
+        "ok_at": "2026-12-07T16:45:47.297155+00:00"
       }
     },
     "last": {
       "state": "warn",
-      "at": "2026-12-07T16:30:46.383117+00:00"
+      "at": "2026-12-07T16:45:47.297155+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 5.8% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -1170,13 +662,13 @@
     ]
   },
   "cal_cache": {
-    "at": "2026-12-07T16:30:46.383117+00:00",
+    "at": "2026-12-07T16:45:47.297155+00:00",
     "events": [
       {
         "title": "Consumer Credit m/m",
         "impact": "Low",
         "time": "2026-12-07T20:00:00+00:00",
-        "forecast": "14.2B",
+        "forecast": "13.3B",
         "previous": "27.8B",
         "type": "OTHER"
       },
@@ -1184,7 +676,7 @@
         "title": "NFIB Small Business Index",
         "impact": "Low",
         "time": "2026-12-08T11:00:00+00:00",
-        "forecast": "98.3",
+        "forecast": "97.9",
         "previous": "97.8",
         "type": "OTHER"
       },
@@ -1208,7 +700,7 @@
         "title": "Revised Nonfarm Productivity q/q",
         "impact": "Low",
         "time": "2026-12-08T13:30:00+00:00",
-        "forecast": "4.3%",
+        "forecast": "4.4%",
         "previous": "3.6%",
         "type": "NFP"
       },
@@ -1248,7 +740,7 @@
         "title": "Existing Home Sales",
         "impact": "Low",
         "time": "2026-12-09T15:00:00+00:00",
-        "forecast": "3.67B",
+        "forecast": "3.66B",
         "previous": "3.75M",
         "type": "OTHER"
       },
@@ -1336,7 +828,7 @@
         "title": "Unemployment Claims",
         "impact": "Low",
         "time": "2026-12-10T13:30:00+00:00",
-        "forecast": "193K",
+        "forecast": "191K",
         "previous": "181K",
         "type": "OTHER"
       },
@@ -1360,7 +852,7 @@
         "title": "Federal Budget Balance",
         "impact": "Low",
         "time": "2026-12-10T19:00:00+00:00",
-        "forecast": "",
+        "forecast": "-262.8B",
         "previous": "-404.1B",
         "type": "OTHER"
       },
@@ -1702,7 +1194,7 @@
   },
   "stats": {
     "date": "2026-12-07",
-    "sent": 2
+    "sent": 3
   },
   "schema_version": 2,
   "migration": {
@@ -9580,10 +9072,10 @@
       "note": "FRED لم يُحدَّث بعد (MICH: آخر قراءة 2026-10-01) | لم يُنشر الرقم في عناوين الأخبار بعد"
     }
   ],
-  "last_publish_ok": "2026-12-07T16:30:46.383117+00:00",
+  "last_publish_ok": "2026-12-07T16:45:47.297155+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-07T16:31:16.861970+00:00"
+    "at": "2026-12-07T16:46:33.661268+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -9748,12 +9240,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-07T16:30:46.383117+00:00",
-    "ok_at": "2026-12-07T16:30:46.383117+00:00",
+    "at": "2026-12-07T16:45:47.297155+00:00",
+    "ok_at": "2026-12-07T16:45:47.297155+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-07T16:30:46.383117+00:00",
+    "at": "2026-12-07T16:45:47.297155+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
