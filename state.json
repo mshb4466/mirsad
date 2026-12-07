@@ -223,6 +223,86 @@
   ],
   "pulse": [
     {
+      "key": "es",
+      "name": "ES",
+      "short": "ES",
+      "w": 180,
+      "v": 0.21,
+      "th": 0.8,
+      "ratio": 0.27,
+      "val": "+0.21%",
+      "thr": "±0.8%",
+      "c15": "+0.08%",
+      "c60": "+0.08%",
+      "c180": "+0.21%",
+      "confirmed": false,
+      "why": "لم يتجاوز الحد",
+      "tone": "bull",
+      "eff": null,
+      "z": 0.9,
+      "volx": 0.0
+    },
+    {
+      "key": "nq",
+      "name": "ناسداك",
+      "short": "NQ",
+      "w": 15,
+      "v": 0.16,
+      "th": 0.4,
+      "ratio": 0.4,
+      "val": "+0.16%",
+      "thr": "±0.4%",
+      "c15": "+0.16%",
+      "c60": "+0.16%",
+      "c180": "+0.38%",
+      "confirmed": false,
+      "why": "لم يتجاوز الحد",
+      "tone": "bull",
+      "eff": null,
+      "z": 1.0,
+      "volx": 0.0
+    },
+    {
+      "key": "oil",
+      "name": "النفط",
+      "short": "نفط",
+      "w": 15,
+      "v": -0.06,
+      "th": 0.9,
+      "ratio": 0.07,
+      "val": "-0.06%",
+      "thr": "±0.9%",
+      "c15": "-0.06%",
+      "c60": "-0.06%",
+      "c180": "-0.15%",
+      "confirmed": false,
+      "why": "لم يتجاوز الحد",
+      "tone": "flat",
+      "eff": null,
+      "z": 0.4,
+      "volx": 0.1
+    },
+    {
+      "key": "gold",
+      "name": "الذهب",
+      "short": "ذهب",
+      "w": 180,
+      "v": 0.27,
+      "th": 1.2,
+      "ratio": 0.23,
+      "val": "+0.27%",
+      "thr": "±1.2%",
+      "c15": "+0.06%",
+      "c60": "+0.06%",
+      "c180": "+0.27%",
+      "confirmed": false,
+      "why": "لم يتجاوز الحد",
+      "tone": "flat",
+      "eff": null,
+      "z": 0.4,
+      "volx": 0.1
+    },
+    {
       "key": "dxy",
       "name": "الدولار DXY",
       "short": "دولار",
@@ -232,33 +312,33 @@
       "ratio": 0.12,
       "val": "+0.03%",
       "thr": "±0.28%",
-      "c15": "+0.01%",
+      "c15": "-0.00%",
       "c60": "+0.03%",
-      "c180": "+0.02%",
+      "c180": "+0.03%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.35,
-      "z": 0.5,
+      "eff": 0.32,
+      "z": 0.6,
       "volx": null
     },
     {
       "key": "jpy",
       "name": "الدولار/الين",
       "short": "ين",
-      "w": 15,
+      "w": 180,
       "v": 0.01,
-      "th": 0.25,
-      "ratio": 0.03,
+      "th": 0.7,
+      "ratio": 0.02,
       "val": "+0.01%",
-      "thr": "±0.25%",
-      "c15": "+0.01%",
+      "thr": "±0.7%",
+      "c15": "+0.00%",
       "c60": "+0.00%",
       "c180": "+0.01%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.01,
+      "eff": 0.04,
       "z": 0.0,
       "volx": null
     }
@@ -266,41 +346,41 @@
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-07T23:00:51.544602+00:00",
-        "ok_at": "2026-12-07T23:00:51.544602+00:00"
+        "last_try": "2026-12-07T23:15:39.343327+00:00",
+        "ok_at": "2026-12-07T23:15:39.343327+00:00"
       },
       "fred": {
-        "last_try": "2026-12-07T23:00:51.544602+00:00",
-        "ok_at": "2026-12-07T23:00:51.544602+00:00"
+        "last_try": "2026-12-07T23:15:39.343327+00:00",
+        "ok_at": "2026-12-07T23:15:39.343327+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-07T23:00:51.544602+00:00",
-        "ok_at": "2026-12-07T23:00:51.544602+00:00"
+        "last_try": "2026-12-07T23:15:39.343327+00:00",
+        "ok_at": "2026-12-07T23:15:39.343327+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-07T23:00:51.544602+00:00",
-        "ok_at": "2026-12-07T23:00:51.544602+00:00"
+        "last_try": "2026-12-07T23:15:39.343327+00:00",
+        "ok_at": "2026-12-07T23:15:39.343327+00:00"
       },
       "oil": {
-        "last_try": "2026-12-07T23:00:51.544602+00:00",
-        "ok_at": "2026-12-07T23:00:51.544602+00:00"
+        "last_try": "2026-12-07T23:15:39.343327+00:00",
+        "ok_at": "2026-12-07T23:15:39.343327+00:00"
       },
       "news": {
-        "last_try": "2026-12-07T23:00:51.544602+00:00",
-        "ok_at": "2026-12-07T23:00:51.544602+00:00"
+        "last_try": "2026-12-07T23:15:39.343327+00:00",
+        "ok_at": "2026-12-07T23:15:39.343327+00:00"
       },
       "cot": {
-        "last_try": "2026-12-07T23:00:51.544602+00:00",
-        "ok_at": "2026-12-07T23:00:51.544602+00:00"
+        "last_try": "2026-12-07T23:15:39.343327+00:00",
+        "ok_at": "2026-12-07T23:15:39.343327+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-07T23:00:51.544602+00:00",
-        "ok_at": "2026-12-07T23:00:51.544602+00:00"
+        "last_try": "2026-12-07T23:15:39.343327+00:00",
+        "ok_at": "2026-12-07T23:15:39.343327+00:00"
       }
     },
     "last": {
       "state": "warn",
-      "at": "2026-12-07T23:00:51.544602+00:00"
+      "at": "2026-12-07T23:15:39.343327+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 5.8% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -308,36 +388,36 @@
     }
   },
   "week_news": {
-    "at": "2026-12-07T22:01:02.635738+00:00",
+    "at": "2026-12-07T23:15:39.343327+00:00",
     "asset": "es",
     "data": {
       "fed": {
         "label": "الفدرالي والفائدة",
         "items": [
           {
+            "t": "2026-12-07T22:40:51+00:00",
+            "title": "Nyla Powell Earns CIAA Women's Basketball Player of the Week Honors",
+            "src": "Fayetteville State University Athletics"
+          },
+          {
+            "t": "2026-12-07T21:37:29+00:00",
+            "title": "Five Most-Viewed Kansas City Fed Economic Research Articles in 2026",
+            "src": "Kansas City Fed"
+          },
+          {
+            "t": "2026-12-07T21:11:57+00:00",
+            "title": "What to Expect from the Fed’s Last Meeting of 2026",
+            "src": "Morningstar"
+          },
+          {
             "t": "2026-12-07T20:42:19+00:00",
             "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
             "src": "CNBC"
           },
           {
-            "t": "2026-12-07T19:59:23+00:00",
-            "title": "Dollar eases before likely Fed rate hike this week",
-            "src": "Reuters"
-          },
-          {
-            "t": "2026-12-07T19:58:56+00:00",
-            "title": "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
-            "src": "WSJ"
-          },
-          {
-            "t": "2026-12-07T19:12:22+00:00",
-            "title": "Gold retreats from over two-week high, Fed rate decision in focus",
-            "src": "Reuters"
-          },
-          {
-            "t": "2026-12-07T17:33:01+00:00",
-            "title": "Love-Powell and Fiebig Win Bronze in Innsbruck",
-            "src": "USA Bobsled"
+            "t": "2026-12-07T20:01:00+00:00",
+            "title": "When Is the Best Time to Buy CDs if the Fed Is Expected to Raise Rates? | Banking Advice | U.S. News",
+            "src": "U.S. News & World Report"
           }
         ]
       },
@@ -345,29 +425,29 @@
         "label": "الأسهم الأمريكية و S&P 500",
         "items": [
           {
-            "t": "2026-12-07T21:57:35+00:00",
-            "title": "Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat",
+            "t": "2026-12-07T21:52:36+00:00",
+            "title": "Wall Street drops as AI growth worries mount, Tesla tumbles",
+            "src": "Yahoo Finance"
+          },
+          {
+            "t": "2026-12-07T21:11:16+00:00",
+            "title": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss",
+            "src": "WSJ"
+          },
+          {
+            "t": "2026-12-07T21:07:33+00:00",
+            "title": "Bitcoin Drops on NSA Encryption Warning",
+            "src": "WSJ"
+          },
+          {
+            "t": "2026-12-07T20:38:17+00:00",
+            "title": "Who Is—and Who Isn’t—Getting the Biggest Piece of the Booming Economy",
             "src": "WSJ"
           },
           {
             "t": "2026-12-07T20:18:52+00:00",
             "title": "Bitcoin Bust Is a Sideshow to Wall Street’s New Casino Economy",
             "src": "Bloomberg.com"
-          },
-          {
-            "t": "2026-12-07T19:48:00+00:00",
-            "title": "GE Vernova Stock Downgraded Again. Wall Street Is Worried About the AI Boom.",
-            "src": "Barron's"
-          },
-          {
-            "t": "2026-12-07T19:46:29+00:00",
-            "title": "Wall Street drops as AI growth worries mount, Tesla tumbles",
-            "src": "Yahoo Finance"
-          },
-          {
-            "t": "2026-12-07T19:40:00+00:00",
-            "title": "Wall Street Faces a New Class of Risks. It Isn’t Helping Stocks Find Their Way.",
-            "src": "Barron's"
           }
         ]
       },
@@ -375,29 +455,29 @@
         "label": "الشركات الكبرى والأرباح",
         "items": [
           {
+            "t": "2026-12-07T23:07:36+00:00",
+            "title": "Nvidia probe expands to Supermicro-linked exec",
+            "src": "Global Investigations Review"
+          },
+          {
+            "t": "2026-12-07T22:39:54+00:00",
+            "title": "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
+            "src": "Reuters"
+          },
+          {
+            "t": "2026-12-07T21:11:00+00:00",
+            "title": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
+            "src": "MarketWatch"
+          },
+          {
             "t": "2026-12-07T21:00:00+00:00",
             "title": "‘Subpoenas are going to fly’: GOP Rep. Mike Turner on Nvidia probe",
             "src": "Modern Ghana"
           },
           {
-            "t": "2026-12-07T20:08:00+00:00",
-            "title": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
-            "src": "MarketWatch"
-          },
-          {
             "t": "2026-12-07T19:35:19+00:00",
             "title": "Lawmakers press forward with Nvidia probe",
             "src": "FOX 10 Phoenix"
-          },
-          {
-            "t": "2026-12-07T18:41:35+00:00",
-            "title": "Nvidia saga continues as DOJ reportedly opens probe into Alice Huang",
-            "src": "Mashable"
-          },
-          {
-            "t": "2026-12-07T18:40:49+00:00",
-            "title": "Stocks drop with Tesla, Nvidia; yields and dollar ease ahead of Fed",
-            "src": "Reuters"
           }
         ]
       },
@@ -420,14 +500,14 @@
             "src": "Bloomberg.com"
           },
           {
-            "t": "2026-12-07T17:08:05+00:00",
+            "t": "2026-12-07T17:23:55+00:00",
             "title": "Americans' inflation and employment outlooks improve",
             "src": "Axios"
           },
           {
-            "t": "2026-12-07T16:42:00+00:00",
-            "title": "Watch What Matters More for Markets, CPI or Fed Decision?",
-            "src": "Bloomberg.com"
+            "t": "2026-12-07T16:40:04+00:00",
+            "title": "Payrolls Stumble as Markets Brace for the Fed",
+            "src": "Penn Mutual Asset Management"
           }
         ]
       },
@@ -435,24 +515,24 @@
         "label": "السياسة التجارية والمالية",
         "items": [
           {
-            "t": "2026-12-07T21:56:15+00:00",
-            "title": "Congress Negotiating New Continuing Resolution to Avoid a Government Shutdown",
-            "src": "National League of Cities"
+            "t": "2026-12-07T23:00:00+00:00",
+            "title": "ASEAN: Caught between China’s export surge and new US tariffs",
+            "src": "Lowy Institute"
           },
           {
-            "t": "2026-12-07T21:49:59+00:00",
-            "title": "Stock markets are tuning out Trump on tariffs",
-            "src": "The Economist"
+            "t": "2026-12-07T22:49:59+00:00",
+            "title": "Opinion | Congress Can Make a Deal on Tariffs",
+            "src": "WSJ"
           },
           {
-            "t": "2026-12-07T21:46:41+00:00",
-            "title": "Republicans Should Lift the Debt Ceiling While They Still Can",
-            "src": "American Enterprise Institute - AEI"
+            "t": "2026-12-07T22:39:51+00:00",
+            "title": "Congress is running out of time for a deal to avoid a government shutdown",
+            "src": "The Washington Post"
           },
           {
-            "t": "2026-12-07T21:23:31+00:00",
-            "title": "AFGE Urges Congress to Avert Government Shutdown, Overturn Federal Worker Pay Freeze",
-            "src": "AFGE"
+            "t": "2026-12-07T22:00:37+00:00",
+            "title": "Trump Threatens to Blow Things Up If He Triggers Government Shutdown",
+            "src": "New York Magazine"
           }
         ]
       },
@@ -460,24 +540,24 @@
         "label": "الجيوسياسة والنفط",
         "items": [
           {
-            "t": "2026-12-07T21:11:43+00:00",
-            "title": "NATO ally eyes helping Ukraine strike Russia as spy chief vows to make Moscow 'feel it'",
-            "src": "Fox News"
-          },
-          {
-            "t": "2026-12-07T20:17:17+00:00",
-            "title": "Katz claims Isaac Herzog urged Gadi Eisenkot to delay forming gov't to allow Iran strike",
-            "src": "The Jerusalem Post"
-          },
-          {
-            "t": "2026-12-07T19:56:00+00:00",
+            "t": "2026-12-07T22:55:00+00:00",
             "title": "A 17 year old is indicted on murder charges in the Chinese chef's NYC subway beating death",
             "src": "AP News"
           },
           {
-            "t": "2026-12-07T19:39:41+00:00",
-            "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
-            "src": "UN News"
+            "t": "2026-12-07T22:51:21+00:00",
+            "title": "China Imports First Venezuelan Oil Cargoes Since Maduro’s Ouster",
+            "src": "Bloomberg.com"
+          },
+          {
+            "t": "2026-12-07T22:28:56+00:00",
+            "title": "Netanyahu minister falsely claims imminent Iran strike amid government struggle",
+            "src": "Axios"
+          },
+          {
+            "t": "2026-12-07T21:11:43+00:00",
+            "title": "NATO ally eyes helping Ukraine strike Russia as spy chief vows to make Moscow 'feel it'",
+            "src": "Fox News"
           }
         ]
       }
@@ -485,7 +565,7 @@
     "failed": []
   },
   "cal_cache": {
-    "at": "2026-12-07T23:00:51.544602+00:00",
+    "at": "2026-12-07T23:15:39.343327+00:00",
     "events": [
       {
         "title": "Consumer Credit m/m",
@@ -8895,10 +8975,10 @@
       "note": "FRED لم يُحدَّث بعد (MICH: آخر قراءة 2026-10-01) | لم يُنشر الرقم في عناوين الأخبار بعد"
     }
   ],
-  "last_publish_ok": "2026-12-07T23:00:51.544602+00:00",
+  "last_publish_ok": "2026-12-07T23:15:39.343327+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-07T23:01:41.709371+00:00"
+    "at": "2026-12-07T23:16:11.198696+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -9063,12 +9143,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-07T23:00:51.544602+00:00",
-    "ok_at": "2026-12-07T23:00:51.544602+00:00",
+    "at": "2026-12-07T23:15:39.343327+00:00",
+    "ok_at": "2026-12-07T23:15:39.343327+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-07T23:00:51.544602+00:00",
+    "at": "2026-12-07T23:15:39.343327+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
