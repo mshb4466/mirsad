@@ -439,19 +439,19 @@
       "key": "dxy",
       "name": "الدولار DXY",
       "short": "دولار",
-      "w": 15,
-      "v": 0.01,
-      "th": 0.18,
-      "ratio": 0.04,
-      "val": "+0.01%",
-      "thr": "±0.18%",
-      "c15": "+0.01%",
-      "c60": "+0.00%",
-      "c180": "-0.00%",
+      "w": 180,
+      "v": 0.02,
+      "th": 0.5,
+      "ratio": 0.05,
+      "val": "+0.02%",
+      "thr": "±0.5%",
+      "c15": "+0.00%",
+      "c60": "-0.00%",
+      "c180": "+0.02%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.13,
+      "eff": 0.1,
       "z": 0.1,
       "volx": null
     },
@@ -462,58 +462,58 @@
       "w": 60,
       "v": -0.04,
       "th": 0.4,
-      "ratio": 0.09,
+      "ratio": 0.11,
       "val": "-0.04%",
       "thr": "±0.4%",
-      "c15": "+0.00%",
+      "c15": "-0.01%",
       "c60": "-0.04%",
       "c180": "-0.05%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.72,
-      "z": 0.6,
+      "eff": 0.45,
+      "z": 0.7,
       "volx": null
     }
   ],
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-08T22:15:42.744641+00:00",
-        "ok_at": "2026-12-08T22:15:42.744641+00:00"
+        "last_try": "2026-12-08T22:30:46.167875+00:00",
+        "ok_at": "2026-12-08T22:30:46.167875+00:00"
       },
       "fred": {
-        "last_try": "2026-12-08T22:15:42.744641+00:00",
-        "ok_at": "2026-12-08T22:15:42.744641+00:00"
+        "last_try": "2026-12-08T22:30:46.167875+00:00",
+        "ok_at": "2026-12-08T22:30:46.167875+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-08T22:15:42.744641+00:00",
-        "ok_at": "2026-12-08T22:15:42.744641+00:00"
+        "last_try": "2026-12-08T22:30:46.167875+00:00",
+        "ok_at": "2026-12-08T22:30:46.167875+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-08T22:15:42.744641+00:00",
+        "last_try": "2026-12-08T22:30:46.167875+00:00",
         "ok_at": "2026-12-08T18:00:52.069676+00:00"
       },
       "oil": {
-        "last_try": "2026-12-08T22:15:42.744641+00:00",
-        "ok_at": "2026-12-08T22:15:42.744641+00:00"
+        "last_try": "2026-12-08T22:30:46.167875+00:00",
+        "ok_at": "2026-12-08T22:30:46.167875+00:00"
       },
       "news": {
-        "last_try": "2026-12-08T22:15:42.744641+00:00",
-        "ok_at": "2026-12-08T22:15:42.744641+00:00"
+        "last_try": "2026-12-08T22:30:46.167875+00:00",
+        "ok_at": "2026-12-08T22:30:46.167875+00:00"
       },
       "cot": {
-        "last_try": "2026-12-08T22:15:42.744641+00:00",
-        "ok_at": "2026-12-08T22:15:42.744641+00:00"
+        "last_try": "2026-12-08T22:30:46.167875+00:00",
+        "ok_at": "2026-12-08T22:30:46.167875+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-08T22:15:42.744641+00:00",
-        "ok_at": "2026-12-08T22:15:42.744641+00:00"
+        "last_try": "2026-12-08T22:30:46.167875+00:00",
+        "ok_at": "2026-12-08T22:30:46.167875+00:00"
       }
     },
     "last": {
       "state": "warn",
-      "at": "2026-12-08T22:15:42.744641+00:00"
+      "at": "2026-12-08T22:30:46.167875+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 5.8% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -521,7 +521,7 @@
     }
   },
   "week_news": {
-    "at": "2026-12-08T21:30:45.391101+00:00",
+    "at": "2026-12-08T22:30:46.167875+00:00",
     "asset": "es",
     "data": {
       "fed": {
@@ -558,14 +558,19 @@
         "label": "الأسهم الأمريكية و S&P 500",
         "items": [
           {
+            "t": "2026-12-08T22:16:42+00:00",
+            "title": "Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat",
+            "src": "WSJ"
+          },
+          {
+            "t": "2026-12-08T21:01:40+00:00",
+            "title": "Wall Street indexes advance as tech rebounds, investors await Fed decision",
+            "src": "Reuters"
+          },
+          {
             "t": "2026-12-08T20:08:46+00:00",
             "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
             "src": "TechCrunch"
-          },
-          {
-            "t": "2026-12-08T20:05:38+00:00",
-            "title": "Wall Street indexes gain as tech rebounds, investors await Fed decision",
-            "src": "Reuters"
           },
           {
             "t": "2026-12-08T18:29:00+00:00",
@@ -576,17 +581,17 @@
             "t": "2026-12-08T17:50:00+00:00",
             "title": "Wall Street Just Witnessed One of the Rarest Stock Market Phenomena Since 1990. Here's What It Could Mean for Investors.",
             "src": "Nasdaq"
-          },
-          {
-            "t": "2026-12-08T16:23:00+00:00",
-            "title": "What’s at Stake for Ukraine in Trump’s Battle With Democrats",
-            "src": "WSJ"
           }
         ]
       },
       "companies": {
         "label": "الشركات الكبرى والأرباح",
         "items": [
+          {
+            "t": "2026-12-08T21:56:49+00:00",
+            "title": "Apple Suffers Setback In CU-Led Antitrust Suit With Billions At Stake",
+            "src": "CUToday"
+          },
           {
             "t": "2026-12-08T19:16:11+00:00",
             "title": "EU antitrust investigation concludes Microsoft and Amazon are \"gatekeepers\"",
@@ -606,11 +611,6 @@
             "t": "2026-12-08T18:25:00+00:00",
             "title": "Intel Shares Slip as Nvidia Probe Casts a Shadow Over Chip Sector",
             "src": "BigGo Finance"
-          },
-          {
-            "t": "2026-12-08T18:20:19+00:00",
-            "title": "Blumenthal says Democrats should ‘consider impeachment’ of Trump officials over Nvidia",
-            "src": "MS NOW"
           }
         ]
       },
@@ -618,14 +618,14 @@
         "label": "الاقتصاد والبيانات",
         "items": [
           {
+            "t": "2026-12-08T22:00:04+00:00",
+            "title": "Report: Consumer spending holds steady despite persistent inflation",
+            "src": "Phys.org"
+          },
+          {
             "t": "2026-12-08T20:05:15+00:00",
             "title": "Falling Gas Prices Seen Driving November CPI Down, but Core Inflation Remains Elevated",
             "src": "Morningstar"
-          },
-          {
-            "t": "2026-12-08T19:05:00+00:00",
-            "title": "Opinion: 4 reasons inflation may have peaked",
-            "src": "MarketWatch"
           },
           {
             "t": "2026-12-08T18:24:27+00:00",
@@ -638,44 +638,44 @@
             "src": "AP News"
           },
           {
-            "t": "2026-12-08T16:20:03+00:00",
-            "title": "Inflation Watch: Does Debt Affect the Cost of Living?",
-            "src": "Center for Economic and Policy Research"
+            "t": "2026-12-08T16:45:47+00:00",
+            "title": "The Future of Jobs Report 2027 | World Economic Forum",
+            "src": "Brian Heger"
           }
         ]
       },
-      "policy": {
-        "label": "السياسة التجارية والمالية",
+      "geo": {
+        "label": "الجيوسياسة والنفط",
         "items": [
           {
-            "t": "2026-12-08T21:20:29+00:00",
-            "title": "With a government shutdown looming, Congress remains divided and Trump threatens to end foreign aid",
-            "src": "Yahoo"
+            "t": "2026-12-08T21:29:34+00:00",
+            "title": "Washington Turns the Screws On Iran. Is Moscow Helping Tehran Hold Out?",
+            "src": "Radio Free Europe/Radio Liberty"
           },
           {
-            "t": "2026-12-08T21:07:19+00:00",
-            "title": "Federal workers face risk of government shutdown as funding plans diverge",
-            "src": "Government Executive"
+            "t": "2026-12-08T20:54:29+00:00",
+            "title": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport",
+            "src": "Reuters"
           },
           {
-            "t": "2026-12-08T20:54:12+00:00",
-            "title": "House, Senate Pursue Different Paths to Avoid Government Shutdown",
-            "src": "MeriTalk"
+            "t": "2026-12-08T20:41:45+00:00",
+            "title": "Double Bassist Oleksandr Melnyk Killed in Attack on Ukraine National Opera",
+            "src": "The Violin Channel"
           },
           {
-            "t": "2026-12-08T20:31:00+00:00",
-            "title": "How a Jimmy Carter administration legal opinion helped shape the modern government shutdown",
-            "src": "Atlanta News First"
+            "t": "2026-12-08T19:18:15+00:00",
+            "title": "Iran oil revenue targeted by Trump administration as Scott Bessent announces new sanctions",
+            "src": "Fox Business"
           }
         ]
       }
     },
     "failed": [
-      "الجيوسياسة والنفط"
+      "السياسة التجارية والمالية"
     ]
   },
   "cal_cache": {
-    "at": "2026-12-08T22:15:42.744641+00:00",
+    "at": "2026-12-08T22:30:46.167875+00:00",
     "events": [
       {
         "title": "Consumer Credit m/m",
@@ -1214,16 +1214,16 @@
     },
     "US|auction:10-y-bond-auction|2026-12-08|1801": {
       "actual": "",
-      "status": "awaiting",
-      "attempts": 9,
+      "status": "failed",
+      "attempts": 10,
       "title": "10-y Bond Auction",
       "time": "2026-12-08T18:01:00+00:00",
       "impact": "Low",
       "forecast": "",
       "previous": "5.02|2.5",
       "country": "USD",
-      "last_attempt": "2026-12-08T21:30:45.391101+00:00",
-      "note": ""
+      "last_attempt": "2026-12-08T22:30:46.167875+00:00",
+      "note": "تعذّر الاتصال بـ TreasuryDirect (Note: HTTPError، Bond: HTTPError، TIPS: HTTPError، Bill: HTTPError)"
     }
   },
   "stats": {
@@ -9312,12 +9312,35 @@
       "bulletin_check": "",
       "match": "لا رقم",
       "note": "تعذّر الاتصال بـ TreasuryDirect (Note: HTTPError، Bond: HTTPError، TIPS: HTTPError، Bill: HTTPError)"
+    },
+    {
+      "id": "US|auction:10-y-bond-auction|2026-12-08|1801",
+      "title": "10-y Bond Auction",
+      "release_time": "2026-12-08T18:01:00+00:00",
+      "fetched_at": "2026-12-08T22:30:46.167875+00:00",
+      "source": "",
+      "tier": "",
+      "value": "",
+      "period": "",
+      "series": "",
+      "method": "",
+      "raw": null,
+      "stage": "",
+      "stage_ok": null,
+      "prev_revised": "",
+      "basis": "",
+      "forecast": "",
+      "previous": "5.02|2.5",
+      "period_check": "لا رقم",
+      "bulletin_check": "",
+      "match": "لا رقم",
+      "note": "تعذّر الاتصال بـ TreasuryDirect (Note: HTTPError، Bond: HTTPError، TIPS: HTTPError، Bill: HTTPError)"
     }
   ],
-  "last_publish_ok": "2026-12-08T22:15:42.744641+00:00",
+  "last_publish_ok": "2026-12-08T22:30:46.167875+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-08T22:16:17.413457+00:00"
+    "at": "2026-12-08T22:31:48.128070+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -9472,7 +9495,7 @@
     "treasury": {
       "ok": false,
       "detail": "تعذّر الاتصال بـ TreasuryDirect (Note: HTTPError، Bond: HTTPError، TIPS: HTTPError، Bill: HTTPError)",
-      "at": "2026-12-08T21:30:45.391101+00:00"
+      "at": "2026-12-08T22:30:46.167875+00:00"
     }
   },
   "bls_calls": {
@@ -9482,12 +9505,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-08T22:15:42.744641+00:00",
-    "ok_at": "2026-12-08T22:15:42.744641+00:00",
+    "at": "2026-12-08T22:30:46.167875+00:00",
+    "ok_at": "2026-12-08T22:30:46.167875+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-08T22:15:42.744641+00:00",
+    "at": "2026-12-08T22:30:46.167875+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
