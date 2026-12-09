@@ -356,103 +356,63 @@
   ],
   "pulse": [
     {
-      "key": "es",
-      "name": "ES",
-      "short": "ES",
-      "w": 15,
-      "v": -0.37,
-      "th": 0.3,
-      "ratio": 1.22,
-      "val": "-0.37%",
-      "thr": "±0.3%",
-      "c15": "-0.37%",
-      "c60": "-0.37%",
-      "c180": "-0.37%",
-      "confirmed": false,
-      "why": "الحجم لا يؤكد الحركة",
-      "tone": "bear",
-      "eff": null,
-      "z": 7.1,
-      "volx": 0.0
-    },
-    {
-      "key": "nq",
-      "name": "ناسداك",
-      "short": "NQ",
-      "w": 15,
-      "v": -0.73,
-      "th": 0.4,
-      "ratio": 1.83,
-      "val": "-0.73%",
-      "thr": "±0.4%",
-      "c15": "-0.73%",
-      "c60": "-0.73%",
-      "c180": "-0.73%",
-      "confirmed": false,
-      "why": "الحجم لا يؤكد الحركة",
-      "tone": "bear",
-      "eff": null,
-      "z": 8.6,
-      "volx": 0.0
-    },
-    {
       "key": "oil",
       "name": "النفط",
       "short": "نفط",
       "w": 15,
-      "v": 0.37,
+      "v": 0.35,
       "th": 0.9,
-      "ratio": 0.41,
-      "val": "+0.37%",
+      "ratio": 0.39,
+      "val": "+0.35%",
       "thr": "±0.9%",
-      "c15": "+0.37%",
-      "c60": "+0.37%",
-      "c180": "+0.37%",
+      "c15": "+0.35%",
+      "c60": "+0.35%",
+      "c180": "+0.35%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
       "eff": null,
-      "z": 3.0,
-      "volx": 0.0
+      "z": 2.0,
+      "volx": 0.3
     },
     {
       "key": "gold",
       "name": "الذهب",
       "short": "ذهب",
       "w": 15,
-      "v": 0.33,
+      "v": 0.16,
       "th": 0.45,
-      "ratio": 0.74,
-      "val": "+0.33%",
+      "ratio": 0.36,
+      "val": "+0.16%",
       "thr": "±0.45%",
-      "c15": "+0.33%",
-      "c60": "+0.33%",
-      "c180": "+0.33%",
+      "c15": "+0.16%",
+      "c60": "+0.16%",
+      "c180": "+0.16%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
       "eff": null,
-      "z": 4.7,
-      "volx": 0.0
+      "z": 1.6,
+      "volx": 1.6
     },
     {
       "key": "dxy",
       "name": "الدولار DXY",
       "short": "دولار",
       "w": 15,
-      "v": -0.04,
+      "v": -0.03,
       "th": 0.18,
-      "ratio": 0.25,
-      "val": "-0.04%",
+      "ratio": 0.18,
+      "val": "-0.03%",
       "thr": "±0.18%",
-      "c15": "-0.04%",
-      "c60": "-0.04%",
-      "c180": "-0.04%",
+      "c15": "-0.03%",
+      "c60": "-0.03%",
+      "c180": "-0.03%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
       "eff": null,
-      "z": 2.8,
+      "z": 1.4,
       "volx": null
     },
     {
@@ -460,60 +420,60 @@
       "name": "الدولار/الين",
       "short": "ين",
       "w": 60,
-      "v": 0.05,
+      "v": 0.04,
       "th": 0.4,
-      "ratio": 0.13,
-      "val": "+0.05%",
+      "ratio": 0.1,
+      "val": "+0.04%",
       "thr": "±0.4%",
-      "c15": "+0.00%",
-      "c60": "+0.05%",
-      "c180": "+0.03%",
+      "c15": "-0.01%",
+      "c60": "+0.04%",
+      "c180": "+0.02%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.56,
-      "z": 1.1,
+      "eff": 0.35,
+      "z": 0.8,
       "volx": null
     }
   ],
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-09T05:00:45.688950+00:00",
-        "ok_at": "2026-12-09T05:00:45.688950+00:00"
+        "last_try": "2026-12-09T05:15:40.809160+00:00",
+        "ok_at": "2026-12-09T05:15:40.809160+00:00"
       },
       "fred": {
-        "last_try": "2026-12-09T05:00:45.688950+00:00",
-        "ok_at": "2026-12-09T05:00:45.688950+00:00"
+        "last_try": "2026-12-09T05:15:40.809160+00:00",
+        "ok_at": "2026-12-09T05:15:40.809160+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-09T05:00:45.688950+00:00",
-        "ok_at": "2026-12-09T05:00:45.688950+00:00"
+        "last_try": "2026-12-09T05:15:40.809160+00:00",
+        "ok_at": "2026-12-09T05:15:40.809160+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-09T05:00:45.688950+00:00",
+        "last_try": "2026-12-09T05:15:40.809160+00:00",
         "ok_at": "2026-12-08T18:00:52.069676+00:00"
       },
       "oil": {
-        "last_try": "2026-12-09T05:00:45.688950+00:00",
-        "ok_at": "2026-12-09T05:00:45.688950+00:00"
+        "last_try": "2026-12-09T05:15:40.809160+00:00",
+        "ok_at": "2026-12-09T05:15:40.809160+00:00"
       },
       "news": {
-        "last_try": "2026-12-09T05:00:45.688950+00:00",
-        "ok_at": "2026-12-09T05:00:45.688950+00:00"
+        "last_try": "2026-12-09T05:15:40.809160+00:00",
+        "ok_at": "2026-12-09T05:15:40.809160+00:00"
       },
       "cot": {
-        "last_try": "2026-12-09T05:00:45.688950+00:00",
-        "ok_at": "2026-12-09T05:00:45.688950+00:00"
+        "last_try": "2026-12-09T05:15:40.809160+00:00",
+        "ok_at": "2026-12-09T05:15:40.809160+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-09T05:00:45.688950+00:00",
-        "ok_at": "2026-12-09T05:00:45.688950+00:00"
+        "last_try": "2026-12-09T05:15:40.809160+00:00",
+        "ok_at": "2026-12-09T05:15:40.809160+00:00"
       }
     },
     "last": {
       "state": "warn",
-      "at": "2026-12-09T05:00:45.688950+00:00"
+      "at": "2026-12-09T05:15:40.809160+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 5.8% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -521,14 +481,19 @@
     }
   },
   "week_news": {
-    "at": "2026-12-09T04:06:39.581880+00:00",
+    "at": "2026-12-09T05:15:40.809160+00:00",
     "asset": "es",
     "data": {
       "fed": {
         "label": "الفدرالي والفائدة",
         "items": [
           {
-            "t": "2026-12-09T03:09:29+00:00",
+            "t": "2026-12-09T04:21:44+00:00",
+            "title": "Gold ticks up with Fed rate decision on tap",
+            "src": "Reuters"
+          },
+          {
+            "t": "2026-12-09T03:57:22+00:00",
             "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates",
             "src": "The New York Times"
           },
@@ -543,11 +508,6 @@
             "src": "WSJ"
           },
           {
-            "t": "2026-12-09T01:47:22+00:00",
-            "title": "Gold subdued as US Fed rate decision looms",
-            "src": "Reuters"
-          },
-          {
             "t": "2026-12-09T01:04:00+00:00",
             "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
             "src": "CNBC"
@@ -557,6 +517,11 @@
       "stocks": {
         "label": "الأسهم الأمريكية و S&P 500",
         "items": [
+          {
+            "t": "2026-12-09T04:01:46+00:00",
+            "title": "Technology stocks rebound, pushing the S&P 500, Dow and Nasdaq higher",
+            "src": "Chattanooga Times Free Press"
+          },
           {
             "t": "2026-12-09T02:00:00+00:00",
             "title": "Wall Street Is Searching for Allies in the Changing Mix of the Democratic Party",
@@ -573,14 +538,9 @@
             "src": "Reuters"
           },
           {
-            "t": "2026-12-09T00:04:30+00:00",
-            "title": "Bitcoin Drops on NSA Encryption Warning",
-            "src": "WSJ"
-          },
-          {
-            "t": "2026-12-08T23:23:04+00:00",
-            "title": "S&P 500 futures price on December 9, 2026",
-            "src": "Robinhood"
+            "t": "2026-12-08T22:16:00+00:00",
+            "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
+            "src": "MarketWatch"
           }
         ]
       },
@@ -618,7 +578,7 @@
         "label": "الاقتصاد والبيانات",
         "items": [
           {
-            "t": "2026-12-09T02:34:52+00:00",
+            "t": "2026-12-09T04:30:24+00:00",
             "title": "China's producer price inflation eases in November amid lower oil prices, soft demand",
             "src": "Reuters"
           },
@@ -638,9 +598,9 @@
             "src": "Phys.org"
           },
           {
-            "t": "2026-12-08T20:05:15+00:00",
-            "title": "Falling Gas Prices Seen Driving November CPI Down, but Core Inflation Remains Elevated",
-            "src": "Morningstar"
+            "t": "2026-12-08T20:19:00+00:00",
+            "title": "Kevin Warsh is about to raise rates, but the Fed's own models can't agree whether hikes will even fix inflation",
+            "src": "Fortune"
           }
         ]
       },
@@ -648,19 +608,19 @@
         "label": "السياسة التجارية والمالية",
         "items": [
           {
-            "t": "2026-12-09T04:01:56+00:00",
+            "t": "2026-12-09T04:49:57+00:00",
             "title": "Opinion | Trump’s tariffs will leave the solar industry with a nasty burn",
             "src": "The Washington Post"
+          },
+          {
+            "t": "2026-12-09T03:28:52+00:00",
+            "title": "Preparing for a Potential Government Shutdown: Practical Steps for Federal Contractors",
+            "src": "Latham & Watkins LLP"
           },
           {
             "t": "2026-12-09T02:26:00+00:00",
             "title": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
             "src": "The New York Times"
-          },
-          {
-            "t": "2026-12-09T01:04:03+00:00",
-            "title": "GOP at odds over how to avoid government shutdown",
-            "src": "THIRTEEN - New York Public Media"
           },
           {
             "t": "2026-12-08T23:55:39+00:00",
@@ -672,6 +632,11 @@
       "geo": {
         "label": "الجيوسياسة والنفط",
         "items": [
+          {
+            "t": "2026-12-09T02:57:50+00:00",
+            "title": "Trump’s Attempts to Coerce a Russia-Ukraine Energy Ceasefire Show Limits of Approach",
+            "src": "CGEP"
+          },
           {
             "t": "2026-12-09T02:10:11+00:00",
             "title": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
@@ -686,11 +651,6 @@
             "t": "2026-12-08T22:46:14+00:00",
             "title": "Iran negotiator says he ordered US warship strike amid Vance talks: 'Target immediately'",
             "src": "Fox News"
-          },
-          {
-            "t": "2026-12-08T21:29:34+00:00",
-            "title": "Washington Turns the Screws On Iran. Is Moscow Helping Tehran Hold Out?",
-            "src": "Radio Free Europe/Radio Liberty"
           }
         ]
       }
@@ -698,7 +658,7 @@
     "failed": []
   },
   "cal_cache": {
-    "at": "2026-12-09T05:00:45.688950+00:00",
+    "at": "2026-12-09T05:15:40.809160+00:00",
     "events": [
       {
         "title": "Consumer Credit m/m",
@@ -9498,10 +9458,10 @@
       "note": "تعذّر الاتصال بـ TreasuryDirect (Note: HTTPError، Bond: HTTPError، TIPS: HTTPError، Bill: HTTPError)"
     }
   ],
-  "last_publish_ok": "2026-12-09T05:00:45.688950+00:00",
+  "last_publish_ok": "2026-12-09T05:15:40.809160+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-09T05:01:30.351955+00:00"
+    "at": "2026-12-09T05:16:15.041176+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -9666,12 +9626,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-09T05:00:45.688950+00:00",
-    "ok_at": "2026-12-09T05:00:45.688950+00:00",
+    "at": "2026-12-09T05:15:40.809160+00:00",
+    "ok_at": "2026-12-09T05:15:40.809160+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-09T05:00:45.688950+00:00",
+    "at": "2026-12-09T05:15:40.809160+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
