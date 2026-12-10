@@ -913,41 +913,41 @@
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-10T01:30:45.726869+00:00",
-        "ok_at": "2026-12-10T01:30:45.726869+00:00"
+        "last_try": "2026-12-10T01:39:10.464055+00:00",
+        "ok_at": "2026-12-10T01:39:10.464055+00:00"
       },
       "fred": {
-        "last_try": "2026-12-10T01:30:45.726869+00:00",
-        "ok_at": "2026-12-10T01:30:45.726869+00:00"
+        "last_try": "2026-12-10T01:39:10.464055+00:00",
+        "ok_at": "2026-12-10T01:39:10.464055+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-10T01:30:45.726869+00:00",
-        "ok_at": "2026-12-10T01:30:45.726869+00:00"
+        "last_try": "2026-12-10T01:39:10.464055+00:00",
+        "ok_at": "2026-12-10T01:39:10.464055+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-10T01:30:45.726869+00:00",
-        "ok_at": "2026-12-10T01:30:45.726869+00:00"
+        "last_try": "2026-12-10T01:39:10.464055+00:00",
+        "ok_at": "2026-12-10T01:39:10.464055+00:00"
       },
       "oil": {
-        "last_try": "2026-12-10T01:30:45.726869+00:00",
-        "ok_at": "2026-12-10T01:30:45.726869+00:00"
+        "last_try": "2026-12-10T01:39:10.464055+00:00",
+        "ok_at": "2026-12-10T01:39:10.464055+00:00"
       },
       "news": {
-        "last_try": "2026-12-10T01:30:45.726869+00:00",
-        "ok_at": "2026-12-10T01:30:45.726869+00:00"
+        "last_try": "2026-12-10T01:39:10.464055+00:00",
+        "ok_at": "2026-12-10T01:39:10.464055+00:00"
       },
       "cot": {
-        "last_try": "2026-12-10T01:30:45.726869+00:00",
-        "ok_at": "2026-12-10T01:30:45.726869+00:00"
+        "last_try": "2026-12-10T01:39:10.464055+00:00",
+        "ok_at": "2026-12-10T01:39:10.464055+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-10T01:30:45.726869+00:00",
+        "last_try": "2026-12-10T01:39:10.464055+00:00",
         "ok_at": "2026-12-09T18:45:47.666377+00:00"
       }
     },
     "last": {
       "state": "warn",
-      "at": "2026-12-10T01:30:45.726869+00:00"
+      "at": "2026-12-10T01:39:10.464055+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 5.8% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -955,47 +955,102 @@
     }
   },
   "week_news": {
-    "at": "2026-12-10T00:30:45.925884+00:00",
+    "at": "2026-12-10T01:39:10.464055+00:00",
     "asset": "es",
     "data": {
+      "fed": {
+        "label": "الفدرالي والفائدة",
+        "items": [
+          {
+            "t": "2026-12-10T00:53:05+00:00",
+            "title": "US Federal Reserve raises interest rates in final meeting of the year",
+            "src": "Al Jazeera"
+          },
+          {
+            "t": "2026-12-10T00:14:00+00:00",
+            "title": "Trump fumes after failed pressure campaign on Fed interest rates",
+            "src": "NBC News"
+          },
+          {
+            "t": "2026-12-09T23:55:22+00:00",
+            "title": "Why the Fed raised interest rates despite White House pressure",
+            "src": "PBS"
+          },
+          {
+            "t": "2026-12-09T23:28:23+00:00",
+            "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
+            "src": "Reuters"
+          },
+          {
+            "t": "2026-12-09T23:23:20+00:00",
+            "title": "Fed raises rates, sees more to come in '27",
+            "src": "Axios"
+          }
+        ]
+      },
+      "stocks": {
+        "label": "الأسهم الأمريكية و S&P 500",
+        "items": [
+          {
+            "t": "2026-12-10T00:52:00+00:00",
+            "title": "Wall Street Won’t Sleep",
+            "src": "The Atlantic"
+          },
+          {
+            "t": "2026-12-10T00:40:00+00:00",
+            "title": "U.S. stock futures rise after Nvidia files delayed 10-Q, Fed hikes rates",
+            "src": "Yahoo Finance"
+          },
+          {
+            "t": "2026-12-09T22:56:49+00:00",
+            "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+            "src": "CNBC"
+          },
+          {
+            "t": "2026-12-09T21:59:59+00:00",
+            "title": "Pair Equal Weight or Historical Weight With the S&P 500?",
+            "src": "Tema ETFs"
+          },
+          {
+            "t": "2026-12-09T21:52:00+00:00",
+            "title": "U.S. Stocks Flat After Fed Hikes Rates, Hints at More ‘27 Increases",
+            "src": "WSJ"
+          }
+        ]
+      },
       "companies": {
         "label": "الشركات الكبرى والأرباح",
         "items": [
           {
-            "t": "2026-12-09T23:21:07+00:00",
-            "title": "Nvidia flags probes, lawsuits, possible export penalties in delayed filing",
-            "src": "Reuters"
+            "t": "2026-12-10T01:25:00+00:00",
+            "title": "NVIDIA Earnings Delay, Fed Decision Weigh on Taiwan Stocks as Thin Volume Sets Stage for Rebound",
+            "src": "BigGo Finance"
+          },
+          {
+            "t": "2026-12-09T23:15:00+00:00",
+            "title": "Nvidia Faces Multi‑Layered Probe Over CEO Scandal, Shareholder Lawsuits, and Export‑Control Risks",
+            "src": "Forth.News"
+          },
+          {
+            "t": "2026-12-09T23:13:05+00:00",
+            "title": "Nvidia just filed its delayed quarterly financial report",
+            "src": "Axios"
+          },
+          {
+            "t": "2026-12-09T22:59:43+00:00",
+            "title": "Prediction: Nvidia Stock Could Be Worth as Much as $475 in 2030. Here's What Has to Happen.",
+            "src": "The Globe and Mail"
           },
           {
             "t": "2026-12-09T22:56:00+00:00",
             "title": "DOJ charges two in Nvidia chips probe",
             "src": "WHAS11"
-          },
-          {
-            "t": "2026-12-09T22:34:43+00:00",
-            "title": "Nvidia 10Q: Not restating Q3 earnings",
-            "src": "CNBC"
-          },
-          {
-            "t": "2026-12-09T22:21:00+00:00",
-            "title": "DOJ charges multiple in Nvidia chips probe",
-            "src": "11Alive.com"
-          },
-          {
-            "t": "2026-12-09T22:17:56+00:00",
-            "title": "Nvidia just filed its delayed quarterly financial report",
-            "src": "Axios"
           }
         ]
       },
       "macro": {
         "label": "الاقتصاد والبيانات",
         "items": [
-          {
-            "t": "2026-12-09T23:28:23+00:00",
-            "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
-            "src": "Reuters"
-          },
           {
             "t": "2026-12-09T23:00:00+00:00",
             "title": "The Fed gears up for a longer fight against inflation",
@@ -1015,6 +1070,36 @@
             "t": "2026-12-09T22:00:07+00:00",
             "title": "A Gray Christmas in Japan? Inflation Is Hitting Holiday Joy.",
             "src": "The New York Times"
+          },
+          {
+            "t": "2026-12-09T21:49:29+00:00",
+            "title": "Adjustment for South Dakota state retirees set below inflation for sixth straight year",
+            "src": "South Dakota Searchlight"
+          }
+        ]
+      },
+      "policy": {
+        "label": "السياسة التجارية والمالية",
+        "items": [
+          {
+            "t": "2026-12-09T22:55:04+00:00",
+            "title": "What happens during a government shutdown? Here's what's at stake ahead of Friday's deadline",
+            "src": "WLWT"
+          },
+          {
+            "t": "2026-12-09T22:50:05+00:00",
+            "title": "Once again, Congress is seeking to avert a government shutdown",
+            "src": "Colorado Public Radio"
+          },
+          {
+            "t": "2026-12-09T22:48:00+00:00",
+            "title": "Here is what could happen in Colorado if the government shuts down",
+            "src": "The Coloradoan"
+          },
+          {
+            "t": "2026-12-09T22:38:00+00:00",
+            "title": "Kash Patel bought risky chip stock fund the day Trump paused tariffs",
+            "src": "CBS News"
           }
         ]
       },
@@ -1022,9 +1107,14 @@
         "label": "الجيوسياسة والنفط",
         "items": [
           {
-            "t": "2026-12-09T23:34:58+00:00",
-            "title": "Russian strike on shopping centre in northern Ukraine kills one, injures more than 30",
-            "src": "Reuters"
+            "t": "2026-12-09T23:15:42+00:00",
+            "title": "Bulgaria fears EU's new round of Russia sanctions will crush its sporting dreams",
+            "src": "The Kyiv Independent"
+          },
+          {
+            "t": "2026-12-09T22:12:26+00:00",
+            "title": "Donald Trump says US could continue Iran strikes at Hanukkah reception",
+            "src": "The Jerusalem Post"
           },
           {
             "t": "2026-12-09T20:29:49+00:00",
@@ -1035,23 +1125,14 @@
             "t": "2026-12-09T18:52:34+00:00",
             "title": "UK lawmaker calls for action against Iran oil trader",
             "src": "Al-Monitor"
-          },
-          {
-            "t": "2026-12-09T18:31:24+00:00",
-            "title": "FACTBOX – What to know about the US' latest Iran sanctions",
-            "src": "Anadolu Ajansı"
           }
         ]
       }
     },
-    "failed": [
-      "الفدرالي والفائدة",
-      "الأسهم الأمريكية و S&P 500",
-      "السياسة التجارية والمالية"
-    ]
+    "failed": []
   },
   "cal_cache": {
-    "at": "2026-12-10T01:30:45.726869+00:00",
+    "at": "2026-12-10T01:39:10.464055+00:00",
     "events": [
       {
         "title": "Consumer Credit m/m",
@@ -9382,10 +9463,10 @@
       "note": ""
     }
   ],
-  "last_publish_ok": "2026-12-10T01:30:45.726869+00:00",
+  "last_publish_ok": "2026-12-10T01:39:10.464055+00:00",
   "last_run_ok": {
-    "mode": "auto",
-    "at": "2026-12-10T01:31:15.666801+00:00"
+    "mode": "preopen",
+    "at": "2026-12-10T01:39:43.977117+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -9549,9 +9630,9 @@
   "verdict_sig": {
     "bias": "neutral",
     "bias_label": "مختلط",
-    "lean": "na",
-    "at": "2026-12-10T01:30:45.726869+00:00",
-    "ok_at": "2026-12-10T01:30:45.726869+00:00",
+    "lean": "down",
+    "at": "2026-12-10T01:39:10.464055+00:00",
+    "ok_at": "2026-12-10T01:39:10.464055+00:00",
     "change": null
   },
   "last_watch": {
