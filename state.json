@@ -1257,41 +1257,41 @@
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-12T02:15:32.259739+00:00",
-        "ok_at": "2026-12-12T02:15:32.259739+00:00"
+        "last_try": "2026-12-12T02:30:51.562214+00:00",
+        "ok_at": "2026-12-12T02:30:51.562214+00:00"
       },
       "fred": {
-        "last_try": "2026-12-12T02:15:32.259739+00:00",
-        "ok_at": "2026-12-12T02:15:32.259739+00:00"
+        "last_try": "2026-12-12T02:30:51.562214+00:00",
+        "ok_at": "2026-12-12T02:30:51.562214+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-12T02:15:32.259739+00:00",
-        "ok_at": "2026-12-12T02:15:32.259739+00:00"
+        "last_try": "2026-12-12T02:30:51.562214+00:00",
+        "ok_at": "2026-12-12T02:30:51.562214+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-12T02:15:32.259739+00:00",
-        "ok_at": "2026-12-12T02:15:32.259739+00:00"
+        "last_try": "2026-12-12T02:30:51.562214+00:00",
+        "ok_at": "2026-12-12T02:30:51.562214+00:00"
       },
       "oil": {
-        "last_try": "2026-12-12T02:15:32.259739+00:00",
-        "ok_at": "2026-12-12T02:15:32.259739+00:00"
+        "last_try": "2026-12-12T02:30:51.562214+00:00",
+        "ok_at": "2026-12-12T02:30:51.562214+00:00"
       },
       "news": {
-        "last_try": "2026-12-12T02:15:32.259739+00:00",
-        "ok_at": "2026-12-12T02:15:32.259739+00:00"
+        "last_try": "2026-12-12T02:30:51.562214+00:00",
+        "ok_at": "2026-12-12T02:30:51.562214+00:00"
       },
       "cot": {
-        "last_try": "2026-12-12T02:15:32.259739+00:00",
-        "ok_at": "2026-12-12T02:15:32.259739+00:00"
+        "last_try": "2026-12-12T02:30:51.562214+00:00",
+        "ok_at": "2026-12-12T02:30:51.562214+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-12T02:15:32.259739+00:00",
-        "ok_at": "2026-12-12T02:15:32.259739+00:00"
+        "last_try": "2026-12-12T02:30:51.562214+00:00",
+        "ok_at": "2026-12-12T02:30:51.562214+00:00"
       }
     },
     "last": {
-      "state": "major",
-      "at": "2026-12-12T02:15:32.259739+00:00"
+      "state": "ok",
+      "at": "2026-12-12T02:30:51.562214+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 3.4% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -1299,7 +1299,7 @@
     }
   },
   "week_news": {
-    "at": "2026-12-12T01:30:37.820471+00:00",
+    "at": "2026-12-12T02:30:51.562214+00:00",
     "asset": "es",
     "data": {
       "fed": {
@@ -1326,7 +1326,7 @@
             "src": "Yahoo Finance"
           },
           {
-            "t": "2026-12-11T01:06:45+00:00",
+            "t": "2026-12-11T02:49:18+00:00",
             "title": "Fed holds interest rates steady as inflation hits 3-year high",
             "src": "ABC News - Breaking News, Latest News and Videos"
           }
@@ -1336,8 +1336,18 @@
         "label": "الأسهم الأمريكية و S&P 500",
         "items": [
           {
-            "t": "2026-12-11T22:47:54+00:00",
+            "t": "2026-12-12T01:50:01+00:00",
             "title": "Wall Street’s ‘Less Hire, More Fire’ AI Strategy",
+            "src": "Bloomberg"
+          },
+          {
+            "t": "2026-12-12T01:16:40+00:00",
+            "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
+            "src": "Reuters"
+          },
+          {
+            "t": "2026-12-12T01:01:29+00:00",
+            "title": "When Wall Street Trades on Singapore Time",
             "src": "Bloomberg"
           },
           {
@@ -1349,16 +1359,6 @@
             "t": "2026-12-11T22:13:00+00:00",
             "title": "U.S. Stocks Mixed as Major Indexes Slide for the Week",
             "src": "WSJ"
-          },
-          {
-            "t": "2026-12-11T22:08:00+00:00",
-            "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
-            "src": "MarketWatch"
-          },
-          {
-            "t": "2026-12-11T21:44:14+00:00",
-            "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
-            "src": "Reuters"
           }
         ]
       },
@@ -1392,91 +1392,39 @@
           }
         ]
       },
-      "macro": {
-        "label": "الاقتصاد والبيانات",
-        "items": [
-          {
-            "t": "2026-12-11T22:52:35+00:00",
-            "title": "Inflation is so persistent that it’s “borderline disturbing,” says Chicago Fed President Austan Goolsbee",
-            "src": "Marketplace.org"
-          },
-          {
-            "t": "2026-12-11T20:50:59+00:00",
-            "title": "Fed policymakers express concerns about inflation path",
-            "src": "Reuters"
-          },
-          {
-            "t": "2026-12-11T20:11:59+00:00",
-            "title": "Pulaski, Benton counties lead in GDP, personal income totals",
-            "src": "Talk Business & Politics"
-          },
-          {
-            "t": "2026-12-11T19:17:20+00:00",
-            "title": "CSI: Inflation in the Midwest cools, but still above national average",
-            "src": "Corridor Business Journal"
-          },
-          {
-            "t": "2026-12-11T14:58:48+00:00",
-            "title": "Firms and inflation expectations",
-            "src": "American Economic Association"
-          }
-        ]
-      },
       "policy": {
         "label": "السياسة التجارية والمالية",
         "items": [
           {
-            "t": "2026-12-12T01:00:31+00:00",
-            "title": "Senate inches closer on vote to avoid an end-of-day government shutdown",
-            "src": "NPR"
+            "t": "2026-12-12T02:16:00+00:00",
+            "title": "Senator Andy Kim Votes to Avoid Government Shutdown",
+            "src": "Insider NJ"
           },
           {
-            "t": "2026-12-11T22:25:21+00:00",
-            "title": "Senate advances funding bill in test vote to avoid government shutdown",
-            "src": "ABC7 Bay Area"
+            "t": "2026-12-12T02:03:00+00:00",
+            "title": "US Senate passes short-term measure to avoid government shutdown",
+            "src": "The Guardian"
           },
           {
-            "t": "2026-12-11T22:04:32+00:00",
-            "title": "Senators are on the clock as they try to avert a possible government shutdown",
-            "src": "Federal News Network"
-          },
-          {
-            "t": "2026-12-11T21:40:00+00:00",
-            "title": "Treasury Yields Bounce Back Up as Stocks Recover",
-            "src": "WSJ"
-          }
-        ]
-      },
-      "geo": {
-        "label": "الجيوسياسة والنفط",
-        "items": [
-          {
-            "t": "2026-12-12T00:34:10+00:00",
-            "title": "President Trump works phones for holiday ceasefire in Ukraine",
-            "src": "NBC News"
-          },
-          {
-            "t": "2026-12-11T23:32:00+00:00",
-            "title": "Grains End Lower Following Collapse in Crude Oil: Market Fades China Biz",
-            "src": "AgWeb"
-          },
-          {
-            "t": "2026-12-11T23:08:54+00:00",
-            "title": "How Russia’s Oil Outpost in India Is Sending Fuel Back Home",
+            "t": "2026-12-12T01:59:25+00:00",
+            "title": "Government Shutdown Is Averted as Senate Votes to Pass Spending Bill",
             "src": "The New York Times"
           },
           {
-            "t": "2026-12-11T22:30:00+00:00",
-            "title": "Russia-Ukraine war: Is Trump’s “Holiday Ceasefire” for real?",
-            "src": "Vox"
+            "t": "2026-12-12T01:00:31+00:00",
+            "title": "Senate inches closer on vote to avoid an end-of-day government shutdown",
+            "src": "NPR"
           }
         ]
       }
     },
-    "failed": []
+    "failed": [
+      "الاقتصاد والبيانات",
+      "الجيوسياسة والنفط"
+    ]
   },
   "cal_cache": {
-    "at": "2026-12-12T02:15:32.259739+00:00",
+    "at": "2026-12-12T02:30:51.562214+00:00",
     "events": [
       {
         "title": "Consumer Credit m/m",
@@ -11314,10 +11262,10 @@
       "note": "المصدر: FRED (ICSA، فترة 2026-12-05) — طلبات إعانة البطالة الأولية؛ محسوب من سلسلة FRED ولم يُقارَن بنشرة الإصدار، وقد يختلف عنها بكسر عشري"
     }
   ],
-  "last_publish_ok": "2026-12-12T02:15:32.259739+00:00",
+  "last_publish_ok": "2026-12-12T02:30:51.562214+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-12T02:16:00.902925+00:00"
+    "at": "2026-12-12T02:31:16.231199+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -11506,12 +11454,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-12T02:15:32.259739+00:00",
-    "ok_at": "2026-12-12T02:15:32.259739+00:00",
+    "at": "2026-12-12T02:30:51.562214+00:00",
+    "ok_at": "2026-12-12T02:30:51.562214+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-12T02:15:32.259739+00:00",
+    "at": "2026-12-12T02:30:51.562214+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
