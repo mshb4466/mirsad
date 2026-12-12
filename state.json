@@ -1257,41 +1257,41 @@
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-12T17:00:44.566104+00:00",
-        "ok_at": "2026-12-12T17:00:44.566104+00:00"
+        "last_try": "2026-12-12T17:15:37.766868+00:00",
+        "ok_at": "2026-12-12T17:15:37.766868+00:00"
       },
       "fred": {
-        "last_try": "2026-12-12T17:00:44.566104+00:00",
-        "ok_at": "2026-12-12T17:00:44.566104+00:00"
+        "last_try": "2026-12-12T17:15:37.766868+00:00",
+        "ok_at": "2026-12-12T17:15:37.766868+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-12T17:00:44.566104+00:00",
-        "ok_at": "2026-12-12T17:00:44.566104+00:00"
+        "last_try": "2026-12-12T17:15:37.766868+00:00",
+        "ok_at": "2026-12-12T17:15:37.766868+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-12T17:00:44.566104+00:00",
-        "ok_at": "2026-12-12T17:00:44.566104+00:00"
+        "last_try": "2026-12-12T17:15:37.766868+00:00",
+        "ok_at": "2026-12-12T17:15:37.766868+00:00"
       },
       "oil": {
-        "last_try": "2026-12-12T17:00:44.566104+00:00",
-        "ok_at": "2026-12-12T17:00:44.566104+00:00"
+        "last_try": "2026-12-12T17:15:37.766868+00:00",
+        "ok_at": "2026-12-12T17:15:37.766868+00:00"
       },
       "news": {
-        "last_try": "2026-12-12T17:00:44.566104+00:00",
-        "ok_at": "2026-12-12T17:00:44.566104+00:00"
+        "last_try": "2026-12-12T17:15:37.766868+00:00",
+        "ok_at": "2026-12-12T17:15:37.766868+00:00"
       },
       "cot": {
-        "last_try": "2026-12-12T17:00:44.566104+00:00",
-        "ok_at": "2026-12-12T17:00:44.566104+00:00"
+        "last_try": "2026-12-12T17:15:37.766868+00:00",
+        "ok_at": "2026-12-12T17:15:37.766868+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-12T17:00:44.566104+00:00",
-        "ok_at": "2026-12-12T17:00:44.566104+00:00"
+        "last_try": "2026-12-12T17:15:37.766868+00:00",
+        "ok_at": "2026-12-12T17:15:37.766868+00:00"
       }
     },
     "last": {
       "state": "ok",
-      "at": "2026-12-12T17:00:44.566104+00:00"
+      "at": "2026-12-12T17:15:37.766868+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 3.4% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -1299,16 +1299,16 @@
     }
   },
   "week_news": {
-    "at": "2026-12-12T16:00:50.029498+00:00",
+    "at": "2026-12-12T17:15:37.766868+00:00",
     "asset": "es",
     "data": {
       "fed": {
         "label": "الفدرالي والفائدة",
         "items": [
           {
-            "t": "2026-12-12T11:24:57+00:00",
-            "title": "India Central Bank’s Jumbo Rate Hike Means It’s Serious About Inflation",
-            "src": "WSJ"
+            "t": "2026-12-11T22:55:00+00:00",
+            "title": "Fed governor on Trump’s email: ‘I read it and deleted it’",
+            "src": "The Hill"
           },
           {
             "t": "2026-12-11T20:51:40+00:00",
@@ -1332,13 +1332,23 @@
           }
         ]
       },
-      "macro": {
-        "label": "الاقتصاد والبيانات",
+      "stocks": {
+        "label": "الأسهم الأمريكية و S&P 500",
         "items": [
           {
-            "t": "2026-12-12T13:01:01+00:00",
-            "title": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
-            "src": "CNBC"
+            "t": "2026-12-12T13:17:00+00:00",
+            "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+            "src": "MarketWatch"
+          },
+          {
+            "t": "2026-12-12T12:10:02+00:00",
+            "title": "Nearly Half of the S&P 500 Rides on Just 20 Stocks. Here's What That Means for Your Portfolio.",
+            "src": "Yahoo Finance"
+          },
+          {
+            "t": "2026-12-12T11:38:00+00:00",
+            "title": "2 Vanguard Index Funds to Buy Now to Beat the S&P 500 in 2027",
+            "src": "Nasdaq"
           },
           {
             "t": "2026-12-12T10:55:42+00:00",
@@ -1346,30 +1356,45 @@
             "src": "WSJ"
           },
           {
-            "t": "2026-12-12T09:45:38+00:00",
-            "title": "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
-            "src": "ABC News - Breaking News, Latest News and Videos"
+            "t": "2026-12-12T08:26:15+00:00",
+            "title": "E-mini S&P 500 futures close at 7,085 after 25 bps Fed hike.",
+            "src": "CME Group"
+          }
+        ]
+      },
+      "companies": {
+        "label": "الشركات الكبرى والأرباح",
+        "items": [
+          {
+            "t": "2026-12-12T16:11:00+00:00",
+            "title": "Market Battered With Oracle, Micron Earnings Due",
+            "src": "Investor's Business Daily"
           },
           {
-            "t": "2026-12-12T00:03:56+00:00",
-            "title": "Forecaster networks and the inflation expectations central banks read",
-            "src": "CEPR"
+            "t": "2026-12-12T15:06:16+00:00",
+            "title": "Tesla Stock-Split Watch: It's Been More Than 4 Years Since the Last One. Here's What Would Have to Happen for the Next.",
+            "src": "The Globe and Mail"
           },
           {
-            "t": "2026-12-11T23:19:29+00:00",
-            "title": "Beware the Advance Release, the Consensus, and GDP as the Sole Recession Guidepost",
-            "src": "Econbrowser"
+            "t": "2026-12-12T11:56:02+00:00",
+            "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2031",
+            "src": "Yahoo Finance"
+          },
+          {
+            "t": "2026-12-12T09:04:03+00:00",
+            "title": "Himes says intelligence officials owe Congress answers on Nvidia security concerns",
+            "src": "CT Insider"
+          },
+          {
+            "t": "2026-12-12T01:04:35+00:00",
+            "title": "Ranking Member Maxine Waters Demands SEC Probe into Trump’s Role in NVIDIA CEO’s Reinstatement, Board Governance Failures, and Potential Securities Law Violations, Including Insider Trading",
+            "src": "U.S. House Committee on Financial Services Democrats (.gov)"
           }
         ]
       },
       "policy": {
         "label": "السياسة التجارية والمالية",
         "items": [
-          {
-            "t": "2026-12-12T14:25:15+00:00",
-            "title": "Senate passes House bill to avoid government shutdown, sending it to Trump",
-            "src": "CBS News"
-          },
           {
             "t": "2026-12-12T13:31:42+00:00",
             "title": "US Senate passes bill to avert government shutdown, sending it to Trump",
@@ -1381,21 +1406,49 @@
             "src": "NPR"
           },
           {
-            "t": "2026-12-12T11:54:00+00:00",
-            "title": "Congress averts government shutdown, but major legislative battles remain",
-            "src": "WLWT"
+            "t": "2026-12-12T09:05:27+00:00",
+            "title": "Senate clears key hurdle to avert government shutdown",
+            "src": "Axios"
+          },
+          {
+            "t": "2026-12-12T07:59:59+00:00",
+            "title": "What a government shutdown could mean for HECMs",
+            "src": "HousingWire"
+          }
+        ]
+      },
+      "geo": {
+        "label": "الجيوسياسة والنفط",
+        "items": [
+          {
+            "t": "2026-12-12T15:17:00+00:00",
+            "title": "Iran no longer exporting oil to China, says US treasury secretary",
+            "src": "Middle East Eye"
+          },
+          {
+            "t": "2026-12-12T15:16:23+00:00",
+            "title": "Costa welcomes prospect of Christmas, New Year, Ukraine war ceasefire",
+            "src": "Euronews.com"
+          },
+          {
+            "t": "2026-12-12T14:27:49+00:00",
+            "title": "A pause, not peace: Why Putin’s holiday ceasefire is unlikely to end the war in Ukraine",
+            "src": "NBC News"
+          },
+          {
+            "t": "2026-12-12T10:01:04+00:00",
+            "title": "Iran War Could Usher in a New Energy World Order",
+            "src": "The New York Times"
           }
         ]
       }
     },
     "failed": [
-      "الأسهم الأمريكية و S&P 500",
-      "الشركات الكبرى والأرباح",
-      "الجيوسياسة والنفط"
+      "الاقتصاد والبيانات"
     ]
   },
   "cal_cache": {
-    "at": "2026-12-12T17:00:44.566104+00:00",
+    "at": "2026-12-12T17:15:37.766868+00:00",
     "events": [
       {
         "title": "Consumer Credit m/m",
@@ -11233,10 +11286,10 @@
       "note": "المصدر: FRED (ICSA، فترة 2026-12-05) — طلبات إعانة البطالة الأولية؛ محسوب من سلسلة FRED ولم يُقارَن بنشرة الإصدار، وقد يختلف عنها بكسر عشري"
     }
   ],
-  "last_publish_ok": "2026-12-12T17:00:44.566104+00:00",
+  "last_publish_ok": "2026-12-12T17:15:37.766868+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-12T17:01:15.230216+00:00"
+    "at": "2026-12-12T17:16:05.665343+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -11425,12 +11478,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-12T17:00:44.566104+00:00",
-    "ok_at": "2026-12-12T17:00:44.566104+00:00",
+    "at": "2026-12-12T17:15:37.766868+00:00",
+    "ok_at": "2026-12-12T17:15:37.766868+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-12T17:00:44.566104+00:00",
+    "at": "2026-12-12T17:15:37.766868+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
