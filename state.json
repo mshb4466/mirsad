@@ -1137,100 +1137,100 @@
       "key": "es",
       "name": "ES",
       "short": "ES",
-      "w": 15,
-      "v": 0.05,
-      "th": 0.3,
-      "ratio": 0.16,
-      "val": "+0.05%",
-      "thr": "±0.3%",
+      "w": 60,
+      "v": 0.2,
+      "th": 0.45,
+      "ratio": 0.44,
+      "val": "+0.20%",
+      "thr": "±0.45%",
       "c15": "+0.05%",
-      "c60": "+0.06%",
-      "c180": "+0.08%",
+      "c60": "+0.20%",
+      "c180": "+0.16%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
-      "tone": "flat",
-      "eff": 0.23,
-      "z": 0.4,
-      "volx": 0.4
+      "tone": "bull",
+      "eff": 0.7,
+      "z": 1.2,
+      "volx": 0.8
     },
     {
       "key": "nq",
       "name": "ناسداك",
       "short": "NQ",
       "w": 60,
-      "v": 0.16,
+      "v": 0.36,
       "th": 0.6,
-      "ratio": 0.26,
-      "val": "+0.16%",
+      "ratio": 0.59,
+      "val": "+0.36%",
       "thr": "±0.6%",
-      "c15": "+0.04%",
-      "c60": "+0.16%",
-      "c180": "+0.15%",
+      "c15": "+0.08%",
+      "c60": "+0.36%",
+      "c180": "+0.28%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "bull",
-      "eff": 0.31,
-      "z": 0.5,
-      "volx": 0.4
+      "eff": 0.65,
+      "z": 1.1,
+      "volx": 0.5
     },
     {
       "key": "oil",
       "name": "النفط",
       "short": "نفط",
-      "w": 15,
-      "v": 0.15,
-      "th": 0.9,
-      "ratio": 0.17,
-      "val": "+0.15%",
-      "thr": "±0.9%",
-      "c15": "+0.15%",
-      "c60": "+0.00%",
-      "c180": "+0.30%",
+      "w": 180,
+      "v": 0.33,
+      "th": 2.4,
+      "ratio": 0.14,
+      "val": "+0.33%",
+      "thr": "±2.4%",
+      "c15": "-0.03%",
+      "c60": "+0.13%",
+      "c180": "+0.33%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.0,
-      "z": 0.0,
-      "volx": 0.8
+      "eff": 0.16,
+      "z": 0.4,
+      "volx": 0.7
     },
     {
       "key": "gold",
       "name": "الذهب",
       "short": "ذهب",
-      "w": 180,
-      "v": -0.05,
-      "th": 1.2,
-      "ratio": 0.04,
-      "val": "-0.05%",
-      "thr": "±1.2%",
-      "c15": "-0.01%",
-      "c60": "-0.02%",
-      "c180": "-0.05%",
+      "w": 60,
+      "v": 0.08,
+      "th": 0.65,
+      "ratio": 0.12,
+      "val": "+0.08%",
+      "thr": "±0.65%",
+      "c15": "+0.02%",
+      "c60": "+0.08%",
+      "c180": "-0.06%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.02,
-      "z": 0.0,
-      "volx": 0.5
+      "eff": 0.12,
+      "z": 0.2,
+      "volx": 0.7
     },
     {
       "key": "dxy",
       "name": "الدولار DXY",
       "short": "دولار",
       "w": 60,
-      "v": 0.05,
+      "v": 0.01,
       "th": 0.28,
-      "ratio": 0.17,
-      "val": "+0.05%",
+      "ratio": 0.05,
+      "val": "+0.01%",
       "thr": "±0.28%",
-      "c15": "-0.03%",
-      "c60": "+0.05%",
+      "c15": "-0.00%",
+      "c60": "+0.01%",
       "c180": "-0.01%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.37,
-      "z": 1.0,
+      "eff": 0.11,
+      "z": 0.3,
       "volx": null
     },
     {
@@ -1238,60 +1238,60 @@
       "name": "الدولار/الين",
       "short": "ين",
       "w": 180,
-      "v": 0.13,
+      "v": 0.1,
       "th": 0.7,
-      "ratio": 0.18,
-      "val": "+0.13%",
+      "ratio": 0.14,
+      "val": "+0.10%",
       "thr": "±0.7%",
-      "c15": "-0.01%",
-      "c60": "+0.05%",
-      "c180": "+0.13%",
+      "c15": "+0.00%",
+      "c60": "+0.03%",
+      "c180": "+0.10%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.33,
-      "z": 0.8,
+      "eff": 0.32,
+      "z": 0.5,
       "volx": null
     }
   ],
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-14T06:45:38.201685+00:00",
-        "ok_at": "2026-12-14T06:45:38.201685+00:00"
+        "last_try": "2026-12-14T07:00:51.627110+00:00",
+        "ok_at": "2026-12-14T07:00:51.627110+00:00"
       },
       "fred": {
-        "last_try": "2026-12-14T06:45:38.201685+00:00",
-        "ok_at": "2026-12-14T06:45:38.201685+00:00"
+        "last_try": "2026-12-14T07:00:51.627110+00:00",
+        "ok_at": "2026-12-14T07:00:51.627110+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-14T06:45:38.201685+00:00",
-        "ok_at": "2026-12-14T06:45:38.201685+00:00"
+        "last_try": "2026-12-14T07:00:51.627110+00:00",
+        "ok_at": "2026-12-14T07:00:51.627110+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-14T06:45:38.201685+00:00",
-        "ok_at": "2026-12-14T06:45:38.201685+00:00"
+        "last_try": "2026-12-14T07:00:51.627110+00:00",
+        "ok_at": "2026-12-14T07:00:51.627110+00:00"
       },
       "oil": {
-        "last_try": "2026-12-14T06:45:38.201685+00:00",
-        "ok_at": "2026-12-14T06:45:38.201685+00:00"
+        "last_try": "2026-12-14T07:00:51.627110+00:00",
+        "ok_at": "2026-12-14T07:00:51.627110+00:00"
       },
       "news": {
-        "last_try": "2026-12-14T06:45:38.201685+00:00",
-        "ok_at": "2026-12-14T06:45:38.201685+00:00"
+        "last_try": "2026-12-14T07:00:51.627110+00:00",
+        "ok_at": "2026-12-14T07:00:51.627110+00:00"
       },
       "cot": {
-        "last_try": "2026-12-14T06:45:38.201685+00:00",
-        "ok_at": "2026-12-14T06:45:38.201685+00:00"
+        "last_try": "2026-12-14T07:00:51.627110+00:00",
+        "ok_at": "2026-12-14T07:00:51.627110+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-14T06:45:38.201685+00:00",
-        "ok_at": "2026-12-14T06:45:38.201685+00:00"
+        "last_try": "2026-12-14T07:00:51.627110+00:00",
+        "ok_at": "2026-12-14T07:00:51.627110+00:00"
       }
     },
     "last": {
       "state": "ok",
-      "at": "2026-12-14T06:45:38.201685+00:00"
+      "at": "2026-12-14T07:00:51.627110+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 3.4% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -1299,21 +1299,16 @@
     }
   },
   "week_news": {
-    "at": "2026-12-14T06:00:50.846860+00:00",
+    "at": "2026-12-14T07:00:51.627110+00:00",
     "asset": "es",
     "data": {
       "stocks": {
         "label": "الأسهم الأمريكية و S&P 500",
         "items": [
           {
-            "t": "2026-12-14T04:19:00+00:00",
+            "t": "2026-12-14T04:27:39+00:00",
             "title": "Asian shares mostly gain after Wall Street halts a global sell-off",
-            "src": "Yahoo Finance"
-          },
-          {
-            "t": "2026-12-14T03:24:00+00:00",
-            "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Weekly Loss, Markets Await Key Inflation Data — VKTX, PFG, CCMP, ARM, FLUT Stocks In Focus",
-            "src": "Yahoo Finance"
+            "src": "WRAL"
           },
           {
             "t": "2026-12-14T01:40:00+00:00",
@@ -1329,6 +1324,41 @@
             "t": "2026-12-13T23:05:00+00:00",
             "title": "Stock Futures Are Rising Ahead of Oracle, Micron Earnings",
             "src": "Barron's"
+          },
+          {
+            "t": "2026-12-13T17:44:37+00:00",
+            "title": "E-mini Dow Jones U.S. Dividend 100 Index Futures Settlements",
+            "src": "CME Group"
+          }
+        ]
+      },
+      "companies": {
+        "label": "الشركات الكبرى والأرباح",
+        "items": [
+          {
+            "t": "2026-12-14T05:46:19+00:00",
+            "title": "Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says",
+            "src": "CNBC"
+          },
+          {
+            "t": "2026-12-14T04:05:00+00:00",
+            "title": "Futures Rise: Two AI Giants Loom",
+            "src": "Investor's Business Daily"
+          },
+          {
+            "t": "2026-12-14T02:55:14+00:00",
+            "title": "Nvidia needs to lower 2027 guidance to reset expectations: Klay Group",
+            "src": "CNBC"
+          },
+          {
+            "t": "2026-12-14T02:51:57+00:00",
+            "title": "Nvidia Is “More Important to the Market Now Than Apple.” That’s a Big Problem as Investigations Ramp Up",
+            "src": "TIKR.com"
+          },
+          {
+            "t": "2026-12-14T01:45:00+00:00",
+            "title": "US Futures Rebound After Wall Street's AI Rout; Nvidia Probe, Fed Hikes Loom Over Year-End",
+            "src": "BigGo Finance"
           }
         ]
       },
@@ -1336,7 +1366,7 @@
         "label": "الاقتصاد والبيانات",
         "items": [
           {
-            "t": "2026-12-14T04:03:17+00:00",
+            "t": "2026-12-14T06:49:30+00:00",
             "title": "Gold slips on Fed rate-hike fears; inflation data in focus",
             "src": "Reuters"
           },
@@ -1356,15 +1386,20 @@
             "src": "Newswise"
           },
           {
-            "t": "2026-12-12T00:03:56+00:00",
-            "title": "Forecaster networks and the inflation expectations central banks read",
-            "src": "CEPR"
+            "t": "2026-12-11T23:19:29+00:00",
+            "title": "Beware the Advance Release, the Consensus, and GDP as the Sole Recession Guidepost",
+            "src": "Econbrowser"
           }
         ]
       },
       "policy": {
         "label": "السياسة التجارية والمالية",
         "items": [
+          {
+            "t": "2026-12-14T03:40:47+00:00",
+            "title": "Minneapolis could face first-ever government shutdown without budget deal",
+            "src": "FOX 9 Minneapolis-St. Paul"
+          },
           {
             "t": "2026-12-14T01:18:41+00:00",
             "title": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says",
@@ -1379,11 +1414,6 @@
             "t": "2026-12-13T03:36:30+00:00",
             "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
             "src": "BBC"
-          },
-          {
-            "t": "2026-12-13T02:21:40+00:00",
-            "title": "Trump signs bill to avert government shutdown",
-            "src": "Reuters"
           }
         ]
       },
@@ -1391,9 +1421,14 @@
         "label": "الجيوسياسة والنفط",
         "items": [
           {
-            "t": "2026-12-14T05:48:45+00:00",
+            "t": "2026-12-14T05:55:26+00:00",
             "title": "Iran claims drone attack on Kuwaiti airbase",
             "src": "Al Jazeera"
+          },
+          {
+            "t": "2026-12-14T05:35:00+00:00",
+            "title": "China Lifts Sanctions on German Company in ASML Supply Chain",
+            "src": "Bloomberg.com"
           },
           {
             "t": "2026-12-14T04:13:24+00:00",
@@ -1404,22 +1439,16 @@
             "t": "2026-12-14T02:31:52+00:00",
             "title": "Two confirmed attacks in Hormuz as US and Iran trade counter claims",
             "src": "Seatrade Maritime News"
-          },
-          {
-            "t": "2026-12-14T01:05:00+00:00",
-            "title": "Trump Says Iran Strikes up to Israel; Hopes Saudis Join Abraham Accords Soon",
-            "src": "Haaretz"
           }
         ]
       }
     },
     "failed": [
-      "الفدرالي والفائدة",
-      "الشركات الكبرى والأرباح"
+      "الفدرالي والفائدة"
     ]
   },
   "cal_cache": {
-    "at": "2026-12-14T06:45:38.201685+00:00",
+    "at": "2026-12-14T07:00:51.627110+00:00",
     "events": [
       {
         "title": "FOMC Member Musalem Speaks",
@@ -11273,10 +11302,10 @@
       "note": "تعذّر الاتصال بـ TreasuryDirect (Note: HTTPError، Bond: HTTPError، TIPS: HTTPError، Bill: HTTPError)"
     }
   ],
-  "last_publish_ok": "2026-12-14T06:45:38.201685+00:00",
+  "last_publish_ok": "2026-12-14T07:00:51.627110+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-14T06:46:08.034188+00:00"
+    "at": "2026-12-14T07:01:36.622925+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -11465,12 +11494,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-14T06:45:38.201685+00:00",
-    "ok_at": "2026-12-14T06:45:38.201685+00:00",
+    "at": "2026-12-14T07:00:51.627110+00:00",
+    "ok_at": "2026-12-14T07:00:51.627110+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-14T06:45:38.201685+00:00",
+    "at": "2026-12-14T07:00:51.627110+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
