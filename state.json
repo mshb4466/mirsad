@@ -42,7 +42,7 @@
     "y5_up": "2026-11-23T14:15:43.868615+00:00",
     "y30_up": "2026-11-10T13:45:38.893975+00:00",
     "oil_up": "2026-11-25T09:45:46.986506+00:00",
-    "es_up": "2026-12-11T16:45:40.266160+00:00",
+    "es_up": "2026-12-14T11:00:53.057361+00:00",
     "vix_up": "2026-12-10T16:15:35.758970+00:00",
     "gold_up": "2026-12-11T08:15:41.351203+00:00",
     "dxy_down": "2026-11-25T17:30:38.404343+00:00",
@@ -65,7 +65,7 @@
     "y5_up": 1.6000005933973525,
     "y30_up": 1.0666635301378038,
     "oil_up": 1.1931238431963813,
-    "es_up": 1.2870164369263766,
+    "es_up": 1.2820813496251402,
     "vix_up": 1.2175327188591933,
     "gold_up": 1.688463853778598,
     "dxy_down": 1.2575985318081873,
@@ -75,936 +75,6 @@
     "hyg_up": 1.4927119154914514
   },
   "alerts": [
-    {
-      "id": "move|202612090600|nq",
-      "t": "2026-12-09T06:00:50.829530+00:00",
-      "kind": "move",
-      "important": true,
-      "icon": "📉",
-      "title": "حركة كبيرة في السوق (ناسداك)",
-      "what": "حركة كبيرة في السوق (ناسداك)",
-      "why": "",
-      "rows": [
-        {
-          "name": "ES",
-          "c60": "-0.37%",
-          "c180": "-0.37%",
-          "lead": false
-        },
-        {
-          "name": "ناسداك",
-          "c60": "-0.81%",
-          "c180": "-0.81%",
-          "lead": true
-        },
-        {
-          "name": "النفط",
-          "c60": "+0.22%",
-          "c180": "+0.22%",
-          "lead": false
-        },
-        {
-          "name": "الدولار DXY",
-          "c60": "-0.01%",
-          "c180": "-0.01%",
-          "lead": false
-        }
-      ],
-      "confirm": [
-        "ناسداك: كفاءة الاتجاه 0.77 | دلالة الحركة 3.0σ | التقلب اللحظي ×2.7 | الحجم غير متاح (شروط زخم أشد)"
-      ],
-      "pattern": [],
-      "headlines": [
-        "Indian Rupee rises further against US Dollar ahead of Fed’s policy decision - FXStreet",
-        "Trump presses Fed governors by email for rate cuts ahead of expected hike - reports (DXY:) - Seeking Alpha",
-        "Australia stocks lower at close of trade; S&P/ASX 200 down 0.56% - Investing.com",
-        "European Shares Seen Tad Higher At Open Before Fed Decision - Nasdaq"
-      ],
-      "rev": 0
-    },
-    {
-      "id": "move|202612091500|es-nq",
-      "t": "2026-12-09T15:00:52.616363+00:00",
-      "kind": "move",
-      "important": true,
-      "icon": "📈",
-      "title": "حركة كبيرة في السوق (ES، ناسداك)",
-      "what": "حركة كبيرة في السوق (ES، ناسداك)",
-      "why": "",
-      "rows": [
-        {
-          "name": "ES",
-          "c60": "+0.46%",
-          "c180": "+0.84%",
-          "lead": true
-        },
-        {
-          "name": "ناسداك",
-          "c60": "+0.74%",
-          "c180": "+1.39%",
-          "lead": true
-        },
-        {
-          "name": "VIX",
-          "c60": "-3.76%",
-          "c180": "-7.98%",
-          "lead": false
-        },
-        {
-          "name": "النفط",
-          "c60": "+0.24%",
-          "c180": "+0.75%",
-          "lead": false
-        },
-        {
-          "name": "الدولار DXY",
-          "c60": "+0.07%",
-          "c180": "-0.06%",
-          "lead": false
-        },
-        {
-          "name": "عائد 10 سنوات",
-          "c60": "+1bp",
-          "c180": "-2bp",
-          "lead": false
-        },
-        {
-          "name": "عائد 30 سنة",
-          "c60": "+1bp",
-          "c180": "-1bp",
-          "lead": false
-        }
-      ],
-      "confirm": [
-        "ES: كفاءة الاتجاه 0.47 | دلالة الحركة 2.8σ | التقلب اللحظي ×2.4 | الحجم ×19.9",
-        "ناسداك: كفاءة الاتجاه 0.53 | دلالة الحركة 2.6σ | التقلب اللحظي ×2.5 | الحجم ×16.1"
-      ],
-      "pattern": [],
-      "headlines": [
-        "The 3 Highest-Yielding Dividend Stocks Among David Einhorn’s Top Holdings - TIKR.com",
-        "Goldman predicts the S&P 500 could pop 1% if the Fed does this - CNBC",
-        "Shafaq News..Mine ignited oil tanker near Hormuz - شفق نيوز",
-        "Wall Street Shrugs Off Short Seller Report on AppLovin as Stock Surges 11% - 24/7 Wall St."
-      ],
-      "rev": 0
-    },
-    {
-      "id": "move|202612091915|gold",
-      "t": "2026-12-09T19:15:41.971654+00:00",
-      "kind": "move",
-      "important": true,
-      "icon": "📉",
-      "title": "عامل مؤثر يتحرك بقوة (الذهب)",
-      "what": "عامل مؤثر يتحرك بقوة (الذهب)",
-      "why": "الدولار يقوى: ضغط على الأسهم والسلع عادةً",
-      "rows": [
-        {
-          "name": "ES",
-          "c60": "-0.36%",
-          "c180": "-0.70%",
-          "lead": false
-        },
-        {
-          "name": "VIX",
-          "c60": "+2.23%",
-          "c180": "+4.21%",
-          "lead": false
-        },
-        {
-          "name": "النفط",
-          "c60": "+0.26%",
-          "c180": "-0.25%",
-          "lead": false
-        },
-        {
-          "name": "الذهب",
-          "c60": "-0.94%",
-          "c180": "-1.21%",
-          "lead": true
-        },
-        {
-          "name": "الدولار DXY",
-          "c60": "+0.35%",
-          "c180": "+0.42%",
-          "lead": false
-        },
-        {
-          "name": "عائد 10 سنوات",
-          "c60": "+2bp",
-          "c180": "+1bp",
-          "lead": false
-        },
-        {
-          "name": "عائد 30 سنة",
-          "c60": "+1bp",
-          "c180": "-0bp",
-          "lead": false
-        }
-      ],
-      "confirm": [
-        "الذهب: كفاءة الاتجاه 0.59 | دلالة الحركة 3.2σ | التقلب اللحظي ×3.3 | الحجم ×2.2"
-      ],
-      "pattern": [
-        "الدولار يقوى: ضغط على الأسهم والسلع عادةً"
-      ],
-      "headlines": [
-        "Fed 25 bps hike is a policy mistake, says Kai Wealth's Cem Karsan - CNBC",
-        "What latest Fed rate hike means for your mortgage, credit cards and savings - Newsweek",
-        "Fed Unanimously Votes To Raise Interest Rates—Even After Trump’s Appeal - Forbes",
-        "Fed hikes rates, signals further tightening in 2027 - American Banker"
-      ],
-      "rev": 0
-    },
-    {
-      "id": "move|202612091930|dxy-es",
-      "t": "2026-12-09T19:30:44.575077+00:00",
-      "kind": "move",
-      "important": true,
-      "icon": "📉",
-      "title": "حركة كبيرة في السوق (ES، الدولار DXY)",
-      "what": "حركة كبيرة في السوق (ES، الدولار DXY)",
-      "why": "الدولار يقوى: ضغط على الأسهم والسلع عادةً؛ VIX يرتفع: زيادة الطلب على الحماية",
-      "rows": [
-        {
-          "name": "ES",
-          "c60": "-0.63%",
-          "c180": "-0.99%",
-          "lead": true
-        },
-        {
-          "name": "VIX",
-          "c60": "+5.40%",
-          "c180": "+6.49%",
-          "lead": false
-        },
-        {
-          "name": "النفط",
-          "c60": "+0.13%",
-          "c180": "-0.30%",
-          "lead": false
-        },
-        {
-          "name": "الدولار DXY",
-          "c60": "+0.39%",
-          "c180": "+0.43%",
-          "lead": true
-        },
-        {
-          "name": "عائد 10 سنوات",
-          "c60": "+2bp",
-          "c180": "+1bp",
-          "lead": false
-        },
-        {
-          "name": "عائد 30 سنة",
-          "c60": "+0bp",
-          "c180": "-0bp",
-          "lead": false
-        }
-      ],
-      "confirm": [
-        "ES: كفاءة الاتجاه 0.61 | دلالة الحركة 3.4σ | التقلب اللحظي ×2.3 | الحجم ×2.5",
-        "الدولار DXY: كفاءة الاتجاه 0.62 | دلالة الحركة 7.2σ | التقلب اللحظي ×6.1"
-      ],
-      "pattern": [
-        "الدولار يقوى: ضغط على الأسهم والسلع عادةً",
-        "VIX يرتفع: زيادة الطلب على الحماية"
-      ],
-      "headlines": [
-        "How the Fed Decision Impacts Car Shoppers - Kelley Blue Book",
-        "Fed raises rates, predicts additional increases despite pressure to lower rates by Trump - KATU",
-        "Tax-loss selling is adding to the pain for these stocks. It could be a buying opportunity - CNBC",
-        "Watch Fed’s Inflation Expectation ‘Pretty Nasty': JPMorgan’s Michele - Bloomberg"
-      ],
-      "rev": 0
-    },
-    {
-      "id": "move|202612091945|nq",
-      "t": "2026-12-09T19:45:37.520574+00:00",
-      "kind": "move",
-      "important": true,
-      "icon": "📉",
-      "title": "حركة كبيرة في السوق (ناسداك)",
-      "what": "حركة كبيرة في السوق (ناسداك)",
-      "why": "الدولار يقوى: ضغط على الأسهم والسلع عادةً؛ VIX يرتفع: زيادة الطلب على الحماية",
-      "rows": [
-        {
-          "name": "ES",
-          "c60": "-0.78%",
-          "c180": "-0.96%",
-          "lead": false
-        },
-        {
-          "name": "ناسداك",
-          "c60": "-0.82%",
-          "c180": "-1.04%",
-          "lead": true
-        },
-        {
-          "name": "VIX",
-          "c60": "+6.30%",
-          "c180": "+6.75%",
-          "lead": false
-        },
-        {
-          "name": "النفط",
-          "c60": "+0.05%",
-          "c180": "-0.35%",
-          "lead": false
-        },
-        {
-          "name": "الدولار DXY",
-          "c60": "+0.32%",
-          "c180": "+0.37%",
-          "lead": false
-        },
-        {
-          "name": "عائد 10 سنوات",
-          "c60": "-1bp",
-          "c180": "-1bp",
-          "lead": false
-        },
-        {
-          "name": "عائد 30 سنة",
-          "c60": "-2bp",
-          "c180": "-2bp",
-          "lead": false
-        }
-      ],
-      "confirm": [
-        "ناسداك: كفاءة الاتجاه 0.56 | دلالة الحركة 2.6σ | التقلب اللحظي ×1.7 | الحجم ×1.4"
-      ],
-      "pattern": [
-        "الدولار يقوى: ضغط على الأسهم والسلع عادةً",
-        "VIX يرتفع: زيادة الطلب على الحماية"
-      ],
-      "headlines": [
-        "Fed hikes rates again, dashing hopes for cheaper debt - The Real Deal",
-        "Fed raises rates, projects two additional hikes in 2027 - Crain's Cleveland Business",
-        "Venezuela warns Guyana against resuming exploration in offshore oil block - Reuters",
-        "Instant View: Fed unanimously raises rates by a quarter-point - WTVB"
-      ],
-      "rev": 0
-    },
-    {
-      "id": "move|202612092015|gold",
-      "t": "2026-12-09T20:15:36.925629+00:00",
-      "kind": "move",
-      "important": true,
-      "icon": "📈",
-      "title": "عامل مؤثر يتحرك بقوة (الذهب)",
-      "what": "عامل مؤثر يتحرك بقوة (الذهب)",
-      "why": "الدولار يضعف: دعم للأسهم والسلع عادةً",
-      "rows": [
-        {
-          "name": "ES",
-          "c60": "+0.15%",
-          "c180": "-0.26%",
-          "lead": false
-        },
-        {
-          "name": "VIX",
-          "c60": "+0.18%",
-          "c180": "-0.23%",
-          "lead": false
-        },
-        {
-          "name": "النفط",
-          "c60": "-0.40%",
-          "c180": "-0.36%",
-          "lead": false
-        },
-        {
-          "name": "الذهب",
-          "c60": "+2.05%",
-          "c180": "+0.47%",
-          "lead": true
-        },
-        {
-          "name": "الدولار DXY",
-          "c60": "-0.46%",
-          "c180": "-0.05%",
-          "lead": false
-        },
-        {
-          "name": "عائد 10 سنوات",
-          "c60": "-3bp",
-          "c180": "-2bp",
-          "lead": false
-        },
-        {
-          "name": "عائد 30 سنة",
-          "c60": "-3bp",
-          "c180": "-2bp",
-          "lead": false
-        }
-      ],
-      "confirm": [
-        "الذهب: كفاءة الاتجاه 0.77 | دلالة الحركة 5.9σ | التقلب اللحظي ×3.0 | الحجم ×2.5"
-      ],
-      "pattern": [
-        "الدولار يضعف: دعم للأسهم والسلع عادةً"
-      ],
-      "headlines": [
-        "Fed Chairman Warsh: Economy staying strong, labor market staying solid - CNBC",
-        "Fed Chairman Warsh: When I think about financial conditions, my first look isn't the stock market - CNBC",
-        "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure - AP News",
-        "Maxine Waters Fights to Keep Her Role as a Top Wall Street Watchdog - WSJ"
-      ],
-      "rev": 0
-    },
-    {
-      "id": "move|202612092130|es-nq",
-      "t": "2026-12-09T21:30:49.738139+00:00",
-      "kind": "move",
-      "important": true,
-      "icon": "📈",
-      "title": "حركة كبيرة في السوق (ES، ناسداك)",
-      "what": "حركة كبيرة في السوق (ES، ناسداك)",
-      "why": "VIX ينخفض: ارتياح وتراجع الطلب على الحماية",
-      "rows": [
-        {
-          "name": "ES",
-          "c60": "+1.17%",
-          "c180": "+0.36%",
-          "lead": true
-        },
-        {
-          "name": "ناسداك",
-          "c60": "+1.55%",
-          "c180": "+0.51%",
-          "lead": true
-        },
-        {
-          "name": "VIX",
-          "c60": "-5.00%",
-          "c180": "-3.90%",
-          "lead": false
-        },
-        {
-          "name": "النفط",
-          "c60": "+0.72%",
-          "c180": "+0.23%",
-          "lead": false
-        },
-        {
-          "name": "الدولار DXY",
-          "c60": "-0.20%",
-          "c180": "-0.15%",
-          "lead": false
-        }
-      ],
-      "confirm": [
-        "ES: كفاءة الاتجاه 0.71 | دلالة الحركة 5.4σ | التقلب اللحظي ×2.6 | الحجم ×1.6",
-        "ناسداك: كفاءة الاتجاه 0.66 | دلالة الحركة 4.5σ | التقلب اللحظي ×2.6 | الحجم ×1.6"
-      ],
-      "pattern": [
-        "VIX ينخفض: ارتياح وتراجع الطلب على الحماية"
-      ],
-      "headlines": [
-        "U.S. Stocks Little Changed After Fed Hikes Rates, Hints at More Increases - WSJ",
-        "Oil Steadies in Light Trading - Rigzone",
-        "The Fed brings a knife to the inflation fight: It sees as many as three rate hikes next year - MarketWatch",
-        "US details proposed tariff relief for new Audi plant, Republican senator says - Reuters"
-      ],
-      "rev": 0
-    },
-    {
-      "id": "US|cpilfe|mm|2026-11|-|2026-12-10",
-      "t": "2026-12-10T13:30:45.350026+00:00",
-      "kind": "release",
-      "important": true,
-      "icon": "📥",
-      "title": "CPI الأساسي",
-      "ev_title": "Core CPI m/m",
-      "event_time": "2026-12-10T13:30:00+00:00",
-      "what": "صدر CPI الأساسي: الفعلي 0.2% مقابل المتوقع 0.2%",
-      "surprise": "مطابق للتوقع",
-      "why": "تأثير محدود غالباً، والسوق يقرأ التفاصيل (الأساسي والخدمات والإسكان).",
-      "numbers": {
-        "actual": "0.2%",
-        "forecast": "0.2%",
-        "previous": "0.3%",
-        "revised_from": "",
-        "prev_revised": "0.3%"
-      },
-      "source": "BLS",
-      "trust": "official",
-      "period": "2026-11-01",
-      "status": "verified_official",
-      "verification": "رسمي ومتحقق",
-      "reaction": 0.020736132711252075,
-      "assessment": {
-        "before": "مختلط",
-        "after": "مختلط",
-        "changed": false,
-        "text": "الخبر (Core CPI m/m) أثره محدود على التقييم العام (مختلط).",
-        "market": "تقييم أولي — تأكيد السوق غير متاح بعد",
-        "market_key": "na"
-      },
-      "rows": [],
-      "headlines": [],
-      "rev": 0
-    },
-    {
-      "id": "US|cpilfe_ny|yy|2026-11|-|2026-12-10",
-      "t": "2026-12-10T13:30:45.350026+00:00",
-      "kind": "release",
-      "important": true,
-      "icon": "📥",
-      "title": "CPI الأساسي",
-      "ev_title": "Core CPI y/y",
-      "event_time": "2026-12-10T13:30:00+00:00",
-      "what": "صدر CPI الأساسي: الفعلي 2.9% مقابل المتوقع 2.9%",
-      "surprise": "مطابق للتوقع",
-      "why": "تأثير محدود غالباً، والسوق يقرأ التفاصيل (الأساسي والخدمات والإسكان).",
-      "numbers": {
-        "actual": "2.9%",
-        "forecast": "2.9%",
-        "previous": "2.6%",
-        "revised_from": "",
-        "prev_revised": ""
-      },
-      "source": "BLS",
-      "trust": "official",
-      "period": "2026-11-01",
-      "status": "verified_official",
-      "verification": "رسمي ومتحقق",
-      "reaction": 0.020736132711252075,
-      "assessment": {
-        "before": "مختلط",
-        "after": "مختلط",
-        "changed": false,
-        "text": "الخبر (Core CPI m/m) أثره محدود على التقييم العام (مختلط).",
-        "market": "تقييم أولي — تأكيد السوق غير متاح بعد",
-        "market_key": "na"
-      },
-      "rows": [],
-      "headlines": [],
-      "rev": 0
-    },
-    {
-      "id": "US|cpi|mm|2026-11|-|2026-12-10",
-      "t": "2026-12-10T13:30:45.350026+00:00",
-      "kind": "release",
-      "important": true,
-      "icon": "📥",
-      "title": "مؤشر أسعار المستهلك CPI",
-      "ev_title": "CPI m/m",
-      "event_time": "2026-12-10T13:30:00+00:00",
-      "what": "صدر مؤشر أسعار المستهلك CPI: الفعلي -0.1% مقابل المتوقع -0.1%",
-      "surprise": "مطابق للتوقع",
-      "why": "تأثير محدود غالباً، والسوق يقرأ التفاصيل (الأساسي والخدمات والإسكان).",
-      "numbers": {
-        "actual": "-0.1%",
-        "forecast": "-0.1%",
-        "previous": "0.4%",
-        "revised_from": "",
-        "prev_revised": "0.4%"
-      },
-      "source": "BLS",
-      "trust": "official",
-      "period": "2026-11-01",
-      "status": "verified_official",
-      "verification": "رسمي ومتحقق",
-      "reaction": 0.020736132711252075,
-      "assessment": {
-        "before": "مختلط",
-        "after": "مختلط",
-        "changed": false,
-        "text": "الخبر (Core CPI m/m) أثره محدود على التقييم العام (مختلط).",
-        "market": "تقييم أولي — تأكيد السوق غير متاح بعد",
-        "market_key": "na"
-      },
-      "rows": [],
-      "headlines": [],
-      "rev": 0
-    },
-    {
-      "id": "US|cpi_ny|yy|2026-11|-|2026-12-10",
-      "t": "2026-12-10T13:30:45.350026+00:00",
-      "kind": "release",
-      "important": true,
-      "icon": "📥",
-      "title": "مؤشر أسعار المستهلك CPI",
-      "ev_title": "CPI y/y",
-      "event_time": "2026-12-10T13:30:00+00:00",
-      "what": "صدر مؤشر أسعار المستهلك CPI: الفعلي 3.7% مقابل المتوقع 3.7%",
-      "surprise": "مطابق للتوقع",
-      "why": "تأثير محدود غالباً، والسوق يقرأ التفاصيل (الأساسي والخدمات والإسكان).",
-      "numbers": {
-        "actual": "3.7%",
-        "forecast": "3.7%",
-        "previous": "3.7%",
-        "revised_from": "",
-        "prev_revised": ""
-      },
-      "source": "BLS",
-      "trust": "official",
-      "period": "2026-11-01",
-      "status": "verified_official",
-      "verification": "رسمي ومتحقق",
-      "reaction": 0.020736132711252075,
-      "assessment": {
-        "before": "مختلط",
-        "after": "مختلط",
-        "changed": false,
-        "text": "الخبر (Core CPI m/m) أثره محدود على التقييم العام (مختلط).",
-        "market": "تقييم أولي — تأكيد السوق غير متاح بعد",
-        "market_key": "na"
-      },
-      "rows": [],
-      "headlines": [],
-      "rev": 0
-    },
-    {
-      "id": "move|202612101430|es",
-      "t": "2026-12-10T14:30:51.485794+00:00",
-      "kind": "move",
-      "important": true,
-      "icon": "📉",
-      "title": "حركة كبيرة في السوق (ES)",
-      "what": "حركة كبيرة في السوق (ES)",
-      "why": "",
-      "rows": [
-        {
-          "name": "ES",
-          "c60": "-0.63%",
-          "c180": "-0.66%",
-          "lead": true
-        },
-        {
-          "name": "VIX",
-          "c60": "+4.90%",
-          "c180": "+4.50%",
-          "lead": false
-        },
-        {
-          "name": "النفط",
-          "c60": "-0.16%",
-          "c180": "+0.68%",
-          "lead": false
-        },
-        {
-          "name": "الدولار DXY",
-          "c60": "+0.23%",
-          "c180": "+0.27%",
-          "lead": false
-        },
-        {
-          "name": "عائد 10 سنوات",
-          "c60": "+1bp",
-          "c180": "+1bp",
-          "lead": false
-        },
-        {
-          "name": "عائد 30 سنة",
-          "c60": "-0bp",
-          "c180": "-0bp",
-          "lead": false
-        }
-      ],
-      "confirm": [
-        "ES: كفاءة الاتجاه 0.63 | دلالة الحركة 2.3σ | التقلب اللحظي ×1.7 | الحجم ×1.9"
-      ],
-      "pattern": [],
-      "headlines": [
-        "US Presses Shipping Companies To Increase Oil Traffic Through Strait of Hormuz - The Media Line",
-        "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’ - CNBC",
-        "How to strike the right balance between stocks, bonds, and cash - Sentinel Colorado",
-        "Oil Price Forecast: WTI Holds $80 Support Despite US Stock Builds - FXEmpire"
-      ],
-      "rev": 0
-    },
-    {
-      "id": "move|202612101500|nq",
-      "t": "2026-12-10T15:00:56.897115+00:00",
-      "kind": "move",
-      "important": true,
-      "icon": "📈",
-      "title": "حركة كبيرة في السوق (ناسداك)",
-      "what": "حركة كبيرة في السوق (ناسداك)",
-      "why": "العوائد ترتفع بحدّة: عامل مؤثر على تسعير الفائدة والأسهم؛ VIX ينخفض: ارتياح وتراجع الطلب على الحماية",
-      "rows": [
-        {
-          "name": "ES",
-          "c60": "+0.72%",
-          "c180": "+0.33%",
-          "lead": false
-        },
-        {
-          "name": "ناسداك",
-          "c60": "+1.55%",
-          "c180": "+1.05%",
-          "lead": true
-        },
-        {
-          "name": "VIX",
-          "c60": "-6.90%",
-          "c180": "-5.30%",
-          "lead": false
-        },
-        {
-          "name": "النفط",
-          "c60": "+0.28%",
-          "c180": "+0.74%",
-          "lead": false
-        },
-        {
-          "name": "الدولار DXY",
-          "c60": "+0.29%",
-          "c180": "+0.44%",
-          "lead": false
-        },
-        {
-          "name": "عائد 10 سنوات",
-          "c60": "+4bp",
-          "c180": "+4bp",
-          "lead": false
-        },
-        {
-          "name": "عائد 30 سنة",
-          "c60": "+3bp",
-          "c180": "+3bp",
-          "lead": false
-        }
-      ],
-      "confirm": [
-        "ناسداك: كفاءة الاتجاه 0.58 | دلالة الحركة 3.5σ | التقلب اللحظي ×2.2 | الحجم ×11.7"
-      ],
-      "pattern": [
-        "العوائد ترتفع بحدّة: عامل مؤثر على تسعير الفائدة والأسهم",
-        "VIX ينخفض: ارتياح وتراجع الطلب على الحماية"
-      ],
-      "headlines": [
-        "The Fed Is Set to Finalize Bank Capital Rules Over Rare Dissent - WSJ",
-        "Trump says he's disappointed in Fed rate hike, Warsh \"doesn't want to take on the board\" - Quartz",
-        "Stock Futures Tumbled Wednesday Night After the Fed’s Rate Hike - 24/7 Wall St.",
-        "I asked ChatGPT to build the perfect Stocks and Shares ISA and ended up with this… - Yahoo Finance UK"
-      ],
-      "rev": 0
-    },
-    {
-      "id": "shock|202612101545",
-      "t": "2026-12-10T15:45:42.954753+00:00",
-      "kind": "shock",
-      "important": true,
-      "icon": "🚨",
-      "title": "حركة سوق غير معتادة (قد تدل على حدث مفاجئ)",
-      "what": "حركة سوق غير معتادة (قد تدل على حدث مفاجئ)",
-      "why": "VIX؛ ES",
-      "rows": [
-        {
-          "name": "ES",
-          "c60": "-1.34%",
-          "c180": "—",
-          "lead": false
-        },
-        {
-          "name": "VIX",
-          "c60": "+10.36%",
-          "c180": "—",
-          "lead": false
-        },
-        {
-          "name": "الذهب",
-          "c60": "-0.73%",
-          "c180": "—",
-          "lead": false
-        },
-        {
-          "name": "النفط",
-          "c60": "-1.29%",
-          "c180": "—",
-          "lead": false
-        }
-      ],
-      "confirm": [
-        "VIX",
-        "ES"
-      ],
-      "pattern": [],
-      "headlines": [
-        "What Gadi Eisenkot Leading Israel Would Mean for the Iran War - Newsweek",
-        "From Oct 7 Failure to a Weakened Hamas Network - The Times of Israel",
-        "US Pledges Defence Support to Saudi Arabia After Riyadh Attack, Takes Tough Stance on Iran’s Nuclear Programme - Tapmad",
-        "Retraining veterans and people with disabilities for Ukraine's most needed jobs - The Kyiv Independent"
-      ],
-      "rev": 0
-    },
-    {
-      "id": "move|202612101615|es-nq-vix",
-      "t": "2026-12-10T16:15:35.758970+00:00",
-      "kind": "move",
-      "important": true,
-      "icon": "📉",
-      "title": "حركة كبيرة في السوق (ES، ناسداك، VIX)",
-      "what": "حركة كبيرة في السوق (ES، ناسداك، VIX)",
-      "why": "النفط والأسهم يهبطان معاً: نمط يرتبط عادة بمخاوف تباطؤ الطلب؛ VIX يرتفع: زيادة الطلب على الحماية",
-      "rows": [
-        {
-          "name": "ES",
-          "c60": "-1.07%",
-          "c180": "-1.31%",
-          "lead": true
-        },
-        {
-          "name": "ناسداك",
-          "c60": "-1.54%",
-          "c180": "-1.27%",
-          "lead": true
-        },
-        {
-          "name": "VIX",
-          "c60": "+9.74%",
-          "c180": "+11.34%",
-          "lead": true
-        },
-        {
-          "name": "النفط",
-          "c60": "-1.09%",
-          "c180": "-1.21%",
-          "lead": false
-        },
-        {
-          "name": "الدولار DXY",
-          "c60": "+0.05%",
-          "c180": "+0.51%",
-          "lead": false
-        },
-        {
-          "name": "عائد 10 سنوات",
-          "c60": "-2bp",
-          "c180": "-0bp",
-          "lead": false
-        },
-        {
-          "name": "عائد 30 سنة",
-          "c60": "-2bp",
-          "c180": "-1bp",
-          "lead": false
-        }
-      ],
-      "confirm": [
-        "ES: كفاءة الاتجاه 0.55 | دلالة الحركة 3.4σ | التقلب اللحظي ×2.2 | الحجم ×2.1",
-        "ناسداك: كفاءة الاتجاه 0.54 | دلالة الحركة 3.2σ | التقلب اللحظي ×2.1 | الحجم ×1.8",
-        "VIX: كفاءة الاتجاه 0.48 | دلالة الحركة 2.9σ | التقلب اللحظي ×2.1"
-      ],
-      "pattern": [
-        "النفط والأسهم يهبطان معاً: نمط يرتبط عادة بمخاوف تباطؤ الطلب",
-        "VIX يرتفع: زيادة الطلب على الحماية"
-      ],
-      "headlines": [
-        "Dow drops nearly 1,000 points following the latest reminder that inflation remains too high - Boston Herald",
-        "The 2 Problems Both AI and Defense Stocks Have - Barron's",
-        "Fed Hikes Rates, Signals for More - Global Finance Magazine",
-        "Former Fed President Raphael Bostic: 'This economy has an inflation problem' - CNBC"
-      ],
-      "rev": 0
-    },
-    {
-      "id": "move|202612110815|gold",
-      "t": "2026-12-11T08:15:41.351203+00:00",
-      "kind": "move",
-      "important": true,
-      "icon": "📉",
-      "title": "عامل مؤثر يتحرك بقوة (الذهب)",
-      "what": "عامل مؤثر يتحرك بقوة (الذهب)",
-      "why": "الذهب يرتفع مع هبوط الأسهم: توجّه للملاذ الآمن",
-      "rows": [
-        {
-          "name": "ES",
-          "c60": "-0.19%",
-          "c180": "-0.32%",
-          "lead": false
-        },
-        {
-          "name": "النفط",
-          "c60": "-0.80%",
-          "c180": "-1.84%",
-          "lead": false
-        },
-        {
-          "name": "الذهب",
-          "c60": "+1.10%",
-          "c180": "+1.52%",
-          "lead": true
-        },
-        {
-          "name": "الدولار DXY",
-          "c60": "-0.22%",
-          "c180": "-0.31%",
-          "lead": false
-        }
-      ],
-      "confirm": [
-        "الذهب: كفاءة الاتجاه 0.98 | دلالة الحركة 2.6σ | التقلب اللحظي ×1.0 | الحجم ×2.3"
-      ],
-      "pattern": [
-        "الذهب يرتفع مع هبوط الأسهم: توجّه للملاذ الآمن"
-      ],
-      "headlines": [
-        "Chart of the Day: USDJPY Breaks Above 160 as Fed Adds Pressure on the Yen Ahead of BOJ Decision - XTB.com",
-        "Infosys, TCS, three other IT stocks downgraded by CLSA; Check its two top IT bets for 2027 - CNBC TV18 - LinkedIn",
-        "Stocks slide on AI financing worries, boosting US bonds - Reuters",
-        "S&P 500 falls 2.9% as AI financing fears and a Fed rate hike hit stocks - PrimeXBT"
-      ],
-      "rev": 0
-    },
-    {
-      "id": "move|202612111030|es-nq",
-      "t": "2026-12-11T10:30:50.263134+00:00",
-      "kind": "move",
-      "important": true,
-      "icon": "📈",
-      "title": "حركة كبيرة في السوق (ES، ناسداك)",
-      "what": "حركة كبيرة في السوق (ES، ناسداك)",
-      "why": "",
-      "rows": [
-        {
-          "name": "ES",
-          "c60": "+0.60%",
-          "c180": "+0.49%",
-          "lead": true
-        },
-        {
-          "name": "ناسداك",
-          "c60": "+0.96%",
-          "c180": "+0.92%",
-          "lead": true
-        },
-        {
-          "name": "VIX",
-          "c60": "-2.51%",
-          "c180": "+0.57%",
-          "lead": false
-        },
-        {
-          "name": "النفط",
-          "c60": "+0.26%",
-          "c180": "-0.91%",
-          "lead": false
-        },
-        {
-          "name": "الدولار DXY",
-          "c60": "-0.03%",
-          "c180": "-0.36%",
-          "lead": false
-        }
-      ],
-      "confirm": [
-        "ES: كفاءة الاتجاه 0.71 | دلالة الحركة 2.0σ | التقلب اللحظي ×0.9 | الحجم ×2.1",
-        "ناسداك: كفاءة الاتجاه 0.75 | دلالة الحركة 2.2σ | التقلب اللحظي ×1.0 | الحجم ×1.8"
-      ],
-      "pattern": [],
-      "headlines": [
-        "IRGC says two oil tankers hit naval mines in Strait of Hormuz, sparking fires - The Times of Israel",
-        "Nvidia, AMD and Micron stocks tumble as OpenAI revenue growth stalls - Beinsure",
-        "Watch Stocks Selloff and the AI Trade: Fed to Hike Rates Three Times in 2027, Allianz CIO Says - Bloomberg.com",
-        "AI stocks are getting hammered. Data center delays and power grid fears are why - Yahoo Finance"
-      ],
-      "rev": 0
-    },
     {
       "id": "move|202612111530|gold",
       "t": "2026-12-11T15:30:59.958447+00:00",
@@ -1130,6 +200,53 @@
         "Forward Industries Faces A Credibility Test As Its Solana Treasury Pivot Meets A Battered Stock - Finviz"
       ],
       "rev": 0
+    },
+    {
+      "id": "move|202612141100|es",
+      "t": "2026-12-14T11:00:53.057361+00:00",
+      "kind": "move",
+      "important": true,
+      "icon": "📈",
+      "title": "حركة كبيرة في السوق (ES)",
+      "what": "حركة كبيرة في السوق (ES)",
+      "why": "",
+      "rows": [
+        {
+          "name": "ES",
+          "c60": "+0.58%",
+          "c180": "+0.35%",
+          "lead": true
+        },
+        {
+          "name": "VIX",
+          "c60": "+4.30%",
+          "c180": "+2.32%",
+          "lead": false
+        },
+        {
+          "name": "النفط",
+          "c60": "+0.23%",
+          "c180": "+0.90%",
+          "lead": false
+        },
+        {
+          "name": "الدولار DXY",
+          "c60": "+0.01%",
+          "c180": "+0.08%",
+          "lead": false
+        }
+      ],
+      "confirm": [
+        "ES: كفاءة الاتجاه 0.39 | دلالة الحركة 3.9σ | التقلب اللحظي ×6.7 | الحجم ×3.9"
+      ],
+      "pattern": [],
+      "headlines": [
+        "Markets Are Freaking Out—and That’s Fine With Kevin Warsh - WSJ",
+        "Cap Rates Absorbed Only a Fraction of the Treasury Surge, Deloitte Finds - Globest",
+        "India's goods trade deficit widens to record on oil, gold imports - Reuters",
+        "Walmart Is Sued Over $2.9 Billion in Trump Tariff Refunds. That’s a Risk to Walmart’s Margin Windfall - TIKR.com"
+      ],
+      "rev": 0
     }
   ],
   "pulse": [
@@ -1137,60 +254,60 @@
       "key": "es",
       "name": "ES",
       "short": "ES",
-      "w": 15,
-      "v": 0.8,
-      "th": 0.3,
-      "ratio": 2.67,
-      "val": "+0.80%",
-      "thr": "±0.3%",
-      "c15": "+0.80%",
-      "c60": "+0.49%",
-      "c180": "+0.30%",
-      "confirmed": false,
-      "why": "الحركة متذبذبة",
+      "w": 60,
+      "v": 0.58,
+      "th": 0.45,
+      "ratio": 1.28,
+      "val": "+0.58%",
+      "thr": "±0.45%",
+      "c15": "+0.06%",
+      "c60": "+0.58%",
+      "c180": "+0.35%",
+      "confirmed": true,
+      "why": "مؤكَّدة",
       "tone": "bull",
-      "eff": 0.32,
-      "z": 3.3,
-      "volx": 4.2
+      "eff": 0.39,
+      "z": 3.9,
+      "volx": 3.9
     },
     {
       "key": "nq",
       "name": "ناسداك",
       "short": "NQ",
-      "w": 60,
-      "v": -0.51,
-      "th": 0.6,
-      "ratio": 0.85,
-      "val": "-0.51%",
-      "thr": "±0.6%",
-      "c15": "-0.10%",
-      "c60": "-0.51%",
-      "c180": "-0.80%",
+      "w": 180,
+      "v": -0.69,
+      "th": 1.0,
+      "ratio": 0.69,
+      "val": "-0.69%",
+      "thr": "±1%",
+      "c15": "+0.13%",
+      "c60": "-0.38%",
+      "c180": "-0.69%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "bear",
-      "eff": 0.54,
-      "z": 1.8,
-      "volx": 2.3
+      "eff": 0.39,
+      "z": 1.4,
+      "volx": 1.9
     },
     {
       "key": "vix",
       "name": "VIX",
       "short": "VIX",
       "w": 60,
-      "v": 4.42,
+      "v": 4.3,
       "th": 8.0,
-      "ratio": 0.55,
-      "val": "+4.42%",
+      "ratio": 0.54,
+      "val": "+4.30%",
       "thr": "±8%",
-      "c15": "+1.66%",
-      "c60": "+4.42%",
-      "c180": "+2.71%",
+      "c15": "-0.42%",
+      "c60": "+4.30%",
+      "c180": "+2.32%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "bear",
       "eff": 0.67,
-      "z": 1.7,
+      "z": 1.6,
       "volx": null
     },
     {
@@ -1198,39 +315,39 @@
       "name": "النفط",
       "short": "نفط",
       "w": 180,
-      "v": 0.67,
+      "v": 0.9,
       "th": 2.4,
-      "ratio": 0.28,
-      "val": "+0.67%",
+      "ratio": 0.38,
+      "val": "+0.90%",
       "thr": "±2.4%",
-      "c15": "+0.03%",
-      "c60": "+0.31%",
-      "c180": "+0.67%",
+      "c15": "+0.15%",
+      "c60": "+0.23%",
+      "c180": "+0.90%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.27,
-      "z": 0.8,
-      "volx": 1.6
+      "eff": 0.21,
+      "z": 0.6,
+      "volx": 1.0
     },
     {
       "key": "gold",
       "name": "الذهب",
       "short": "ذهب",
-      "w": 60,
-      "v": -0.56,
-      "th": 0.65,
-      "ratio": 0.86,
-      "val": "-0.56%",
-      "thr": "±0.65%",
-      "c15": "-0.28%",
-      "c60": "-0.56%",
-      "c180": "-0.86%",
+      "w": 180,
+      "v": -0.48,
+      "th": 1.2,
+      "ratio": 0.4,
+      "val": "-0.48%",
+      "thr": "±1.2%",
+      "c15": "+0.15%",
+      "c60": "-0.12%",
+      "c180": "-0.48%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.64,
-      "z": 1.8,
+      "eff": 0.16,
+      "z": 0.4,
       "volx": 1.5
     },
     {
@@ -1238,19 +355,19 @@
       "name": "الدولار DXY",
       "short": "دولار",
       "w": 180,
-      "v": 0.17,
+      "v": 0.08,
       "th": 0.5,
-      "ratio": 0.33,
-      "val": "+0.17%",
+      "ratio": 0.16,
+      "val": "+0.08%",
       "thr": "±0.5%",
-      "c15": "-0.00%",
-      "c60": "+0.04%",
-      "c180": "+0.17%",
+      "c15": "-0.02%",
+      "c60": "+0.01%",
+      "c180": "+0.08%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
-      "tone": "bear",
-      "eff": 0.35,
-      "z": 0.7,
+      "tone": "flat",
+      "eff": 0.08,
+      "z": 0.2,
       "volx": null
     },
     {
@@ -1258,60 +375,60 @@
       "name": "الدولار/الين",
       "short": "ين",
       "w": 180,
-      "v": 0.16,
+      "v": 0.18,
       "th": 0.7,
-      "ratio": 0.23,
-      "val": "+0.16%",
+      "ratio": 0.26,
+      "val": "+0.18%",
       "thr": "±0.7%",
-      "c15": "+0.01%",
-      "c60": "+0.03%",
-      "c180": "+0.16%",
+      "c15": "+0.02%",
+      "c60": "+0.04%",
+      "c180": "+0.18%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.21,
-      "z": 0.4,
+      "eff": 0.4,
+      "z": 0.6,
       "volx": null
     }
   ],
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-14T10:45:44.940181+00:00",
-        "ok_at": "2026-12-14T10:45:44.940181+00:00"
+        "last_try": "2026-12-14T11:00:53.057361+00:00",
+        "ok_at": "2026-12-14T11:00:53.057361+00:00"
       },
       "fred": {
-        "last_try": "2026-12-14T10:45:44.940181+00:00",
-        "ok_at": "2026-12-14T10:45:44.940181+00:00"
+        "last_try": "2026-12-14T11:00:53.057361+00:00",
+        "ok_at": "2026-12-14T11:00:53.057361+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-14T10:45:44.940181+00:00",
-        "ok_at": "2026-12-14T10:45:44.940181+00:00"
+        "last_try": "2026-12-14T11:00:53.057361+00:00",
+        "ok_at": "2026-12-14T11:00:53.057361+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-14T10:45:44.940181+00:00",
-        "ok_at": "2026-12-14T10:45:44.940181+00:00"
+        "last_try": "2026-12-14T11:00:53.057361+00:00",
+        "ok_at": "2026-12-14T11:00:53.057361+00:00"
       },
       "oil": {
-        "last_try": "2026-12-14T10:45:44.940181+00:00",
-        "ok_at": "2026-12-14T10:45:44.940181+00:00"
+        "last_try": "2026-12-14T11:00:53.057361+00:00",
+        "ok_at": "2026-12-14T11:00:53.057361+00:00"
       },
       "news": {
-        "last_try": "2026-12-14T10:45:44.940181+00:00",
-        "ok_at": "2026-12-14T10:45:44.940181+00:00"
+        "last_try": "2026-12-14T11:00:53.057361+00:00",
+        "ok_at": "2026-12-14T11:00:53.057361+00:00"
       },
       "cot": {
-        "last_try": "2026-12-14T10:45:44.940181+00:00",
-        "ok_at": "2026-12-14T10:45:44.940181+00:00"
+        "last_try": "2026-12-14T11:00:53.057361+00:00",
+        "ok_at": "2026-12-14T11:00:53.057361+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-14T10:45:44.940181+00:00",
-        "ok_at": "2026-12-14T10:45:44.940181+00:00"
+        "last_try": "2026-12-14T11:00:53.057361+00:00",
+        "ok_at": "2026-12-14T11:00:53.057361+00:00"
       }
     },
     "last": {
       "state": "ok",
-      "at": "2026-12-14T10:45:44.940181+00:00"
+      "at": "2026-12-14T11:00:53.057361+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 3.4% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -1496,7 +613,7 @@
     "failed": []
   },
   "cal_cache": {
-    "at": "2026-12-14T10:45:44.940181+00:00",
+    "at": "2026-12-14T11:00:53.057361+00:00",
     "events": [
       {
         "title": "FOMC Member Musalem Speaks",
@@ -2137,8 +1254,8 @@
     }
   },
   "stats": {
-    "date": "2026-12-11",
-    "sent": 4
+    "date": "2026-12-14",
+    "sent": 1
   },
   "schema_version": 2,
   "migration": {
@@ -11350,10 +10467,10 @@
       "note": "تعذّر الاتصال بـ TreasuryDirect (Note: HTTPError، Bond: HTTPError، TIPS: HTTPError، Bill: HTTPError)"
     }
   ],
-  "last_publish_ok": "2026-12-14T10:45:44.940181+00:00",
+  "last_publish_ok": "2026-12-14T11:00:53.057361+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-14T10:46:08.682690+00:00"
+    "at": "2026-12-14T11:01:56.979831+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -11542,12 +10659,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-14T10:45:44.940181+00:00",
-    "ok_at": "2026-12-14T10:45:44.940181+00:00",
+    "at": "2026-12-14T11:00:53.057361+00:00",
+    "ok_at": "2026-12-14T11:00:53.057361+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-14T10:45:44.940181+00:00",
+    "at": "2026-12-14T11:00:53.057361+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
