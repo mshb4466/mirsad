@@ -801,80 +801,80 @@
       "name": "ES",
       "short": "ES",
       "w": 15,
-      "v": 0.05,
+      "v": 0.04,
       "th": 0.3,
-      "ratio": 0.17,
-      "val": "+0.05%",
+      "ratio": 0.12,
+      "val": "+0.04%",
       "thr": "±0.3%",
-      "c15": "+0.05%",
-      "c60": "-0.05%",
-      "c180": "+0.03%",
+      "c15": "+0.04%",
+      "c60": "-0.01%",
+      "c180": "+0.00%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": null,
-      "z": 0.4,
-      "volx": 0.2
+      "eff": 0.04,
+      "z": 0.1,
+      "volx": 0.3
     },
     {
       "key": "nq",
       "name": "ناسداك",
       "short": "NQ",
-      "w": 15,
-      "v": 0.08,
-      "th": 0.4,
-      "ratio": 0.21,
-      "val": "+0.08%",
-      "thr": "±0.4%",
-      "c15": "+0.08%",
-      "c60": "+0.05%",
-      "c180": "+0.17%",
+      "w": 60,
+      "v": 0.11,
+      "th": 0.6,
+      "ratio": 0.18,
+      "val": "+0.11%",
+      "thr": "±0.6%",
+      "c15": "+0.05%",
+      "c60": "+0.11%",
+      "c180": "+0.03%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
-      "tone": "flat",
-      "eff": null,
-      "z": 0.2,
-      "volx": 0.2
+      "tone": "bull",
+      "eff": 0.46,
+      "z": 0.4,
+      "volx": 0.3
     },
     {
       "key": "oil",
       "name": "النفط",
       "short": "نفط",
       "w": 180,
-      "v": 0.74,
+      "v": 0.68,
       "th": 2.4,
-      "ratio": 0.31,
-      "val": "+0.74%",
+      "ratio": 0.28,
+      "val": "+0.68%",
       "thr": "±2.4%",
-      "c15": "+0.01%",
-      "c60": "+0.36%",
-      "c180": "+0.74%",
+      "c15": "-0.01%",
+      "c60": "+0.34%",
+      "c180": "+0.68%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": null,
-      "z": 1.5,
-      "volx": 0.3
+      "eff": 0.47,
+      "z": 1.1,
+      "volx": 8.4
     },
     {
       "key": "gold",
       "name": "الذهب",
       "short": "ذهب",
-      "w": 60,
-      "v": 0.13,
-      "th": 0.65,
-      "ratio": 0.2,
-      "val": "+0.13%",
-      "thr": "±0.65%",
-      "c15": "+0.06%",
-      "c60": "+0.13%",
-      "c180": "-0.00%",
+      "w": 15,
+      "v": -0.14,
+      "th": 0.45,
+      "ratio": 0.3,
+      "val": "-0.14%",
+      "thr": "±0.45%",
+      "c15": "-0.14%",
+      "c60": "+0.03%",
+      "c180": "-0.17%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": null,
-      "z": 0.6,
-      "volx": 0.3
+      "eff": 0.06,
+      "z": 0.1,
+      "volx": 0.6
     },
     {
       "key": "dxy",
@@ -886,13 +886,13 @@
       "ratio": 0.06,
       "val": "+0.03%",
       "thr": "±0.5%",
-      "c15": "-0.01%",
+      "c15": "+0.00%",
       "c60": "+0.00%",
       "c180": "+0.03%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": null,
+      "eff": 0.12,
       "z": 0.0,
       "volx": null
     },
@@ -900,61 +900,61 @@
       "key": "jpy",
       "name": "الدولار/الين",
       "short": "ين",
-      "w": 60,
-      "v": -0.05,
-      "th": 0.4,
-      "ratio": 0.13,
-      "val": "-0.05%",
-      "thr": "±0.4%",
-      "c15": "-0.02%",
-      "c60": "-0.05%",
-      "c180": "-0.03%",
+      "w": 180,
+      "v": -0.01,
+      "th": 0.7,
+      "ratio": 0.01,
+      "val": "-0.01%",
+      "thr": "±0.7%",
+      "c15": "-0.00%",
+      "c60": "-0.00%",
+      "c180": "-0.01%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.65,
-      "z": 1.0,
+      "eff": 0.04,
+      "z": 0.0,
       "volx": null
     }
   ],
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-17T05:30:43.033120+00:00",
-        "ok_at": "2026-12-17T05:30:43.033120+00:00"
+        "last_try": "2026-12-17T05:45:42.413388+00:00",
+        "ok_at": "2026-12-17T05:45:42.413388+00:00"
       },
       "fred": {
-        "last_try": "2026-12-17T05:30:43.033120+00:00",
-        "ok_at": "2026-12-17T05:30:43.033120+00:00"
+        "last_try": "2026-12-17T05:45:42.413388+00:00",
+        "ok_at": "2026-12-17T05:45:42.413388+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-17T05:30:43.033120+00:00",
-        "ok_at": "2026-12-17T05:30:43.033120+00:00"
+        "last_try": "2026-12-17T05:45:42.413388+00:00",
+        "ok_at": "2026-12-17T05:45:42.413388+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-17T05:30:43.033120+00:00",
-        "ok_at": "2026-12-17T05:30:43.033120+00:00"
+        "last_try": "2026-12-17T05:45:42.413388+00:00",
+        "ok_at": "2026-12-17T05:45:42.413388+00:00"
       },
       "oil": {
-        "last_try": "2026-12-17T05:30:43.033120+00:00",
-        "ok_at": "2026-12-17T05:30:43.033120+00:00"
+        "last_try": "2026-12-17T05:45:42.413388+00:00",
+        "ok_at": "2026-12-17T05:45:42.413388+00:00"
       },
       "news": {
-        "last_try": "2026-12-17T05:30:43.033120+00:00",
-        "ok_at": "2026-12-17T05:30:43.033120+00:00"
+        "last_try": "2026-12-17T05:45:42.413388+00:00",
+        "ok_at": "2026-12-17T05:45:42.413388+00:00"
       },
       "cot": {
-        "last_try": "2026-12-17T05:30:43.033120+00:00",
-        "ok_at": "2026-12-17T05:30:43.033120+00:00"
+        "last_try": "2026-12-17T05:45:42.413388+00:00",
+        "ok_at": "2026-12-17T05:45:42.413388+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-17T05:30:43.033120+00:00",
+        "last_try": "2026-12-17T05:45:42.413388+00:00",
         "ok_at": "2026-12-16T13:15:46.313762+00:00"
       }
     },
     "last": {
       "state": "warn",
-      "at": "2026-12-17T05:30:43.033120+00:00"
+      "at": "2026-12-17T05:45:42.413388+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 3.7% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -962,17 +962,42 @@
     }
   },
   "week_news": {
-    "at": "2026-12-17T04:30:55.642586+00:00",
+    "at": "2026-12-17T05:45:42.413388+00:00",
     "asset": "es",
     "data": {
+      "fed": {
+        "label": "الفدرالي والفائدة",
+        "items": [
+          {
+            "t": "2026-12-17T01:23:13+00:00",
+            "title": "CRA evaluations show institutions are banking on Native communities",
+            "src": "Federal Reserve Bank of Minneapolis"
+          },
+          {
+            "t": "2026-12-16T22:02:00+00:00",
+            "title": "What Trump's efforts to fire Lisa Cook could mean for Federal Reserve independence",
+            "src": "Michigan Public"
+          },
+          {
+            "t": "2026-12-16T20:36:57+00:00",
+            "title": "Dollar scales new highs on hawkish Fed projections, fresh US data",
+            "src": "Reuters"
+          },
+          {
+            "t": "2026-12-16T20:18:47+00:00",
+            "title": "Oil and gas activity growth eases as costs rise, delivery times lengthen",
+            "src": "Federal Reserve Bank of Dallas"
+          },
+          {
+            "t": "2026-12-16T19:54:35+00:00",
+            "title": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom",
+            "src": "Reuters"
+          }
+        ]
+      },
       "stocks": {
         "label": "الأسهم الأمريكية و S&P 500",
         "items": [
-          {
-            "t": "2026-12-17T01:58:00+00:00",
-            "title": "The Extensive Efforts to Protect Immigration Agents Who Shoot Someone",
-            "src": "WSJ"
-          },
           {
             "t": "2026-12-17T01:00:00+00:00",
             "title": "How Mamdani’s Amazon Delivery Bill Could Reverberate Across America",
@@ -992,6 +1017,11 @@
             "t": "2026-12-16T23:14:02+00:00",
             "title": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
             "src": "CNBC"
+          },
+          {
+            "t": "2026-12-16T21:39:00+00:00",
+            "title": "Wall Street’s Biggest Warning About the Economy Isn’t Coming From Stocks",
+            "src": "Barron's"
           }
         ]
       },
@@ -999,9 +1029,14 @@
         "label": "الشركات الكبرى والأرباح",
         "items": [
           {
-            "t": "2026-12-17T04:07:00+00:00",
-            "title": "Futures Rise Before Lutnick, Micron; Seven Stocks In Buy Areas",
-            "src": "Investor's Business Daily"
+            "t": "2026-12-17T04:20:00+00:00",
+            "title": "Nvidia Faces New York Probe as Chip Export Questions Grow",
+            "src": "news8000.com"
+          },
+          {
+            "t": "2026-12-16T22:23:59+00:00",
+            "title": "Ruhle digs into questions around Nvidia's sales amid SOARING third quarter earnings",
+            "src": "Modern Ghana"
           },
           {
             "t": "2026-12-16T21:34:57+00:00",
@@ -1009,19 +1044,14 @@
             "src": "Howl.Link"
           },
           {
-            "t": "2026-12-16T21:30:46+00:00",
-            "title": "Letitia James, NY Attorney General, Opens Nvidia Investigation",
-            "src": "The New York Times"
-          },
-          {
             "t": "2026-12-16T21:13:10+00:00",
             "title": "Warner to probe Megaspeed parent Century over Nvidia chip smuggling",
             "src": "Quartz"
           },
           {
-            "t": "2026-12-16T21:02:19+00:00",
-            "title": "S&P Tech Is “Supposed to Grow 44%” in Earnings Next Year, per CNBC’s Closing Bell. Can Nvidia, Microsoft Deliver?",
-            "src": "TIKR.com"
+            "t": "2026-12-16T20:29:12+00:00",
+            "title": "New York AG James Launches Probe of Nvidia and Huang Scandal",
+            "src": "Bloomberg.com"
           }
         ]
       },
@@ -1064,6 +1094,11 @@
             "src": "BBC"
           },
           {
+            "t": "2026-12-16T23:18:28+00:00",
+            "title": "US to Scrap Tariffs on Colombia as Ties With Trump Deepen",
+            "src": "Bloomberg.com"
+          },
+          {
             "t": "2026-12-16T21:30:00+00:00",
             "title": "New tariff payments have cost Texas importers $47 billion",
             "src": "Marketplace.org"
@@ -1072,11 +1107,6 @@
             "t": "2026-12-16T21:26:00+00:00",
             "title": "U.S. Treasury Yields Rise Following Flurry of Economic Data; Eurozone Yields Mixed",
             "src": "WSJ"
-          },
-          {
-            "t": "2026-12-16T21:08:25+00:00",
-            "title": "How Edible Arrangements is dealing with the cost of tariffs",
-            "src": "NBC News"
           }
         ]
       },
@@ -1084,34 +1114,32 @@
         "label": "الجيوسياسة والنفط",
         "items": [
           {
+            "t": "2026-12-17T01:25:35+00:00",
+            "title": "Iran Update, December 16, 2026",
+            "src": "Institute for the Study of War"
+          },
+          {
             "t": "2026-12-16T22:19:44+00:00",
             "title": "Russia and Ukraine conduct their biggest prisoner swap of the war as U.S. envoys watch",
             "src": "PBS"
           },
           {
+            "t": "2026-12-16T21:00:02+00:00",
+            "title": "Israeli strike in Syria kills 2 UN peacekeepers, PM voices regret",
+            "src": "AFP.com"
+          },
+          {
             "t": "2026-12-16T20:42:54+00:00",
             "title": "Iran's blockade dilemma: Escalate in Hormuz or risk economic collapse",
             "src": "Al-Monitor"
-          },
-          {
-            "t": "2026-12-16T20:01:15+00:00",
-            "title": "Goldman Sachs sees accelerated energy infrastructure investment following Hormuz disruptions",
-            "src": "Oil & Gas Journal"
-          },
-          {
-            "t": "2026-12-16T18:24:42+00:00",
-            "title": "Alaska projects enormous budget surplus due to Iran war’s high petroleum prices",
-            "src": "Alaska Beacon"
           }
         ]
       }
     },
-    "failed": [
-      "الفدرالي والفائدة"
-    ]
+    "failed": []
   },
   "cal_cache": {
-    "at": "2026-12-17T05:30:43.033120+00:00",
+    "at": "2026-12-17T05:45:42.413388+00:00",
     "events": [
       {
         "title": "FOMC Member Musalem Speaks",
@@ -1719,14 +1747,14 @@
     "US|growth:core-retail-sales-m-m|2026-12-16|1330": {
       "actual": "",
       "status": "awaiting",
-      "attempts": 31,
+      "attempts": 32,
       "title": "Core Retail Sales m/m",
       "time": "2026-12-16T13:30:00+00:00",
       "impact": "High",
       "forecast": "-0.1%",
       "previous": "0.6%",
       "country": "USD",
-      "last_attempt": "2026-12-17T04:45:51.236357+00:00",
+      "last_attempt": "2026-12-17T05:45:42.413388+00:00",
       "note": ""
     },
     "US|retail|mm|2026-11|-|2026-12-16": {
@@ -1737,7 +1765,7 @@
       "source": "FRED",
       "period": "2026-11-01",
       "received_at": "2026-12-16T13:46:16.086473+00:00",
-      "last_attempt": "2026-12-17T02:30:55.185322+00:00",
+      "last_attempt": "2026-12-17T05:45:42.413388+00:00",
       "attempts": 13,
       "title": "Retail Sales m/m",
       "time": "2026-12-16T13:30:00+00:00",
@@ -1823,52 +1851,6 @@
     "kept": 0
   },
   "actuals_log": [
-    {
-      "id": "US|umcsent|level|2026-12|-|2026-12-04",
-      "title": "Prelim UoM Consumer Sentiment",
-      "release_time": "2026-12-04T15:00:00+00:00",
-      "fetched_at": "2026-12-05T12:15:35.294865+00:00",
-      "source": "",
-      "tier": "",
-      "value": "",
-      "period": "",
-      "series": "",
-      "method": "",
-      "raw": null,
-      "stage": "",
-      "stage_ok": null,
-      "prev_revised": "",
-      "basis": "",
-      "forecast": "53.4",
-      "previous": "51.0",
-      "period_check": "لا رقم",
-      "bulletin_check": "",
-      "match": "لا رقم",
-      "note": "FRED لم يُحدَّث بعد (UMCSENT: آخر قراءة 2026-10-01) | لم يُنشر الرقم في عناوين الأخبار بعد"
-    },
-    {
-      "id": "US|mich|level_pct|2026-12|-|2026-12-04",
-      "title": "Prelim UoM Inflation Expectations",
-      "release_time": "2026-12-04T15:00:00+00:00",
-      "fetched_at": "2026-12-05T12:15:35.294865+00:00",
-      "source": "",
-      "tier": "",
-      "value": "",
-      "period": "",
-      "series": "",
-      "method": "",
-      "raw": null,
-      "stage": "",
-      "stage_ok": null,
-      "prev_revised": "",
-      "basis": "",
-      "forecast": "",
-      "previous": "4.3%",
-      "period_check": "لا رقم",
-      "bulletin_check": "",
-      "match": "لا رقم",
-      "note": "FRED لم يُحدَّث بعد (MICH: آخر قراءة 2026-10-01) | لم يُنشر الرقم في عناوين الأخبار بعد"
-    },
     {
       "id": "US|umcsent|level|2026-12|-|2026-12-04",
       "title": "Prelim UoM Consumer Sentiment",
@@ -11022,12 +11004,58 @@
       "bulletin_check": "لم تُقارَن بنشرة الإصدار",
       "match": "مطابقة فترة التقرير",
       "note": "المصدر: FRED (PPIFIS، فترة 2026-11-01) — PPI شهرياً؛ محسوب من سلسلة FRED ولم يُقارَن بنشرة الإصدار، وقد يختلف عنها بكسر عشري"
+    },
+    {
+      "id": "US|retail|mm|2026-11|-|2026-12-16",
+      "title": "Retail Sales m/m",
+      "release_time": "2026-12-16T13:30:00+00:00",
+      "fetched_at": "2026-12-17T05:45:42.413388+00:00",
+      "source": "FRED",
+      "tier": "secondary",
+      "value": "0.0%",
+      "period": "2026-11-01",
+      "series": "RSAFS",
+      "method": "(مؤشر الشهر ÷ مؤشر الشهر السابق − 1) × 100",
+      "raw": 0.006010474253126397,
+      "stage": "",
+      "stage_ok": null,
+      "prev_revised": "",
+      "basis": "محسوب من سلسلة ثانوية",
+      "forecast": "0.0%",
+      "previous": "0.2%",
+      "period_check": "مطابقة فترة التقرير",
+      "bulletin_check": "لم تُقارَن بنشرة الإصدار",
+      "match": "مطابقة فترة التقرير",
+      "note": "المصدر: FRED (RSAFS، فترة 2026-11-01) — مبيعات التجزئة شهرياً؛ محسوب من سلسلة FRED ولم يُقارَن بنشرة الإصدار، وقد يختلف عنها بكسر عشري"
+    },
+    {
+      "id": "US|growth:core-retail-sales-m-m|2026-12-16|1330",
+      "title": "Core Retail Sales m/m",
+      "release_time": "2026-12-16T13:30:00+00:00",
+      "fetched_at": "2026-12-17T05:45:42.413388+00:00",
+      "source": "",
+      "tier": "",
+      "value": "",
+      "period": "",
+      "series": "",
+      "method": "",
+      "raw": null,
+      "stage": "",
+      "stage_ok": null,
+      "prev_revised": "",
+      "basis": "",
+      "forecast": "-0.1%",
+      "previous": "0.6%",
+      "period_check": "لا رقم",
+      "bulletin_check": "",
+      "match": "لا رقم",
+      "note": ""
     }
   ],
-  "last_publish_ok": "2026-12-17T05:30:43.033120+00:00",
+  "last_publish_ok": "2026-12-17T05:45:42.413388+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-17T05:31:08.513218+00:00"
+    "at": "2026-12-17T05:46:13.980347+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -11213,8 +11241,8 @@
     },
     "fred": {
       "ok": true,
-      "detail": "2 سلسلة",
-      "at": "2026-12-17T05:15:51.818454+00:00"
+      "detail": "1 سلسلة",
+      "at": "2026-12-17T05:45:42.413388+00:00"
     },
     "alfred": {
       "ok": false,
@@ -11234,12 +11262,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-17T05:30:43.033120+00:00",
-    "ok_at": "2026-12-17T05:30:43.033120+00:00",
+    "at": "2026-12-17T05:45:42.413388+00:00",
+    "ok_at": "2026-12-17T05:45:42.413388+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-17T05:30:43.033120+00:00",
+    "at": "2026-12-17T05:45:42.413388+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
