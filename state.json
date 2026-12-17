@@ -817,103 +817,23 @@
   ],
   "pulse": [
     {
-      "key": "es",
-      "name": "ES",
-      "short": "ES",
-      "w": 60,
-      "v": -0.28,
-      "th": 0.45,
-      "ratio": 0.62,
-      "val": "-0.28%",
-      "thr": "±0.45%",
-      "c15": "-0.04%",
-      "c60": "-0.28%",
-      "c180": "+0.02%",
-      "confirmed": false,
-      "why": "لم يتجاوز الحد",
-      "tone": "bear",
-      "eff": 0.64,
-      "z": 1.2,
-      "volx": 0.2
-    },
-    {
-      "key": "nq",
-      "name": "ناسداك",
-      "short": "NQ",
-      "w": 60,
-      "v": -0.55,
-      "th": 0.6,
-      "ratio": 0.92,
-      "val": "-0.55%",
-      "thr": "±0.6%",
-      "c15": "+0.05%",
-      "c60": "-0.55%",
-      "c180": "-0.21%",
-      "confirmed": false,
-      "why": "لم يتجاوز الحد",
-      "tone": "bear",
-      "eff": 0.67,
-      "z": 1.6,
-      "volx": 0.3
-    },
-    {
-      "key": "oil",
-      "name": "النفط",
-      "short": "نفط",
-      "w": 15,
-      "v": 0.06,
-      "th": 0.9,
-      "ratio": 0.07,
-      "val": "+0.06%",
-      "thr": "±0.9%",
-      "c15": "+0.06%",
-      "c60": "+0.04%",
-      "c180": "+0.00%",
-      "confirmed": false,
-      "why": "لم يتجاوز الحد",
-      "tone": "flat",
-      "eff": 0.09,
-      "z": 0.1,
-      "volx": 0.3
-    },
-    {
-      "key": "gold",
-      "name": "الذهب",
-      "short": "ذهب",
-      "w": 60,
-      "v": -0.28,
-      "th": 0.65,
-      "ratio": 0.43,
-      "val": "-0.28%",
-      "thr": "±0.65%",
-      "c15": "+0.02%",
-      "c60": "-0.28%",
-      "c180": "-0.39%",
-      "confirmed": false,
-      "why": "لم يتجاوز الحد",
-      "tone": "flat",
-      "eff": 0.64,
-      "z": 1.0,
-      "volx": 0.4
-    },
-    {
       "key": "dxy",
       "name": "الدولار DXY",
       "short": "دولار",
       "w": 15,
-      "v": 0.02,
+      "v": -0.05,
       "th": 0.18,
-      "ratio": 0.14,
-      "val": "+0.02%",
+      "ratio": 0.25,
+      "val": "-0.05%",
       "thr": "±0.18%",
-      "c15": "+0.02%",
-      "c60": "+0.04%",
-      "c180": "-0.02%",
+      "c15": "-0.05%",
+      "c60": "-0.02%",
+      "c180": "-0.03%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.53,
-      "z": 0.4,
+      "eff": 0.23,
+      "z": 0.2,
       "volx": null
     },
     {
@@ -923,16 +843,16 @@
       "w": 60,
       "v": -0.03,
       "th": 0.4,
-      "ratio": 0.06,
+      "ratio": 0.08,
       "val": "-0.03%",
       "thr": "±0.4%",
       "c15": "-0.01%",
       "c60": "-0.03%",
-      "c180": "+0.03%",
+      "c180": "+0.02%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.34,
+      "eff": 0.48,
       "z": 0.4,
       "volx": null
     }
@@ -940,41 +860,41 @@
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-17T22:30:42.288034+00:00",
-        "ok_at": "2026-12-17T22:30:42.288034+00:00"
+        "last_try": "2026-12-17T22:45:37.601727+00:00",
+        "ok_at": "2026-12-17T22:45:37.601727+00:00"
       },
       "fred": {
-        "last_try": "2026-12-17T22:30:42.288034+00:00",
-        "ok_at": "2026-12-17T22:30:42.288034+00:00"
+        "last_try": "2026-12-17T22:45:37.601727+00:00",
+        "ok_at": "2026-12-17T22:45:37.601727+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-17T22:30:42.288034+00:00",
-        "ok_at": "2026-12-17T22:30:42.288034+00:00"
+        "last_try": "2026-12-17T22:45:37.601727+00:00",
+        "ok_at": "2026-12-17T22:45:37.601727+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-17T22:30:42.288034+00:00",
-        "ok_at": "2026-12-17T22:30:42.288034+00:00"
+        "last_try": "2026-12-17T22:45:37.601727+00:00",
+        "ok_at": "2026-12-17T22:45:37.601727+00:00"
       },
       "oil": {
-        "last_try": "2026-12-17T22:30:42.288034+00:00",
-        "ok_at": "2026-12-17T22:30:42.288034+00:00"
+        "last_try": "2026-12-17T22:45:37.601727+00:00",
+        "ok_at": "2026-12-17T22:45:37.601727+00:00"
       },
       "news": {
-        "last_try": "2026-12-17T22:30:42.288034+00:00",
-        "ok_at": "2026-12-17T22:30:42.288034+00:00"
+        "last_try": "2026-12-17T22:45:37.601727+00:00",
+        "ok_at": "2026-12-17T22:45:37.601727+00:00"
       },
       "cot": {
-        "last_try": "2026-12-17T22:30:42.288034+00:00",
-        "ok_at": "2026-12-17T22:30:42.288034+00:00"
+        "last_try": "2026-12-17T22:45:37.601727+00:00",
+        "ok_at": "2026-12-17T22:45:37.601727+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-17T22:30:42.288034+00:00",
-        "ok_at": "2026-12-17T22:30:42.288034+00:00"
+        "last_try": "2026-12-17T22:45:37.601727+00:00",
+        "ok_at": "2026-12-17T22:45:37.601727+00:00"
       }
     },
     "last": {
       "state": "ok",
-      "at": "2026-12-17T22:30:42.288034+00:00"
+      "at": "2026-12-17T22:45:37.601727+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 3.7% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -982,36 +902,36 @@
     }
   },
   "week_news": {
-    "at": "2026-12-17T21:30:58.919492+00:00",
+    "at": "2026-12-17T22:45:37.601727+00:00",
     "asset": "es",
     "data": {
-      "fed": {
-        "label": "الفدرالي والفائدة",
+      "stocks": {
+        "label": "الأسهم الأمريكية و S&P 500",
         "items": [
           {
-            "t": "2026-12-17T20:28:56+00:00",
-            "title": "Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt",
+            "t": "2026-12-17T22:04:40+00:00",
+            "title": "COMMENTARY: TRADING DAY Nvidia supercharges Wall Street surge",
             "src": "Reuters"
           },
           {
-            "t": "2026-12-17T19:43:09+00:00",
-            "title": "Tenth District Manufacturing Activity Continued to Increase in December",
-            "src": "Kansas City Fed"
+            "t": "2026-12-17T21:46:40+00:00",
+            "title": "Micron beats Wall Street estimates on revenue and earnings",
+            "src": "CNBC"
           },
           {
-            "t": "2026-12-17T19:08:37+00:00",
-            "title": "Gold rises from two-week low as dollar eases, Fed outlook caps gains",
-            "src": "Reuters"
+            "t": "2026-12-17T21:37:52+00:00",
+            "title": "Howard Lutnick’s testimony leaves senators frustrated, but Wall Street relieved",
+            "src": "NBC News"
           },
           {
-            "t": "2026-12-17T17:56:45+00:00",
-            "title": "Fed officials united on inflation fight, but keeping rate view cards close",
-            "src": "Reuters"
+            "t": "2026-12-17T20:39:00+00:00",
+            "title": "Oil Extends Rally as Iran Steps Up Attacks on Shipping",
+            "src": "WSJ"
           },
           {
-            "t": "2026-12-17T16:30:05+00:00",
-            "title": "The Money Supply and Its Evolving Role in Viewing Inflation",
-            "src": "Federal Reserve Bank of Atlanta"
+            "t": "2026-12-17T19:39:00+00:00",
+            "title": "The S&P 500 Could Do Something in December It Hasn't Done in 85 Years. Here’s What That Means for Investors",
+            "src": "Nasdaq"
           }
         ]
       },
@@ -1019,9 +939,9 @@
         "label": "الشركات الكبرى والأرباح",
         "items": [
           {
-            "t": "2026-12-17T21:19:27+00:00",
-            "title": "Microsoft Skipped Copilot Seat Count in October Earnings",
-            "src": "The Defiant"
+            "t": "2026-12-17T22:01:44+00:00",
+            "title": "Jacky Liang murder case, G20 deals, Nvidia probe: 7 US-China relations reads",
+            "src": "South China Morning Post"
           },
           {
             "t": "2026-12-17T21:18:00+00:00",
@@ -1039,39 +959,9 @@
             "src": "Yahoo Finance"
           },
           {
-            "t": "2026-12-17T17:46:37+00:00",
-            "title": "Nvidia Fallout Prompts Key House Democrat Probe of FBI, DOJ",
-            "src": "Bloomberg.com"
-          }
-        ]
-      },
-      "macro": {
-        "label": "الاقتصاد والبيانات",
-        "items": [
-          {
-            "t": "2026-12-17T19:54:21+00:00",
-            "title": "2025 GDP down in the Fort Smith region, personal income rises",
-            "src": "Talk Business & Politics"
-          },
-          {
-            "t": "2026-12-17T18:27:06+00:00",
-            "title": "Egypt central bank holds rates steady as inflation accelerates",
-            "src": "Reuters"
-          },
-          {
-            "t": "2026-12-17T18:22:30+00:00",
-            "title": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war",
-            "src": "ABC News - Breaking News, Latest News and Videos"
-          },
-          {
-            "t": "2026-12-17T17:36:34+00:00",
-            "title": "ECB raises rates and opens door to further hike as inflation rises",
-            "src": "Reuters"
-          },
-          {
-            "t": "2026-12-17T17:12:52+00:00",
-            "title": "Traders brace for more rate hikes as ECB and BoE flag inflation risks",
-            "src": "Reuters"
+            "t": "2026-12-17T20:55:35+00:00",
+            "title": "Nvidia Stock Now Trades at 8.3 Times Forward Earnings: Is NVDA Undervalued?",
+            "src": "CryptoRank"
           }
         ]
       },
@@ -1104,6 +994,16 @@
         "label": "الجيوسياسة والنفط",
         "items": [
           {
+            "t": "2026-12-17T21:16:00+00:00",
+            "title": "Wright claims US in talks to send crude oil to China for refining",
+            "src": "The Hill"
+          },
+          {
+            "t": "2026-12-17T20:41:45+00:00",
+            "title": "The Year in Sanctions, Risk, and Compliance: Experts dish on China export controls, Iran war, Nvidia, more",
+            "src": "Kharon"
+          },
+          {
             "t": "2026-12-17T20:01:35+00:00",
             "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns",
             "src": "Reuters"
@@ -1112,26 +1012,17 @@
             "t": "2026-12-17T19:48:29+00:00",
             "title": "Iran attacks most tankers in single day since start of war",
             "src": "Al Jazeera"
-          },
-          {
-            "t": "2026-12-17T18:40:11+00:00",
-            "title": "Iran hits at least eight oil tankers in a day, sources say",
-            "src": "Reuters"
-          },
-          {
-            "t": "2026-12-17T18:15:56+00:00",
-            "title": "EU adopts new Russia sanctions package targeting athletes and crypto",
-            "src": "Reuters"
           }
         ]
       }
     },
     "failed": [
-      "الأسهم الأمريكية و S&P 500"
+      "الفدرالي والفائدة",
+      "الاقتصاد والبيانات"
     ]
   },
   "cal_cache": {
-    "at": "2026-12-17T22:30:42.288034+00:00",
+    "at": "2026-12-17T22:45:37.601727+00:00",
     "events": [
       {
         "title": "FOMC Member Musalem Speaks",
@@ -11034,10 +10925,10 @@
       "note": "المصدر: EIA (واجهة رسمية)"
     }
   ],
-  "last_publish_ok": "2026-12-17T22:30:42.288034+00:00",
+  "last_publish_ok": "2026-12-17T22:45:37.601727+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-17T22:31:40.682525+00:00"
+    "at": "2026-12-17T22:46:06.813959+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -11244,12 +11135,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-17T22:30:42.288034+00:00",
-    "ok_at": "2026-12-17T22:30:42.288034+00:00",
+    "at": "2026-12-17T22:45:37.601727+00:00",
+    "ok_at": "2026-12-17T22:45:37.601727+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-17T22:30:42.288034+00:00",
+    "at": "2026-12-17T22:45:37.601727+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
