@@ -801,98 +801,98 @@
       "name": "ES",
       "short": "ES",
       "w": 180,
-      "v": 0.45,
+      "v": 0.43,
       "th": 0.8,
-      "ratio": 0.56,
-      "val": "+0.45%",
+      "ratio": 0.54,
+      "val": "+0.43%",
       "thr": "±0.8%",
-      "c15": "+0.02%",
-      "c60": "-0.02%",
-      "c180": "+0.45%",
+      "c15": "+0.00%",
+      "c60": "+0.03%",
+      "c180": "+0.43%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "bull",
-      "eff": 0.06,
+      "eff": 0.09,
       "z": 0.1,
-      "volx": 0.5
+      "volx": 0.3
     },
     {
       "key": "nq",
       "name": "ناسداك",
       "short": "NQ",
       "w": 180,
-      "v": 0.73,
+      "v": 0.7,
       "th": 1.0,
-      "ratio": 0.73,
-      "val": "+0.73%",
+      "ratio": 0.7,
+      "val": "+0.70%",
       "thr": "±1%",
-      "c15": "+0.01%",
-      "c60": "-0.03%",
-      "c180": "+0.73%",
+      "c15": "+0.03%",
+      "c60": "+0.07%",
+      "c180": "+0.70%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "bull",
-      "eff": 0.05,
-      "z": 0.1,
-      "volx": 0.4
+      "eff": 0.13,
+      "z": 0.2,
+      "volx": 0.3
     },
     {
       "key": "oil",
       "name": "النفط",
       "short": "نفط",
       "w": 180,
-      "v": 1.25,
+      "v": 1.24,
       "th": 2.4,
       "ratio": 0.52,
-      "val": "+1.25%",
+      "val": "+1.24%",
       "thr": "±2.4%",
-      "c15": "-0.01%",
-      "c60": "+0.20%",
-      "c180": "+1.25%",
+      "c15": "-0.03%",
+      "c60": "+0.08%",
+      "c180": "+1.24%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.26,
-      "z": 0.5,
-      "volx": 0.7
+      "eff": 0.14,
+      "z": 0.2,
+      "volx": 0.8
     },
     {
       "key": "gold",
       "name": "الذهب",
       "short": "ذهب",
-      "w": 60,
-      "v": 0.2,
-      "th": 0.65,
-      "ratio": 0.31,
-      "val": "+0.20%",
-      "thr": "±0.65%",
-      "c15": "+0.11%",
-      "c60": "+0.20%",
-      "c180": "+0.36%",
+      "w": 180,
+      "v": 0.52,
+      "th": 1.2,
+      "ratio": 0.43,
+      "val": "+0.52%",
+      "thr": "±1.2%",
+      "c15": "-0.04%",
+      "c60": "+0.10%",
+      "c180": "+0.52%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.29,
-      "z": 0.7,
-      "volx": 0.3
+      "eff": 0.17,
+      "z": 0.3,
+      "volx": 0.4
     },
     {
       "key": "dxy",
       "name": "الدولار DXY",
       "short": "دولار",
       "w": 60,
-      "v": -0.03,
+      "v": -0.02,
       "th": 0.28,
-      "ratio": 0.1,
-      "val": "-0.03%",
+      "ratio": 0.08,
+      "val": "-0.02%",
       "thr": "±0.28%",
-      "c15": "-0.02%",
-      "c60": "-0.03%",
-      "c180": "-0.05%",
+      "c15": "+0.00%",
+      "c60": "-0.02%",
+      "c180": "-0.02%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.31,
+      "eff": 0.34,
       "z": 0.3,
       "volx": null
     },
@@ -903,58 +903,58 @@
       "w": 180,
       "v": 0.05,
       "th": 0.7,
-      "ratio": 0.08,
+      "ratio": 0.07,
       "val": "+0.05%",
       "thr": "±0.7%",
-      "c15": "-0.01%",
+      "c15": "+0.01%",
       "c60": "+0.01%",
       "c180": "+0.05%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.08,
-      "z": 0.1,
+      "eff": 0.13,
+      "z": 0.2,
       "volx": null
     }
   ],
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-17T04:15:35.342135+00:00",
-        "ok_at": "2026-12-17T04:15:35.342135+00:00"
+        "last_try": "2026-12-17T04:30:55.642586+00:00",
+        "ok_at": "2026-12-17T04:30:55.642586+00:00"
       },
       "fred": {
-        "last_try": "2026-12-17T04:15:35.342135+00:00",
-        "ok_at": "2026-12-17T04:15:35.342135+00:00"
+        "last_try": "2026-12-17T04:30:55.642586+00:00",
+        "ok_at": "2026-12-17T04:30:55.642586+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-17T04:15:35.342135+00:00",
-        "ok_at": "2026-12-17T04:15:35.342135+00:00"
+        "last_try": "2026-12-17T04:30:55.642586+00:00",
+        "ok_at": "2026-12-17T04:30:55.642586+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-17T04:15:35.342135+00:00",
-        "ok_at": "2026-12-17T04:15:35.342135+00:00"
+        "last_try": "2026-12-17T04:30:55.642586+00:00",
+        "ok_at": "2026-12-17T04:30:55.642586+00:00"
       },
       "oil": {
-        "last_try": "2026-12-17T04:15:35.342135+00:00",
-        "ok_at": "2026-12-17T04:15:35.342135+00:00"
+        "last_try": "2026-12-17T04:30:55.642586+00:00",
+        "ok_at": "2026-12-17T04:30:55.642586+00:00"
       },
       "news": {
-        "last_try": "2026-12-17T04:15:35.342135+00:00",
-        "ok_at": "2026-12-17T04:15:35.342135+00:00"
+        "last_try": "2026-12-17T04:30:55.642586+00:00",
+        "ok_at": "2026-12-17T04:30:55.642586+00:00"
       },
       "cot": {
-        "last_try": "2026-12-17T04:15:35.342135+00:00",
-        "ok_at": "2026-12-17T04:15:35.342135+00:00"
+        "last_try": "2026-12-17T04:30:55.642586+00:00",
+        "ok_at": "2026-12-17T04:30:55.642586+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-17T04:15:35.342135+00:00",
+        "last_try": "2026-12-17T04:30:55.642586+00:00",
         "ok_at": "2026-12-16T13:15:46.313762+00:00"
       }
     },
     "last": {
       "state": "warn",
-      "at": "2026-12-17T04:15:35.342135+00:00"
+      "at": "2026-12-17T04:30:55.642586+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 3.7% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -962,46 +962,21 @@
     }
   },
   "week_news": {
-    "at": "2026-12-17T03:15:50.347773+00:00",
+    "at": "2026-12-17T04:30:55.642586+00:00",
     "asset": "es",
     "data": {
-      "fed": {
-        "label": "الفدرالي والفائدة",
-        "items": [
-          {
-            "t": "2026-12-16T20:36:57+00:00",
-            "title": "Dollar scales new highs on hawkish Fed projections, fresh US data",
-            "src": "Reuters"
-          },
-          {
-            "t": "2026-12-16T20:18:47+00:00",
-            "title": "Oil and gas activity growth eases as costs rise, delivery times lengthen",
-            "src": "Federal Reserve Bank of Dallas"
-          },
-          {
-            "t": "2026-12-16T19:54:35+00:00",
-            "title": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom",
-            "src": "Reuters"
-          },
-          {
-            "t": "2026-12-16T19:44:12+00:00",
-            "title": "Steady Growth in Farm Debt at Agricultural Banks",
-            "src": "Kansas City Fed"
-          },
-          {
-            "t": "2026-12-16T17:15:29+00:00",
-            "title": "The Fed's \"family fight,\" in two speeches",
-            "src": "Axios"
-          }
-        ]
-      },
       "stocks": {
         "label": "الأسهم الأمريكية و S&P 500",
         "items": [
           {
-            "t": "2026-12-17T01:57:11+00:00",
-            "title": "Stocks rally ahead on cues from Wall Street, central banks loom",
-            "src": "Reuters"
+            "t": "2026-12-17T01:58:00+00:00",
+            "title": "The Extensive Efforts to Protect Immigration Agents Who Shoot Someone",
+            "src": "WSJ"
+          },
+          {
+            "t": "2026-12-17T01:00:00+00:00",
+            "title": "How Mamdani’s Amazon Delivery Bill Could Reverberate Across America",
+            "src": "WSJ"
           },
           {
             "t": "2026-12-17T00:14:49+00:00",
@@ -1017,11 +992,6 @@
             "t": "2026-12-16T23:14:02+00:00",
             "title": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
             "src": "CNBC"
-          },
-          {
-            "t": "2026-12-16T23:09:10+00:00",
-            "title": "Exclusive | Vance, in Interview, Warns of ‘Revolution’ if GOP Doesn’t Embrace Populism",
-            "src": "WSJ"
           }
         ]
       },
@@ -1029,14 +999,9 @@
         "label": "الشركات الكبرى والأرباح",
         "items": [
           {
-            "t": "2026-12-17T00:57:00+00:00",
-            "title": "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
+            "t": "2026-12-17T04:07:00+00:00",
+            "title": "Futures Rise Before Lutnick, Micron; Seven Stocks In Buy Areas",
             "src": "Investor's Business Daily"
-          },
-          {
-            "t": "2026-12-16T22:23:59+00:00",
-            "title": "Ruhle digs into questions around Nvidia's sales amid SOARING third quarter earnings",
-            "src": "Modern Ghana"
           },
           {
             "t": "2026-12-16T21:34:57+00:00",
@@ -1052,6 +1017,11 @@
             "t": "2026-12-16T21:13:10+00:00",
             "title": "Warner to probe Megaspeed parent Century over Nvidia chip smuggling",
             "src": "Quartz"
+          },
+          {
+            "t": "2026-12-16T21:02:19+00:00",
+            "title": "S&P Tech Is “Supposed to Grow 44%” in Earnings Next Year, per CNBC’s Closing Bell. Can Nvidia, Microsoft Deliver?",
+            "src": "TIKR.com"
           }
         ]
       },
@@ -1062,11 +1032,6 @@
             "t": "2026-12-16T23:24:35+00:00",
             "title": "Ifo Cuts German Growth Forecasts as Iran War Fuels Inflation",
             "src": "WSJ"
-          },
-          {
-            "t": "2026-12-16T20:29:00+00:00",
-            "title": "ODU report: Virginia’s economic growth expected to slow in 2026 as inflation, interest rates set to rise early 2027",
-            "src": "13newsnow.com"
           },
           {
             "t": "2026-12-16T16:58:17+00:00",
@@ -1082,6 +1047,11 @@
             "t": "2026-12-16T15:54:38+00:00",
             "title": "Trump Corruption and Climate Inflation",
             "src": "Center for Economic and Policy Research"
+          },
+          {
+            "t": "2026-12-16T14:41:00+00:00",
+            "title": "Fed’s Bowman: I Am More Focused on Upside Risks to Inflation",
+            "src": "WSJ"
           }
         ]
       },
@@ -1094,11 +1064,6 @@
             "src": "BBC"
           },
           {
-            "t": "2026-12-16T23:18:28+00:00",
-            "title": "US Lifts Tariffs on Colombian Goods as Ties With Trump Deepen",
-            "src": "Bloomberg.com"
-          },
-          {
             "t": "2026-12-16T21:30:00+00:00",
             "title": "New tariff payments have cost Texas importers $47 billion",
             "src": "Marketplace.org"
@@ -1107,6 +1072,11 @@
             "t": "2026-12-16T21:26:00+00:00",
             "title": "U.S. Treasury Yields Rise Following Flurry of Economic Data; Eurozone Yields Mixed",
             "src": "WSJ"
+          },
+          {
+            "t": "2026-12-16T21:08:25+00:00",
+            "title": "How Edible Arrangements is dealing with the cost of tariffs",
+            "src": "NBC News"
           }
         ]
       },
@@ -1136,10 +1106,12 @@
         ]
       }
     },
-    "failed": []
+    "failed": [
+      "الفدرالي والفائدة"
+    ]
   },
   "cal_cache": {
-    "at": "2026-12-17T04:15:35.342135+00:00",
+    "at": "2026-12-17T04:30:55.642586+00:00",
     "events": [
       {
         "title": "FOMC Member Musalem Speaks",
@@ -11052,10 +11024,10 @@
       "note": ""
     }
   ],
-  "last_publish_ok": "2026-12-17T04:15:35.342135+00:00",
+  "last_publish_ok": "2026-12-17T04:30:55.642586+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-17T04:16:03.438725+00:00"
+    "at": "2026-12-17T04:31:22.672795+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -11262,12 +11234,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-17T04:15:35.342135+00:00",
-    "ok_at": "2026-12-17T04:15:35.342135+00:00",
+    "at": "2026-12-17T04:30:55.642586+00:00",
+    "ok_at": "2026-12-17T04:30:55.642586+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-17T04:15:35.342135+00:00",
+    "at": "2026-12-17T04:30:55.642586+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
