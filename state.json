@@ -939,41 +939,41 @@
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-19T17:01:10.261362+00:00",
-        "ok_at": "2026-12-19T17:01:10.261362+00:00"
+        "last_try": "2026-12-19T17:15:59.266655+00:00",
+        "ok_at": "2026-12-19T17:15:59.266655+00:00"
       },
       "fred": {
-        "last_try": "2026-12-19T17:01:10.261362+00:00",
-        "ok_at": "2026-12-19T17:01:10.261362+00:00"
+        "last_try": "2026-12-19T17:15:59.266655+00:00",
+        "ok_at": "2026-12-19T17:15:59.266655+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-19T17:01:10.261362+00:00",
-        "ok_at": "2026-12-19T17:01:10.261362+00:00"
+        "last_try": "2026-12-19T17:15:59.266655+00:00",
+        "ok_at": "2026-12-19T17:15:59.266655+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-19T17:01:10.261362+00:00",
-        "ok_at": "2026-12-19T17:01:10.261362+00:00"
+        "last_try": "2026-12-19T17:15:59.266655+00:00",
+        "ok_at": "2026-12-19T17:15:59.266655+00:00"
       },
       "oil": {
-        "last_try": "2026-12-19T17:01:10.261362+00:00",
-        "ok_at": "2026-12-19T17:01:10.261362+00:00"
+        "last_try": "2026-12-19T17:15:59.266655+00:00",
+        "ok_at": "2026-12-19T17:15:59.266655+00:00"
       },
       "news": {
-        "last_try": "2026-12-19T17:01:10.261362+00:00",
-        "ok_at": "2026-12-19T17:01:10.261362+00:00"
+        "last_try": "2026-12-19T17:15:59.266655+00:00",
+        "ok_at": "2026-12-19T17:15:59.266655+00:00"
       },
       "cot": {
-        "last_try": "2026-12-19T17:01:10.261362+00:00",
-        "ok_at": "2026-12-19T17:01:10.261362+00:00"
+        "last_try": "2026-12-19T17:15:59.266655+00:00",
+        "ok_at": "2026-12-19T17:15:59.266655+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-19T17:01:10.261362+00:00",
+        "last_try": "2026-12-19T17:15:59.266655+00:00",
         "ok_at": "2026-12-18T14:45:48.545309+00:00"
       }
     },
     "last": {
       "state": "warn",
-      "at": "2026-12-19T17:01:10.261362+00:00"
+      "at": "2026-12-19T17:15:59.266655+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 2.6% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -1077,7 +1077,7 @@
     ]
   },
   "cal_cache": {
-    "at": "2026-12-19T17:01:10.261362+00:00",
+    "at": "2026-12-19T17:15:59.266655+00:00",
     "events": [
       {
         "title": "FOMC Member Musalem Speaks",
@@ -1672,28 +1672,28 @@
     "US|umcsent|level|2026-12|-|2026-12-18": {
       "actual": "",
       "status": "awaiting",
-      "attempts": 30,
+      "attempts": 31,
       "title": "Revised UoM Consumer Sentiment",
       "time": "2026-12-18T15:00:00+00:00",
       "impact": "Medium",
       "forecast": "55.8",
       "previous": "55.7",
       "country": "USD",
-      "last_attempt": "2026-12-19T16:15:41.753457+00:00",
-      "note": ""
+      "last_attempt": "2026-12-19T17:15:59.266655+00:00",
+      "note": "FRED لم يُحدَّث بعد (UMCSENT: آخر قراءة 2026-11-01) | لم يُنشر الرقم في عناوين الأخبار بعد"
     },
     "US|mich|level_pct|2026-12|-|2026-12-18": {
       "actual": "",
       "status": "awaiting",
-      "attempts": 30,
+      "attempts": 31,
       "title": "Revised UoM Inflation Expectations",
       "time": "2026-12-18T15:00:00+00:00",
       "impact": "Medium",
       "forecast": "",
       "previous": "3.5%",
       "country": "USD",
-      "last_attempt": "2026-12-19T16:15:41.753457+00:00",
-      "note": ""
+      "last_attempt": "2026-12-19T17:15:59.266655+00:00",
+      "note": "FRED لم يُحدَّث بعد (MICH: آخر قراءة 2026-11-01) | لم يُنشر الرقم في عناوين الأخبار بعد"
     }
   },
   "stats": {
@@ -1710,52 +1710,6 @@
     "kept": 0
   },
   "actuals_log": [
-    {
-      "id": "US|umcsent|level|2026-12|-|2026-12-04",
-      "title": "Prelim UoM Consumer Sentiment",
-      "release_time": "2026-12-04T15:00:00+00:00",
-      "fetched_at": "2026-12-10T16:00:59.943026+00:00",
-      "source": "",
-      "tier": "",
-      "value": "",
-      "period": "",
-      "series": "",
-      "method": "",
-      "raw": null,
-      "stage": "",
-      "stage_ok": null,
-      "prev_revised": "",
-      "basis": "",
-      "forecast": "53.4",
-      "previous": "51.0",
-      "period_check": "لا رقم",
-      "bulletin_check": "",
-      "match": "لا رقم",
-      "note": "FRED لم يُحدَّث بعد (UMCSENT: آخر قراءة 2026-10-01) | لم يُنشر الرقم في عناوين الأخبار بعد"
-    },
-    {
-      "id": "US|mich|level_pct|2026-12|-|2026-12-04",
-      "title": "Prelim UoM Inflation Expectations",
-      "release_time": "2026-12-04T15:00:00+00:00",
-      "fetched_at": "2026-12-10T16:00:59.943026+00:00",
-      "source": "",
-      "tier": "",
-      "value": "",
-      "period": "",
-      "series": "",
-      "method": "",
-      "raw": null,
-      "stage": "",
-      "stage_ok": null,
-      "prev_revised": "",
-      "basis": "",
-      "forecast": "",
-      "previous": "4.3%",
-      "period_check": "لا رقم",
-      "bulletin_check": "",
-      "match": "لا رقم",
-      "note": "FRED لم يُحدَّث بعد (MICH: آخر قراءة 2026-10-01) | لم يُنشر الرقم في عناوين الأخبار بعد"
-    },
     {
       "id": "US|rate:federal-funds-rate|2026-12-09|1900",
       "title": "Federal Funds Rate",
@@ -10909,12 +10863,58 @@
       "bulletin_check": "",
       "match": "لا رقم",
       "note": ""
+    },
+    {
+      "id": "US|umcsent|level|2026-12|-|2026-12-18",
+      "title": "Revised UoM Consumer Sentiment",
+      "release_time": "2026-12-18T15:00:00+00:00",
+      "fetched_at": "2026-12-19T17:15:59.266655+00:00",
+      "source": "",
+      "tier": "",
+      "value": "",
+      "period": "",
+      "series": "",
+      "method": "",
+      "raw": null,
+      "stage": "",
+      "stage_ok": null,
+      "prev_revised": "",
+      "basis": "",
+      "forecast": "55.8",
+      "previous": "55.7",
+      "period_check": "لا رقم",
+      "bulletin_check": "",
+      "match": "لا رقم",
+      "note": "FRED لم يُحدَّث بعد (UMCSENT: آخر قراءة 2026-11-01) | لم يُنشر الرقم في عناوين الأخبار بعد"
+    },
+    {
+      "id": "US|mich|level_pct|2026-12|-|2026-12-18",
+      "title": "Revised UoM Inflation Expectations",
+      "release_time": "2026-12-18T15:00:00+00:00",
+      "fetched_at": "2026-12-19T17:15:59.266655+00:00",
+      "source": "",
+      "tier": "",
+      "value": "",
+      "period": "",
+      "series": "",
+      "method": "",
+      "raw": null,
+      "stage": "",
+      "stage_ok": null,
+      "prev_revised": "",
+      "basis": "",
+      "forecast": "",
+      "previous": "3.5%",
+      "period_check": "لا رقم",
+      "bulletin_check": "",
+      "match": "لا رقم",
+      "note": "FRED لم يُحدَّث بعد (MICH: آخر قراءة 2026-11-01) | لم يُنشر الرقم في عناوين الأخبار بعد"
     }
   ],
-  "last_publish_ok": "2026-12-19T17:01:10.261362+00:00",
+  "last_publish_ok": "2026-12-19T17:15:59.266655+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-19T17:01:33.851526+00:00"
+    "at": "2026-12-19T17:16:22.645533+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -11101,7 +11101,7 @@
     "fred": {
       "ok": true,
       "detail": "2 سلسلة",
-      "at": "2026-12-19T16:15:41.753457+00:00"
+      "at": "2026-12-19T17:15:59.266655+00:00"
     },
     "alfred": {
       "ok": false,
@@ -11121,12 +11121,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-19T17:01:10.261362+00:00",
-    "ok_at": "2026-12-19T17:01:10.261362+00:00",
+    "at": "2026-12-19T17:15:59.266655+00:00",
+    "ok_at": "2026-12-19T17:15:59.266655+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-19T17:01:10.261362+00:00",
+    "at": "2026-12-19T17:15:59.266655+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
