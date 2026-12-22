@@ -32,10 +32,11 @@ FOMC_2026 = ["2026-01-28", "2026-03-18", "2026-04-29", "2026-06-17", "2026-07-29
              "2026-09-16", "2026-10-28", "2026-12-09"]
 
 # أوزان الركائز في الميل العام
-PILLAR_W = {"inflation": 0.26, "labor": 0.24, "growth": 0.08, "fincond": 0.12, "energy": 0.03, "taylor": 0.11,
-            "dots": 0.12, "fiscal": 0.04}
+# قاعدة تايلور بوزن 0: الكتاب يعدّها «سؤالاً لا إشارة» ولا وزن منشوراً لها في قرار الفدرالي؛ تُعرض للمقارنة فقط.
+PILLAR_W = {"inflation": 0.31, "labor": 0.28, "growth": 0.08, "fincond": 0.12, "energy": 0.03, "taylor": 0.0,
+            "dots": 0.14, "fiscal": 0.04}
 PILLAR_NAMES = {"inflation": "التضخم", "labor": "سوق العمل", "growth": "النمو", "fincond": "الظروف المالية",
-                "energy": "الطاقة", "taylor": "قاعدة تايلور", "dots": "الدوت بلوت (توقعات الفدرالي)",
+                "energy": "الطاقة", "taylor": "قاعدة تايلور (للمقارنة فقط، بلا وزن)", "dots": "الدوت بلوت (توقعات الفدرالي)",
                 "fiscal": "المالية العامة"}
 
 
@@ -94,7 +95,7 @@ def pillar_inflation(s):
     a = ann3(s.get("core_pce"))
     bias = 0.0
     if y is None:
-        y, a, bias, tag = yoy(s.get("core_cpi")), ann3(s.get("core_cpi")), 0.4, "CPI الأساسي"
+        y, a, bias, tag = yoy(s.get("core_cpi")), ann3(s.get("core_cpi")), 0.0, "CPI الأساسي (بديل)"
     else:
         tag = "PCE الأساسي"
     if y is None:
@@ -102,6 +103,8 @@ def pillar_inflation(s):
     gap = y - bias - TARGET
     mom = (a - bias - TARGET) if a is not None else gap
     sc = clamp(gap / 1.0) * 0.6 + clamp(mom / 1.5) * 0.4
+    if tag.endswith("(بديل)"):
+        sc *= 0.6        # لا نفترض فرقاً ثابتاً بين CPI وPCE (الكتاب)؛ نخفّض الثقة بدل تعديل مختلق
     note = f"{tag} {y:.1f}% سنوياً (3 أشهر محوَّلة {a:.1f}%)" if a is not None else f"{tag} {y:.1f}% سنوياً"
     b = _vals(s.get("bei10"))
     if b:
@@ -338,7 +341,7 @@ def analyze(series, prices, now):
     wsum = sum(PILLAR_W[k] for k in pil)
     lean = sum(PILLAR_W[k] * pil[k][0] for k in pil) / wsum
     # اتفاق الركائز: نسبة الوزن المتفق مع إشارة الميل (تُهمل الضعيفة)
-    strong = {k: v for k, v in pil.items() if abs(v[0]) >= 0.2}
+    strong = {k: v for k, v in pil.items() if abs(v[0]) >= 0.2 and PILLAR_W[k] > 0}
     if strong:
         sg = 1 if lean >= 0 else -1
         agree = sum(PILLAR_W[k] for k, v in strong.items() if v[0] * sg > 0) / sum(PILLAR_W[k] for k in strong)

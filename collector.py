@@ -252,7 +252,7 @@ def _fred_csv_batch(sids, cosd):
     return out
 
 
-def fetch_fred(now, days=45, series=None):
+def fetch_fred(now, days=800, series=None):
     """سلاسل FRED اليومية (متأخرة يوماً تقريباً). يعيد ({مفتاح: [(تاريخ، قيمة)]}، المشاكل).
     الأولوية: واجهة FRED الرسمية إن وُجد FRED_API_KEY، وإلا ملف CSV بطلب مجمَّع.
     قاطع دائرة: بعد 3 إخفاقات متتالية يتوقف الجلب بدل إضاعة دقائق في مهلات."""

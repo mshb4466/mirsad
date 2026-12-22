@@ -63,6 +63,64 @@ def test_confirm_yes_no_and_na():
     assert bias.compute(None, {}, {}, None)["confirm"]["key"] == "na"
 
 
+def hist_oas(vals):
+    return [(f"d{i}", v) for i, v in enumerate(vals)]
+
+
+def test_lead_driver_reweights_and_names_driver():
+    base = bias.compute(*full(lean=0.6, y=(4.0, 4.3), dxy=(100, 103)))
+    assert base["lead"] is None
+    rel = {"groups": [{"kind": "infl", "importance": 0.9}], "weight": 0.1, "signal": 0.2, "fed_discount": 0.05}
+    b = bias.compute(*full(lean=0.6, y=(4.0, 4.3), dxy=(100, 103)), releases=rel)
+    assert b["lead"]["key"] == "inflation" and "المحرّك الأساسي الآن: التضخم" in b["why"]
+    wb = {c["key"]: c["weight"] for c in base["components"]}
+    wl = {c["key"]: c["weight"] for c in b["components"]}
+    assert wl["y10"] > wb["y10"] and wl["liq"] < wb["liq"]        # التضخم يرفع العوائد ويخفض السيولة
+    credit_lead = bias.compute(*full(lean=0.0, oas=3.2)[:2], {"hy_oas": hist_oas([3.0] * 10 + [3.5])}, {"key": "mixed", "text": "m"})
+    assert credit_lead["lead"] and credit_lead["lead"]["key"] == "credit"
+
+
+def test_yield_rise_from_growth_is_conditional_not_pressure():
+    m, p, f, r = full(lean=0.0, y=(4.0, 4.3))
+    p.update(px("es", 5000, 5200))                              # الأسهم +4% مع العائد +30bp
+    c = {x["key"]: x for x in bias.compute(m, p, f, r)["components"]}
+    assert c["y10"]["signal"] == 0 and "نمو" in c["y10"]["note"]
+
+
+def test_yield_rise_with_dollar_is_policy_pressure_and_unclear_is_halved():
+    m, p, f, r = full(lean=0.0, y=(4.0, 4.3), dxy=(100, 103))
+    full_sig = {x["key"]: x["signal"] for x in bias.compute(m, p, f, r)["components"]}["y10"]
+    m2, p2, f2, r2 = full(lean=0.0, y=(4.0, 4.3))
+    half_sig = {x["key"]: x["signal"] for x in bias.compute(m2, p2, f2, r2)["components"]}["y10"]
+    assert full_sig < 0 and abs(half_sig - full_sig / 2) < 0.02
+
+
+def test_dollar_without_rates_support_is_halved():
+    m, p, f, r = full(dxy=(100, 102), y=(4.0, 4.0))
+    c = {x["key"]: x for x in bias.compute(m, p, f, r)["components"]}["dxy"]
+    d = bias._chg(p, "dxy", 20)
+    assert abs(c["signal"] - (-d / 3.0) / 2) < 0.02 and "بلا تأييد" in c["note"]
+
+
+def test_credit_is_read_against_own_history_not_fixed_levels():
+    wide = hist_oas([3.0 + 0.01 * i for i in range(200)] + [5.5])        # أعلى من كل تاريخها
+    tight = hist_oas([5.5 - 0.01 * i for i in range(200)] + [3.0])        # أدنى من كل تاريخها
+    mw = bias.compute(*full()[:2], {"hy_oas": wide}, {"key": "mixed", "text": "m"})
+    mt = bias.compute(*full()[:2], {"hy_oas": tight}, {"key": "mixed", "text": "m"})
+    sw = {x["key"]: x["signal"] for x in mw["components"]}["credit"]
+    st = {x["key"]: x["signal"] for x in mt["components"]}["credit"]
+    assert sw < -0.5 and st > 0.4
+    short = bias.compute(*full()[:2], {"hy_oas": hist_oas([6.0] * 10)}, {"key": "mixed", "text": "m"})
+    cs = {x["key"]: x for x in short["components"]}["credit"]
+    assert cs["signal"] == 0 and "قصير" in cs["note"]            # بلا تاريخ كافٍ لا حكم من مستوى ثابت
+
+
+def test_known_gaps_listed_with_no_free_source():
+    g = {x["key"]: x for x in bias.compute(*full())["known_gaps"]}
+    assert g["ism_components"]["status"] == "لا يوجد مصدر مجاني" and g["retail_control_group"]["status"] == "لا يوجد مصدر مجاني"
+    assert "known_gaps" in bias.compute(None, {}, {}, None)
+
+
 if __name__ == "__main__":
     n = 0
     for k, v in list(globals().items()):

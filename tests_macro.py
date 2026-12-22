@@ -181,6 +181,15 @@ def test_new_components_in_report():
     assert "الدوت بلوت" in box.msgs[0] and "السيولة الصافية" in box.msgs[0]
 
 
+def test_taylor_is_comparison_only_and_cpi_fallback_is_dampened():
+    assert m.PILLAR_W["taylor"] == 0.0 and abs(sum(m.PILLAR_W.values()) - 1.0) < 1e-9
+    core = monthly(2025, 1, level_series(20, 100, 3.5))
+    s_pce = {"core_pce": core, "unrate": monthly(2025, 1, [4.0] * 20)}
+    s_cpi = {"core_cpi": core, "unrate": monthly(2025, 1, [4.0] * 20)}
+    a, b = m.pillar_inflation(s_pce), m.pillar_inflation(s_cpi)
+    assert abs(b[0]) < abs(a[0]) and abs(b[0] - a[0] * 0.6) < 0.05      # البديل أضعف بنسبة 0.6 لا خصم ثابت
+
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_")]
     for t in tests:

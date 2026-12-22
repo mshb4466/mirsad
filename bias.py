@@ -9,6 +9,8 @@
 لا يغيّر معادلات المخاطر. فشل ناعم.
 """
 
+import gaps
+
 MIN_COVERAGE = 0.5      # أدنى وزن متاح (من 1.0) لإصدار انحياز
 LABEL_T = 0.25          # حدّ الداعم/الضاغط
 
@@ -23,6 +25,22 @@ W = {
     "oil": (0.05, "النفط (20 يوماً)"),
     "regime": (0.05, "النظام الاقتصادي"),
 }
+# المحرّك الأساسي لليوم يغيّر أوزان الانحياز (الكتاب: «الوزن يتبع المحرّك الحالي» و«لا أوزان دائمة»).
+# وزن «ميل الفدرالي» لا يُرفع لمحرّك إصدار لأن الإصدار نفسه يدخل مكوّناً مستقلاً ويُخصم نصف وزن الفدرالي (لا عدّ مزدوج).
+# المضاعفات تقديرية غير معايَرة؛ بعد تطبيقها يُعاد تطبيع المجموع كي لا تتغير حصة الإصدارات.
+_HAWK_LEAD = {"gap": 1.3, "y10": 1.3, "dxy": 1.3, "credit": 0.8, "liq": 0.8, "oil": 0.8, "regime": 0.8}
+LEAD_MULT = {
+    "inflation": _HAWK_LEAD,
+    "rate": _HAWK_LEAD,
+    "labor": {"gap": 1.2, "y10": 1.2, "dxy": 1.2, "regime": 0.9},
+    "growth": {"regime": 1.6, "credit": 1.2, "fed": 0.9},
+    "credit": {"credit": 2.0, "liq": 1.2, "fed": 0.7, "gap": 0.8},
+    "geo": {"oil": 2.5, "dxy": 1.3, "credit": 1.2, "fed": 0.7, "gap": 0.7},
+}
+LEAD_NAME = {"inflation": "التضخم", "rate": "قرار الفدرالي", "labor": "سوق العمل", "growth": "النمو",
+             "credit": "ضغط الائتمان", "geo": "صدمة عرض/جيوسياسة"}
+KIND_LEAD = {"infl": "inflation", "rate": "rate", "labor": "labor", "unemp": "labor", "growth": "growth"}
+
 REGIME_S = {"goldilocks": 0.6, "slowdown": 0.1, "mixed": 0.0, "transition": 0.0, "overheating": -0.5, "stagflation": -1.0}
 
 
@@ -42,6 +60,63 @@ def _chg(prices, key, n=20, pct=True):
     return (a / b - 1) * 100 if pct else (a - b)
 
 
+def lead_driver(fred, drivers=None, releases=None):
+    """المحرّك الأساسي الآن: (مفتاح, اسم) أو None. الأولوية: إصدار موثّق مؤثر، ثم ضغط ائتماني، ثم صدمة عرض.
+    بلا محرّك واضح تبقى الأوزان الأساسية (لا نخترع محرّكاً)."""
+    rel = releases or {}
+    groups = rel.get("groups") or []
+    if groups and rel.get("weight", 0) > 0:
+        top = max(groups, key=lambda g: g.get("importance", 0))
+        k = KIND_LEAD.get(top.get("kind"))
+        if k:
+            return k, LEAD_NAME[k]
+    oas = [v for _, v in ((fred or {}).get("hy_oas") or [])]
+    if oas and (oas[-1] >= 5.0 or (len(oas) >= 6 and oas[-1] - oas[-6] >= 0.3)):
+        return "credit", LEAD_NAME["credit"]
+    if any(d.get("key") == "oil" and d.get("cause") == "supply" for d in (drivers or [])):
+        return "geo", LEAD_NAME["geo"]
+    return None
+
+
+def _fred_chg_bp(fred, key, n=20):
+    s = [v for _, v in ((fred or {}).get(key) or [])]
+    if len(s) < 10:
+        return None
+    k = min(n, len(s) - 1)
+    return (s[-1] - s[-1 - k]) * 100
+
+
+def yield_cause(prices, fred, bp):
+    """سبب حركة العائد 10س بقواعد صريحة (الكتاب: الارتفاع نفسه يعني شيئاً مختلفاً حسب السبب).
+    يُرجع (cause, نص): policy تسعير سياسة/تضخم، growth نمو، unclear بلا دليل، relief تراجع مريح، growth_fear تراجع خوفاً من التباطؤ، flat."""
+    es, dxy = _chg(prices, "es", 20), _chg(prices, "dxy", 20)
+    y2 = _fred_chg_bp(fred, "dgs2", 20)
+    if bp >= 10:
+        if es is not None and es >= 1.0 and (dxy is None or dxy < 1.0):
+            return "growth", "الارتفاع مع صعود الأسهم دون الدولار: يشبه نمواً أقوى، أثره مشروط"
+        if (y2 is not None and y2 >= 0.7 * bp) or (dxy is not None and dxy >= 1.0):
+            return "policy", "الارتفاع تقوده السنتان أو يرافقه دولار أقوى: تسعير تشدد"
+        return "unclear", "سبب الارتفاع غير واضح، خُفّض أثره إلى النصف"
+    if bp <= -10:
+        if es is not None and es <= -1.0:
+            return "growth_fear", "الهبوط مع هبوط الأسهم: خوف من التباطؤ لا راحة، أثره مشروط"
+        return "relief", ""
+    return "flat", ""
+
+
+def dxy_cause(prices, fred, d):
+    """سبب حركة الدولار: يُعدّ ضاغطاً بكامل وزنه فقط إن أيّدته العوائد القصيرة/الطويلة أو ضعف الأسهم."""
+    if d is None or d < 0.5:
+        return "flat", ""
+    y2 = _fred_chg_bp(fred, "dgs2", 20)
+    y10 = _chg(prices, "y10", 20, pct=False)
+    es = _chg(prices, "es", 20)
+    ev = (y2 is not None and y2 >= 5) or (y10 is not None and y10 * 100 >= 10) or (es is not None and es <= -1.0)
+    if ev:
+        return "policy", ""
+    return "unclear", "ارتفاع الدولار بلا تأييد من العوائد (قد يكون ملاذاً أو ضعفاً أوروبياً)، خُفّض أثره إلى النصف"
+
+
 def signals(macro_view, prices, fred, regime, drivers=None):
     """{مفتاح: (إشارة [-1,1], ملاحظة)} للمتاح فقط."""
     out = {}
@@ -55,10 +130,20 @@ def signals(macro_view, prices, fred, regime, drivers=None):
     y = _chg(prices, "y10", 20, pct=False)
     if y is not None:
         bp = y * 100
-        out["y10"] = (clip(-bp / 40.0), f"العائد 10س {bp:+.0f} نقطة أساس خلال 20 يوماً")
+        sy = clip(-bp / 40.0)
+        cause, why = yield_cause(prices, fred, bp)
+        if cause in ("growth", "growth_fear"):
+            sy = 0.0
+        elif cause == "unclear":
+            sy *= 0.5
+        out["y10"] = (sy, f"العائد 10س {bp:+.0f} نقطة أساس خلال 20 يوماً" + (f" — {why}" if why else ""))
     d = _chg(prices, "dxy", 20)
     if d is not None:
-        out["dxy"] = (clip(-d / 3.0), f"الدولار {d:+.1f}% خلال 20 يوماً")
+        sd = clip(-d / 3.0)
+        cause, why = dxy_cause(prices, fred, d)
+        if cause == "unclear":
+            sd *= 0.5
+        out["dxy"] = (sd, f"الدولار {d:+.1f}% خلال 20 يوماً" + (f" — {why}" if why else ""))
     o = _chg(prices, "oil", 20)
     if o is not None:
         # النفط لا يُحسب ضاغطاً بالاتجاه وحده: يُحسب بسبب الحركة (من عامل النفط). بلا سبب واضح = 0 (مشروط)
@@ -76,8 +161,15 @@ def signals(macro_view, prices, fred, regime, drivers=None):
     oas = (fred or {}).get("hy_oas")
     if oas:
         lvl = oas[-1][1]
-        s = 0.6 if lvl < 3 else 0.2 if lvl < 3.75 else -0.2 if lvl < 4.5 else -0.6 if lvl < 5.5 else -1.0
-        note = f"فروق الائتمان {lvl:.2f}%"
+        hist = [v for _, v in oas][-500:]
+        # الكتاب: «لا حدّ رقمي عاماً»؛ المستوى يُقرأ نسبةً إلى تاريخ السلسلة نفسها، فإن قصر التاريخ يُقرأ التغيّر وحده
+        if len(hist) >= 60:
+            pct = sum(1 for v in hist if v <= lvl) / len(hist)
+            s = clip(0.6 - 1.6 * pct)
+            note = f"فروق الائتمان {lvl:.2f}% (أعلى من {pct:.0%} من تاريخها المتاح)"
+        else:
+            s = 0.0
+            note = f"فروق الائتمان {lvl:.2f}% (التاريخ المتاح قصير، يُقرأ التغيّر فقط)"
         if len(oas) >= 6:
             w = lvl - oas[-6][1]
             if w >= 0.3:
@@ -122,7 +214,7 @@ def compute(macro_view, prices, fred, regime, drivers=None, releases=None):
     tot = sum(v[0] for v in W.values())
     wsum_base = sum(W[k][0] for k in sig)
     cov = wsum_base / tot if tot else 0.0
-    base = {"available": False, "coverage": round(cov, 2), "method": "قاعدي شفاف: متوسط مرجَّح لإشارات ماكروية؛ الأوزان تقديرية غير معايَرة ولم تُختبر تاريخياً"}
+    base = {"available": False, "coverage": round(cov, 2), "known_gaps": gaps.KNOWN_GAPS, "method": "قاعدي شفاف: متوسط مرجَّح لإشارات ماكروية؛ الأوزان تقديرية غير معايَرة ولم تُختبر تاريخياً"}
     rel = releases or {}
     base["pending_release"] = [{"id": p.get("id"), "name": p.get("name"), "status_ar": p.get("status_ar", ""), "unsupported": bool(p.get("unsupported"))}
                                for p in (rel.get("pending") or [])]
@@ -134,6 +226,13 @@ def compute(macro_view, prices, fred, regime, drivers=None, releases=None):
         return base
     w = {k: W[k][0] for k in W}
     names = {k: W[k][1] for k in W}
+    lead = lead_driver(fred, drivers, rel)
+    if lead:
+        for k, m in LEAD_MULT[lead[0]].items():
+            if k in w:
+                w[k] *= m
+        sc = tot / sum(w.values())
+        w = {k: v * sc for k, v in w.items()}
     if rel.get("signal") is not None and rel.get("weight", 0) > 0:
         sig["events"] = (rel["signal"], rel.get("note") or "الإصدارات الموثّقة")
         w["events"] = rel["weight"]
@@ -162,8 +261,11 @@ def compute(macro_view, prices, fred, regime, drivers=None, releases=None):
     missing = [W[k][1] for k in W if k not in sig]
     top = [c for c in comps if c["tone"] != "flat"][:2]
     why = "؛ ".join(f"{c['name']} {c['arrow']}" for c in top) or "لا عامل حاسم"
+    if lead:
+        why = f"المحرّك الأساسي الآن: {lead[1]}؛ " + why
     base.update({"available": True, "score": round(score, 2), "label": label, "key": key, "arrow": arrow,
                  "confidence": conf, "agreement": round(agree, 2), "components": comps,
+                 "lead": ({"key": lead[0], "name": lead[1]} if lead else None),
                  "missing": missing, "why": why})
     if "events" in sig:
         base["releases"] = {"weight": round(w["events"], 3), "fed_discount": rel.get("fed_discount", 0.0),

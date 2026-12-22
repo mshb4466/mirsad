@@ -74,7 +74,7 @@ for(const width of [320,375,430,768,1366,1920]){
   await page.locator('#gHeatmap').screenshot({path:`.test-output/screenshots/mirsad-heatmap-${width}.png`});
   await page.locator('#gLevels').screenshot({path:`.test-output/screenshots/mirsad-es-levels-${width}.png`});
   await page.screenshot({path:`.test-output/screenshots/mirsad-final-gamma-${width}.png`,fullPage:true});
-  await page.evaluate(()=>{showTab('today');window.scrollTo(0,0);});
+  await page.evaluate(()=>{showTab('details');window.scrollTo(0,0);});
   if(width<900) await page.locator('#pulseDetails').evaluate(n=>n.open=false);
   await page.screenshot({path:`.test-output/screenshots/mirsad-final-today-${width}.png`,fullPage:true});
   await page.screenshot({path:`.test-output/screenshots/mirsad-today-viewport-${width}.png`});

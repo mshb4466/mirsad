@@ -164,7 +164,7 @@ def main(shots):
         else:
             route.fulfill(status=200, content_type="application/json", body=json.dumps(mode["gamma"], ensure_ascii=False))
 
-    WEEKDAY = "Date.prototype.getUTCDay = function(){ return 3; };"        # الاختبار لا يتوقف على يوم تشغيله
+    WEEKDAY = "Date.prototype.getUTCDay = function(){ return 3; }; try { localStorage.setItem('mirsad-tab', 'details'); } catch (e) {}"   # v0.26: بطاقات اليوم القديمة صارت في تبويب التفاصيل، والشاشة الأولى الجديدة لها اختباراتها        # الاختبار لا يتوقف على يوم تشغيله
     with sync_playwright() as p:
         b = p.chromium.launch(args=["--autoplay-policy=no-user-gesture-required"])
         errs = []
@@ -223,7 +223,7 @@ def main(shots):
         check(not pg.locator("#updCard").is_visible(), "بعد قراءة الكل تختفي البطاقة من المقدمة")
         pg.evaluate("showTab('details')")
         check(pg.locator("#logList .lrow").count() == 3 and pg.locator("#logList .lrow.unread").count() == 0, "السجل يحتفظ بالأحداث الثلاثة وكلها مقروءة")
-        pg.evaluate("showTab('today')")
+        pg.evaluate("showTab('details')")
         pg.reload(); pg.wait_for_timeout(1200)
         check(not pg.locator("#updCard").is_visible(), "بعد إعادة الفتح لا يُقدَّم الحدث القديم كأنه جديد")
         pg.evaluate("document.getElementById('refreshBtn').click()"); pg.wait_for_timeout(900)
@@ -274,7 +274,7 @@ def main(shots):
         pg.evaluate("showTab('details')"); pg.wait_for_timeout(100)
         check(pg.locator("#logList .lrow").count() == 3 and pg.locator("#logList .lrow.unread").count() >= 1, "السجل: ثلاثة أحداث بعد مسح التخزين (غير المقروء أحدثها)")
         pg.screenshot(path=os.path.join(shots, "details_log_375.png"))
-        pg.evaluate("showTab('today')")
+        pg.evaluate("showTab('details')")
 
         # ===== 7) فشل التحديث/استجابة معيبة تحافظ على آخر لقطة صالحة =====
         good_time = pg.evaluate("loadedAt"); adv0 = pg.locator("#mAdvice").inner_text()
@@ -332,7 +332,7 @@ def main(shots):
         check(dp.evaluate("document.body.classList.contains('tint-support')"), "داعم = أخضر هادئ")
         inv = copy.deepcopy(fx); inv["verdict"]["available"] = False; inv["verdict"]["reason"] = "التغطية 40% < 50%"; inv["verdict"]["bias"]["available"] = False; mode["data"] = inv
         dp.wait_for_timeout(3000); dp.evaluate("document.getElementById('refreshBtn').click()"); dp.wait_for_timeout(1000)
-        dp.evaluate("showTab('today')")
+        dp.evaluate("showTab('details')")
         check(dp.evaluate("document.body.classList.contains('tint-invalid')") and "التغطية 40%" in dp.locator("#mChange").inner_text(), "غير صالح بسبب البيانات = رمادي مع السبب")
         dp.screenshot(path=os.path.join(shots, "desktop_invalid_gray.png"))
         contrast = dp.evaluate("""() => { const lum = c => { const m = c.match(/[\\d.]+/g).map(Number).slice(0, 3).map(x => c.startsWith('color(') ? x * 255 : x); const f = v => { v /= 255; return v <= .03928 ? v / 12.92 : Math.pow((v + .055) / 1.055, 2.4); }; return .2126 * f(m[0]) + .7152 * f(m[1]) + .0722 * f(m[2]); };
@@ -354,7 +354,7 @@ def main(shots):
         aclick("#bellTest"); dp.wait_for_timeout(100)
         check(dp.evaluate("!!(window.AudioContext||window.webkitAudioContext)"), "اختبار الصوت يعمل (WebAudio متاح)")
         mode["data"] = fresh_alert(copy.deepcopy(fx), aid="release|boot1"); mode["data"]["published_at"] = datetime.now(timezone.utc).isoformat()
-        dp.reload(); dp.wait_for_timeout(1300); dp.evaluate("showTab('today')")
+        dp.reload(); dp.wait_for_timeout(1300); dp.evaluate("showTab('details')")
         check(dp.evaluate("__bellLog.length") == 0 and dp.locator("#updCard").is_visible(), f"أول تحميل: لا صوت لكن التحديث غير المقروء ظاهر (رنين={dp.evaluate('__bellLog.length')}، ظاهر={dp.locator('#updCard').is_visible()}، READ={dp.evaluate('localStorage.getItem(\"mirsad-read-v1\")')})")
         nw = copy.deepcopy(fx); fresh_alert(nw); mode["data"] = nw; nw["published_at"] = datetime.now(timezone.utc).isoformat()
         refresh(); dp.wait_for_timeout(1000)
@@ -409,7 +409,7 @@ def main(shots):
         check(dp.evaluate("__bellLog.filter(x => x.kind === 'change').length") == 2, "بلا تهدئة (0): كل تغيّر يرنّ")
         dp.evaluate("showTab('settings')")
         check(dp.locator("#bellCd").is_visible() and dp.evaluate("document.getElementById('bellCd').value") == "0", "إعداد مهلة التهدئة ظاهر ومحفوظ")
-        mode["data"] = fx; dp.wait_for_timeout(3000); refresh(); dp.wait_for_timeout(900); dp.evaluate("showTab('today')")
+        mode["data"] = fx; dp.wait_for_timeout(3000); refresh(); dp.wait_for_timeout(900); dp.evaluate("showTab('details')")
         aclick("#bellBtn"); dp.wait_for_timeout(100)      # كتم
         # فحص تطابق إصدار الواجهة والبيانات (يكشف رفعاً ناقصاً)
         okv = copy.deepcopy(fx); okv["version"] = "0.24.6"; mode["data"] = okv; dp.wait_for_timeout(3000); refresh(); dp.wait_for_timeout(900)
@@ -439,6 +439,39 @@ def main(shots):
         check(not dp.locator("#watchView").is_visible(), "الخروج من وضع المراقبة")
         cd.close()
 
+
+        # ===== v0.26: الشاشة الأولى المبسّطة =====
+        g_fx = copy.deepcopy(fx); g_fx["cot"] = {"verdict": "up", "agree": True, "partial": False}
+        g_fx["events"] = [{"time": "17:30", "day": "اليوم", "title": "Core PCE", "name": "مؤشر PCE الأساسي", "high": True, "importance": "High"},
+                          {"time": "21:00", "day": "اليوم", "title": "FOMC Minutes", "name": "محضر اجتماع الفدرالي", "high": True, "importance": "High"}]
+        g_fx["next_event"]["at"] = (datetime.now(timezone.utc) + timedelta(minutes=150)).isoformat(); g_fx["next_event"]["time"] = "17:30"; g_fx["next_event"]["name"] = "مؤشر PCE الأساسي"
+        g_fx["alerts"] = [{"id": "g1", "t": (datetime.now(timezone.utc) - timedelta(minutes=12)).isoformat(), "what": "خام برنت يقفز 1.8%", "important": True},
+                          {"id": "g2", "t": (datetime.now(timezone.utc) - timedelta(minutes=40)).isoformat(), "what": "عائد العشر سنوات يرتفع", "important": True}]
+        for gw, gh, gdesk in ((390, 860, False), (1366, 860, True)):
+            mode["m"] = "good"; mode["data"] = g_fx
+            c_g, q_g = newpage(gw, gh)
+            q_g.goto(url); q_g.wait_for_timeout(1300); q_g.evaluate("showTab('today')"); q_g.wait_for_timeout(200)
+            tag = "حاسوب" if gdesk else "موبايل"
+            check(q_g.evaluate("[...document.querySelectorAll('.tab')].filter(t=>!t.hidden).map(t=>t.id).join()") == "tab-glance", f"الشاشة الأولى ({tag}): تبويب اليوم يعرض الشاشة المبسّطة وحدها")
+            check(q_g.locator("#gWord").inner_text() in ("ضاغط", "داعم", "مختلط") and q_g.locator("#gLead").inner_text().strip() not in ("", "—"), f"الشاشة الأولى ({tag}): اتجاه واحد بكلمة وعامل رئيسي")
+            check(q_g.locator("#gGauges svg").count() == 3 and q_g.locator("#gGauges svg line").count() == 3, f"الشاشة الأولى ({tag}): ثلاثة عدّادات بعقرب")
+            check(q_g.evaluate("[...document.querySelectorAll('#gGauges .g1')].every(g => g.children.length === 2)"), f"الشاشة الأولى ({tag}): لا كلمات تحت العدّادات (اسم فوقها فقط)")
+            check("تقرير COT" in q_g.locator("#gCot").inner_text() and "موضع السعر" in q_g.locator("#gPos").inner_text() and "الميل" not in q_g.locator("#gStrip").inner_text(), f"الشاشة الأولى ({tag}): تقرير COT وموضع السعر بالاسم الصريح، بلا كلمة الميل")
+            check(q_g.locator("#gDrv li").count() in (3, 4) and q_g.locator("#gDrv li .gch").count() == q_g.locator("#gDrv li").count(), f"الشاشة الأولى ({tag}): العوامل مرتبة بشارات")
+            check(q_g.locator("#gEv .gr").count() >= 4 and q_g.locator("#gEv .gr.nx #gCd").count() == 1, f"الشاشة الأولى ({tag}): أحداث اليوم مع عدّاد للأقرب")
+            check(q_g.locator("#gEv .gr.out .gch.bd").count() >= 1, f"الشاشة الأولى ({tag}): شارة ضغط للإصدار الضاغط")
+            check(not any(("متشدد" in t or "تيسيري" in t) for t in q_g.locator("#gEv .gr").all_inner_texts() if "محضر" in t), f"الشاشة الأولى ({tag}): المحضر بالحدث فقط بلا نبرة")
+            check(not q_g.locator("#gTicker").is_hidden(), f"الشاشة الأولى ({tag}): شريط الأخبار ظاهر")
+            anim = q_g.evaluate("getComputedStyle(document.getElementById('gTT')).animationName")
+            check((anim == "gtscroll") if gdesk else (anim == "none" and q_g.evaluate("[...document.querySelectorAll('#gTT .gti')].filter(e => e.offsetParent).length") == 1), f"شريط الأخبار ({tag}): " + ("يتمرر تلقائياً" if gdesk else "ثابت بخبر واحد"))
+            check(q_g.evaluate("document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1"), f"الشاشة الأولى ({tag}): بلا تمرير أفقي")
+            if gdesk:
+                check(q_g.evaluate("(()=>{const r=document.getElementById('gTicker').getBoundingClientRect();return r.bottom <= innerHeight + 1})()"), "الشاشة الأولى (حاسوب): شريط الأخبار داخل الشاشة بلا تمرير")
+            q_g.evaluate("showTab('details')"); q_g.wait_for_timeout(150)
+            check(q_g.evaluate("[...document.querySelectorAll('.tab')].filter(t=>!t.hidden).map(t=>t.id).join()") == "tab-today,tab-details" and q_g.locator("#mainCard").is_visible(), f"التفاصيل ({tag}): بطاقات اليوم القديمة محفوظة هنا")
+            q_g.evaluate("showTab('gamma')"); q_g.wait_for_timeout(100)
+            check(q_g.evaluate("!document.getElementById('tab-gamma').hidden && document.getElementById('tab-glance').hidden && document.getElementById('tab-today').hidden"), f"جاما ({tag}): يعمل منفصلاً كما كان")
+            c_g.close()
 
         # ===== 9ب) v0.20: بنية التبويبات، اليوم، الصحة، التعريفات، جاما =====
         def gfix(age_min=10, es=True, status="fresh", gap=1, flip=7425.0, spy=True, esmode="live", bk0=True):
@@ -632,7 +665,7 @@ def main(shots):
         q4.evaluate("LIVE.macro = Object.assign({}, LIVE.macro, {lean: 0.8}); showTab('macro')")
         _t1 = q4.evaluate("[document.body.dataset.mtint, document.body.style.getPropertyValue('--mt')]")
         q4.evaluate("LIVE.macro.lean = -0.7; macroTint_('macro')"); _t2 = q4.evaluate("[document.body.dataset.mtint, document.body.style.getPropertyValue('--mt')]")
-        q4.evaluate("showTab('today')"); _t3 = q4.evaluate("document.body.dataset.mtint || ''")
+        q4.evaluate("showTab('details')"); _t3 = q4.evaluate("document.body.dataset.mtint || ''")
         check(_t1[0] == "hawk" and "255,92,122" in _t1[1] and _t2[0] == "dove" and "47,224,160" in _t2[1] and _t3 == "", "المنظومة: خلفية حمراء للتشدد وخضراء للتيسير وتزول خارج التبويب")
         q4.evaluate("showTab('gamma')")
         check(q4.locator("#gChart .gcp").count() == 0 and q4.locator("#gChart .gall").count() == 0, "جدول Strike بلا أزرار نسخ")
@@ -759,7 +792,7 @@ def main(shots):
         check(any(k == "PEAK" and m == "0" for k, m in _gh), f"الخط الرمادي لقمة متوسطة قديمة منقط (ثانوي) {_gh}")
         gload(gfix(10)); q4.evaluate("showTab('gamma')"); q4.wait_for_timeout(200)
         check(q4.evaluate("document.body.dataset.gtint") == "neg", "خلفية تبويب جاما حمراء عند الجاما السلبية")
-        q4.evaluate("showTab('today')"); q4.wait_for_timeout(100)
+        q4.evaluate("showTab('details')"); q4.wait_for_timeout(100)
         check(q4.evaluate("document.body.dataset.gtint") is None, "الخلفية الملوّنة تزول خارج تبويب جاما")
         gload(gfix(53 * 1440)); q4.evaluate("showTab('gamma')"); q4.wait_for_timeout(200)
         check(q4.evaluate("document.body.dataset.gtint") == "off" and q4.evaluate("getComputedStyle(document.body).backgroundImage").startswith("linear-gradient(") and "143, 157, 181" in q4.evaluate("getComputedStyle(document.body).backgroundImage"), "لقطة قديمة/إغلاق السوق: الخلفية رمادية لا ملوّنة")
@@ -786,11 +819,11 @@ def main(shots):
             sw = q4.evaluate("[document.documentElement.scrollWidth, document.documentElement.clientWidth]")
             check(sw[0] <= sw[1] + 1, f"جاما بلا تمرير أفقي عند {gw}px ({sw[0]}/{sw[1]})")
         q4.set_viewport_size({"width": 390, "height": 900})
-        q4.evaluate("showTab('today')"); q4.wait_for_timeout(100)
+        q4.evaluate("showTab('details')"); q4.wait_for_timeout(100)
         q4.screenshot(path=os.path.join(shots, "today_390_v20.png"), full_page=True)
         mode["gamma"] = None
         # --- v0.23.2: الشريط الجانبي + تراكب المنحنى القديم ---
-        q4.evaluate("setWatch_(false)"); gload(gfix(10)); q4.evaluate("showTab('today')")
+        q4.evaluate("setWatch_(false)"); gload(gfix(10)); q4.evaluate("showTab('details')")
         q4.set_viewport_size({"width": 1366, "height": 768}); q4.wait_for_timeout(300)
         _sb = q4.evaluate("(() => { const t = document.querySelector('.tabs'), r = t.getBoundingClientRect(), cs = getComputedStyle(t), w = document.querySelector('.wrap').getBoundingClientRect(); return { fixed: cs.position, dir: cs.flexDirection, right: Math.round(window.innerWidth - r.right), w: Math.round(r.width), h: Math.round(r.height), vh: window.innerHeight, overlap: w.right > r.left + 1, rk: document.getElementById('riskCard').offsetParent === null }; })()")
         check(_sb["fixed"] == "fixed" and _sb["dir"] == "column" and _sb["right"] == 0 and _sb["w"] >= 200 and _sb["h"] >= _sb["vh"] - 2, f"الحاسوب: التبويبات شريط جانبي أيمن بكامل الارتفاع {_sb}")
@@ -832,7 +865,7 @@ def main(shots):
                     q.evaluate(f"showTab('{tab}')"); q.evaluate("document.querySelectorAll('details').forEach(d=>d.open=true)"); q.wait_for_timeout(120)
                     sw = q.evaluate("[document.documentElement.scrollWidth, document.documentElement.clientWidth]")
                     check(sw[0] <= sw[1] + 1, f"بلا تمرير أفقي {w}px×{zoom * 100}% تبويب {tab} ({sw[0]}/{sw[1]}) " + (str(q.evaluate("[...document.querySelectorAll('#tab-' + '%s' + ' *')].filter(e => e.getBoundingClientRect().right > document.documentElement.clientWidth + 1).slice(0, 4).map(e => e.tagName + '.' + e.className + ':' + Math.round(e.getBoundingClientRect().right))" % tab)) if sw[0] > sw[1] + 1 else ""))
-                q.evaluate("showTab('today')")
+                q.evaluate("showTab('details')")
                 small = q.evaluate("""() => { const bad = []; document.querySelectorAll('#tab-today *').forEach(e => { if (!e.offsetParent || !e.childNodes.length) return;
                     const t = [...e.childNodes].some(n => n.nodeType === 3 && n.textContent.trim().length > 3); if (!t) return;
                     const fs = parseFloat(getComputedStyle(e).fontSize); if (fs < 12) bad.push(e.className + ':' + fs); }); return bad.slice(0, 5); }""")
