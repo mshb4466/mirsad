@@ -355,19 +355,19 @@
       "key": "vix",
       "name": "VIX",
       "short": "VIX",
-      "w": 180,
-      "v": -0.32,
-      "th": 14.0,
-      "ratio": 0.02,
-      "val": "-0.32%",
-      "thr": "±14%",
-      "c15": "-0.13%",
-      "c60": "-0.13%",
-      "c180": "-0.32%",
+      "w": 15,
+      "v": 0.58,
+      "th": 6.0,
+      "ratio": 0.1,
+      "val": "+0.58%",
+      "thr": "±6%",
+      "c15": "+0.58%",
+      "c60": "+0.19%",
+      "c180": "+0.13%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.1,
+      "eff": 0.12,
       "z": 0.1,
       "volx": null
     },
@@ -375,61 +375,61 @@
       "key": "jpy",
       "name": "الدولار/الين",
       "short": "ين",
-      "w": 15,
-      "v": 0.01,
-      "th": 0.25,
-      "ratio": 0.03,
-      "val": "+0.01%",
-      "thr": "±0.25%",
-      "c15": "+0.01%",
-      "c60": "-0.01%",
+      "w": 60,
+      "v": -0.02,
+      "th": 0.4,
+      "ratio": 0.05,
+      "val": "-0.02%",
+      "thr": "±0.4%",
+      "c15": "-0.01%",
+      "c60": "-0.02%",
       "c180": "+0.01%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.11,
-      "z": 0.2,
+      "eff": 0.31,
+      "z": 0.5,
       "volx": null
     }
   ],
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-24T12:00:54.180178+00:00",
-        "ok_at": "2026-12-24T12:00:54.180178+00:00"
+        "last_try": "2026-12-24T12:15:51.630056+00:00",
+        "ok_at": "2026-12-24T12:15:51.630056+00:00"
       },
       "fred": {
-        "last_try": "2026-12-24T12:00:54.180178+00:00",
-        "ok_at": "2026-12-24T12:00:54.180178+00:00"
+        "last_try": "2026-12-24T12:15:51.630056+00:00",
+        "ok_at": "2026-12-24T12:15:51.630056+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-24T12:00:54.180178+00:00",
-        "ok_at": "2026-12-24T12:00:54.180178+00:00"
+        "last_try": "2026-12-24T12:15:51.630056+00:00",
+        "ok_at": "2026-12-24T12:15:51.630056+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-24T12:00:54.180178+00:00",
-        "ok_at": "2026-12-24T12:00:54.180178+00:00"
+        "last_try": "2026-12-24T12:15:51.630056+00:00",
+        "ok_at": "2026-12-24T12:15:51.630056+00:00"
       },
       "oil": {
-        "last_try": "2026-12-24T12:00:54.180178+00:00",
+        "last_try": "2026-12-24T12:15:51.630056+00:00",
         "ok_at": "2026-12-23T15:16:10.017394+00:00"
       },
       "news": {
-        "last_try": "2026-12-24T12:00:54.180178+00:00",
-        "ok_at": "2026-12-24T12:00:54.180178+00:00"
+        "last_try": "2026-12-24T12:15:51.630056+00:00",
+        "ok_at": "2026-12-24T12:15:51.630056+00:00"
       },
       "cot": {
-        "last_try": "2026-12-24T12:00:54.180178+00:00",
-        "ok_at": "2026-12-24T12:00:54.180178+00:00"
+        "last_try": "2026-12-24T12:15:51.630056+00:00",
+        "ok_at": "2026-12-24T12:15:51.630056+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-24T12:00:54.180178+00:00",
+        "last_try": "2026-12-24T12:15:51.630056+00:00",
         "ok_at": "2026-12-23T13:15:46.485007+00:00"
       }
     },
     "last": {
       "state": "warn",
-      "at": "2026-12-24T12:00:54.180178+00:00"
+      "at": "2026-12-24T12:15:51.630056+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 2.6% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -437,36 +437,36 @@
     }
   },
   "week_news": {
-    "at": "2026-12-24T11:15:43.967497+00:00",
+    "at": "2026-12-24T12:15:51.630056+00:00",
     "asset": "es",
     "data": {
       "fed": {
         "label": "الفدرالي والفائدة",
         "items": [
           {
+            "t": "2026-12-24T11:24:22+00:00",
+            "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
+            "src": "Bloomberg.com"
+          },
+          {
             "t": "2026-12-24T11:03:45+00:00",
             "title": "Sticky inflation keeping pressure on Fed as rate decisions loom for 2027",
             "src": "Scotsman Guide"
           },
           {
-            "t": "2026-12-24T10:03:44+00:00",
-            "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
-            "src": "Reuters"
+            "t": "2026-12-24T10:30:00+00:00",
+            "title": "Fed’s Biggest Hawks Are Losing Their Votes. That Could Mean Fewer Rate Increases in 2027.",
+            "src": "Barron's"
           },
           {
-            "t": "2026-12-24T08:59:02+00:00",
+            "t": "2026-12-24T10:29:30+00:00",
             "title": "Gold rises as dollar eases; Fed rate hike concerns linger",
             "src": "Reuters"
           },
           {
-            "t": "2026-12-24T06:36:00+00:00",
-            "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
-            "src": "Bloomberg.com"
-          },
-          {
-            "t": "2026-12-24T04:53:34+00:00",
-            "title": "Indian shares subdued as US inflation data reinforces rate hike bets",
-            "src": "Reuters"
+            "t": "2026-12-24T04:29:00+00:00",
+            "title": "Gold lackluster as sticky inflation reinforces Fed rate-hike bets",
+            "src": "CNBC"
           }
         ]
       },
@@ -474,7 +474,7 @@
         "label": "الأسهم الأمريكية و S&P 500",
         "items": [
           {
-            "t": "2026-12-24T10:43:03+00:00",
+            "t": "2026-12-24T11:08:04+00:00",
             "title": "US stock futures edge higher as US-China trade truce lifts sentiment",
             "src": "Reuters"
           },
@@ -534,11 +534,6 @@
         "label": "الاقتصاد والبيانات",
         "items": [
           {
-            "t": "2026-12-24T01:17:33+00:00",
-            "title": "Rising Inflation Supports More Hikes as November Spending Rebounds",
-            "src": "The Conference Board"
-          },
-          {
             "t": "2026-12-24T00:33:24+00:00",
             "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
             "src": "Reuters"
@@ -557,6 +552,11 @@
             "t": "2026-12-23T22:53:00+00:00",
             "title": "Elevated inflation persists amid holiday season",
             "src": "The Hill"
+          },
+          {
+            "t": "2026-12-23T22:07:30+00:00",
+            "title": "US stocks rise, stoking 'Santa Claus rally' hopes despite high inflation",
+            "src": "AFP.com"
           }
         ]
       },
@@ -589,24 +589,24 @@
         "label": "الجيوسياسة والنفط",
         "items": [
           {
-            "t": "2026-12-24T10:41:15+00:00",
-            "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
-            "src": "Al Jazeera"
-          },
-          {
-            "t": "2026-12-24T10:01:27+00:00",
-            "title": "Russia claims Ukraine violating current Christmas ceasefire",
-            "src": "Anadolu Ajansı"
-          },
-          {
-            "t": "2026-12-24T09:46:00+00:00",
-            "title": "Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect",
+            "t": "2026-12-24T12:06:37+00:00",
+            "title": "Stormy Christmas Eve snarls travel plans and Russia-Ukraine holiday ceasefire begins: Morning Rundown",
             "src": "NBC News"
           },
           {
-            "t": "2026-12-24T09:18:00+00:00",
-            "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
-            "src": "The Guardian"
+            "t": "2026-12-24T11:59:16+00:00",
+            "title": "Ukraine’s Zelenskyy calls for truce extension as Russia reports violations",
+            "src": "Al Jazeera"
+          },
+          {
+            "t": "2026-12-24T11:08:20+00:00",
+            "title": "Oil steadies as Trump eases Iran fears amid tanker attacks",
+            "src": "Reuters"
+          },
+          {
+            "t": "2026-12-24T10:41:15+00:00",
+            "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
+            "src": "Al Jazeera"
           }
         ]
       }
@@ -614,7 +614,7 @@
     "failed": []
   },
   "cal_cache": {
-    "at": "2026-12-24T12:00:54.180178+00:00",
+    "at": "2026-12-24T12:15:51.630056+00:00",
     "events": [
       {
         "title": "ADP Weekly Employment Change",
@@ -10358,10 +10358,10 @@
       "note": "المصدر: FRED (PCEPILFE، فترة 2026-11-01) — PCE الأساسي شهرياً؛ محسوب من سلسلة FRED ولم يُقارَن بنشرة الإصدار، وقد يختلف عنها بكسر عشري"
     }
   ],
-  "last_publish_ok": "2026-12-24T12:00:54.180178+00:00",
+  "last_publish_ok": "2026-12-24T12:15:51.630056+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-24T12:02:23.291440+00:00"
+    "at": "2026-12-24T12:16:13.391662+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -10574,12 +10574,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-24T12:00:54.180178+00:00",
-    "ok_at": "2026-12-24T12:00:54.180178+00:00",
+    "at": "2026-12-24T12:15:51.630056+00:00",
+    "ok_at": "2026-12-24T12:15:51.630056+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-24T12:00:54.180178+00:00",
+    "at": "2026-12-24T12:15:51.630056+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
