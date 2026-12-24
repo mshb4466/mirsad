@@ -355,81 +355,81 @@
       "key": "vix",
       "name": "VIX",
       "short": "VIX",
-      "w": 15,
-      "v": 0.26,
-      "th": 6.0,
-      "ratio": 0.04,
-      "val": "+0.26%",
-      "thr": "±6%",
-      "c15": "+0.26%",
-      "c60": "+0.06%",
-      "c180": "-0.45%",
+      "w": 180,
+      "v": -0.32,
+      "th": 14.0,
+      "ratio": 0.02,
+      "val": "-0.32%",
+      "thr": "±14%",
+      "c15": "+0.13%",
+      "c60": "+0.13%",
+      "c180": "-0.32%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.06,
-      "z": 0.0,
+      "eff": 0.08,
+      "z": 0.1,
       "volx": null
     },
     {
       "key": "jpy",
       "name": "الدولار/الين",
       "short": "ين",
-      "w": 15,
-      "v": 0.03,
-      "th": 0.25,
-      "ratio": 0.11,
-      "val": "+0.03%",
-      "thr": "±0.25%",
-      "c15": "+0.03%",
-      "c60": "+0.02%",
+      "w": 180,
+      "v": 0.04,
+      "th": 0.7,
+      "ratio": 0.05,
+      "val": "+0.04%",
+      "thr": "±0.7%",
+      "c15": "-0.01%",
+      "c60": "+0.00%",
       "c180": "+0.04%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.32,
-      "z": 0.5,
+      "eff": 0.06,
+      "z": 0.1,
       "volx": null
     }
   ],
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-24T09:45:47.410288+00:00",
-        "ok_at": "2026-12-24T09:45:47.410288+00:00"
+        "last_try": "2026-12-24T10:01:19.413835+00:00",
+        "ok_at": "2026-12-24T10:01:19.413835+00:00"
       },
       "fred": {
-        "last_try": "2026-12-24T09:45:47.410288+00:00",
-        "ok_at": "2026-12-24T09:45:47.410288+00:00"
+        "last_try": "2026-12-24T10:01:19.413835+00:00",
+        "ok_at": "2026-12-24T10:01:19.413835+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-24T09:45:47.410288+00:00",
-        "ok_at": "2026-12-24T09:45:47.410288+00:00"
+        "last_try": "2026-12-24T10:01:19.413835+00:00",
+        "ok_at": "2026-12-24T10:01:19.413835+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-24T09:45:47.410288+00:00",
-        "ok_at": "2026-12-24T09:45:47.410288+00:00"
+        "last_try": "2026-12-24T10:01:19.413835+00:00",
+        "ok_at": "2026-12-24T10:01:19.413835+00:00"
       },
       "oil": {
-        "last_try": "2026-12-24T09:45:47.410288+00:00",
+        "last_try": "2026-12-24T10:01:19.413835+00:00",
         "ok_at": "2026-12-23T15:16:10.017394+00:00"
       },
       "news": {
-        "last_try": "2026-12-24T09:45:47.410288+00:00",
-        "ok_at": "2026-12-24T09:45:47.410288+00:00"
+        "last_try": "2026-12-24T10:01:19.413835+00:00",
+        "ok_at": "2026-12-24T10:01:19.413835+00:00"
       },
       "cot": {
-        "last_try": "2026-12-24T09:45:47.410288+00:00",
-        "ok_at": "2026-12-24T09:45:47.410288+00:00"
+        "last_try": "2026-12-24T10:01:19.413835+00:00",
+        "ok_at": "2026-12-24T10:01:19.413835+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-24T09:45:47.410288+00:00",
+        "last_try": "2026-12-24T10:01:19.413835+00:00",
         "ok_at": "2026-12-23T13:15:46.485007+00:00"
       }
     },
     "last": {
       "state": "warn",
-      "at": "2026-12-24T09:45:47.410288+00:00"
+      "at": "2026-12-24T10:01:19.413835+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 2.6% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -437,34 +437,94 @@
     }
   },
   "week_news": {
-    "at": "2026-12-24T08:45:55.178564+00:00",
+    "at": "2026-12-24T10:01:19.413835+00:00",
     "asset": "es",
     "data": {
+      "fed": {
+        "label": "الفدرالي والفائدة",
+        "items": [
+          {
+            "t": "2026-12-24T08:59:02+00:00",
+            "title": "Gold rises as dollar eases; Fed rate hike concerns linger",
+            "src": "Reuters"
+          },
+          {
+            "t": "2026-12-24T06:36:00+00:00",
+            "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
+            "src": "Bloomberg.com"
+          },
+          {
+            "t": "2026-12-24T04:53:34+00:00",
+            "title": "Indian shares subdued as US inflation data reinforces rate hike bets",
+            "src": "Reuters"
+          },
+          {
+            "t": "2026-12-24T03:35:37+00:00",
+            "title": "And-1 for Norman Powell!",
+            "src": "NBA.com"
+          },
+          {
+            "t": "2026-12-24T02:56:00+00:00",
+            "title": "Trump calls the Fed the ‘Biggest Problem’",
+            "src": "The Hill"
+          }
+        ]
+      },
+      "stocks": {
+        "label": "الأسهم الأمريكية و S&P 500",
+        "items": [
+          {
+            "t": "2026-12-24T09:53:00+00:00",
+            "title": "Stock Futures Edge Higher After U.S., China Extend Trade Truce",
+            "src": "WSJ"
+          },
+          {
+            "t": "2026-12-24T08:05:00+00:00",
+            "title": "Prediction: The S&P 500 Will End 2027 at This Level (Hint: AI Stocks Will Decide It)",
+            "src": "Nasdaq"
+          },
+          {
+            "t": "2026-12-24T07:26:00+00:00",
+            "title": "Asian stocks track Wall Street higher as tech enjoys bounce",
+            "src": "Yahoo Finance UK"
+          },
+          {
+            "t": "2026-12-24T05:37:00+00:00",
+            "title": "The S&P 500 Growth Index Just Changed Its Rules. Here's What That Means for Millions of Investors.",
+            "src": "Nasdaq"
+          },
+          {
+            "t": "2026-12-24T04:29:00+00:00",
+            "title": "Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution",
+            "src": "WSJ"
+          }
+        ]
+      },
       "companies": {
         "label": "الشركات الكبرى والأرباح",
         "items": [
           {
-            "t": "2026-12-24T07:47:53+00:00",
+            "t": "2026-12-24T08:44:44+00:00",
+            "title": "Singapore To Charge Megaspeed With 'Criminal Proceeds' Amid Nvidia Probe",
+            "src": "NDTV"
+          },
+          {
+            "t": "2026-12-24T08:15:00+00:00",
             "title": "Sand Can Kill an iPhone Duo Hinge: 3 Care Rules",
             "src": "shattered.io"
           },
           {
-            "t": "2026-12-24T07:44:44+00:00",
+            "t": "2026-12-24T07:37:00+00:00",
             "title": "Could Nvidia Stock Really Fall to $62 a Share?",
-            "src": "The Globe and Mail"
+            "src": "Nasdaq"
           },
           {
-            "t": "2026-12-24T06:49:32+00:00",
+            "t": "2026-12-24T06:49:23+00:00",
             "title": "1 Number Tells Me Alphabet's Stock Has Never Been This Cheap Before. But There's a Catch.",
             "src": "The Globe and Mail"
           },
           {
-            "t": "2026-12-24T06:14:00+00:00",
-            "title": "Singapore to Bring Criminal Charges in Megaspeed Probe",
-            "src": "Bloomberg.com"
-          },
-          {
-            "t": "2026-12-24T05:37:30+00:00",
+            "t": "2026-12-24T05:27:58+00:00",
             "title": "Apple vs. Meta Platforms: Which AI Stock Has the Edge Right Now?",
             "src": "The Globe and Mail"
           }
@@ -473,11 +533,6 @@
       "macro": {
         "label": "الاقتصاد والبيانات",
         "items": [
-          {
-            "t": "2026-12-24T04:53:34+00:00",
-            "title": "Indian shares subdued as US inflation data reinforces rate hike bets",
-            "src": "Reuters"
-          },
           {
             "t": "2026-12-24T00:33:24+00:00",
             "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
@@ -497,6 +552,11 @@
             "t": "2026-12-23T22:53:00+00:00",
             "title": "Elevated inflation persists amid holiday season",
             "src": "The Hill"
+          },
+          {
+            "t": "2026-12-23T22:07:30+00:00",
+            "title": "US stocks rise, stoking 'Santa Claus rally' hopes despite high inflation",
+            "src": "AFP.com"
           }
         ]
       },
@@ -529,35 +589,32 @@
         "label": "الجيوسياسة والنفط",
         "items": [
           {
-            "t": "2026-12-24T07:37:35+00:00",
-            "title": "Oil falls on Trump comments ruling out immediate Iran action",
+            "t": "2026-12-24T09:08:30+00:00",
+            "title": "Oil falls as Trump rules out immediate Iran action",
             "src": "Reuters"
           },
           {
-            "t": "2026-12-24T07:02:00+00:00",
-            "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
-            "src": "The Guardian"
+            "t": "2026-12-24T08:50:56+00:00",
+            "title": "US Launches Monitoring Mechanism for Christmas Ceasefire Between Ukraine and Russia",
+            "src": "UNITED24 Media"
           },
           {
-            "t": "2026-12-24T05:52:39+00:00",
-            "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
-            "src": "Al Jazeera"
+            "t": "2026-12-24T08:48:29+00:00",
+            "title": "Zelenskyy proposes extension of Russia-Ukraine ceasefire beyond Jan. 8: Report",
+            "src": "Anadolu Ajansı"
           },
           {
-            "t": "2026-12-24T03:08:34+00:00",
-            "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
-            "src": "Reuters"
+            "t": "2026-12-24T08:41:35+00:00",
+            "title": "Ukraine says US launched mechanism to monitor compliance with Christmas ceasefire",
+            "src": "Anadolu Ajansı"
           }
         ]
       }
     },
-    "failed": [
-      "الفدرالي والفائدة",
-      "الأسهم الأمريكية و S&P 500"
-    ]
+    "failed": []
   },
   "cal_cache": {
-    "at": "2026-12-24T09:45:47.410288+00:00",
+    "at": "2026-12-24T10:01:19.413835+00:00",
     "events": [
       {
         "title": "ADP Weekly Employment Change",
@@ -1040,7 +1097,7 @@
       "previous": "4.3%",
       "country": "USD",
       "last_attempt": "2026-12-24T09:45:47.410288+00:00",
-      "note": "لا دليل على نسخة الإصدار: لم تُجلب النسخة التاريخية (ALFRED يلزمه FRED_API_KEY)؛ قراءة FRED الحالية قد تخص تقديراً أحدث فلا تُعرض"
+      "note": ""
     },
     "US|claims|claims_k|w2026-12-19|-|2026-12-23": {
       "actual": "181K",
@@ -10301,10 +10358,10 @@
       "note": "لا دليل على نسخة الإصدار: لم تُجلب النسخة التاريخية (ALFRED يلزمه FRED_API_KEY)؛ قراءة FRED الحالية قد تخص تقديراً أحدث فلا تُعرض"
     }
   ],
-  "last_publish_ok": "2026-12-24T09:45:47.410288+00:00",
+  "last_publish_ok": "2026-12-24T10:01:19.413835+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-24T09:46:25.078724+00:00"
+    "at": "2026-12-24T10:01:45.104973+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -10517,12 +10574,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-24T09:45:47.410288+00:00",
-    "ok_at": "2026-12-24T09:45:47.410288+00:00",
+    "at": "2026-12-24T10:01:19.413835+00:00",
+    "ok_at": "2026-12-24T10:01:19.413835+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-24T09:45:47.410288+00:00",
+    "at": "2026-12-24T10:01:19.413835+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
