@@ -412,58 +412,58 @@
       "w": 180,
       "v": 0.04,
       "th": 0.7,
-      "ratio": 0.05,
+      "ratio": 0.06,
       "val": "+0.04%",
       "thr": "±0.7%",
-      "c15": "-0.01%",
-      "c60": "+0.02%",
+      "c15": "+0.01%",
+      "c60": "+0.00%",
       "c180": "+0.04%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.31,
-      "z": 0.4,
+      "eff": 0.08,
+      "z": 0.1,
       "volx": null
     }
   ],
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-24T20:15:47.650212+00:00",
-        "ok_at": "2026-12-24T20:15:47.650212+00:00"
+        "last_try": "2026-12-24T20:30:58.453319+00:00",
+        "ok_at": "2026-12-24T20:30:58.453319+00:00"
       },
       "fred": {
-        "last_try": "2026-12-24T20:15:47.650212+00:00",
-        "ok_at": "2026-12-24T20:15:47.650212+00:00"
+        "last_try": "2026-12-24T20:30:58.453319+00:00",
+        "ok_at": "2026-12-24T20:30:58.453319+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-24T20:15:47.650212+00:00",
-        "ok_at": "2026-12-24T20:15:47.650212+00:00"
+        "last_try": "2026-12-24T20:30:58.453319+00:00",
+        "ok_at": "2026-12-24T20:30:58.453319+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-24T20:15:47.650212+00:00",
-        "ok_at": "2026-12-24T20:15:47.650212+00:00"
+        "last_try": "2026-12-24T20:30:58.453319+00:00",
+        "ok_at": "2026-12-24T20:30:58.453319+00:00"
       },
       "oil": {
-        "last_try": "2026-12-24T20:15:47.650212+00:00",
+        "last_try": "2026-12-24T20:30:58.453319+00:00",
         "ok_at": "2026-12-23T15:16:10.017394+00:00"
       },
       "news": {
-        "last_try": "2026-12-24T20:15:47.650212+00:00",
-        "ok_at": "2026-12-24T20:15:47.650212+00:00"
+        "last_try": "2026-12-24T20:30:58.453319+00:00",
+        "ok_at": "2026-12-24T20:30:58.453319+00:00"
       },
       "cot": {
-        "last_try": "2026-12-24T20:15:47.650212+00:00",
-        "ok_at": "2026-12-24T20:15:47.650212+00:00"
+        "last_try": "2026-12-24T20:30:58.453319+00:00",
+        "ok_at": "2026-12-24T20:30:58.453319+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-24T20:15:47.650212+00:00",
-        "ok_at": "2026-12-24T20:15:47.650212+00:00"
+        "last_try": "2026-12-24T20:30:58.453319+00:00",
+        "ok_at": "2026-12-24T20:30:58.453319+00:00"
       }
     },
     "last": {
       "state": "warn",
-      "at": "2026-12-24T20:15:47.650212+00:00"
+      "at": "2026-12-24T20:30:58.453319+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 2.6% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -471,12 +471,17 @@
     }
   },
   "week_news": {
-    "at": "2026-12-24T19:30:57.342650+00:00",
+    "at": "2026-12-24T20:30:58.453319+00:00",
     "asset": "es",
     "data": {
       "fed": {
         "label": "الفدرالي والفائدة",
         "items": [
+          {
+            "t": "2026-12-24T18:56:41+00:00",
+            "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
+            "src": "Bloomberg.com"
+          },
           {
             "t": "2026-12-24T17:30:52+00:00",
             "title": "Art Powell 1965 Situational Stats",
@@ -496,11 +501,6 @@
             "t": "2026-12-24T16:01:35+00:00",
             "title": "Federal Reserve Seeks En Banc Rehearing of Eighth Circuit Decision Invalidating Debit Card Interchange Fee Cap",
             "src": "Consumer Finance Monitor"
-          },
-          {
-            "t": "2026-12-24T15:55:51+00:00",
-            "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
-            "src": "Bloomberg.com"
           }
         ]
       },
@@ -508,9 +508,19 @@
         "label": "الأسهم الأمريكية و S&P 500",
         "items": [
           {
+            "t": "2026-12-24T18:42:00+00:00",
+            "title": "U.S. Stocks Climb as Santa Rally Window Opens",
+            "src": "WSJ"
+          },
+          {
             "t": "2026-12-24T18:35:32+00:00",
             "title": "S&P 500 Eyes Back-to-Back Weekly Gains After China Truce Extends",
             "src": "Bloomberg.com"
+          },
+          {
+            "t": "2026-12-24T18:27:54+00:00",
+            "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+            "src": "Reuters"
           },
           {
             "t": "2026-12-24T18:14:50+00:00",
@@ -518,49 +528,9 @@
             "src": "Bloomberg.com"
           },
           {
-            "t": "2026-12-24T18:02:45+00:00",
-            "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
-            "src": "Reuters"
-          },
-          {
             "t": "2026-12-24T15:49:02+00:00",
             "title": "Will Stocks Start 2027 Strong? Here's What 25 Years of S&P 500 History Suggests",
             "src": "The Motley Fool"
-          },
-          {
-            "t": "2026-12-24T15:34:00+00:00",
-            "title": "Stocks Rise After U.S., China Extend Trade Truce",
-            "src": "WSJ"
-          }
-        ]
-      },
-      "companies": {
-        "label": "الشركات الكبرى والأرباح",
-        "items": [
-          {
-            "t": "2026-12-24T18:13:06+00:00",
-            "title": "FTC asks judge to throw out Amazon’s ‘customer trust’ defense before antitrust trial",
-            "src": "GeekWire"
-          },
-          {
-            "t": "2026-12-24T17:31:00+00:00",
-            "title": "Singapore To Charge Megaspeed In Nvidia Chip-Smuggling Probe",
-            "src": "Nasdaq"
-          },
-          {
-            "t": "2026-12-24T13:47:00+00:00",
-            "title": "Megaspeed, linked to Nvidia in chip smuggling probe, to face criminal charges in Singapore",
-            "src": "CBS News"
-          },
-          {
-            "t": "2026-12-24T13:33:45+00:00",
-            "title": "Singapore to Charge Megaspeed over suspected criminal proceeds in Nvidia chip probe",
-            "src": "Firstpost"
-          },
-          {
-            "t": "2026-12-24T12:52:00+00:00",
-            "title": "Brad Gerstner Is Buying Nvidia and CoreWeave: \"Too Cheap to Ignore\"",
-            "src": "24/7 Wall St."
           }
         ]
       },
@@ -583,14 +553,14 @@
             "src": "Advisor Perspectives"
           },
           {
-            "t": "2026-12-24T06:05:26+00:00",
-            "title": "Inflation Rising | The Daily Spark",
-            "src": "Apollo Global Management"
-          },
-          {
             "t": "2026-12-24T01:17:33+00:00",
             "title": "Rising Inflation Supports More Hikes as November Spending Rebounds",
             "src": "The Conference Board"
+          },
+          {
+            "t": "2026-12-24T00:46:26+00:00",
+            "title": "Japan's key services inflation stays elevated in November",
+            "src": "Reuters"
           }
         ]
       },
@@ -623,14 +593,14 @@
         "label": "الجيوسياسة والنفط",
         "items": [
           {
-            "t": "2026-12-24T18:28:51+00:00",
-            "title": "Watch Ukraine Ceasefire Offers No Sign of Lasting Peace: Matviichuk",
-            "src": "Bloomberg.com"
-          },
-          {
             "t": "2026-12-24T18:04:22+00:00",
             "title": "Ukraine and Russia accuse each other of violating Christmas ceasefire",
             "src": "Al Jazeera"
+          },
+          {
+            "t": "2026-12-24T17:58:17+00:00",
+            "title": "Ukraine, Russia both allege Christmas ceasefire violations as truce begins",
+            "src": "ABC30 Fresno"
           },
           {
             "t": "2026-12-24T17:30:51+00:00",
@@ -645,10 +615,12 @@
         ]
       }
     },
-    "failed": []
+    "failed": [
+      "الشركات الكبرى والأرباح"
+    ]
   },
   "cal_cache": {
-    "at": "2026-12-24T20:15:47.650212+00:00",
+    "at": "2026-12-24T20:30:58.453319+00:00",
     "events": [
       {
         "title": "ADP Weekly Employment Change",
@@ -10276,10 +10248,10 @@
       "note": "المصدر: FRED (ICSA، فترة 2026-12-19) — طلبات إعانة البطالة الأولية؛ محسوب من سلسلة FRED ولم يُقارَن بنشرة الإصدار، وقد يختلف عنها بكسر عشري"
     }
   ],
-  "last_publish_ok": "2026-12-24T20:15:47.650212+00:00",
+  "last_publish_ok": "2026-12-24T20:30:58.453319+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-24T20:16:12.014534+00:00"
+    "at": "2026-12-24T20:31:24.551195+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -10492,12 +10464,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-24T20:15:47.650212+00:00",
-    "ok_at": "2026-12-24T20:15:47.650212+00:00",
+    "at": "2026-12-24T20:30:58.453319+00:00",
+    "ok_at": "2026-12-24T20:30:58.453319+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-24T20:15:47.650212+00:00",
+    "at": "2026-12-24T20:30:58.453319+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
