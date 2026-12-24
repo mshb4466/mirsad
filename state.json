@@ -356,80 +356,120 @@
       "name": "VIX",
       "short": "VIX",
       "w": 60,
-      "v": -0.71,
+      "v": -0.84,
       "th": 8.0,
-      "ratio": 0.09,
-      "val": "-0.71%",
+      "ratio": 0.1,
+      "val": "-0.84%",
       "thr": "±8%",
-      "c15": "+0.32%",
-      "c60": "-0.71%",
-      "c180": "-0.96%",
+      "c15": "-0.06%",
+      "c60": "-0.84%",
+      "c180": "-0.84%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.44,
-      "z": 0.5,
+      "eff": 0.62,
+      "z": 0.6,
       "volx": null
     },
     {
       "key": "jpy",
       "name": "الدولار/الين",
       "short": "ين",
-      "w": 15,
-      "v": -0.03,
-      "th": 0.25,
-      "ratio": 0.11,
-      "val": "-0.03%",
-      "thr": "±0.25%",
-      "c15": "-0.03%",
-      "c60": "-0.04%",
-      "c180": "-0.04%",
+      "w": 60,
+      "v": -0.06,
+      "th": 0.4,
+      "ratio": 0.14,
+      "val": "-0.06%",
+      "thr": "±0.4%",
+      "c15": "+0.00%",
+      "c60": "-0.06%",
+      "c180": "-0.06%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.61,
-      "z": 0.9,
+      "eff": 0.55,
+      "z": 1.4,
+      "volx": null
+    },
+    {
+      "key": "hyg",
+      "name": "سندات عالية العائد HYG",
+      "short": "HYG",
+      "w": 15,
+      "v": 0.04,
+      "th": 0.15,
+      "ratio": 0.26,
+      "val": "+0.04%",
+      "thr": "±0.15%",
+      "c15": "+0.04%",
+      "c60": "+0.04%",
+      "c180": "+0.04%",
+      "confirmed": false,
+      "why": "لم يتجاوز الحد",
+      "tone": "flat",
+      "eff": null,
+      "z": 2.7,
+      "volx": null
+    },
+    {
+      "key": "kre",
+      "name": "البنوك الإقليمية KRE",
+      "short": "KRE",
+      "w": 15,
+      "v": 0.08,
+      "th": 0.7,
+      "ratio": 0.12,
+      "val": "+0.08%",
+      "thr": "±0.7%",
+      "c15": "+0.08%",
+      "c60": "+0.08%",
+      "c180": "+0.08%",
+      "confirmed": false,
+      "why": "لم يتجاوز الحد",
+      "tone": "flat",
+      "eff": null,
+      "z": 1.2,
       "volx": null
     }
   ],
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-24T14:15:43.428163+00:00",
-        "ok_at": "2026-12-24T14:15:43.428163+00:00"
+        "last_try": "2026-12-24T14:31:04.849488+00:00",
+        "ok_at": "2026-12-24T14:31:04.849488+00:00"
       },
       "fred": {
-        "last_try": "2026-12-24T14:15:43.428163+00:00",
-        "ok_at": "2026-12-24T14:15:43.428163+00:00"
+        "last_try": "2026-12-24T14:31:04.849488+00:00",
+        "ok_at": "2026-12-24T14:31:04.849488+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-24T14:15:43.428163+00:00",
-        "ok_at": "2026-12-24T14:15:43.428163+00:00"
+        "last_try": "2026-12-24T14:31:04.849488+00:00",
+        "ok_at": "2026-12-24T14:31:04.849488+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-24T14:15:43.428163+00:00",
-        "ok_at": "2026-12-24T14:15:43.428163+00:00"
+        "last_try": "2026-12-24T14:31:04.849488+00:00",
+        "ok_at": "2026-12-24T14:31:04.849488+00:00"
       },
       "oil": {
-        "last_try": "2026-12-24T14:15:43.428163+00:00",
+        "last_try": "2026-12-24T14:31:04.849488+00:00",
         "ok_at": "2026-12-23T15:16:10.017394+00:00"
       },
       "news": {
-        "last_try": "2026-12-24T14:15:43.428163+00:00",
-        "ok_at": "2026-12-24T14:15:43.428163+00:00"
+        "last_try": "2026-12-24T14:31:04.849488+00:00",
+        "ok_at": "2026-12-24T14:31:04.849488+00:00"
       },
       "cot": {
-        "last_try": "2026-12-24T14:15:43.428163+00:00",
-        "ok_at": "2026-12-24T14:15:43.428163+00:00"
+        "last_try": "2026-12-24T14:31:04.849488+00:00",
+        "ok_at": "2026-12-24T14:31:04.849488+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-24T14:15:43.428163+00:00",
+        "last_try": "2026-12-24T14:31:04.849488+00:00",
         "ok_at": "2026-12-23T13:15:46.485007+00:00"
       }
     },
     "last": {
       "state": "warn",
-      "at": "2026-12-24T14:15:43.428163+00:00"
+      "at": "2026-12-24T14:31:04.849488+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 2.6% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -437,7 +477,7 @@
     }
   },
   "week_news": {
-    "at": "2026-12-24T13:15:57.329229+00:00",
+    "at": "2026-12-24T14:31:04.849488+00:00",
     "asset": "es",
     "data": {
       "fed": {
@@ -484,6 +524,11 @@
             "src": "Reuters"
           },
           {
+            "t": "2026-12-24T12:06:00+00:00",
+            "title": "The Santa Claus rally starts today. Can it snap a historic S&P 500 holiday losing streak?",
+            "src": "MarketWatch"
+          },
+          {
             "t": "2026-12-24T11:21:00+00:00",
             "title": "Four Charts That Defined Investing This Year",
             "src": "WSJ"
@@ -492,11 +537,6 @@
             "t": "2026-12-24T10:20:00+00:00",
             "title": "The S&P 500 Just Had Its Worst December Start Since 2018. History Says Here's What Tends to Happen in January.",
             "src": "Nasdaq"
-          },
-          {
-            "t": "2026-12-24T08:05:00+00:00",
-            "title": "Prediction: The S&P 500 Will End 2027 at This Level (Hint: AI Stocks Will Decide It)",
-            "src": "Nasdaq"
           }
         ]
       },
@@ -504,35 +544,40 @@
         "label": "الشركات الكبرى والأرباح",
         "items": [
           {
+            "t": "2026-12-24T13:47:00+00:00",
+            "title": "Megaspeed, linked to Nvidia in chip smuggling probe, to face criminal charges in Singapore",
+            "src": "CBS News"
+          },
+          {
+            "t": "2026-12-24T13:33:45+00:00",
+            "title": "Singapore to Charge Megaspeed over suspected criminal proceeds in Nvidia chip probe",
+            "src": "Firstpost"
+          },
+          {
+            "t": "2026-12-24T12:52:00+00:00",
+            "title": "Brad Gerstner Is Buying Nvidia and CoreWeave: \"Too Cheap to Ignore\"",
+            "src": "24/7 Wall St."
+          },
+          {
+            "t": "2026-12-24T12:31:41+00:00",
+            "title": "Former Nvidia customer Megaspeed to face criminal charges in Singapore",
+            "src": "CNN"
+          },
+          {
             "t": "2026-12-24T11:42:00+00:00",
             "title": "Singapore to charge cloud firm Megaspeed in Nvidia chip-smuggling probe",
             "src": "Newswav"
-          },
-          {
-            "t": "2026-12-24T10:30:00+00:00",
-            "title": "Yorkville Ives maintains 'outperform' rating on Alphabet with $400 target as cloud and TPUs drive growth",
-            "src": "Yahoo Finance UK"
-          },
-          {
-            "t": "2026-12-24T10:29:11+00:00",
-            "title": "Tesla Earnings Date 2027: No Date Found Yet; What We Know",
-            "src": "FourWeekMBA"
-          },
-          {
-            "t": "2026-12-24T08:44:44+00:00",
-            "title": "Singapore To Charge Megaspeed With 'Criminal Proceeds' Amid Nvidia Probe",
-            "src": "NDTV"
-          },
-          {
-            "t": "2026-12-24T08:15:00+00:00",
-            "title": "Sand Can Kill an iPhone Duo Hinge: 3 Care Rules",
-            "src": "shattered.io"
           }
         ]
       },
       "macro": {
         "label": "الاقتصاد والبيانات",
         "items": [
+          {
+            "t": "2026-12-24T06:05:26+00:00",
+            "title": "Inflation Rising | The Daily Spark",
+            "src": "Apollo Global Management"
+          },
           {
             "t": "2026-12-24T00:46:26+00:00",
             "title": "Japan's key services inflation stays elevated in November",
@@ -549,14 +594,9 @@
             "src": "Reuters"
           },
           {
-            "t": "2026-12-23T23:27:39+00:00",
-            "title": "Despite higher inflation than expected, experts say economy is growing at healthy clip",
-            "src": "NPR"
-          },
-          {
-            "t": "2026-12-23T22:53:00+00:00",
-            "title": "Elevated inflation persists amid holiday season",
-            "src": "The Hill"
+            "t": "2026-12-23T23:39:00+00:00",
+            "title": "NYC’s prices grew much faster than US average — but one city’s inflation was even worse",
+            "src": "New York Post"
           }
         ]
       },
@@ -569,6 +609,11 @@
             "src": "American Ag Network"
           },
           {
+            "t": "2026-12-24T12:42:36+00:00",
+            "title": "US, China agree to extend trade truce for six months despite chip tensions",
+            "src": "Reuters"
+          },
+          {
             "t": "2026-12-24T10:00:01+00:00",
             "title": "New cars could cost you more in 2027 -- here’s why",
             "src": "ClickOnDetroit | WDIV Local 4"
@@ -577,11 +622,6 @@
             "t": "2026-12-24T10:00:00+00:00",
             "title": "He runs a NOLA Carnival throw empire. Here’s how he navigates tariffs, more for 2027 Mardi Gras.",
             "src": "NOLA.com"
-          },
-          {
-            "t": "2026-12-24T08:28:23+00:00",
-            "title": "Treasury yields move lower as investors weigh the state of the economy",
-            "src": "CNBC"
           }
         ]
       },
@@ -589,24 +629,24 @@
         "label": "الجيوسياسة والنفط",
         "items": [
           {
-            "t": "2026-12-24T12:06:37+00:00",
-            "title": "Stormy Christmas Eve snarls travel plans and Russia-Ukraine holiday ceasefire begins: Morning Rundown",
-            "src": "NBC News"
+            "t": "2026-12-24T13:27:00+00:00",
+            "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+            "src": "BBC"
+          },
+          {
+            "t": "2026-12-24T12:53:50+00:00",
+            "title": "Christmas truce takes hold in war-weary Ukraine, West calls for longer ceasefire",
+            "src": "Reuters"
+          },
+          {
+            "t": "2026-12-24T12:11:20+00:00",
+            "title": "Oil steadies as Trump eases Iran fears amid tanker attacks",
+            "src": "Reuters"
           },
           {
             "t": "2026-12-24T11:59:16+00:00",
             "title": "Ukraine’s Zelenskyy calls for truce extension as Russia reports violations",
             "src": "Al Jazeera"
-          },
-          {
-            "t": "2026-12-24T11:58:00+00:00",
-            "title": "Russian strikes on Ukraine kill dozens hours before Christmas ceasefire",
-            "src": "Semafor"
-          },
-          {
-            "t": "2026-12-24T11:30:00+00:00",
-            "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-            "src": "WXXI News"
           }
         ]
       }
@@ -614,7 +654,7 @@
     "failed": []
   },
   "cal_cache": {
-    "at": "2026-12-24T14:15:43.428163+00:00",
+    "at": "2026-12-24T14:31:04.849488+00:00",
     "events": [
       {
         "title": "ADP Weekly Employment Change",
@@ -10255,10 +10295,10 @@
       "note": "لا دليل على نسخة الإصدار: لم تُجلب النسخة التاريخية (ALFRED يلزمه FRED_API_KEY)؛ قراءة FRED الحالية قد تخص تقديراً أحدث فلا تُعرض"
     }
   ],
-  "last_publish_ok": "2026-12-24T14:15:43.428163+00:00",
+  "last_publish_ok": "2026-12-24T14:31:04.849488+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-24T14:16:13.982191+00:00"
+    "at": "2026-12-24T14:31:34.671823+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -10471,12 +10511,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-24T14:15:43.428163+00:00",
-    "ok_at": "2026-12-24T14:15:43.428163+00:00",
+    "at": "2026-12-24T14:31:04.849488+00:00",
+    "ok_at": "2026-12-24T14:31:04.849488+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-24T14:15:43.428163+00:00",
+    "at": "2026-12-24T14:31:04.849488+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
