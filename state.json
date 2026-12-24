@@ -355,19 +355,19 @@
       "key": "vix",
       "name": "VIX",
       "short": "VIX",
-      "w": 60,
-      "v": 0.32,
-      "th": 8.0,
+      "w": 15,
+      "v": -0.26,
+      "th": 6.0,
       "ratio": 0.04,
-      "val": "+0.32%",
-      "thr": "±8%",
-      "c15": "+0.19%",
-      "c60": "+0.32%",
-      "c180": "-0.13%",
+      "val": "-0.26%",
+      "thr": "±6%",
+      "c15": "-0.26%",
+      "c60": "-0.26%",
+      "c180": "-0.06%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.19,
+      "eff": 0.22,
       "z": 0.2,
       "volx": null
     },
@@ -375,61 +375,61 @@
       "key": "jpy",
       "name": "الدولار/الين",
       "short": "ين",
-      "w": 15,
-      "v": -0.0,
-      "th": 0.25,
+      "w": 60,
+      "v": 0.01,
+      "th": 0.4,
       "ratio": 0.02,
-      "val": "-0.00%",
-      "thr": "±0.25%",
-      "c15": "-0.00%",
-      "c60": "-0.01%",
-      "c180": "+0.00%",
+      "val": "+0.01%",
+      "thr": "±0.4%",
+      "c15": "+0.00%",
+      "c60": "+0.01%",
+      "c180": "-0.00%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.09,
-      "z": 0.1,
+      "eff": 0.15,
+      "z": 0.2,
       "volx": null
     }
   ],
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-24T13:00:56.121458+00:00",
-        "ok_at": "2026-12-24T13:00:56.121458+00:00"
+        "last_try": "2026-12-24T13:15:57.329229+00:00",
+        "ok_at": "2026-12-24T13:15:57.329229+00:00"
       },
       "fred": {
-        "last_try": "2026-12-24T13:00:56.121458+00:00",
-        "ok_at": "2026-12-24T13:00:56.121458+00:00"
+        "last_try": "2026-12-24T13:15:57.329229+00:00",
+        "ok_at": "2026-12-24T13:15:57.329229+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-24T13:00:56.121458+00:00",
-        "ok_at": "2026-12-24T13:00:56.121458+00:00"
+        "last_try": "2026-12-24T13:15:57.329229+00:00",
+        "ok_at": "2026-12-24T13:15:57.329229+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-24T13:00:56.121458+00:00",
-        "ok_at": "2026-12-24T13:00:56.121458+00:00"
+        "last_try": "2026-12-24T13:15:57.329229+00:00",
+        "ok_at": "2026-12-24T13:15:57.329229+00:00"
       },
       "oil": {
-        "last_try": "2026-12-24T13:00:56.121458+00:00",
+        "last_try": "2026-12-24T13:15:57.329229+00:00",
         "ok_at": "2026-12-23T15:16:10.017394+00:00"
       },
       "news": {
-        "last_try": "2026-12-24T13:00:56.121458+00:00",
-        "ok_at": "2026-12-24T13:00:56.121458+00:00"
+        "last_try": "2026-12-24T13:15:57.329229+00:00",
+        "ok_at": "2026-12-24T13:15:57.329229+00:00"
       },
       "cot": {
-        "last_try": "2026-12-24T13:00:56.121458+00:00",
-        "ok_at": "2026-12-24T13:00:56.121458+00:00"
+        "last_try": "2026-12-24T13:15:57.329229+00:00",
+        "ok_at": "2026-12-24T13:15:57.329229+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-24T13:00:56.121458+00:00",
+        "last_try": "2026-12-24T13:15:57.329229+00:00",
         "ok_at": "2026-12-23T13:15:46.485007+00:00"
       }
     },
     "last": {
       "state": "warn",
-      "at": "2026-12-24T13:00:56.121458+00:00"
+      "at": "2026-12-24T13:15:57.329229+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 2.6% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -437,7 +437,7 @@
     }
   },
   "week_news": {
-    "at": "2026-12-24T12:15:51.630056+00:00",
+    "at": "2026-12-24T13:15:57.329229+00:00",
     "asset": "es",
     "data": {
       "fed": {
@@ -474,9 +474,19 @@
         "label": "الأسهم الأمريكية و S&P 500",
         "items": [
           {
-            "t": "2026-12-24T11:08:04+00:00",
-            "title": "US stock futures edge higher as US-China trade truce lifts sentiment",
+            "t": "2026-12-24T12:21:00+00:00",
+            "title": "Stock Futures Edge Higher After U.S., China Extend Trade Truce",
+            "src": "WSJ"
+          },
+          {
+            "t": "2026-12-24T12:17:02+00:00",
+            "title": "US stock futures rise as US-China trade truce lifts sentiment",
             "src": "Reuters"
+          },
+          {
+            "t": "2026-12-24T11:21:00+00:00",
+            "title": "Four Charts That Defined Investing This Year",
+            "src": "WSJ"
           },
           {
             "t": "2026-12-24T10:20:00+00:00",
@@ -484,25 +494,20 @@
             "src": "Nasdaq"
           },
           {
-            "t": "2026-12-24T09:53:00+00:00",
-            "title": "Stock Futures Edge Higher After U.S., China Extend Trade Truce",
-            "src": "WSJ"
-          },
-          {
             "t": "2026-12-24T08:05:00+00:00",
             "title": "Prediction: The S&P 500 Will End 2027 at This Level (Hint: AI Stocks Will Decide It)",
             "src": "Nasdaq"
-          },
-          {
-            "t": "2026-12-24T07:26:00+00:00",
-            "title": "Asian stocks track Wall Street higher as tech enjoys bounce",
-            "src": "Yahoo Finance UK"
           }
         ]
       },
       "companies": {
         "label": "الشركات الكبرى والأرباح",
         "items": [
+          {
+            "t": "2026-12-24T11:42:00+00:00",
+            "title": "Singapore to charge cloud firm Megaspeed in Nvidia chip-smuggling probe",
+            "src": "Newswav"
+          },
           {
             "t": "2026-12-24T10:30:00+00:00",
             "title": "Yorkville Ives maintains 'outperform' rating on Alphabet with $400 target as cloud and TPUs drive growth",
@@ -522,17 +527,17 @@
             "t": "2026-12-24T08:15:00+00:00",
             "title": "Sand Can Kill an iPhone Duo Hinge: 3 Care Rules",
             "src": "shattered.io"
-          },
-          {
-            "t": "2026-12-24T07:44:44+00:00",
-            "title": "Could Nvidia Stock Really Fall to $62 a Share?",
-            "src": "The Globe and Mail"
           }
         ]
       },
       "macro": {
         "label": "الاقتصاد والبيانات",
         "items": [
+          {
+            "t": "2026-12-24T00:46:26+00:00",
+            "title": "Japan's key services inflation stays elevated in November",
+            "src": "Reuters"
+          },
           {
             "t": "2026-12-24T00:33:24+00:00",
             "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
@@ -552,17 +557,17 @@
             "t": "2026-12-23T22:53:00+00:00",
             "title": "Elevated inflation persists amid holiday season",
             "src": "The Hill"
-          },
-          {
-            "t": "2026-12-23T22:07:30+00:00",
-            "title": "US stocks rise, stoking 'Santa Claus rally' hopes despite high inflation",
-            "src": "AFP.com"
           }
         ]
       },
       "policy": {
         "label": "السياسة التجارية والمالية",
         "items": [
+          {
+            "t": "2026-12-24T13:13:32+00:00",
+            "title": "R-CALF USA Urges Stronger Lamb Tariffs to Give U.S. Sheep Producers Confidence to Rebuild the Flock",
+            "src": "American Ag Network"
+          },
           {
             "t": "2026-12-24T10:00:01+00:00",
             "title": "New cars could cost you more in 2027 -- here’s why",
@@ -577,11 +582,6 @@
             "t": "2026-12-24T08:28:23+00:00",
             "title": "Treasury yields move lower as investors weigh the state of the economy",
             "src": "CNBC"
-          },
-          {
-            "t": "2026-12-24T04:11:00+00:00",
-            "title": "Chicago facing possible government shutdown amid budget battle",
-            "src": "CBS News"
           }
         ]
       },
@@ -599,14 +599,14 @@
             "src": "Al Jazeera"
           },
           {
-            "t": "2026-12-24T11:08:20+00:00",
-            "title": "Oil steadies as Trump eases Iran fears amid tanker attacks",
-            "src": "Reuters"
+            "t": "2026-12-24T11:58:00+00:00",
+            "title": "Russian strikes on Ukraine kill dozens hours before Christmas ceasefire",
+            "src": "Semafor"
           },
           {
-            "t": "2026-12-24T10:41:15+00:00",
-            "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
-            "src": "Al Jazeera"
+            "t": "2026-12-24T11:30:00+00:00",
+            "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+            "src": "WXXI News"
           }
         ]
       }
@@ -614,7 +614,7 @@
     "failed": []
   },
   "cal_cache": {
-    "at": "2026-12-24T13:00:56.121458+00:00",
+    "at": "2026-12-24T13:15:57.329229+00:00",
     "events": [
       {
         "title": "ADP Weekly Employment Change",
@@ -10358,10 +10358,10 @@
       "note": "لا دليل على نسخة الإصدار: لم تُجلب النسخة التاريخية (ALFRED يلزمه FRED_API_KEY)؛ قراءة FRED الحالية قد تخص تقديراً أحدث فلا تُعرض"
     }
   ],
-  "last_publish_ok": "2026-12-24T13:00:56.121458+00:00",
+  "last_publish_ok": "2026-12-24T13:15:57.329229+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-24T13:01:51.478609+00:00"
+    "at": "2026-12-24T13:16:20.399766+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -10574,12 +10574,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-24T13:00:56.121458+00:00",
-    "ok_at": "2026-12-24T13:00:56.121458+00:00",
+    "at": "2026-12-24T13:15:57.329229+00:00",
+    "ok_at": "2026-12-24T13:15:57.329229+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-24T13:00:56.121458+00:00",
+    "at": "2026-12-24T13:15:57.329229+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
