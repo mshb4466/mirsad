@@ -429,41 +429,41 @@
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-25T19:16:04.389358+00:00",
-        "ok_at": "2026-12-25T19:16:04.389358+00:00"
+        "last_try": "2026-12-25T19:25:44.516042+00:00",
+        "ok_at": "2026-12-25T19:25:44.516042+00:00"
       },
       "fred": {
-        "last_try": "2026-12-25T19:16:04.389358+00:00",
-        "ok_at": "2026-12-25T19:16:04.389358+00:00"
+        "last_try": "2026-12-25T19:25:44.516042+00:00",
+        "ok_at": "2026-12-25T19:25:44.516042+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-25T19:16:04.389358+00:00",
-        "ok_at": "2026-12-25T19:16:04.389358+00:00"
+        "last_try": "2026-12-25T19:25:44.516042+00:00",
+        "ok_at": "2026-12-25T19:25:44.516042+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-25T19:16:04.389358+00:00",
-        "ok_at": "2026-12-25T19:16:04.389358+00:00"
+        "last_try": "2026-12-25T19:25:44.516042+00:00",
+        "ok_at": "2026-12-25T19:25:44.516042+00:00"
       },
       "oil": {
-        "last_try": "2026-12-25T19:16:04.389358+00:00",
-        "ok_at": "2026-12-25T19:16:04.389358+00:00"
+        "last_try": "2026-12-25T19:25:44.516042+00:00",
+        "ok_at": "2026-12-25T19:25:44.516042+00:00"
       },
       "news": {
-        "last_try": "2026-12-25T19:16:04.389358+00:00",
-        "ok_at": "2026-12-25T19:00:56.756562+00:00"
+        "last_try": "2026-12-25T19:25:44.516042+00:00",
+        "ok_at": "2026-12-25T19:25:44.516042+00:00"
       },
       "cot": {
-        "last_try": "2026-12-25T19:16:04.389358+00:00",
-        "ok_at": "2026-12-25T19:16:04.389358+00:00"
+        "last_try": "2026-12-25T19:25:44.516042+00:00",
+        "ok_at": "2026-12-25T19:25:44.516042+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-25T19:16:04.389358+00:00",
-        "ok_at": "2026-12-25T19:16:04.389358+00:00"
+        "last_try": "2026-12-25T19:25:44.516042+00:00",
+        "ok_at": "2026-12-25T19:25:44.516042+00:00"
       }
     },
     "last": {
-      "state": "warn",
-      "at": "2026-12-25T19:16:04.389358+00:00"
+      "state": "ok",
+      "at": "2026-12-25T19:25:44.516042+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 2.6% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -471,12 +471,17 @@
     }
   },
   "week_news": {
-    "at": "2026-12-25T18:15:55.100245+00:00",
+    "at": "2026-12-25T19:25:44.516042+00:00",
     "asset": "es",
     "data": {
       "fed": {
         "label": "الفدرالي والفائدة",
         "items": [
+          {
+            "t": "2026-12-25T06:37:56+00:00",
+            "title": "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
+            "src": "ABC News - Breaking News, Latest News and Videos"
+          },
           {
             "t": "2026-12-25T05:04:15+00:00",
             "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
@@ -496,22 +501,12 @@
             "t": "2026-12-24T18:56:41+00:00",
             "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
             "src": "Bloomberg.com"
-          },
-          {
-            "t": "2026-12-24T17:30:52+00:00",
-            "title": "Art Powell 1965 Situational Stats",
-            "src": "NFL.com"
           }
         ]
       },
       "stocks": {
         "label": "الأسهم الأمريكية و S&P 500",
         "items": [
-          {
-            "t": "2026-12-25T10:00:00+00:00",
-            "title": "Essay | How a Prison Bible Study Shaped My Christian Faith",
-            "src": "WSJ"
-          },
           {
             "t": "2026-12-24T23:31:50+00:00",
             "title": "S&P 500 futures price on December 28, 2026",
@@ -531,6 +526,11 @@
             "t": "2026-12-24T19:32:02+00:00",
             "title": "E-mini S&P 500 Futures Settlements",
             "src": "CME Group"
+          },
+          {
+            "t": "2026-12-24T19:21:00+00:00",
+            "title": "Oil Futures End Mixed Ahead of Holiday Weekend",
+            "src": "WSJ"
           }
         ]
       },
@@ -540,17 +540,12 @@
           {
             "t": "2026-12-25T18:03:00+00:00",
             "title": "Meta Platforms (NASDAQ: META) Looks Undervalued At 24.9x Earnings While Tesla (NASDAQ: TSLA) Trades At A Staggering 431x, Signaling A Stark Divide Heading Into 2027",
-            "src": "www.foreignpolicyjournal.com"
+            "src": "Foreign Policy Journal"
           },
           {
             "t": "2026-12-25T14:22:00+00:00",
             "title": "Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In",
             "src": "24/7 Wall St."
-          },
-          {
-            "t": "2026-12-25T13:17:38+00:00",
-            "title": "Why Nvidia’s $70 billion AI spending spree could slow in 2027 after S&P downgrade, chip probe",
-            "src": "Livemint"
           },
           {
             "t": "2026-12-25T12:33:45+00:00",
@@ -561,6 +556,11 @@
             "t": "2026-12-25T09:23:30+00:00",
             "title": "Apple Earnings Date 2027: No Date Found Yet; What We Know",
             "src": "FourWeekMBA"
+          },
+          {
+            "t": "2026-12-25T04:57:43+00:00",
+            "title": "Singapore to Charge Megaspeed With Handling Criminal Proceeds in Nvidia Chip Probe",
+            "src": "The SOFX Report"
           }
         ]
       },
@@ -588,7 +588,7 @@
             "src": "Los Angeles Times"
           },
           {
-            "t": "2026-12-24T15:35:09+00:00",
+            "t": "2026-12-24T15:41:00+00:00",
             "title": "Things are still getting worse in the inflation data, says fmr. Fed economist",
             "src": "CNBC"
           }
@@ -623,24 +623,24 @@
         "label": "الجيوسياسة والنفط",
         "items": [
           {
+            "t": "2026-12-25T18:39:00+00:00",
+            "title": "Lieberman Asks Attorney General to Probe Netanyahu Over Iran Attack Plan",
+            "src": "Haaretz"
+          },
+          {
+            "t": "2026-12-25T17:41:00+00:00",
+            "title": "EUCOM says Ukraine-Russia ceasefire holding over last 24 hrs",
+            "src": "Ukrinform"
+          },
+          {
             "t": "2026-12-25T17:15:02+00:00",
             "title": "US military says no major long-range attacks reported during Ukraine ceasefire",
             "src": "Reuters"
           },
           {
-            "t": "2026-12-25T17:04:40+00:00",
-            "title": "Russia and Ukraine Swap Accusations Over Christmas Ceasefire",
-            "src": "GV Wire"
-          },
-          {
-            "t": "2026-12-25T15:27:46+00:00",
-            "title": "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
-            "src": "Fox News"
-          },
-          {
-            "t": "2026-12-25T13:34:42+00:00",
-            "title": "Russia says ceasefire holding as both sides report thousands of violations",
-            "src": "Al Jazeera"
+            "t": "2026-12-25T15:47:03+00:00",
+            "title": "Ukraine War, Day 1,765: Zelensky — Ceasefire Largely Holds But Some Russian Violations",
+            "src": "EA WorldView"
           }
         ]
       }
@@ -648,7 +648,7 @@
     "failed": []
   },
   "cal_cache": {
-    "at": "2026-12-25T19:16:04.389358+00:00",
+    "at": "2026-12-25T19:25:44.516042+00:00",
     "events": [
       {
         "title": "ADP Weekly Employment Change",
@@ -10276,10 +10276,10 @@
       "note": "لا دليل على نسخة الإصدار: لم تُجلب النسخة التاريخية (ALFRED يلزمه FRED_API_KEY)؛ قراءة FRED الحالية قد تخص تقديراً أحدث فلا تُعرض"
     }
   ],
-  "last_publish_ok": "2026-12-25T19:16:04.389358+00:00",
+  "last_publish_ok": "2026-12-25T19:25:44.516042+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-25T19:17:49.112711+00:00"
+    "at": "2026-12-25T19:26:11.705623+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -10492,12 +10492,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-25T19:16:04.389358+00:00",
-    "ok_at": "2026-12-25T19:16:04.389358+00:00",
+    "at": "2026-12-25T19:25:44.516042+00:00",
+    "ok_at": "2026-12-25T19:25:44.516042+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-25T19:16:04.389358+00:00",
+    "at": "2026-12-25T19:25:44.516042+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
