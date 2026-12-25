@@ -416,54 +416,54 @@
       "val": "+0.03%",
       "thr": "±0.25%",
       "c15": "+0.03%",
-      "c60": "-0.01%",
-      "c180": "-0.03%",
+      "c60": "-0.00%",
+      "c180": "-0.02%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.13,
-      "z": 0.4,
+      "eff": 0.03,
+      "z": 0.1,
       "volx": null
     }
   ],
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-25T01:15:47.137448+00:00",
-        "ok_at": "2026-12-25T01:15:47.137448+00:00"
+        "last_try": "2026-12-25T01:20:03.676134+00:00",
+        "ok_at": "2026-12-25T01:20:03.676134+00:00"
       },
       "fred": {
-        "last_try": "2026-12-25T01:15:47.137448+00:00",
-        "ok_at": "2026-12-25T01:15:47.137448+00:00"
+        "last_try": "2026-12-25T01:20:03.676134+00:00",
+        "ok_at": "2026-12-25T01:20:03.676134+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-25T01:15:47.137448+00:00",
-        "ok_at": "2026-12-25T01:15:47.137448+00:00"
+        "last_try": "2026-12-25T01:20:03.676134+00:00",
+        "ok_at": "2026-12-25T01:20:03.676134+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-25T01:15:47.137448+00:00",
-        "ok_at": "2026-12-25T01:15:47.137448+00:00"
+        "last_try": "2026-12-25T01:20:03.676134+00:00",
+        "ok_at": "2026-12-25T01:20:03.676134+00:00"
       },
       "oil": {
-        "last_try": "2026-12-25T01:15:47.137448+00:00",
-        "ok_at": "2026-12-25T01:15:47.137448+00:00"
+        "last_try": "2026-12-25T01:20:03.676134+00:00",
+        "ok_at": "2026-12-25T01:20:03.676134+00:00"
       },
       "news": {
-        "last_try": "2026-12-25T01:15:47.137448+00:00",
-        "ok_at": "2026-12-25T01:15:47.137448+00:00"
+        "last_try": "2026-12-25T01:20:03.676134+00:00",
+        "ok_at": "2026-12-25T01:20:03.676134+00:00"
       },
       "cot": {
-        "last_try": "2026-12-25T01:15:47.137448+00:00",
-        "ok_at": "2026-12-25T01:15:47.137448+00:00"
+        "last_try": "2026-12-25T01:20:03.676134+00:00",
+        "ok_at": "2026-12-25T01:20:03.676134+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-25T01:15:47.137448+00:00",
-        "ok_at": "2026-12-25T01:15:47.137448+00:00"
+        "last_try": "2026-12-25T01:20:03.676134+00:00",
+        "ok_at": "2026-12-25T01:20:03.676134+00:00"
       }
     },
     "last": {
       "state": "ok",
-      "at": "2026-12-25T01:15:47.137448+00:00"
+      "at": "2026-12-25T01:20:03.676134+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 2.6% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -471,7 +471,7 @@
     }
   },
   "week_news": {
-    "at": "2026-12-25T00:15:54.400924+00:00",
+    "at": "2026-12-25T01:20:03.676134+00:00",
     "asset": "es",
     "data": {
       "fed": {
@@ -508,6 +508,16 @@
         "label": "الأسهم الأمريكية و S&P 500",
         "items": [
           {
+            "t": "2026-12-24T23:38:58+00:00",
+            "title": "U.S. Stocks Fall as AI, War Worries Return",
+            "src": "WSJ"
+          },
+          {
+            "t": "2026-12-24T23:31:50+00:00",
+            "title": "S&P 500 futures price on December 28, 2026",
+            "src": "Robinhood"
+          },
+          {
             "t": "2026-12-24T21:39:47+00:00",
             "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
             "src": "Reuters"
@@ -518,19 +528,39 @@
             "src": "WSJ"
           },
           {
-            "t": "2026-12-24T19:15:01+00:00",
-            "title": "Warren Buffett Wanted 90% of His Wife's Inheritance in an S&P 500 Index Fund. Here's Why.",
-            "src": "The Motley Fool"
-          },
-          {
-            "t": "2026-12-24T18:42:43+00:00",
+            "t": "2026-12-24T18:42:00+00:00",
             "title": "U.S. Stocks Climb as Santa Rally Window Opens",
             "src": "WSJ"
+          }
+        ]
+      },
+      "companies": {
+        "label": "الشركات الكبرى والأرباح",
+        "items": [
+          {
+            "t": "2026-12-24T21:05:00+00:00",
+            "title": "Nvidia's China Exit Math: $11 Billion Revenue Hole, but $130 Billion Guidance Unscathed",
+            "src": "BigGo Finance"
           },
           {
-            "t": "2026-12-24T18:35:32+00:00",
-            "title": "S&P 500 Notches Back-to-Back Weekly Gains as China Truce Extends",
-            "src": "Bloomberg.com"
+            "t": "2026-12-24T18:13:06+00:00",
+            "title": "FTC asks judge to throw out Amazon’s ‘customer trust’ defense before antitrust trial",
+            "src": "GeekWire"
+          },
+          {
+            "t": "2026-12-24T17:31:00+00:00",
+            "title": "Singapore To Charge Megaspeed In Nvidia Chip-Smuggling Probe",
+            "src": "Nasdaq"
+          },
+          {
+            "t": "2026-12-24T15:39:00+00:00",
+            "title": "Tesla at $392: Still My Most Annoying, Unshakeable Buy",
+            "src": "24/7 Wall St."
+          },
+          {
+            "t": "2026-12-24T13:47:00+00:00",
+            "title": "Megaspeed, linked to Nvidia in chip smuggling probe, to face criminal charges in Singapore",
+            "src": "CBS News"
           }
         ]
       },
@@ -568,30 +598,35 @@
         "label": "السياسة التجارية والمالية",
         "items": [
           {
+            "t": "2026-12-25T01:13:00+00:00",
+            "title": "US, China extend trade truce to keep tariffs lower",
+            "src": "WUSA9"
+          },
+          {
+            "t": "2026-12-25T00:38:00+00:00",
+            "title": "Trump signs documents imposing 100 percent tariff on anthracite coal",
+            "src": "The Hill"
+          },
+          {
+            "t": "2026-12-25T00:19:38+00:00",
+            "title": "How a potential government shutdown in Chicago, a first ever, could impact you",
+            "src": "NBC 5 Chicago"
+          },
+          {
             "t": "2026-12-24T14:47:13+00:00",
             "title": "R-CALF USA Urges Stronger Lamb Tariffs to Give U.S. Sheep Producers Confidence to Rebuild the Flock",
             "src": "American Ag Network"
-          },
-          {
-            "t": "2026-12-24T14:25:11+00:00",
-            "title": "US and China agree to extend trade truce by six months",
-            "src": "BBC"
-          },
-          {
-            "t": "2026-12-24T10:00:00+00:00",
-            "title": "He runs a NOLA Carnival throw empire. Here’s how he navigates tariffs, more for 2027 Mardi Gras.",
-            "src": "NOLA.com"
-          },
-          {
-            "t": "2026-12-24T09:44:23+00:00",
-            "title": "Supreme Court invalidates most of Trump's tariffs",
-            "src": "ABC News - Breaking News, Latest News and Videos"
           }
         ]
       },
       "geo": {
         "label": "الجيوسياسة والنفط",
         "items": [
+          {
+            "t": "2026-12-25T00:03:00+00:00",
+            "title": "Temporary Christmas ceasefire in effect for Ukraine, Russia",
+            "src": "WSMV"
+          },
           {
             "t": "2026-12-24T21:58:02+00:00",
             "title": "Iran says 2 more oil tankers caught fire after striking naval mines in Strait of Hormuz",
@@ -606,21 +641,14 @@
             "t": "2026-12-24T20:50:00+00:00",
             "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
             "src": "Los Angeles Times"
-          },
-          {
-            "t": "2026-12-24T20:39:28+00:00",
-            "title": "Watch Christmas Eve: U.S.-China Trade Truce & Ukraine Ceasefire",
-            "src": "Bloomberg.com"
           }
         ]
       }
     },
-    "failed": [
-      "الشركات الكبرى والأرباح"
-    ]
+    "failed": []
   },
   "cal_cache": {
-    "at": "2026-12-25T01:15:47.137448+00:00",
+    "at": "2026-12-25T01:20:03.676134+00:00",
     "events": [
       {
         "title": "ADP Weekly Employment Change",
@@ -10248,10 +10276,10 @@
       "note": "المصدر: FRED (PCEPILFE، فترة 2026-11-01) — PCE الأساسي شهرياً؛ محسوب من سلسلة FRED ولم يُقارَن بنشرة الإصدار، وقد يختلف عنها بكسر عشري"
     }
   ],
-  "last_publish_ok": "2026-12-25T01:15:47.137448+00:00",
+  "last_publish_ok": "2026-12-25T01:20:03.676134+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-25T01:16:10.723639+00:00"
+    "at": "2026-12-25T01:20:34.373973+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -10464,12 +10492,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-25T01:15:47.137448+00:00",
-    "ok_at": "2026-12-25T01:15:47.137448+00:00",
+    "at": "2026-12-25T01:20:03.676134+00:00",
+    "ok_at": "2026-12-25T01:20:03.676134+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-25T01:15:47.137448+00:00",
+    "at": "2026-12-25T01:20:03.676134+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
