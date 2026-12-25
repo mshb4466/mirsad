@@ -409,61 +409,61 @@
       "key": "jpy",
       "name": "الدولار/الين",
       "short": "ين",
-      "w": 15,
-      "v": 0.03,
-      "th": 0.25,
-      "ratio": 0.11,
-      "val": "+0.03%",
-      "thr": "±0.25%",
-      "c15": "+0.03%",
+      "w": 60,
+      "v": 0.04,
+      "th": 0.4,
+      "ratio": 0.09,
+      "val": "+0.04%",
+      "thr": "±0.4%",
+      "c15": "-0.00%",
       "c60": "+0.04%",
-      "c180": "+0.04%",
+      "c180": "+0.03%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.57,
-      "z": 1.2,
+      "eff": 0.35,
+      "z": 1.0,
       "volx": null
     }
   ],
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-25T05:31:00.209755+00:00",
-        "ok_at": "2026-12-25T05:31:00.209755+00:00"
+        "last_try": "2026-12-25T05:45:42.796958+00:00",
+        "ok_at": "2026-12-25T05:45:42.796958+00:00"
       },
       "fred": {
-        "last_try": "2026-12-25T05:31:00.209755+00:00",
-        "ok_at": "2026-12-25T05:31:00.209755+00:00"
+        "last_try": "2026-12-25T05:45:42.796958+00:00",
+        "ok_at": "2026-12-25T05:45:42.796958+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-25T05:31:00.209755+00:00",
-        "ok_at": "2026-12-25T05:31:00.209755+00:00"
+        "last_try": "2026-12-25T05:45:42.796958+00:00",
+        "ok_at": "2026-12-25T05:45:42.796958+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-25T05:31:00.209755+00:00",
-        "ok_at": "2026-12-25T05:31:00.209755+00:00"
+        "last_try": "2026-12-25T05:45:42.796958+00:00",
+        "ok_at": "2026-12-25T05:45:42.796958+00:00"
       },
       "oil": {
-        "last_try": "2026-12-25T05:31:00.209755+00:00",
-        "ok_at": "2026-12-25T05:31:00.209755+00:00"
+        "last_try": "2026-12-25T05:45:42.796958+00:00",
+        "ok_at": "2026-12-25T05:45:42.796958+00:00"
       },
       "news": {
-        "last_try": "2026-12-25T05:31:00.209755+00:00",
-        "ok_at": "2026-12-25T05:31:00.209755+00:00"
+        "last_try": "2026-12-25T05:45:42.796958+00:00",
+        "ok_at": "2026-12-25T05:45:42.796958+00:00"
       },
       "cot": {
-        "last_try": "2026-12-25T05:31:00.209755+00:00",
-        "ok_at": "2026-12-25T05:31:00.209755+00:00"
+        "last_try": "2026-12-25T05:45:42.796958+00:00",
+        "ok_at": "2026-12-25T05:45:42.796958+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-25T05:31:00.209755+00:00",
-        "ok_at": "2026-12-25T05:31:00.209755+00:00"
+        "last_try": "2026-12-25T05:45:42.796958+00:00",
+        "ok_at": "2026-12-25T05:45:42.796958+00:00"
       }
     },
     "last": {
       "state": "ok",
-      "at": "2026-12-25T05:31:00.209755+00:00"
+      "at": "2026-12-25T05:45:42.796958+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 2.6% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -471,7 +471,7 @@
     }
   },
   "week_news": {
-    "at": "2026-12-25T04:45:42.190199+00:00",
+    "at": "2026-12-25T05:45:42.796958+00:00",
     "asset": "es",
     "data": {
       "fed": {
@@ -528,15 +528,20 @@
             "src": "WSJ"
           },
           {
-            "t": "2026-12-24T18:42:00+00:00",
-            "title": "U.S. Stocks Climb as Santa Rally Window Opens",
-            "src": "WSJ"
+            "t": "2026-12-24T19:15:01+00:00",
+            "title": "Warren Buffett Wanted 90% of His Wife's Inheritance in an S&P 500 Index Fund. Here's Why.",
+            "src": "The Motley Fool"
           }
         ]
       },
       "companies": {
         "label": "الشركات الكبرى والأرباح",
         "items": [
+          {
+            "t": "2026-12-25T04:57:43+00:00",
+            "title": "Singapore to Charge Megaspeed With Handling Criminal Proceeds in Nvidia Chip Probe",
+            "src": "The SOFX Report"
+          },
           {
             "t": "2026-12-25T02:13:32+00:00",
             "title": "Nvidia Q4 Guidance: $130B, No China Compute",
@@ -556,11 +561,6 @@
             "t": "2026-12-24T20:02:00+00:00",
             "title": "This Gas-Station Pizza Chain Priced Richer Than Nvidia: Casey’s Stock Is Up 43%",
             "src": "24/7 Wall St."
-          },
-          {
-            "t": "2026-12-24T18:13:06+00:00",
-            "title": "FTC asks judge to throw out Amazon’s ‘customer trust’ defense before antitrust trial",
-            "src": "GeekWire"
           }
         ]
       },
@@ -598,6 +598,11 @@
         "label": "السياسة التجارية والمالية",
         "items": [
           {
+            "t": "2026-12-25T00:38:00+00:00",
+            "title": "Trump signs documents imposing 100 percent tariff on anthracite coal",
+            "src": "The Hill"
+          },
+          {
             "t": "2026-12-25T00:19:38+00:00",
             "title": "How a potential government shutdown in Chicago, a first ever, could impact you",
             "src": "NBC 5 Chicago"
@@ -611,11 +616,6 @@
             "t": "2026-12-24T14:25:11+00:00",
             "title": "US and China agree to extend trade truce by six months",
             "src": "BBC"
-          },
-          {
-            "t": "2026-12-24T11:21:01+00:00",
-            "title": "Trump set to impose sweeping tariffs on 60 trade partners",
-            "src": "ABC News - Breaking News, Latest News and Videos"
           }
         ]
       },
@@ -623,7 +623,7 @@
         "label": "الجيوسياسة والنفط",
         "items": [
           {
-            "t": "2026-12-25T04:30:00+00:00",
+            "t": "2026-12-25T04:37:15+00:00",
             "title": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations",
             "src": "Sky News"
           },
@@ -648,7 +648,7 @@
     "failed": []
   },
   "cal_cache": {
-    "at": "2026-12-25T05:31:00.209755+00:00",
+    "at": "2026-12-25T05:45:42.796958+00:00",
     "events": [
       {
         "title": "ADP Weekly Employment Change",
@@ -10276,10 +10276,10 @@
       "note": "المصدر: FRED (ICSA، فترة 2026-12-19) — طلبات إعانة البطالة الأولية؛ محسوب من سلسلة FRED ولم يُقارَن بنشرة الإصدار، وقد يختلف عنها بكسر عشري"
     }
   ],
-  "last_publish_ok": "2026-12-25T05:31:00.209755+00:00",
+  "last_publish_ok": "2026-12-25T05:45:42.796958+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-25T05:31:22.687037+00:00"
+    "at": "2026-12-25T05:46:07.903944+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -10492,12 +10492,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-25T05:31:00.209755+00:00",
-    "ok_at": "2026-12-25T05:31:00.209755+00:00",
+    "at": "2026-12-25T05:45:42.796958+00:00",
+    "ok_at": "2026-12-25T05:45:42.796958+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-25T05:31:00.209755+00:00",
+    "at": "2026-12-25T05:45:42.796958+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
