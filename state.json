@@ -410,60 +410,60 @@
       "name": "الدولار/الين",
       "short": "ين",
       "w": 180,
-      "v": -0.03,
+      "v": -0.04,
       "th": 0.7,
       "ratio": 0.05,
-      "val": "-0.03%",
+      "val": "-0.04%",
       "thr": "±0.7%",
-      "c15": "-0.01%",
-      "c60": "+0.00%",
-      "c180": "-0.03%",
+      "c15": "-0.00%",
+      "c60": "-0.01%",
+      "c180": "-0.04%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.03,
-      "z": 0.1,
+      "eff": 0.23,
+      "z": 0.3,
       "volx": null
     }
   ],
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-25T03:30:52.847356+00:00",
-        "ok_at": "2026-12-25T03:30:52.847356+00:00"
+        "last_try": "2026-12-25T03:45:41.330231+00:00",
+        "ok_at": "2026-12-25T03:45:41.330231+00:00"
       },
       "fred": {
-        "last_try": "2026-12-25T03:30:52.847356+00:00",
-        "ok_at": "2026-12-25T03:30:52.847356+00:00"
+        "last_try": "2026-12-25T03:45:41.330231+00:00",
+        "ok_at": "2026-12-25T03:45:41.330231+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-25T03:30:52.847356+00:00",
-        "ok_at": "2026-12-25T03:30:52.847356+00:00"
+        "last_try": "2026-12-25T03:45:41.330231+00:00",
+        "ok_at": "2026-12-25T03:45:41.330231+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-25T03:30:52.847356+00:00",
-        "ok_at": "2026-12-25T03:30:52.847356+00:00"
+        "last_try": "2026-12-25T03:45:41.330231+00:00",
+        "ok_at": "2026-12-25T03:45:41.330231+00:00"
       },
       "oil": {
-        "last_try": "2026-12-25T03:30:52.847356+00:00",
-        "ok_at": "2026-12-25T03:30:52.847356+00:00"
+        "last_try": "2026-12-25T03:45:41.330231+00:00",
+        "ok_at": "2026-12-25T03:45:41.330231+00:00"
       },
       "news": {
-        "last_try": "2026-12-25T03:30:52.847356+00:00",
-        "ok_at": "2026-12-25T03:30:52.847356+00:00"
+        "last_try": "2026-12-25T03:45:41.330231+00:00",
+        "ok_at": "2026-12-25T03:45:41.330231+00:00"
       },
       "cot": {
-        "last_try": "2026-12-25T03:30:52.847356+00:00",
-        "ok_at": "2026-12-25T03:30:52.847356+00:00"
+        "last_try": "2026-12-25T03:45:41.330231+00:00",
+        "ok_at": "2026-12-25T03:45:41.330231+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-25T03:30:52.847356+00:00",
-        "ok_at": "2026-12-25T03:30:52.847356+00:00"
+        "last_try": "2026-12-25T03:45:41.330231+00:00",
+        "ok_at": "2026-12-25T03:45:41.330231+00:00"
       }
     },
     "last": {
       "state": "ok",
-      "at": "2026-12-25T03:30:52.847356+00:00"
+      "at": "2026-12-25T03:45:41.330231+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 2.6% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -471,17 +471,12 @@
     }
   },
   "week_news": {
-    "at": "2026-12-25T02:30:56.920496+00:00",
+    "at": "2026-12-25T03:45:41.330231+00:00",
     "asset": "es",
     "data": {
       "fed": {
         "label": "الفدرالي والفائدة",
         "items": [
-          {
-            "t": "2026-12-24T20:36:58+00:00",
-            "title": "No precious metals market report on Friday, Dec 25",
-            "src": "Reuters"
-          },
           {
             "t": "2026-12-24T18:56:41+00:00",
             "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
@@ -501,6 +496,11 @@
             "t": "2026-12-24T16:01:35+00:00",
             "title": "Federal Reserve Seeks En Banc Rehearing of Eighth Circuit Decision Invalidating Debit Card Interchange Fee Cap",
             "src": "Consumer Finance Monitor"
+          },
+          {
+            "t": "2026-12-24T15:35:09+00:00",
+            "title": "Things are still getting worse in the inflation data, says fmr. Fed economist",
+            "src": "CNBC"
           }
         ]
       },
@@ -528,9 +528,9 @@
             "src": "WSJ"
           },
           {
-            "t": "2026-12-24T19:15:01+00:00",
-            "title": "Warren Buffett Wanted 90% of His Wife's Inheritance in an S&P 500 Index Fund. Here's Why.",
-            "src": "The Motley Fool"
+            "t": "2026-12-24T18:42:00+00:00",
+            "title": "U.S. Stocks Climb as Santa Rally Window Opens",
+            "src": "WSJ"
           }
         ]
       },
@@ -553,14 +553,14 @@
             "src": "BigGo Finance"
           },
           {
+            "t": "2026-12-24T20:02:00+00:00",
+            "title": "This Gas-Station Pizza Chain Priced Richer Than Nvidia: Casey’s Stock Is Up 43%",
+            "src": "24/7 Wall St."
+          },
+          {
             "t": "2026-12-24T18:13:06+00:00",
             "title": "FTC asks judge to throw out Amazon’s ‘customer trust’ defense before antitrust trial",
             "src": "GeekWire"
-          },
-          {
-            "t": "2026-12-24T17:31:00+00:00",
-            "title": "Singapore To Charge Megaspeed In Nvidia Chip-Smuggling Probe",
-            "src": "Nasdaq"
           }
         ]
       },
@@ -568,14 +568,19 @@
         "label": "الاقتصاد والبيانات",
         "items": [
           {
-            "t": "2026-12-24T15:35:09+00:00",
-            "title": "Things are still getting worse in the inflation data, says fmr. Fed economist",
-            "src": "CNBC"
+            "t": "2026-12-25T00:42:55+00:00",
+            "title": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes",
+            "src": "Reuters"
           },
           {
             "t": "2026-12-24T15:02:50+00:00",
             "title": "State GDP Expands Across the Country in the Third Quarter, Led by North Dakota",
             "src": "Eye On Housing"
+          },
+          {
+            "t": "2026-12-24T06:05:26+00:00",
+            "title": "Inflation Rising | The Daily Spark",
+            "src": "Apollo Global Management"
           },
           {
             "t": "2026-12-24T01:17:33+00:00",
@@ -586,27 +591,12 @@
             "t": "2026-12-23T23:39:48+00:00",
             "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated",
             "src": "Reuters"
-          },
-          {
-            "t": "2026-12-23T23:39:00+00:00",
-            "title": "NYC’s prices grew much faster than US average — but one city’s inflation was even worse",
-            "src": "New York Post"
           }
         ]
       },
       "policy": {
         "label": "السياسة التجارية والمالية",
         "items": [
-          {
-            "t": "2026-12-25T01:13:00+00:00",
-            "title": "US, China extend trade truce to keep tariffs lower",
-            "src": "WUSA9"
-          },
-          {
-            "t": "2026-12-25T00:38:00+00:00",
-            "title": "Trump signs documents imposing 100 percent tariff on anthracite coal",
-            "src": "The Hill"
-          },
           {
             "t": "2026-12-25T00:19:38+00:00",
             "title": "How a potential government shutdown in Chicago, a first ever, could impact you",
@@ -616,12 +606,32 @@
             "t": "2026-12-24T14:47:13+00:00",
             "title": "R-CALF USA Urges Stronger Lamb Tariffs to Give U.S. Sheep Producers Confidence to Rebuild the Flock",
             "src": "American Ag Network"
+          },
+          {
+            "t": "2026-12-24T14:25:11+00:00",
+            "title": "US and China agree to extend trade truce by six months",
+            "src": "BBC"
+          },
+          {
+            "t": "2026-12-24T11:21:01+00:00",
+            "title": "Trump set to impose sweeping tariffs on 60 trade partners",
+            "src": "ABC News - Breaking News, Latest News and Videos"
           }
         ]
       },
       "geo": {
         "label": "الجيوسياسة والنفط",
         "items": [
+          {
+            "t": "2026-12-25T03:05:00+00:00",
+            "title": "Ukraine war briefing: Christmas ceasefire a ‘breath of fresh air’ say soldiers on the frontline",
+            "src": "The Guardian"
+          },
+          {
+            "t": "2026-12-25T03:00:00+00:00",
+            "title": "Putin says ceasefire between Russia and Ukraine 'generally being observed'",
+            "src": "Sky News"
+          },
           {
             "t": "2026-12-25T01:35:00+00:00",
             "title": "Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect",
@@ -631,16 +641,6 @@
             "t": "2026-12-25T00:17:29+00:00",
             "title": "Christmas ceasefire brings brief pause to Ukraine War",
             "src": "NBC News"
-          },
-          {
-            "t": "2026-12-25T00:03:00+00:00",
-            "title": "Temporary Christmas ceasefire in effect for Ukraine, Russia",
-            "src": "WSMV"
-          },
-          {
-            "t": "2026-12-24T22:39:02+00:00",
-            "title": "Putin says ceasefire between Russia and Ukraine 'generally being observed'",
-            "src": "Sky News"
           }
         ]
       }
@@ -648,7 +648,7 @@
     "failed": []
   },
   "cal_cache": {
-    "at": "2026-12-25T03:30:52.847356+00:00",
+    "at": "2026-12-25T03:45:41.330231+00:00",
     "events": [
       {
         "title": "ADP Weekly Employment Change",
@@ -10276,10 +10276,10 @@
       "note": "المصدر: FRED (ICSA، فترة 2026-12-19) — طلبات إعانة البطالة الأولية؛ محسوب من سلسلة FRED ولم يُقارَن بنشرة الإصدار، وقد يختلف عنها بكسر عشري"
     }
   ],
-  "last_publish_ok": "2026-12-25T03:30:52.847356+00:00",
+  "last_publish_ok": "2026-12-25T03:45:41.330231+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-25T03:31:18.840439+00:00"
+    "at": "2026-12-25T03:46:06.035892+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -10492,12 +10492,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-25T03:30:52.847356+00:00",
-    "ok_at": "2026-12-25T03:30:52.847356+00:00",
+    "at": "2026-12-25T03:45:41.330231+00:00",
+    "ok_at": "2026-12-25T03:45:41.330231+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-25T03:30:52.847356+00:00",
+    "at": "2026-12-25T03:45:41.330231+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
