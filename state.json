@@ -410,60 +410,60 @@
       "name": "الدولار/الين",
       "short": "ين",
       "w": 15,
-      "v": 0.01,
+      "v": -0.02,
       "th": 0.25,
-      "ratio": 0.05,
-      "val": "+0.01%",
+      "ratio": 0.1,
+      "val": "-0.02%",
       "thr": "±0.25%",
-      "c15": "+0.01%",
+      "c15": "-0.02%",
       "c60": "-0.02%",
-      "c180": "-0.02%",
+      "c180": "-0.06%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.18,
-      "z": 0.4,
+      "eff": 0.24,
+      "z": 0.5,
       "volx": null
     }
   ],
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-25T02:15:50.700402+00:00",
-        "ok_at": "2026-12-25T02:15:50.700402+00:00"
+        "last_try": "2026-12-25T02:30:56.920496+00:00",
+        "ok_at": "2026-12-25T02:30:56.920496+00:00"
       },
       "fred": {
-        "last_try": "2026-12-25T02:15:50.700402+00:00",
-        "ok_at": "2026-12-25T02:15:50.700402+00:00"
+        "last_try": "2026-12-25T02:30:56.920496+00:00",
+        "ok_at": "2026-12-25T02:30:56.920496+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-25T02:15:50.700402+00:00",
-        "ok_at": "2026-12-25T02:15:50.700402+00:00"
+        "last_try": "2026-12-25T02:30:56.920496+00:00",
+        "ok_at": "2026-12-25T02:30:56.920496+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-25T02:15:50.700402+00:00",
-        "ok_at": "2026-12-25T02:15:50.700402+00:00"
+        "last_try": "2026-12-25T02:30:56.920496+00:00",
+        "ok_at": "2026-12-25T02:30:56.920496+00:00"
       },
       "oil": {
-        "last_try": "2026-12-25T02:15:50.700402+00:00",
-        "ok_at": "2026-12-25T02:15:50.700402+00:00"
+        "last_try": "2026-12-25T02:30:56.920496+00:00",
+        "ok_at": "2026-12-25T02:30:56.920496+00:00"
       },
       "news": {
-        "last_try": "2026-12-25T02:15:50.700402+00:00",
-        "ok_at": "2026-12-25T02:15:50.700402+00:00"
+        "last_try": "2026-12-25T02:30:56.920496+00:00",
+        "ok_at": "2026-12-25T02:30:56.920496+00:00"
       },
       "cot": {
-        "last_try": "2026-12-25T02:15:50.700402+00:00",
-        "ok_at": "2026-12-25T02:15:50.700402+00:00"
+        "last_try": "2026-12-25T02:30:56.920496+00:00",
+        "ok_at": "2026-12-25T02:30:56.920496+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-25T02:15:50.700402+00:00",
-        "ok_at": "2026-12-25T02:15:50.700402+00:00"
+        "last_try": "2026-12-25T02:30:56.920496+00:00",
+        "ok_at": "2026-12-25T02:30:56.920496+00:00"
       }
     },
     "last": {
       "state": "ok",
-      "at": "2026-12-25T02:15:50.700402+00:00"
+      "at": "2026-12-25T02:30:56.920496+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 2.6% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -471,7 +471,7 @@
     }
   },
   "week_news": {
-    "at": "2026-12-25T01:20:03.676134+00:00",
+    "at": "2026-12-25T02:30:56.920496+00:00",
     "asset": "es",
     "data": {
       "fed": {
@@ -528,15 +528,25 @@
             "src": "WSJ"
           },
           {
-            "t": "2026-12-24T18:42:00+00:00",
-            "title": "U.S. Stocks Climb as Santa Rally Window Opens",
-            "src": "WSJ"
+            "t": "2026-12-24T19:15:01+00:00",
+            "title": "Warren Buffett Wanted 90% of His Wife's Inheritance in an S&P 500 Index Fund. Here's Why.",
+            "src": "The Motley Fool"
           }
         ]
       },
       "companies": {
         "label": "الشركات الكبرى والأرباح",
         "items": [
+          {
+            "t": "2026-12-25T02:13:32+00:00",
+            "title": "Nvidia Q4 Guidance: $130B, No China Compute",
+            "src": "shattered.io"
+          },
+          {
+            "t": "2026-12-25T00:34:00+00:00",
+            "title": "Singapore firm faces charges in Nvidia chip-smuggling probe",
+            "src": "KVOA"
+          },
           {
             "t": "2026-12-24T21:05:00+00:00",
             "title": "Nvidia's China Exit Math: $11 Billion Revenue Hole, but $130 Billion Guidance Unscathed",
@@ -551,16 +561,6 @@
             "t": "2026-12-24T17:31:00+00:00",
             "title": "Singapore To Charge Megaspeed In Nvidia Chip-Smuggling Probe",
             "src": "Nasdaq"
-          },
-          {
-            "t": "2026-12-24T15:39:00+00:00",
-            "title": "Tesla at $392: Still My Most Annoying, Unshakeable Buy",
-            "src": "24/7 Wall St."
-          },
-          {
-            "t": "2026-12-24T13:47:00+00:00",
-            "title": "Megaspeed, linked to Nvidia in chip smuggling probe, to face criminal charges in Singapore",
-            "src": "CBS News"
           }
         ]
       },
@@ -583,14 +583,14 @@
             "src": "The Conference Board"
           },
           {
-            "t": "2026-12-24T00:33:24+00:00",
-            "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
-            "src": "Reuters"
-          },
-          {
             "t": "2026-12-23T23:39:48+00:00",
             "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated",
             "src": "Reuters"
+          },
+          {
+            "t": "2026-12-23T23:39:00+00:00",
+            "title": "NYC’s prices grew much faster than US average — but one city’s inflation was even worse",
+            "src": "New York Post"
           }
         ]
       },
@@ -623,24 +623,24 @@
         "label": "الجيوسياسة والنفط",
         "items": [
           {
+            "t": "2026-12-25T01:35:00+00:00",
+            "title": "Ukrainians skeptical as U.S.-brokered Christmas ceasefire takes effect",
+            "src": "NBC News"
+          },
+          {
+            "t": "2026-12-25T00:17:29+00:00",
+            "title": "Christmas ceasefire brings brief pause to Ukraine War",
+            "src": "NBC News"
+          },
+          {
             "t": "2026-12-25T00:03:00+00:00",
             "title": "Temporary Christmas ceasefire in effect for Ukraine, Russia",
             "src": "WSMV"
           },
           {
-            "t": "2026-12-24T21:58:02+00:00",
-            "title": "Iran says 2 more oil tankers caught fire after striking naval mines in Strait of Hormuz",
-            "src": "Anadolu Ajansı"
-          },
-          {
-            "t": "2026-12-24T21:00:00+00:00",
-            "title": "Israeli defense chief seeks Netanyahu prosecution over alleged eleventh-hour Iran attack order",
-            "src": "Muslim Network TV"
-          },
-          {
-            "t": "2026-12-24T20:50:00+00:00",
-            "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-            "src": "Los Angeles Times"
+            "t": "2026-12-24T22:39:02+00:00",
+            "title": "Putin says ceasefire between Russia and Ukraine 'generally being observed'",
+            "src": "Sky News"
           }
         ]
       }
@@ -648,7 +648,7 @@
     "failed": []
   },
   "cal_cache": {
-    "at": "2026-12-25T02:15:50.700402+00:00",
+    "at": "2026-12-25T02:30:56.920496+00:00",
     "events": [
       {
         "title": "ADP Weekly Employment Change",
@@ -10276,10 +10276,10 @@
       "note": "المصدر: FRED (ICSA، فترة 2026-12-19) — طلبات إعانة البطالة الأولية؛ محسوب من سلسلة FRED ولم يُقارَن بنشرة الإصدار، وقد يختلف عنها بكسر عشري"
     }
   ],
-  "last_publish_ok": "2026-12-25T02:15:50.700402+00:00",
+  "last_publish_ok": "2026-12-25T02:30:56.920496+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-25T02:16:20.702518+00:00"
+    "at": "2026-12-25T02:31:22.772907+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -10492,12 +10492,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-25T02:15:50.700402+00:00",
-    "ok_at": "2026-12-25T02:15:50.700402+00:00",
+    "at": "2026-12-25T02:30:56.920496+00:00",
+    "ok_at": "2026-12-25T02:30:56.920496+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-25T02:15:50.700402+00:00",
+    "at": "2026-12-25T02:30:56.920496+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
