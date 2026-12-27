@@ -206,6 +206,11 @@ boom = lambda: 1 / 0
 t("آخر قيمة عند الفشل", A.cached(st, "x", 10, NOW + timedelta(hours=1), boom) == 5 and not st["sources"]["x"]["ok"])
 t("القيمة القديمة تنتهي", A.cached(st, "x", 10, NOW + timedelta(days=9), boom) is None)
 
+# جاما قديمة لا تُعرض كأنها حالية
+gx = {"ok": True, "at": (NOW - timedelta(days=4)).isoformat()}
+t("جاما عطلة ممتدة تبقى", A.gamma_fresh(gx, NOW) is gx)
+t("جاما عمرها شهر لا تُعرض", not A.gamma_fresh({"ok": True, "at": (NOW - timedelta(days=33)).isoformat()}, NOW)["ok"] and A.gamma_fresh(None, NOW) is None)
+
 # السجل: مرة واحدة في اليوم
 h = os.path.join(tempfile.mkdtemp(), "h.csv")
 n1, n2 = A.log_history(full, NOW, h), A.log_history(full, NOW, h)

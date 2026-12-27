@@ -817,6 +817,16 @@ def market_agrees(rows, b):
     return "السعر يؤكد" if (mv > 0) == (b["key"] == "support") else "السعر يعارض"
 
 
+def gamma_fresh(g, now, days=5):
+    """خيارات أقدم من خمسة أيام (أطول من أي عطلة أسبوع ممتدة) لا تُعرض كأنها حالية؛ المصدر قد يعيد ملفاً قديماً بلا خطأ."""
+    if not g or not g.get("ok"):
+        return g
+    at = datetime.fromisoformat(g["at"])
+    if now - at <= timedelta(days=days):
+        return g
+    return {"ok": False, "reason": "بيانات الخيارات عند المصدر قديمة، فلا تُعرض. آخر تحديث لها: %s" % at.strftime("%d/%m/%Y")}
+
+
 def build(now, px, st, main_state, view, rates, funding, cal, texts, gammas, news, hourly=None, earn=None):
     fc = (main_state or {}).get("fred_cache") or {}
     dec = lambda n: {k: runner._fred_dec(v.get("d")) for k, v in (fc.get(n) or {}).items()}
@@ -913,6 +923,10 @@ def run(now=None, docs="docs"):
             st["sources"]["cot"] = {"ok": False, "at": now.isoformat(), "why": str(e)[:120]}
     gammas = {k: cached(st, "gamma_" + k, 55, now, (lambda k=k: fetch_gamma_btc(now) if k == "btc" else fetch_gamma_etf(k, now)), 90)
               for k, a in ASSETS.items() if a.get("etf")}
+    for k, g in list(gammas.items()):
+        gammas[k] = gamma_fresh(g, now)
+        if g and g.get("ok") and not gammas[k]["ok"]:
+            st["sources"]["gamma_" + k] = {"ok": False, "at": now.isoformat(), "why": "بيانات قديمة منذ " + g["at"][:10]}
     runner.ASSET_NEWS.update(NEWS)
 
     def get_news(k):
