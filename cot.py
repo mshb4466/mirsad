@@ -1,17 +1,17 @@
 """
 مِرصاد — تمركز المؤسسات الأسبوعي (تقرير CFTC، صيغة TFF للعقود الآجلة والخيارات معاً) لعقد E-mini S&P 500.
 
-- المصدر: https://www.cftc.gov/dea/newcot/FinComWk.txt (يصدر الجمعة 3:30 م نيويورك ببيانات الثلاثاء السابق).
+- المصدر: https://www.cftc.gov/dea/newcot/FinComWk.txt (منذ 16 ديسمبر 2026 مرتين أسبوعياً 3:30 م نيويورك: الأربعاء ببيانات الاثنين، والجمعة ببيانات الأربعاء).
 - ترتيب الأعمدة من وثيقة CFTC الرسمية (cotvariablestfm): الفائدة المفتوحة، ثم الوسطاء، مديرو الأصول، الصناديق ذات الرافعة...
 - البطاقة في الواجهة: حكم واحد (صعودي/هبوطي/محايد) بسببين:
-    1) الصناديق ذات الرافعة: التغيّر الأسبوعي في صافي مراكزها (طويل − قصير) من أعمدة التغيّر في الملف نفسه.
+    1) الصناديق ذات الرافعة: تغيّر صافي مراكزها عن قراءة اليوم نفسه من الأسبوع الماضي (قبل 14 ديسمبر 2026: من أعمدة التغيّر في الملف).
     2) مديرو الأصول: اتجاه صافي مراكزهم خلال 4 أسابيع، من تاريخ يتراكم في state.json (cot_hist؛ لا يوجد تاريخ كافٍ بعد = «يتجمّع»).
 - الحدود (SIGNAL_PCT) تقديرية وغير معايَرة، كبقية أوزان مِرصاد؛ وبطاقة COT خلفية أسبوعية لا إشارة دخول.
 """
 import csv
 import io
 import urllib.request
-from datetime import datetime
+from datetime import date, datetime, timedelta
 
 COMBINED_URL = "https://www.cftc.gov/dea/newcot/FinComWk.txt"
 ES_CODE = "13874A"                 # E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE (ليس الـ Micro ولا Consolidated)
@@ -31,7 +31,8 @@ MIN_COLS = 33
 SIGNAL_PCT = 0.2                   # تغيّر صافي الصناديق بأقل من 0.2% من الفائدة المفتوحة = «ثابت» (تقديري)
 AM_TREND_PCT = 0.5                 # تغيّر صافي مديري الأصول خلال 4 أسابيع بأقل من 0.5% من الفائدة المفتوحة = «ثابت» (تقديري)
 AM_WEEKS = 4                       # عدد الأسابيع للاتجاه الأكبر
-HIST_KEEP = 12                     # أقصى عدد أسابيع محفوظة
+HIST_KEEP = 16                     # أقصى عدد تقارير محفوظة (تقريران أسبوعياً)
+TWICE_FROM = "2026-12-14"          # أول بيانات بالجدول الجديد: أعمدة التغيّر صارت عن التقرير السابق لا عن أسبوع
 
 
 def _int(x):
@@ -101,6 +102,19 @@ def update_history(hist, cot):
     return hist[-HIST_KEEP:]
 
 
+def _back(hist, day, weeks):
+    """قراءة اليوم نفسه من الأسبوع قبل weeks أسابيع، أو None (لا تُقارن أيام مختلفة)."""
+    d = (date.fromisoformat(day) - timedelta(days=7 * weeks)).isoformat()
+    return next((h for h in hist if h["date"] == d), None)
+
+
+def _roll_week(day):
+    d = date.fromisoformat(day)
+    first = date(d.year, d.month, 1)
+    third = first + timedelta(days=(4 - first.weekday()) % 7 + 14)
+    return d.month in (3, 6, 9, 12) and abs((d - third).days) <= 7
+
+
 def card(cot, prev_card=None):
     """بنية البطاقة للواجهة: لا أرقام للعرض، فقط الاتجاهات. None إن لم يصل التقرير."""
     hist = (cot or {}).get("hist") or (prev_card or {}).get("hist") or []
@@ -112,11 +126,17 @@ def card(cot, prev_card=None):
         return prev_card if prev_card and prev_card.get("verdict") else None
     hist = update_history(hist, cot)
     oi = cot["oi"]
-    lev_d = (cot["lev_dlong"] - cot["lev_dshort"]) / oi * 100
+    if cot["date"] < TWICE_FROM:
+        lev_d = (cot["lev_dlong"] - cot["lev_dshort"]) / oi * 100
+    else:
+        wk = _back(hist, cot["date"], 1)
+        if not wk:
+            return prev_card if prev_card and prev_card.get("verdict") else None      # لا قراءة من اليوم نفسه بعد: لا حكم مخترَع
+        lev_d = (_net(cot, "lev") - wk["lev_net"]) / oi * 100
     lev_dir = _dir(lev_d, SIGNAL_PCT)
-    am_dir, am_basis = None, f"يتجمّع التاريخ ({max(len(hist) - 1, 0)} من {AM_WEEKS} أسابيع)"
-    if len(hist) > AM_WEEKS:
-        base = hist[-1 - AM_WEEKS]
+    am_dir, am_basis = None, f"يتجمّع التاريخ: تلزم قراءة من اليوم نفسه قبل {AM_WEEKS} أسابيع"
+    base = _back(hist, cot["date"], AM_WEEKS)
+    if base:
         am_d = (hist[-1]["am_net"] - base["am_net"]) / oi * 100
         am_dir, am_basis = _dir(am_d, AM_TREND_PCT), f"خلال {AM_WEEKS} أسابيع"
     if am_dir is None:
@@ -126,5 +146,5 @@ def card(cot, prev_card=None):
     else:
         verdict, agree = "flat", False
     return {"date": cot["date"], "verdict": verdict, "agree": agree, "partial": am_dir is None,
-            "lev": lev_dir, "am": am_dir, "am_basis": am_basis, "hist": hist,
+            "lev": lev_dir, "am": am_dir, "am_basis": am_basis, "hist": hist, "roll": _roll_week(cot["date"]),
             "source": "CFTC TFF (العقود الآجلة والخيارات موحّدة)"}

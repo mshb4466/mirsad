@@ -60,12 +60,24 @@ jobs:
           echo "الوضع: $MODE"
           python runner.py --mode "$MODE"
 
+      - name: الأصول الأخرى (تجريبي، لا يؤثر فشله على تقرير ES)
+        if: always()
+        continue-on-error: true
+        timeout-minutes: 8
+        run: python assets.py
+
+      - name: النصوص الإنجليزية للواجهة
+        if: always()
+        continue-on-error: true
+        timeout-minutes: 3
+        run: python en_texts.py
+
       - name: حفظ الحالة والسجل
         if: always()
         run: |
           git config user.name "mirsad-bot"
           git config user.email "mirsad-bot@users.noreply.github.com"
-          for f in state.json history.csv backtest.json; do [ -f "$f" ] && git add "$f"; done
+          for f in state.json history.csv backtest.json assets_state.json assets_history.csv en_cache.json; do [ -f "$f" ] && git add "$f"; done
           [ -d backups ] && git add backups     # نسخة ترحيل الحالة تبقى في المستودع (دائمة، تُستعاد بعد انتهاء التشغيل)
           git diff --cached --quiet || (git commit -m "تحديث حالة مِرصاد" && for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done)
 

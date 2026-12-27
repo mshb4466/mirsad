@@ -91,6 +91,18 @@ def test_history_persists_in_state_and_failure_keeps_last_report():
     json.dumps(st)
 
 
+def test_twice_weekly_uses_same_weekday_not_last_report():
+    """أرقام حقيقية من state.json: 21 ديسمبر يُقارن بـ 14 ديسمبر لا بـ 16 ديسمبر، والأصول تنتظر 4 أسابيع من اليوم نفسه."""
+    c = {"date": "2026-12-21", "oi": 2757257, "am_long": 1106871, "am_short": 203706, "lev_long": 129573, "lev_short": 491910,
+         "am_dlong": -14356, "am_dshort": -28528, "lev_dlong": 900000, "lev_dshort": 0}          # عمود التغيّر مضلل عمداً
+    h = [{"date": "2026-11-24", "oi": 3314897, "am_net": 905952, "lev_net": -212804}, {"date": "2026-12-14", "oi": 3677016, "am_net": 891273, "lev_net": -150699},
+         {"date": "2026-12-16", "oi": 3825777, "am_net": 888993, "lev_net": -173222}]
+    k = cot.card({**c, "hist": h})
+    assert k["lev"] == "down" and k["am"] is None and k["roll"] is True
+    prev = {"verdict": "up"}
+    assert cot.card({**c, "hist": h[:1]}, prev) is prev
+
+
 if __name__ == "__main__":
     n = 0
     for name, fn in list(globals().items()):
