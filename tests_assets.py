@@ -115,6 +115,25 @@ res = [{"instrument_name": f"BTC-29JAN27-{k}-{cp}", "mark_iv": 50, "underlying_p
 spot, cs = A.deribit_contracts(res, NOW)
 gv = A.gamma_view(spot, cs, NOW, NOW, 1.0, "x", .15)
 t("جدران البيتكوين", gv["ok"] and gv["put_wall"] <= 90000 <= gv["call_wall"])
+# سلال الاستحقاق: مجموعها = الكل، والمنتهي لا يُحسب، والسلة القليلة تُطفأ
+def leg(exp, k, kind, oi=50):
+    t_ = A.gm._expiry_t(exp, NOW)
+    sv = .2 * t_ ** .5
+    d1 = (A.math.log(600 / k) + sv * sv / 2) / sv
+    return {"exp": exp, "kind": kind, "k": float(k), "iv": .2, "oi": oi, "gamma": A.math.exp(-d1 * d1 / 2) / (2.5066 * 600 * sv)}
+mix = [leg(e, k, cp, 90 if (cp == "C") == (k > 600) else 20) for e in ("261228", "261230", "270115") for k in range(580, 621) for cp in "CP"] + [leg("261224", 600, "C", 10 ** 7)]
+xv = A.gamma_view(600.0, mix, NOW, NOW, 1.0, "x", .05)
+xe = xv["exp"]
+t("السلال المتاحة", [b for b, i in xe["buckets"].items() if i["ok"]] == ["0", "wk", "later"] and xe["first"] == "اليوم" and xe["buckets"]["0"]["from"] == "28/12")
+t("مجموع السلال = الكل", all(abs(sum(xe["net"][b][i] or 0 for b in xe["net"]) - r["net"]) <= 3 for i, r in enumerate(xv["strikes"])))
+t("كل تركيبة لها مستويات", set(xe["sets"]) == {"0", "wk", "later", "0+wk", "0+later", "wk+later"} and all(v["call_wall"] >= 600 >= v["put_wall"] for v in xe["sets"].values()))
+t("صافي التركيبة = مجموع سلالها", abs(xe["sets"]["0+wk"]["net"] - xe["sets"]["0"]["net"] - xe["sets"]["wk"]["net"]) <= 3)
+few = A.gamma_view(600.0, [c for c in mix if c["exp"] != "261228"] + [leg("261228", 600, "C")], NOW, NOW, 1.0, "x", .05)["exp"]
+t("سلة قليلة العقود تُطفأ", not few["buckets"]["0"]["ok"] and "0" not in few["net"])
+Z = lambda *a: datetime(2026, 12, *a, tzinfo=timezone.utc)
+t("عطلة الأسبوع = الجلسة القادمة", A.exp_ref(Z(27, 0, 30))[1] == "الجلسة القادمة" and str(A.exp_ref(Z(27, 0, 30))[0]) == "2026-12-28")
+t("بعد إغلاق الاثنين = غداً", str(A.exp_ref(Z(28, 22))[0]) == "2026-12-29" and A.exp_ref(Z(28, 22))[1] == "غداً")
+t("البيتكوين ينتهي يومياً", str(A.exp_ref(Z(27, 7), True)[0]) == "2026-12-27" and str(A.exp_ref(Z(27, 9), True)[0]) == "2026-12-28")
 t("التحويل بالنسبة", A.gamma_view(spot, cs, NOW, NOW, 2.0, "x", .15)["call_wall"] == gv["call_wall"] * 2)
 
 # منهج الكتاب

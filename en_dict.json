@@ -3212,9 +3212,28 @@
 "بيانات الخيارات عند المصدر قديمة، فلا تُعرض. آخر تحديث لها": "The source's options data is out of date, so it is not shown. Its last update",
 "بيانات قديمة منذ": "out-of-date data since",
 "الزر يحوّل الواجهة كلها. رسائل تيليجرام تبقى بالعربية.": "This button switches the whole interface. Telegram messages stay in Arabic.",
-"الزر يحوّل الواجهة كلها. رسائل تيليجرام تبقى بالعربية": "This button switches the whole interface. Telegram messages stay in Arabic"
+"الزر يحوّل الواجهة كلها. رسائل تيليجرام تبقى بالعربية": "This button switches the whole interface. Telegram messages stay in Arabic",
+"عقود الخيارات: اختر واحداً أو أكثر": "Option contracts: choose one or more",
+"عقود الخيارات": "Option contracts",
+"المعروض الآن": "Showing now",
+"كل العقود": "All contracts",
+"الجلسة القادمة": "Next session",
+"تنتهي": "expiring",
+"وما بعده": "onward"
 },
 "rules": [
+[
+"^من (\\d+/\\d+) وما بعده$",
+"from $1 onward"
+],
+[
+"^من (\\d+/\\d+) إلى (\\d+/\\d+)$",
+"from $1 to $2"
+],
+[
+"^تنتهي (\\d+/\\d+)$",
+"expiring $1"
+],
 [
 "^(.+?) مليون برميل أكثر من المتوقع(.*)$",
 "$1 million barrels more than forecast$2"

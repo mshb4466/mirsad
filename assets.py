@@ -16,6 +16,7 @@
 import argparse
 import csv
 import io
+import itertools
 import json
 import math
 import os
@@ -258,22 +259,58 @@ def _walls(rows, spot, band):
     return (max(up, key=lambda r: r["call"])["k"] if up else None, min(dn, key=lambda r: r["put"])["k"] if dn else None)
 
 
-def gamma_view(spot, contracts, ts, now, ratio, src, band, note="", min_n=60):
-    """ملخص الجاما بوحدة سعر الأصل. ratio: سعر الأصل ÷ سعر صندوقه (1 للبيتكوين)."""
-    contracts = [x for x in contracts if x["oi"] > 0 and gm._exp_date(x["exp"]) >= gm.to_ny(ts).date()]
+def exp_ref(now, crypto=False):
+    """(أقرب يوم انتهاء لم ينقضِ، اسمه). الصناديق تنتهي 16:00 نيويورك أيام العمل، وDeribit الساعة 08:00 UTC كل يوم."""
+    if crypto:
+        today = now.astimezone(timezone.utc).date()
+        ref = today + timedelta(days=now.astimezone(timezone.utc).hour >= 8)
+    else:
+        ny = gm.to_ny(now)
+        today = ny.date()
+        ref = today + timedelta(days=ny.hour >= 16)
+        while ref.weekday() >= 5:
+            ref += timedelta(days=1)
+    d = (ref - today).days
+    return ref, "اليوم" if d == 0 else "غداً" if d == 1 else "الجلسة القادمة"
+
+
+MIN_BUCKET = 12          # سلة أقل من هذا لا تُعرض وحدها (زرها مطفأ)، وتبقى داخل «كل العقود»
+
+
+def gamma_view(spot, contracts, ts, now, ratio, src, band, note="", min_n=60, crypto=False):
+    """ملخص الجاما بوحدة سعر الأصل، لكل العقود معاً ولكل مجموعة سلال استحقاق. ratio: سعر الأصل ÷ سعر صندوقه (1 للبيتكوين)."""
+    ref, first = exp_ref(now, crypto)
+    contracts = [x for x in contracts if x["oi"] > 0 and gm._exp_date(x["exp"]) >= ref]       # المنتهية لا تُحسب، ولو كانت اللقطة من جلسة سابقة
     if len(contracts) < min_n or not any(x["gamma"] for x in contracts):
         raise ValueError(f"خيارات قليلة ({len(contracts)})")
-    rows = gm._rows(spot, contracts)
-    cw, pw = _walls(rows, spot, band)
-    net = sum(r["net"] for r in rows)
     span = min(0.24, band * 2)
-    flip = gm.gamma_flip(spot, contracts, now, 1 - span, 1 + span)
+    fx = lambda v: None if v is None else round(v * ratio, 5)
+
+    def summary(cs):
+        rows = gm._rows(spot, cs)
+        cw, pw = _walls(rows, spot, band)
+        net = sum(r["net"] for r in rows)
+        return rows, {"regime": "positive" if net >= 0 else "negative", "net": round(net),
+                      "flip": fx(gm.gamma_flip(spot, cs, now, 1 - span, 1 + span)), "call_wall": fx(cw), "put_wall": fx(pw)}
+    rows, full = summary(contracts)
     near = [r for r in rows if abs(r["k"] - spot) <= spot * band * 1.5]
     near = sorted(sorted(near, key=lambda r: abs(r["k"] - spot))[:70], key=lambda r: r["k"])        # متصلة حول السعر حتى يُرسم المنحنى
-    fx = lambda v: None if v is None else round(v * ratio, 5)
-    return {"ok": True, "source": src, "note": note, "at": ts.isoformat(), "spot": fx(spot), "regime": "positive" if net >= 0 else "negative",
-            "net": round(net), "flip": fx(flip), "call_wall": fx(cw), "put_wall": fx(pw),
-            "strikes": [{"k": fx(r["k"]), "net": round(r["net"])} for r in near]}
+    ks = [r["k"] for r in near]
+    groups, nets, info = {b: [] for b in gm.BUCKETS}, {}, {}
+    for c in contracts:
+        groups[gm.bucket_of(gm._exp_date(c["exp"]), ref)].append(c)
+    for b, cs in groups.items():
+        by = {r["k"]: r["net"] for r in gm._rows(spot, cs)}
+        days = sorted(gm._exp_date(c["exp"]) for c in cs)
+        ok = sum(1 for c in cs if c["gamma"]) >= MIN_BUCKET and sum(1 for k in ks if k in by) >= 5
+        info[b] = {"ok": ok, "from": days[0].strftime("%d/%m") if days else None, "to": days[-1].strftime("%d/%m") if days else None}
+        if ok:
+            nets[b] = [round(by[k]) if k in by else None for k in ks]
+    use = [b for b in gm.BUCKETS if info[b]["ok"]]
+    sets = {"+".join(q): summary([c for b in q for c in groups[b]])[1] for n in range(1, len(use)) for q in itertools.combinations(use, n)}
+    return dict({"ok": True, "source": src, "note": note, "at": ts.isoformat(), "spot": fx(spot),
+                 "strikes": [{"k": fx(r["k"]), "net": round(r["net"])} for r in near],
+                 "exp": {"first": first, "buckets": info, "net": nets, "sets": sets}}, **full)
 
 
 def fetch_gamma_etf(key, now):
@@ -310,7 +347,7 @@ def deribit_contracts(res, now):
 def fetch_gamma_btc(now):
     res = json.loads(_get("https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency=BTC&kind=option", 40))["result"]
     spot, cs = deribit_contracts(res, now)
-    return gamma_view(spot, cs, now, now, 1.0, "خيارات Deribit", .15, "افتراض اتجاه مراكز صناع السوق أضعف في البيتكوين منه في المؤشرات.")
+    return gamma_view(spot, cs, now, now, 1.0, "خيارات Deribit", .15, "افتراض اتجاه مراكز صناع السوق أضعف في البيتكوين منه في المؤشرات.", crypto=True)
 
 
 # ───────────── الحالة والذاكرة ─────────────
@@ -921,6 +958,9 @@ def run(now=None, docs="docs"):
             st["sources"]["cot"] = {"ok": True, "at": now.isoformat()}
         except Exception as e:  # noqa: BLE001
             st["sources"]["cot"] = {"ok": False, "at": now.isoformat(), "why": str(e)[:120]}
+    for k in ASSETS:                                 # نسخة محفوظة قبل فصل الاستحقاقات: تُجلب من جديد
+        if "exp" not in ((st.get("cache", {}).get("gamma_" + k) or {}).get("v") or {"exp": 1}):
+            st["cache"].pop("gamma_" + k)
     gammas = {k: cached(st, "gamma_" + k, 55, now, (lambda k=k: fetch_gamma_btc(now) if k == "btc" else fetch_gamma_etf(k, now)), 90)
               for k, a in ASSETS.items() if a.get("etf")}
     for k, g in list(gammas.items()):
