@@ -2,7 +2,7 @@
  "sources": {
   "prices": {
    "ok": true,
-   "at": "2026-12-27T14:46:16.508103+00:00",
+   "at": "2026-12-27T15:01:24.822458+00:00",
    "why": ""
   },
   "ez2": {
@@ -63,40 +63,41 @@
   },
   "gamma_eurusd": {
    "ok": false,
-   "at": "2026-12-27T14:46:16.508103+00:00",
+   "at": "2026-12-27T15:01:24.822458+00:00",
    "why": "بيانات قديمة منذ 2026-11-23"
   },
   "news_nq": {
-   "ok": true,
-   "at": "2026-12-27T13:16:26.393835+00:00"
+   "ok": false,
+   "at": "2026-12-27T15:01:24.822458+00:00",
+   "why": "ValueError: لا أخبار"
   },
   "news_gold": {
    "ok": true,
-   "at": "2026-12-27T13:16:26.393835+00:00"
+   "at": "2026-12-27T15:01:24.822458+00:00"
   },
   "news_oil": {
    "ok": true,
-   "at": "2026-12-27T13:16:26.393835+00:00"
+   "at": "2026-12-27T15:01:24.822458+00:00"
   },
   "news_btc": {
    "ok": true,
-   "at": "2026-12-27T13:16:26.393835+00:00"
+   "at": "2026-12-27T15:01:24.822458+00:00"
   },
   "news_eurusd": {
    "ok": true,
-   "at": "2026-12-27T13:16:26.393835+00:00"
+   "at": "2026-12-27T15:01:24.822458+00:00"
   },
   "news_eurjpy": {
    "ok": true,
-   "at": "2026-12-27T13:16:26.393835+00:00"
+   "at": "2026-12-27T15:01:24.822458+00:00"
   },
   "news_eurgbp": {
    "ok": true,
-   "at": "2026-12-27T13:16:26.393835+00:00"
+   "at": "2026-12-27T15:01:24.822458+00:00"
   },
   "news_eurnzd": {
    "ok": true,
-   "at": "2026-12-27T13:16:26.393835+00:00"
+   "at": "2026-12-27T15:01:24.822458+00:00"
   },
   "earnings": {
    "ok": true,
@@ -104,7 +105,7 @@
   },
   "hourly": {
    "ok": true,
-   "at": "2026-12-27T14:46:16.508103+00:00"
+   "at": "2026-12-27T15:01:24.822458+00:00"
   }
  },
  "cache": {
@@ -2281,101 +2282,48 @@
    }
   },
   "news_gold": {
-   "at": "2026-12-27T13:16:26.393835+00:00",
+   "at": "2026-12-27T15:01:24.822458+00:00",
    "v": {
     "data": {
-     "main": {
-      "label": "الذهب",
-      "items": [
-       {
-        "t": "2026-12-27T10:45:28+00:00",
-        "title": "Gold prices rebound in Syria after Saturday’s decline",
-        "src": "سانا"
-       },
-       {
-        "t": "2026-12-27T05:36:00+00:00",
-        "title": "Awami League activist dies during procession in Faridpur’s Alfadanga",
-        "src": "New Age BD"
-       },
-       {
-        "t": "2026-12-27T05:01:47+00:00",
-        "title": "Gold, silver price prediction forecast 2027: Experts forecast rates for New Year as bullion rises before 2026 ends",
-        "src": "Livemint"
-       },
-       {
-        "t": "2026-12-27T04:14:05+00:00",
-        "title": "Gold prices fall in Bangladesh market",
-        "src": "Somoy News"
-       },
-       {
-        "t": "2026-12-27T04:01:22+00:00",
-        "title": "Gold prices drop",
-        "src": "Daily Observer"
-       }
-      ]
-     },
      "cb": {
       "label": "مشتريات البنوك المركزية",
       "items": [
+       {
+        "t": "2026-12-27T13:27:29+00:00",
+        "title": "Gold At Rs 1.53 Lakh? Why The Yellow Metal Remains Top Hedge Bet For Your Portfolio In 2027",
+        "src": "NDTV Profit"
+       },
        {
         "t": "2026-12-27T11:56:50+00:00",
         "title": "Iraq’s Foreign Reserves Rise to IQD 111.42 Trillion as Investments Gain.",
         "src": "CEOWORLD magazine"
        },
        {
-        "t": "2026-12-27T10:00:35+00:00",
-        "title": "Latest Gold Price Forecast & Predictions",
-        "src": "Gold Eagle"
-       },
-       {
-        "t": "2026-12-27T08:05:00+00:00",
-        "title": "Gold ETFs Attract Record ₹58,476 Crore in 2026 Despite Sharp Price Correction",
-        "src": "https://ascendants.in/"
+        "t": "2026-12-27T08:41:42+00:00",
+        "title": "Gold Crashes, Copper Holds: How To Play Commodities Amid The Rate Hike Cycle In 2027?",
+        "src": "NDTV Profit"
        }
       ]
      }
     },
-    "at": "2026-12-27T13:16:26.393835+00:00",
-    "failed": []
+    "at": "2026-12-27T15:01:24.822458+00:00",
+    "failed": [
+     "الذهب"
+    ]
    }
   },
   "news_oil": {
-   "at": "2026-12-27T13:16:26.393835+00:00",
+   "at": "2026-12-27T15:01:24.822458+00:00",
    "v": {
     "data": {
-     "main": {
-      "label": "النفط",
-      "items": [
-       {
-        "t": "2026-12-26T21:37:00+00:00",
-        "title": "Easing Supply Concerns Knock Crude Oil Prices Lower",
-        "src": "Nasdaq"
-       },
-       {
-        "t": "2026-12-26T11:00:00+00:00",
-        "title": "Opinion: New Hampshire can’t control oil prices. It can control how much they hurt.",
-        "src": "Concord Monitor"
-       },
-       {
-        "t": "2026-12-26T09:04:47+00:00",
-        "title": "Brent crude oil price on Dec 28, 2026 at 5:00 PM EST",
-        "src": "Robinhood"
-       },
-       {
-        "t": "2026-12-26T01:29:00+00:00",
-        "title": "Crude Oil Faces a Bearish 2027 as Supply Outpaces Demand",
-        "src": "FXEmpire"
-       },
-       {
-        "t": "2026-12-25T13:43:00+00:00",
-        "title": "Tulsa basketball player was arrested at airport. His wife helped deliver a Christmas miracle",
-        "src": "USA Today"
-       }
-      ]
-     },
      "opec": {
       "label": "أوبك والإمدادات",
       "items": [
+       {
+        "t": "2026-12-27T14:35:21+00:00",
+        "title": "Four oil tankers struck by naval mines near Strait of Hormuz: Iran",
+        "src": "Türkiye Today"
+       },
        {
         "t": "2026-12-27T12:26:21+00:00",
         "title": "Iran says 4 oil tankers hit naval mines near Strait of Hormuz",
@@ -2387,52 +2335,49 @@
         "src": "Tasnim"
        },
        {
-        "t": "2026-12-27T08:18:24+00:00",
-        "title": "Shafaq News..Iranian Navy reports two tanker fires near Strait of Hormuz",
-        "src": "شفق نيوز"
-       },
-       {
-        "t": "2026-12-27T05:01:06+00:00",
-        "title": "Hormuz attacks cause ‘catastrophic’ oil spills",
-        "src": "Financial Times"
+        "t": "2026-12-27T10:55:48+00:00",
+        "title": "Qatar to buy millions of tons of US LNG as Hormuz blockade, war cuts exports",
+        "src": "The Jerusalem Post"
        }
       ]
      }
     },
-    "at": "2026-12-27T13:16:26.393835+00:00",
-    "failed": []
+    "at": "2026-12-27T15:01:24.822458+00:00",
+    "failed": [
+     "النفط"
+    ]
    }
   },
   "news_btc": {
-   "at": "2026-12-27T13:16:26.393835+00:00",
+   "at": "2026-12-27T15:01:24.822458+00:00",
    "v": {
     "data": {
      "main": {
       "label": "البيتكوين",
       "items": [
        {
-        "t": "2026-12-27T13:05:10+00:00",
-        "title": "BTC price range on Dec 27, 2026 at 9am EST Crypto Prediction Market",
+        "t": "2026-12-27T14:03:21+00:00",
+        "title": "BTC price range on Dec 27, 2026 at 10am EST Prediction Market",
         "src": "Robinhood"
        },
        {
-        "t": "2026-12-27T12:02:52+00:00",
-        "title": "BTC price at 8 AM EST on Dec 27, 2026",
+        "t": "2026-12-27T14:03:18+00:00",
+        "title": "BTC price at 10 AM EST on Dec 27, 2026",
         "src": "Robinhood"
+       },
+       {
+        "t": "2026-12-27T13:04:56+00:00",
+        "title": "Why Grayscale’s Bitcoin ETFs showed premiums above 2% on Christmas Eve",
+        "src": "CryptoSlate"
+       },
+       {
+        "t": "2026-12-27T13:01:05+00:00",
+        "title": "Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC?",
+        "src": "Yahoo Finance"
        },
        {
         "t": "2026-12-27T12:02:04+00:00",
         "title": "Bitcoin ETF expense sales can create taxable gains for holders who sell no shares",
-        "src": "PrimeXBT"
-       },
-       {
-        "t": "2026-12-27T10:56:39+00:00",
-        "title": "Eric Balchunas Says Bitcoin Survived Seven 50% Crashes In 17 Years — And ETFs Fixed Its Biggest Weakness",
-        "src": "Yahoo Finance"
-       },
-       {
-        "t": "2026-12-27T07:01:55+00:00",
-        "title": "Bitcoin mining difficulty falls 5.94% in second straight cut for miners",
         "src": "PrimeXBT"
        }
       ]
@@ -2458,12 +2403,12 @@
       ]
      }
     },
-    "at": "2026-12-27T13:16:26.393835+00:00",
+    "at": "2026-12-27T15:01:24.822458+00:00",
     "failed": []
    }
   },
   "news_eurusd": {
-   "at": "2026-12-27T13:16:26.393835+00:00",
+   "at": "2026-12-27T15:01:24.822458+00:00",
    "v": {
     "data": {
      "main": {
@@ -2495,6 +2440,11 @@
       "label": "البنك المركزي الأوروبي",
       "items": [
        {
+        "t": "2026-12-27T13:18:19+00:00",
+        "title": "Economists Surveyed by the FT Fear a New Debt Crisis in the Eurozone",
+        "src": "SFG Media"
+       },
+       {
         "t": "2026-12-27T09:10:59+00:00",
         "title": "Economists predicted the new head of the ECB “baptism of battle” · EIA",
         "src": "eia.media"
@@ -2508,67 +2458,62 @@
         "t": "2026-12-27T06:02:10+00:00",
         "title": "EUR/USD forecast: ECB set to keep door open to further hikes in 2027",
         "src": "www.stonex.com"
-       },
-       {
-        "t": "2026-12-27T05:01:47+00:00",
-        "title": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
-        "src": "Financial Times"
        }
       ]
      }
     },
-    "at": "2026-12-27T13:16:26.393835+00:00",
+    "at": "2026-12-27T15:01:24.822458+00:00",
     "failed": []
    }
   },
   "news_eurjpy": {
-   "at": "2026-12-27T13:16:26.393835+00:00",
+   "at": "2026-12-27T15:01:24.822458+00:00",
    "v": {
     "data": {
-     "main": {
-      "label": "الين وبنك اليابان",
+     "central": {
+      "label": "البنك المركزي الأوروبي",
       "items": [
        {
-        "t": "2026-12-27T10:18:41+00:00",
-        "title": "USD/JPY Forecast: Will Yen Weakness Extend Into 2027?",
-        "src": "Forex.com"
+        "t": "2026-12-27T13:18:19+00:00",
+        "title": "Economists Surveyed by the FT Fear a New Debt Crisis in the Eurozone",
+        "src": "SFG Media"
        },
        {
-        "t": "2026-12-27T09:10:48+00:00",
-        "title": "Japanese Yen Forecast 2027: Fed Hikes Could Push USD/JPY to 175",
-        "src": "FXEmpire"
+        "t": "2026-12-27T09:10:59+00:00",
+        "title": "Economists predicted the new head of the ECB “baptism of battle” · EIA",
+        "src": "eia.media"
        },
        {
-        "t": "2026-12-27T04:07:19+00:00",
-        "title": "Bank of Japan Advances Dual-Track Digital Money Push, Testing On-Chain Wholesale Settlement…",
-        "src": "Medium"
+        "t": "2026-12-27T08:22:07+00:00",
+        "title": "ECB: Debt and inflation at the centre of challenges for the new president",
+        "src": "Ink.com"
        },
        {
-        "t": "2026-12-26T12:48:43+00:00",
-        "title": "Dollar Reserve Holdings Fell $143.9 Billion as the Yen Gained Share",
-        "src": "CEOWORLD magazine"
-       },
-       {
-        "t": "2026-12-26T05:37:26+00:00",
-        "title": "Japan's yen sits near 162 as holiday trading raises intervention risk",
-        "src": "Startup Fortune"
+        "t": "2026-12-27T06:02:10+00:00",
+        "title": "EUR/USD forecast: ECB set to keep door open to further hikes in 2027",
+        "src": "www.stonex.com"
        }
       ]
      }
     },
-    "at": "2026-12-27T13:16:26.393835+00:00",
+    "at": "2026-12-27T15:01:24.822458+00:00",
     "failed": [
-     "البنك المركزي الأوروبي"
+     "الين وبنك اليابان"
     ]
    }
   },
   "news_eurgbp": {
-   "at": "2026-12-27T13:16:26.393835+00:00",
+   "at": "2026-12-27T15:01:24.822458+00:00",
    "v": {
     "data": {
      "main": {
       "label": "الباوند وبنك إنكلترا",
       "items": [
+       {
+        "t": "2026-12-27T14:06:04+00:00",
+        "title": "Egyptian pound poised for recovery during 2027: Economic expert",
+        "src": "Egypt Independent"
+       },
        {
         "t": "2026-12-27T08:43:42+00:00",
         "title": "GBP/USD Forecast 24/12: Sterling Hits 20-Month Lows",
@@ -2588,17 +2533,17 @@
         "t": "2026-12-25T14:22:43+00:00",
         "title": "Fundamental Analysis #3: Bad News for the Pound, GBP/USD Went Up for FX_IDC:GBPUSD by TrendReason",
         "src": "TradingView"
-       },
-       {
-        "t": "2026-12-25T07:30:22+00:00",
-        "title": "US Dollar Holds at EGP 53.93 Against Pound Across Major Egyptian Banks",
-        "src": "Sada Elbalad English"
        }
       ]
      },
      "central": {
       "label": "البنك المركزي الأوروبي",
       "items": [
+       {
+        "t": "2026-12-27T13:18:19+00:00",
+        "title": "Economists Surveyed by the FT Fear a New Debt Crisis in the Eurozone",
+        "src": "SFG Media"
+       },
        {
         "t": "2026-12-27T09:10:59+00:00",
         "title": "Economists predicted the new head of the ECB “baptism of battle” · EIA",
@@ -2613,21 +2558,16 @@
         "t": "2026-12-27T06:02:10+00:00",
         "title": "EUR/USD forecast: ECB set to keep door open to further hikes in 2027",
         "src": "www.stonex.com"
-       },
-       {
-        "t": "2026-12-27T05:01:47+00:00",
-        "title": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
-        "src": "Financial Times"
        }
       ]
      }
     },
-    "at": "2026-12-27T13:16:26.393835+00:00",
+    "at": "2026-12-27T15:01:24.822458+00:00",
     "failed": []
    }
   },
   "news_eurnzd": {
-   "at": "2026-12-27T13:16:26.393835+00:00",
+   "at": "2026-12-27T15:01:24.822458+00:00",
    "v": {
     "data": {
      "main": {
@@ -2639,12 +2579,17 @@
         "src": "Mena FN"
        },
        {
+        "t": "2026-12-26T08:57:05+00:00",
+        "title": "Convert 1 USDC (USD Coin) to NZD (New Zealand Dollar)",
+        "src": "Bybit"
+       },
+       {
         "t": "2026-12-26T03:56:31+00:00",
         "title": "RBNZ Hike Triggers New Zealand Dollar Short Squeeze",
         "src": "Forex.com"
        },
        {
-        "t": "2026-12-25T10:17:03+00:00",
+        "t": "2026-12-25T18:43:38+00:00",
         "title": "TWT to NZD: Convert Trust Wallet to NZD",
         "src": "Bybit"
        },
@@ -2652,17 +2597,17 @@
         "t": "2026-12-25T09:04:38+00:00",
         "title": "Convert 1 NZD (New Zealand Dollar) to USDT (Tether USDT)",
         "src": "Bybit"
-       },
-       {
-        "t": "2026-12-25T06:14:04+00:00",
-        "title": "Convert 1 NZD (New Zealand Dollar) to SOL (Solana)",
-        "src": "Bybit"
        }
       ]
      },
      "central": {
       "label": "البنك المركزي الأوروبي",
       "items": [
+       {
+        "t": "2026-12-27T13:18:19+00:00",
+        "title": "Economists Surveyed by the FT Fear a New Debt Crisis in the Eurozone",
+        "src": "SFG Media"
+       },
        {
         "t": "2026-12-27T09:10:59+00:00",
         "title": "Economists predicted the new head of the ECB “baptism of battle” · EIA",
@@ -2677,16 +2622,11 @@
         "t": "2026-12-27T06:02:10+00:00",
         "title": "EUR/USD forecast: ECB set to keep door open to further hikes in 2027",
         "src": "www.stonex.com"
-       },
-       {
-        "t": "2026-12-27T05:01:47+00:00",
-        "title": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
-        "src": "Financial Times"
        }
       ]
      }
     },
-    "at": "2026-12-27T13:16:26.393835+00:00",
+    "at": "2026-12-27T15:01:24.822458+00:00",
     "failed": []
    }
   },
