@@ -560,6 +560,7 @@
   #gChg table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 14px; } #gChg th, #gChg td { padding: 6px 4px; text-align: center; border-bottom: 1px solid var(--line); } #gChg td.lv { text-align: start; font-weight: 700; } #gChg small.rl { color: var(--muted); font-weight: 600; font-size: 11.5px; } #gChg .gdr { margin-top: 8px; } #gChg td.up, #gChg td.dn { direction: ltr; unicode-bidi: isolate; } #gChg .up { color: #2fe0a0; font-weight: 800; } #gChg .dn { color: #ff5c7a; font-weight: 800; } #gChg .cpy { min-height: 36px; padding: 2px 10px; border-radius: 8px; border: 1px solid var(--line); background: transparent; color: var(--fg); cursor: pointer; font: 600 13px var(--font-body); }
   #xExp { margin: 6px 0 14px; } #xExp h3 { font-size: 15px; margin: 10px 0 8px; } #xExp .gchip:disabled { opacity: .4; cursor: default; }
   #xExp .xnow { display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, var(--brand) 9%, var(--card)); border-inline-start: 4px solid var(--brand); } #xExp .xnow small, #xExp .xnow span { color: var(--muted); font-size: 14px; } #xExp .xnow b { font-size: 17px; }
+  .plan .plan-later { margin-top: 16px; }
   .gchips { display: flex; flex-wrap: wrap; gap: 6px; } .gchip { min-height: 40px; padding: 4px 13px; border-radius: 999px; border: 1px solid var(--line); background: transparent; color: var(--fg); font: 600 14px var(--font-body); cursor: pointer; } .gchip.on { background: color-mix(in srgb, var(--brand) 22%, transparent); border-color: var(--brand); font-weight: 800; } .gchip:disabled { color: var(--muted); opacity: .5; cursor: not-allowed; } .gb:focus-visible, .gchip:focus-visible, .gcp:focus-visible, .gall:focus-visible { outline: 2px solid var(--brand); }
   .ghd { display: flex; gap: 6px; padding: 2px 4px; font-size: 12px; color: var(--muted); } .ghd .hk { width: 58px; flex: none; } .ghd .he { width: 74px; flex: none; } .ghd .hb { flex: 1; text-align: center; } .ghd .hn { width: 62px; flex: none; } .ghd .hc { width: 52px; flex: none; text-align: center; }
   .gr .es { width: 74px; flex: none; font: 800 14px var(--font-mono); direction: ltr; unicode-bidi: isolate; text-align: start; color: #6c93ff; } .gcp { flex: none; width: 52px; min-height: 28px; border: 1px solid var(--line); border-radius: 8px; background: transparent; color: #6c93ff; font: 700 12px var(--font-body); cursor: pointer; } .gall { display: block; width: 100%; min-height: 44px; margin-top: 10px; border: 1px solid #6c93ff; border-radius: 12px; background: transparent; color: #6c93ff; font: 800 15px var(--font-body); cursor: pointer; }
@@ -1155,23 +1156,30 @@
     <summary>المجاني مقابل المدفوع: ماذا تحصل عليه</summary>
     <div class="plan-grid">
       <div class="plan free"><h3>المجاني (الحالي)</h3><ul>
-        <li>تقرير قبل افتتاح السوق وتنبيه بعد البيانات الكبرى وتنبيه للحركات المفاجئة على تيليجرام</li>
-        <li>مقياس مخاطرة من 17 مكوّناً بأوزان متكيّفة</li>
+        <li>9 أصول بقائمة واحدة: S&amp;P 500 وناسداك والذهب والنفط والبيتكوين وأربعة أزواج يورو</li>
+        <li>الاتجاه العام والعامل الرئيسي، ومقياس مخاطرة من 17 مكوّناً</li>
         <li>منظومة الفدرالي: الدوت بلوت وتسعير السوق والتضخم والعمل والعجز والسيولة</li>
-        <li>سياق المزاد من شموع 5 دقائق: قيمة الأمس والجلسة الليلية والمدى المتوقع</li>
+        <li>خريطة الجاما مع اختيار نوع عقود الخيارات</li>
+        <li>أرباح الشركات الكبرى وتقرير COT</li>
         <li>تصنيف الأخبار الجيوسياسية بالقواعد مع التحقق بحركة السوق</li>
-        <li>اختبار تاريخي ومعايرة بسجل الأداء</li>
-        <li>بيانات مجانية متأخرة (Yahoo وFRED) وفحص كل ~15 دقيقة</li>
+        <li>الواجهة كاملة بالعربية والإنجليزية</li>
+        <li>بيانات مجانية، بعضها متأخر، وفحص كل 15 دقيقة تقريباً</li>
       </ul></div>
-      <div class="plan paid"><h3>المدفوع (مخطَّط)</h3><ul>
-        <li>بيانات لحظية رسمية وتنبيهات خلال ثوانٍ</li>
-        <li>ذكاء اصطناعي يفسّر الأخبار الجيوسياسية المعقدة ويقيّم أثرها</li>
+      <div class="plan paid"><h3>الاشتراك (مخطَّط)</h3><ul>
+        <li>تجربة مجانية 3 أسابيع قبل الاشتراك</li>
+        <li>أرقام المؤشرات لحظة صدورها: التضخم والوظائف والناتج المحلي ومبيعات التجزئة</li>
+        <li>وكيل ذكاء اصطناعي يفسّر الأخبار الجيوسياسية ويجلب الرقم المتوقع، ولا يغيّر حساب المرصاد</li>
+        <li>إشعارات من التطبيق نفسه للأصول التي تختارها</li>
+      </ul><h3 class="plan-later">تحديثات مستقبلية</h3><ul>
         <li>خدمة أخبار عاجلة: عناوين الأخبار المفاجئة والجيوسياسية خلال ثوانٍ من حدوثها</li>
-        <li>تمركز الخيارات (Gamma) واحتمالات الفائدة الدقيقة</li>
-        <li>تدفق الأوامر: الحجم عند السعر وDelta وعمق السوق</li>
-        <li>أصول متعددة: فوركس وسلع وبيتكوين، وتطبيق بإشعارات فورية</li>
+        <li>تدفقات صناديق البيتكوين</li>
+        <li>مشتريات البنوك المركزية من الذهب وطاقة أوبك الفائضة وتوقعات أرباح التقنية</li>
+        <li>مكوّنات ISM الداخلية ومجموعة الرقابة في مبيعات التجزئة</li>
+        <li>نبرة خطابات الفدرالي</li>
+        <li>ضغط التحوط بالخيارات وتدفق الأوامر</li>
+        <li>تطبيق في متاجر الهواتف</li>
       </ul></div>
-      <div class="plan-note">المدفوع قيد التخطيط وغير متاح الآن، ويُبنى بعد إثبات جدوى النسخة المجانية.</div>
+      <div class="plan-note">الاشتراك قيد التخطيط وغير متاح الآن، ويُفتح بعد إثبات فائدة المرصاد في التداول. والتحديثات المستقبلية تُضاف بعد أن يكثر المشتركون.</div>
     </div>
   </details>
 
@@ -1224,21 +1232,7 @@ const EN = {
   'توتر جيوسياسي: رُفع وزن الجيوسياسة والتقلب': 'Geopolitical tension: geopolitics and volatility weights raised',
   'الأوزان متكيّفة: ': 'Adaptive weights: ', 'الأوزان الافتراضية (لا ظرف خاص).': 'Default weights (no special conditions).',
   'قرار الفائدة (FOMC)': 'rate decision (FOMC)',
-  'المجاني مقابل المدفوع: ماذا تحصل عليه': 'Free vs paid: what you get', 'المجاني (الحالي)': 'Free (current)', 'المدفوع (مخطَّط)': 'Paid (planned)',
-  'تقرير قبل افتتاح السوق وتنبيه بعد البيانات الكبرى وتنبيه للحركات المفاجئة على تيليجرام': 'Pre-open report, post-release alerts and sudden-move alerts on Telegram',
-  'مقياس مخاطرة من 17 مكوّناً بأوزان متكيّفة': 'Risk meter with 17 components and adaptive weights',
-  'منظومة الفدرالي: الدوت بلوت وتسعير السوق والتضخم والعمل والعجز والسيولة': 'Fed system: dot plot, market pricing, inflation, labor, deficit and liquidity',
-  'سياق المزاد من شموع 5 دقائق: قيمة الأمس والجلسة الليلية والمدى المتوقع': 'Auction context from 5-minute bars: prior value, overnight session and expected range',
-  'تصنيف الأخبار الجيوسياسية بالقواعد مع التحقق بحركة السوق': 'Rule-based geopolitical news classification checked against market moves',
-  'اختبار تاريخي ومعايرة بسجل الأداء': 'Historical backtest and calibration from a performance log',
-  'بيانات مجانية متأخرة (Yahoo وFRED) وفحص كل ~15 دقيقة': 'Free delayed data (Yahoo, FRED), checked about every 15 minutes',
-  'بيانات لحظية رسمية وتنبيهات خلال ثوانٍ': 'Official real-time data and alerts within seconds',
-  'ذكاء اصطناعي يفسّر الأخبار الجيوسياسية المعقدة ويقيّم أثرها': 'AI that interprets complex geopolitical news and rates its impact',
-  'خدمة أخبار عاجلة: عناوين الأخبار المفاجئة والجيوسياسية خلال ثوانٍ من حدوثها': 'Breaking-news service: headlines on surprise and geopolitical events within seconds',
-  'تمركز الخيارات (Gamma) واحتمالات الفائدة الدقيقة': 'Options positioning (gamma) and precise rate-cut probabilities',
-  'تدفق الأوامر: الحجم عند السعر وDelta وعمق السوق': 'Order flow: volume at price, delta and market depth',
-  'أصول متعددة: فوركس وسلع وبيتكوين، وتطبيق بإشعارات فورية': 'Multiple assets: forex, commodities, Bitcoin, plus an app with instant push',
-  'المدفوع قيد التخطيط وغير متاح الآن، ويُبنى بعد إثبات جدوى النسخة المجانية.': 'The paid tier is planned, not available yet; it is built after the free version proves its worth.',
+  "المجاني مقابل المدفوع: ماذا تحصل عليه": "Free vs paid: what you get", "المجاني (الحالي)": "Free (current)", "الاشتراك (مخطَّط)": "Subscription (planned)", "تحديثات مستقبلية": "Future updates", "الاشتراك قيد التخطيط وغير متاح الآن، ويُفتح بعد إثبات فائدة المرصاد في التداول. والتحديثات المستقبلية تُضاف بعد أن يكثر المشتركون.": "The subscription is planned and not available yet; it opens once Mirsad has proven useful in trading. Future updates are added as subscribers grow.", "9 أصول بقائمة واحدة: S&P 500 وناسداك والذهب والنفط والبيتكوين وأربعة أزواج يورو": "9 assets in one list: S&P 500, Nasdaq, gold, oil, Bitcoin and four euro pairs", "الاتجاه العام والعامل الرئيسي، ومقياس مخاطرة من 17 مكوّناً": "Overall direction and main driver, plus a 17-component risk meter", "منظومة الفدرالي: الدوت بلوت وتسعير السوق والتضخم والعمل والعجز والسيولة": "Fed system: dot plot, market pricing, inflation, labor, deficit and liquidity", "خريطة الجاما مع اختيار نوع عقود الخيارات": "Gamma map with a choice of option contract types", "أرباح الشركات الكبرى وتقرير COT": "Big-company earnings and the COT report", "تصنيف الأخبار الجيوسياسية بالقواعد مع التحقق بحركة السوق": "Rule-based geopolitical news classification checked against market moves", "الواجهة كاملة بالعربية والإنجليزية": "The full interface in Arabic and English", "بيانات مجانية، بعضها متأخر، وفحص كل 15 دقيقة تقريباً": "Free data, some of it delayed, checked about every 15 minutes", "تجربة مجانية 3 أسابيع قبل الاشتراك": "A free 3-week trial before subscribing", "أرقام المؤشرات لحظة صدورها: التضخم والوظائف والناتج المحلي ومبيعات التجزئة": "Economic figures the moment they are released: inflation, jobs, GDP and retail sales", "وكيل ذكاء اصطناعي يفسّر الأخبار الجيوسياسية ويجلب الرقم المتوقع، ولا يغيّر حساب المرصاد": "An AI agent that interprets geopolitical news and brings the expected figure, without changing Mirsad's calculations", "إشعارات من التطبيق نفسه للأصول التي تختارها": "Notifications from the app itself for the assets you choose", "خدمة أخبار عاجلة: عناوين الأخبار المفاجئة والجيوسياسية خلال ثوانٍ من حدوثها": "Breaking-news service: headlines on surprise and geopolitical events within seconds", "تدفقات صناديق البيتكوين": "Bitcoin ETF flows", "مشتريات البنوك المركزية من الذهب وطاقة أوبك الفائضة وتوقعات أرباح التقنية": "Central-bank gold buying, OPEC spare capacity and tech earnings expectations", "مكوّنات ISM الداخلية ومجموعة الرقابة في مبيعات التجزئة": "ISM internal components and the retail sales control group", "نبرة خطابات الفدرالي": "The tone of Fed speeches", "ضغط التحوط بالخيارات وتدفق الأوامر": "Options hedging pressure and order flow", "تطبيق في متاجر الهواتف": "An app in the phone stores",
   'اليوم': 'Today', 'أخبار ES': 'ES news', 'المنظومة': 'Macro', 'التفاصيل': 'Details', 'الإعدادات': 'Settings', 'اللغة': 'Language', 'أهم ما يحرّك المخاطرة': 'Top risk drivers', 'عرض كل المكوّنات': 'Show all components', 'أحداث اليوم المؤثرة على ES (توقيت بغداد)': 'Today\'s events that matter for ES (Baghdad time)', 'الأحداث الكبرى القادمة هذا الأسبوع': 'Major events later this week', 'لا أحداث مهمة لـ USD خلال الـ 24 ساعة القادمة.': 'No major USD events in the next 24h.', 'تحديث': 'Refresh', 'جارٍ التحديث': 'Refreshing', 'لا جديد': 'Up to date', 'تعذّر التحديث': 'Refresh failed', 'عرض الأهم فقط': 'Show top only', 'شكل الإشعار على الهاتف': 'Phone notification preview', 'التقرير النصي الكامل': 'Full text report', 'الزر يحوّل الواجهة كلها. رسائل تيليجرام تبقى بالعربية.': 'Interface labels only. Live report text stays in Arabic.',
   'سياق المزاد للمتداول اليومي (ES)': 'Auction context for the day trader (ES)',
   'ميل تجريبي لم يُثبت بعد، يُقاس في الاختبار التاريخي. ليس إشارة دخول.': 'Experimental tilt, not yet proven; it is measured in the historical backtest. Not an entry signal.',
