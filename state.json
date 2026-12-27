@@ -429,41 +429,41 @@
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-27T07:00:54.874996+00:00",
-        "ok_at": "2026-12-27T07:00:54.874996+00:00"
+        "last_try": "2026-12-27T07:15:52.376553+00:00",
+        "ok_at": "2026-12-27T07:15:52.376553+00:00"
       },
       "fred": {
-        "last_try": "2026-12-27T07:00:54.874996+00:00",
-        "ok_at": "2026-12-27T07:00:54.874996+00:00"
+        "last_try": "2026-12-27T07:15:52.376553+00:00",
+        "ok_at": "2026-12-27T07:15:52.376553+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-27T07:00:54.874996+00:00",
-        "ok_at": "2026-12-27T07:00:54.874996+00:00"
+        "last_try": "2026-12-27T07:15:52.376553+00:00",
+        "ok_at": "2026-12-27T07:15:52.376553+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-27T07:00:54.874996+00:00",
-        "ok_at": "2026-12-27T07:00:54.874996+00:00"
+        "last_try": "2026-12-27T07:15:52.376553+00:00",
+        "ok_at": "2026-12-27T07:15:52.376553+00:00"
       },
       "oil": {
-        "last_try": "2026-12-27T07:00:54.874996+00:00",
-        "ok_at": "2026-12-27T07:00:54.874996+00:00"
+        "last_try": "2026-12-27T07:15:52.376553+00:00",
+        "ok_at": "2026-12-27T07:15:52.376553+00:00"
       },
       "news": {
-        "last_try": "2026-12-27T07:00:54.874996+00:00",
-        "ok_at": "2026-12-27T07:00:54.874996+00:00"
+        "last_try": "2026-12-27T07:15:52.376553+00:00",
+        "ok_at": "2026-12-27T07:15:52.376553+00:00"
       },
       "cot": {
-        "last_try": "2026-12-27T07:00:54.874996+00:00",
-        "ok_at": "2026-12-27T07:00:54.874996+00:00"
+        "last_try": "2026-12-27T07:15:52.376553+00:00",
+        "ok_at": "2026-12-27T07:15:52.376553+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-27T07:00:54.874996+00:00",
-        "ok_at": "2026-12-27T07:00:54.874996+00:00"
+        "last_try": "2026-12-27T07:15:52.376553+00:00",
+        "ok_at": "2026-12-27T07:15:52.376553+00:00"
       }
     },
     "last": {
       "state": "warn",
-      "at": "2026-12-27T07:00:54.874996+00:00"
+      "at": "2026-12-27T07:15:52.376553+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 2.6% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -471,12 +471,17 @@
     }
   },
   "week_news": {
-    "at": "2026-12-27T06:01:03.005849+00:00",
+    "at": "2026-12-27T07:15:52.376553+00:00",
     "asset": "es",
     "data": {
       "fed": {
         "label": "الفدرالي والفائدة",
         "items": [
+          {
+            "t": "2026-12-27T07:01:17+00:00",
+            "title": "Will a Fed Pivot Spike Long-Term Yields?",
+            "src": "Robin J Brooks | Substack"
+          },
           {
             "t": "2026-12-26T20:08:19+00:00",
             "title": "Ryland Tuck Davis Obituary Dec 26, 2026",
@@ -496,11 +501,66 @@
             "t": "2026-12-26T12:02:00+00:00",
             "title": "Corporate America’s Pricing Habits Pose a Challenge for the Fed | The 10-Point for Dec. 26",
             "src": "WSJ"
+          }
+        ]
+      },
+      "stocks": {
+        "label": "الأسهم الأمريكية و S&P 500",
+        "items": [
+          {
+            "t": "2026-12-27T05:01:06+00:00",
+            "title": "Wall Street’s value stocks beat growth by widest margin in decades",
+            "src": "Financial Times"
           },
           {
-            "t": "2026-12-26T11:00:00+00:00",
-            "title": "Trump and Federal Reserve set for confrontation in 2027",
-            "src": "The Hill"
+            "t": "2026-12-27T02:00:00+00:00",
+            "title": "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.",
+            "src": "WSJ"
+          },
+          {
+            "t": "2026-12-26T21:31:24+00:00",
+            "title": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto",
+            "src": "WSJ"
+          },
+          {
+            "t": "2026-12-26T17:20:00+00:00",
+            "title": "Does Greg Abel Know Something Wall Street Doesn’t? Berkshire Hathaway’s Buying a Stock Just 13% of Analysts Rate a Buy.",
+            "src": "Nasdaq"
+          },
+          {
+            "t": "2026-12-26T13:01:00+00:00",
+            "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+            "src": "MarketWatch"
+          }
+        ]
+      },
+      "companies": {
+        "label": "الشركات الكبرى والأرباح",
+        "items": [
+          {
+            "t": "2026-12-26T20:11:34+00:00",
+            "title": "Is Meta Platforms (META) A Bargain Or Fully Priced On Earnings?",
+            "src": "Simply Wall St"
+          },
+          {
+            "t": "2026-12-26T17:35:00+00:00",
+            "title": "Buffett's Berkshire Holds Both Apple and Alphabet. One Is 22 Times Earnings, the Other 36.",
+            "src": "BigGo Finance"
+          },
+          {
+            "t": "2026-12-26T16:44:05+00:00",
+            "title": "Nvidia and Micron Could Determine the S&P 500's Performance in 2027",
+            "src": "Coinpaper"
+          },
+          {
+            "t": "2026-12-26T05:24:00+00:00",
+            "title": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth.",
+            "src": "Nasdaq"
+          },
+          {
+            "t": "2026-12-26T03:58:39+00:00",
+            "title": "Meta vs Tesla Valuation: 24.9x vs 431x P/E Gap",
+            "src": "shattered.io"
           }
         ]
       },
@@ -558,16 +618,37 @@
             "src": "Yahoo Finance"
           }
         ]
+      },
+      "geo": {
+        "label": "الجيوسياسة والنفط",
+        "items": [
+          {
+            "t": "2026-12-27T06:32:49+00:00",
+            "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
+            "src": "Al Jazeera"
+          },
+          {
+            "t": "2026-12-27T06:09:21+00:00",
+            "title": "Israeli military kills Hezbollah commander, group says",
+            "src": "Reuters"
+          },
+          {
+            "t": "2026-12-27T02:53:00+00:00",
+            "title": "Ukraine war briefing: Zelenskyy warns Russia planning ‘massive’ attacks before next ceasefire",
+            "src": "The Guardian"
+          },
+          {
+            "t": "2026-12-26T22:45:00+00:00",
+            "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
+            "src": "AP News"
+          }
+        ]
       }
     },
-    "failed": [
-      "الأسهم الأمريكية و S&P 500",
-      "الشركات الكبرى والأرباح",
-      "الجيوسياسة والنفط"
-    ]
+    "failed": []
   },
   "cal_cache": {
-    "at": "2026-12-27T07:00:54.874996+00:00",
+    "at": "2026-12-27T07:15:52.376553+00:00",
     "events": [
       {
         "title": "Goods Trade Balance",
@@ -10155,10 +10236,10 @@
       "note": "لم يصل الرقم من FRED بعد"
     }
   ],
-  "last_publish_ok": "2026-12-27T07:00:54.874996+00:00",
+  "last_publish_ok": "2026-12-27T07:15:52.376553+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-27T07:01:23.892728+00:00"
+    "at": "2026-12-27T07:16:18.221447+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -10371,12 +10452,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-27T07:00:54.874996+00:00",
-    "ok_at": "2026-12-27T07:00:54.874996+00:00",
+    "at": "2026-12-27T07:15:52.376553+00:00",
+    "ok_at": "2026-12-27T07:15:52.376553+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-27T07:00:54.874996+00:00",
+    "at": "2026-12-27T07:15:52.376553+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
