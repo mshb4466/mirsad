@@ -394,7 +394,6 @@
   .pl8 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; } .pc8 { background: var(--card-2); border-radius: 12px; padding: 8px 4px; text-align: center; line-height: 1.5; } .pc8 b { display: block; font-size: 17px; } .pc8 .v { font-size: 16px; font-weight: 700; direction: ltr; unicode-bidi: isolate; } .pc8 small { display: block; font-size: 14px; color: var(--muted); } .pc8.bull .v { color: var(--ok); } .pc8.bear .v { color: var(--hi); } .pc8.na .v { color: var(--muted); }
   .lnk { background: none; border: 0; color: var(--brand); font: 700 17px var(--font-body); padding: 10px 0 0; cursor: pointer; }
   .sec { display: flex; justify-content: space-between; align-items: center; width: 100%; background: none; border: 0; border-bottom: 1px solid var(--line); font: 600 17px var(--font-body); color: var(--fg); padding: 12px 0; min-height: 50px; cursor: pointer; text-align: start; } .sec:last-child { border: 0; }
-  #backHome { position: sticky; top: 6px; z-index: 5; align-self: flex-start; font-size: 16px; padding: 8px 16px; }
   @media (max-width: 360px) { .pl8 { grid-template-columns: repeat(2, minmax(0, 1fr)); } .trio3 .chipb b { font-size: 16px; } }
 
   /* ===== النموذج A (Minimal) ===== */
@@ -616,7 +615,6 @@
     .tabs button:active { transform: translateX(-2px) scale(.97); }
     .tabs button:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
     .tabs button[aria-selected="true"] { box-shadow: 0 4px 14px color-mix(in srgb, var(--brand) 35%, transparent); transform: none; } .tabs button[aria-selected="true"]::after { content: ''; position: absolute; inset-inline-end: -12px; top: 10px; bottom: 10px; width: 4px; border-radius: 4px 0 0 4px; background: var(--brand); }
-    #backHome { display: none !important; }
     .wrap { max-width: 1280px; }
     #tab-today > #riskCard, #tab-today .gs { display: none; }
     .card { transition: box-shadow .18s, transform .18s, border-color .18s; } .card:hover { box-shadow: 0 6px 22px rgba(0,0,0,.10); }
@@ -716,7 +714,6 @@
     <button type="button" role="tab" data-tab="settings" aria-label="الإعدادات" aria-selected="false"><i>⚙️</i><span>الإعدادات</span></button>
   </div>
 
-  <button type="button" class="chip lang" id="backHome" hidden>← الرئيسية</button>
   <div id="output" hidden>
 
    <style id="assetCss">
@@ -1803,7 +1800,7 @@ function en_(raw) {
     let q = k; EN_.rx.forEach(([a, b]) => { q = q.replace(a, b); }); q = enPhr_(q);
     out = !ARX.test(q) ? q : t ? t.replace(/#/g, () => nums[i++] || '') : q;
   }
-  out = k === '← الرئيسية' ? '← Home' : enPunct_(out); EN_C.set(k, out); return lead + out + tail;
+  out = enPunct_(out); EN_C.set(k, out); return lead + out + tail;
 }
 function enNode_(n) {
   if (n.nodeType === 3) { if (!ARX.test(n.nodeValue) || (n.parentElement && n.parentElement.closest('#langBtn, script, style'))) return; const c = EN_ORIG.get(n); if (c && c.en === n.nodeValue) return; const e = en_(n.nodeValue); EN_ORIG.set(n, { ar: n.nodeValue, en: e }); if (e !== n.nodeValue) n.nodeValue = e; return; }
@@ -3002,7 +2999,6 @@ function goSec(tab, id) {
 }
 (function () { const sl = $('secList'); SECS.forEach(x => { const b = el('button', 'sec'); b.type = 'button'; b.appendChild(el('span', '', x[0])); b.appendChild(el('span', 'mut', '←')); b.onclick = () => goSec(x[1], x[2]); sl.appendChild(b); }); })();
 $('drvMore').addEventListener('click', () => showTab('details'));
-$('backHome').addEventListener('click', () => { showTab('today'); window.scrollTo({ top: 0, behavior: 'smooth' }); });
 /* خلفية تبويب المنظومة (الفدرالي) بدرجة التشدد: أحمر للتشدد، أخضر للتيسير، أصفر خفيف قرب الحياد (كثافتها بقدر |lean|) */
 function macroTint_(t) {
   const b = document.body, tab = t || (document.querySelector('.tab:not([hidden])') || {}).id;
@@ -3308,7 +3304,6 @@ $('gMore').addEventListener('click', () => { showTab('details'); window.scrollTo
 const AXMAP_ = { gamma: ['tab-xgamma'], details: ['tab-xdetails'] };
 const TABMAP_ = { today: ['tab-glance'], details: ['tab-today', 'tab-details'] };
 function showTab(t) {
-  $('backHome').hidden = t === 'today';
   const show_ = axOf_() && AXMAP_[t] ? AXMAP_[t] : TABMAP_[t] || ['tab-' + t];
   document.querySelectorAll('.tab').forEach(d => { d.hidden = !show_.includes(d.id); });
   document.querySelectorAll('.tabs button').forEach(b => b.setAttribute('aria-selected', String(b.dataset.tab === t)));
