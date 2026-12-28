@@ -309,7 +309,7 @@ def gamma_view(spot, contracts, ts, now, ratio, src, band, note="", min_n=60, cr
             nets[b] = [round(by[k]) if k in by else None for k in ks]
     use = [b for b in gm.BUCKETS if info[b]["ok"]]
     sets = {"+".join(q): summary([c for b in q for c in groups[b]])[1] for n in range(1, len(use)) for q in itertools.combinations(use, n)}
-    return dict({"ok": True, "source": src, "note": note, "at": ts.isoformat(), "spot": fx(spot),
+    return dict({"ok": True, "source": src, "note": note, "at": ts.isoformat(), "fetched": now.isoformat(), "ratio": ratio, "spot": fx(spot),
                  "strikes": [{"k": fx(r["k"]), "net": round(r["net"])} for r in near],
                  "exp": {"first": first, "buckets": info, "net": nets, "sets": sets}}, **full)
 
@@ -865,6 +865,33 @@ def gamma_fresh(g, now, days=5):
     return {"ok": False, "reason": "بيانات الخيارات عند المصدر قديمة، فلا تُعرض. آخر تحديث لها: %s" % at.strftime("%d/%m/%Y")}
 
 
+LEVELS = ("call_wall", "put_wall", "flip")
+
+
+def gamma_day(st, key, g):
+    """أول لقطة في يوم الجلسة (الأساس) ونقاط المستويات خلاله، كما في S&P 500. تُحفظ بوحدة الصندوق وتُعرض كلها بنسبة التحويل الحالية،
+    فلا يظهر تغيّر النسبة تغيّراً في المستوى. اليوم بتقويم نيويورك، وللبيتكوين UTC. يُعيد نسخة من g فيها day."""
+    if not g or not g.get("ok") or not g.get("ratio"):
+        return g
+    at = datetime.fromisoformat(g["at"])
+    day = (at.astimezone(timezone.utc) if key == "btc" else gm.to_ny(at)).date().isoformat()
+    box = st.setdefault("gday", {})
+    d = box.get(key)
+    raw = lambda v, r: None if v is None else v / r
+    if not d or d["day"] != day:
+        d = box[key] = {"day": day, "base": {k: g.get(k) for k in LEVELS + ("at", "ratio", "spot", "strikes", "exp")}, "pts": []}
+    if not d["pts"] or d["pts"][-1]["t"] < g["at"]:
+        d["pts"] = (d["pts"] + [dict({"t": g["at"], "s": raw(g["spot"], g["ratio"])}, **{k: raw(g.get(k), g["ratio"]) for k in LEVELS})])[-110:]
+    r, b = g["ratio"], d["base"]
+    fx = lambda v, m: None if v is None else round(v * m, 5)
+    m = r / b["ratio"]
+    lv = lambda o: dict(o, **{k: fx(o.get(k), m) for k in LEVELS})
+    e = b["exp"]
+    base = dict(lv(b), spot=fx(b["spot"], m), strikes=[{"k": fx(x["k"], m), "net": x["net"]} for x in b["strikes"]],
+                exp=dict(e, sets={k: lv(v) for k, v in e["sets"].items()})) if b["at"] < g["at"] else None
+    return dict(g, day={"base": base, "pts": [{k: (v if k == "t" else fx(v, r)) for k, v in p.items()} for p in d["pts"]]})
+
+
 def build(now, px, st, main_state, view, rates, funding, cal, texts, gammas, news, hourly=None, earn=None):
     fc = (main_state or {}).get("fred_cache") or {}
     dec = lambda n: {k: runner._fred_dec(v.get("d")) for k, v in (fc.get(n) or {}).items()}
@@ -963,12 +990,16 @@ def run(now=None, docs="docs"):
     for k in ASSETS:                                 # نسخة محفوظة قبل فصل الاستحقاقات: تُجلب من جديد
         if "exp" not in ((st.get("cache", {}).get("gamma_" + k) or {}).get("v") or {"exp": 1}):
             st["cache"].pop("gamma_" + k)
-    gammas = {k: cached(st, "gamma_" + k, 55, now, (lambda k=k: fetch_gamma_btc(now) if k == "btc" else fetch_gamma_etf(k, now)), 90)
+    gammas = {k: cached(st, "gamma_" + k, 25, now, (lambda k=k: fetch_gamma_btc(now) if k == "btc" else fetch_gamma_etf(k, now)), 90)
               for k, a in ASSETS.items() if a.get("etf")}
     for k, g in list(gammas.items()):
         gammas[k] = gamma_fresh(g, now)
         if g and g.get("ok") and not gammas[k]["ok"]:
             st["sources"]["gamma_" + k] = {"ok": False, "at": now.isoformat(), "why": "بيانات قديمة منذ " + g["at"][:10]}
+        try:
+            gammas[k] = gamma_day(st, k, gammas[k])
+        except Exception as e:  # noqa: BLE001
+            print("تعذّر سجل مستويات الجاما", k, str(e)[:120])
     runner.ASSET_NEWS.update(NEWS)
 
     def get_news(k):

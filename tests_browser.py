@@ -463,7 +463,7 @@ def main(shots):
             check(not any(("متشدد" in t or "تيسيري" in t) for t in q_g.locator("#gEv .gr").all_inner_texts() if "محضر" in t), f"الشاشة الأولى ({tag}): المحضر بالحدث فقط بلا نبرة")
             check(not q_g.locator("#gTicker").is_hidden(), f"الشاشة الأولى ({tag}): شريط الأخبار ظاهر")
             anim = q_g.evaluate("getComputedStyle(document.getElementById('gTT')).animationName")
-            check((anim == "gtscroll") if gdesk else (anim == "none" and q_g.evaluate("[...document.querySelectorAll('#gTT .gti')].filter(e => e.offsetParent).length") == 1), f"شريط الأخبار ({tag}): " + ("يتمرر تلقائياً" if gdesk else "ثابت بخبر واحد"))
+            check((anim == "gtscroll") if gdesk else (anim == "none" and q_g.evaluate("[...document.querySelectorAll('#gTT .gti')].filter(e => e.offsetParent && getComputedStyle(e).visibility === 'visible').length") == 1), f"شريط الأخبار ({tag}): " + ("يتمرر تلقائياً" if gdesk else "ثابت بخبر واحد"))
             check(q_g.evaluate("document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1"), f"الشاشة الأولى ({tag}): بلا تمرير أفقي")
             if gdesk:
                 check(q_g.evaluate("(()=>{const r=document.getElementById('gTicker').getBoundingClientRect();return r.bottom <= innerHeight + 1})()"), "الشاشة الأولى (حاسوب): شريط الأخبار داخل الشاشة بلا تمرير")

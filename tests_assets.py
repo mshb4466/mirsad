@@ -227,6 +227,17 @@ t("القيمة القديمة تنتهي", A.cached(st, "x", 10, NOW + timedelt
 
 # جاما قديمة لا تُعرض كأنها حالية
 gx = {"ok": True, "at": (NOW - timedelta(days=4)).isoformat()}
+# سجل يوم الجاما: الأساس أول لقطة، وتغيّر نسبة التحويل ليس تغيّراً في المستوى
+_mk = lambda at, r, cw: {"ok": True, "at": at, "ratio": r, "spot": 100 * r, "call_wall": cw * r, "put_wall": 95 * r, "flip": None, "strikes": [{"k": 95 * r, "net": 1}], "exp": {"sets": {"0": {"call_wall": cw * r}}}}
+_st = {}
+_a = A.gamma_day(_st, "gold", _mk("2026-12-28T13:00:00+00:00", 10.0, 105))
+t("جاما اليوم: لا أساس عند أول لقطة", _a["day"]["base"] is None and len(_a["day"]["pts"]) == 1)
+_b = A.gamma_day(_st, "gold", _mk("2026-12-28T15:00:00+00:00", 11.0, 105))["day"]
+t("جاما اليوم: النسبة لا تُحسب تغيّراً", _b["base"]["call_wall"] == 1155.0 == _b["base"]["exp"]["sets"]["0"]["call_wall"] and _b["pts"][0]["call_wall"] == 1155.0 and _b["base"]["strikes"][0]["k"] == 1045.0)
+A.gamma_day(_st, "gold", _mk("2026-12-28T15:00:00+00:00", 11.0, 105))
+t("جاما اليوم: اللقطة نفسها لا تتكرر", len(_st["gday"]["gold"]["pts"]) == 2)
+t("جاما اليوم: يوم جديد يبدأ من جديد", A.gamma_day(_st, "gold", _mk("2026-12-29T13:00:00+00:00", 11.0, 107))["day"]["base"] is None)
+t("جاما اليوم: بيتكوين بتقويم UTC", A.gamma_day({}, "btc", _mk("2026-12-29T01:00:00+00:00", 1.0, 1)) and (lambda s: (A.gamma_day(s, "btc", _mk("2026-12-29T01:00:00+00:00", 1.0, 1)), s["gday"]["btc"]["day"])[1])({}) == "2026-12-29")
 t("جاما عطلة ممتدة تبقى", A.gamma_fresh(gx, NOW) is gx)
 t("جاما عمرها شهر لا تُعرض", not A.gamma_fresh({"ok": True, "at": (NOW - timedelta(days=33)).isoformat()}, NOW)["ok"] and A.gamma_fresh(None, NOW) is None)
 

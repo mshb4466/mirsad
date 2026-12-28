@@ -781,7 +781,7 @@ svg.hov .pk-l, svg.hov .pk-c { opacity: .15; }
 #tab-glance .gch { font-size: 12.5px; font-weight: 800; padding: 2px 9px; border-radius: 999px; white-space: nowrap; background: var(--card); border: 1px solid var(--line); color: var(--muted); display: inline-block; }
 #tab-glance .gch.bd { background: var(--crit-bg); color: var(--crit); border-color: var(--crit); } #tab-glance .gch.gd { background: var(--ok-bg); color: var(--ok); border-color: var(--ok); } #tab-glance .gch.md { background: var(--warn-bg); color: var(--warn); border-color: var(--warn); } #tab-glance .gch.cd { background: var(--brand); color: var(--brand-ink); border-color: var(--brand); }
 #tab-glance .gev .gl2 { display: flex; flex-direction: column; gap: 6px; }
-#tab-glance .gr { display: grid; grid-template-columns: 12px 46px minmax(0, 1fr) auto; gap: 8px; align-items: center; border: 1px solid var(--line); border-radius: 12px; padding: 8px 10px; background: var(--card-2); }
+#tab-glance .gr { display: grid; grid-template-columns: 12px minmax(46px, max-content) minmax(0, 1fr) auto; gap: 8px; align-items: center; border: 1px solid var(--line); border-radius: 12px; padding: 8px 10px; background: var(--card-2); }
 #tab-glance .gr.nx { border-color: var(--brand); background: color-mix(in srgb, var(--brand) 10%, var(--card)); }
 #tab-glance .gr .gd { width: 10px; height: 10px; border-radius: 50%; background: var(--muted); } #tab-glance .gr .gd.h { background: var(--crit); } #tab-glance .gr .gd.m { background: var(--warn); }
 #tab-glance .gr .gt { color: var(--muted); font-weight: 700; font-size: 13.5px; font-variant-numeric: tabular-nums; direction: ltr; text-align: start; }
@@ -793,8 +793,11 @@ svg.hov .pk-l, svg.hov .pk-c { opacity: .15; }
 #tab-glance .gtv { flex: 1; min-width: 0; overflow: hidden; display: flex; align-items: center; }
 #tab-glance .gtt { display: flex; gap: 28px; padding-inline: 14px; white-space: nowrap; width: max-content; }
 #tab-glance .gti { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; } #tab-glance .gti time { color: var(--muted); font-size: 12.5px; direction: ltr; font-variant-numeric: tabular-nums; } #tab-glance .gti .gd { width: 9px; height: 9px; border-radius: 50%; background: var(--ok); } #tab-glance .gti .gd.h { background: var(--crit); } #tab-glance .gti .gd.m { background: var(--warn); }
-@media (max-width: 599px) { #tab-glance .gtt { width: auto; } #tab-glance .gtv .gti:not(:first-child) { display: none; } #tab-glance .gtv { overflow: hidden; } #tab-glance .gti > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } #tab-glance .gtt { min-width: 0; } #tab-glance .gticker { margin-top: 0; } }
+/* الموبايل: خبر واحد كامل النص، يبقى وقتاً يكفي لقراءته ثم يأتي التالي (newsRot_)؛ الأخبار في خلية واحدة فلا يتغيّر الارتفاع */
+@media (max-width: 599px) { #tab-glance .gticker { margin-top: 0; flex-direction: column; } #tab-glance .gtl { padding: 5px 12px; font-size: 13px; justify-content: flex-start; } #tab-glance .gtt { display: grid; width: 100%; min-width: 0; padding: 8px 12px; white-space: normal; align-items: center; } #tab-glance .gti { grid-area: 1 / 1; visibility: hidden; opacity: 0; } #tab-glance .gti[aria-hidden] { display: none; } #tab-glance .gti.on { visibility: visible; opacity: 1; transition: opacity .45s; } #tab-glance .gti .gd, #tab-glance .gti time { flex: none; } }
 #tab-glance .gtv .gti > span:last-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 599px) { #tab-glance .gtv .gti > span:last-child { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 6; line-height: 1.45; overflow-wrap: anywhere; } }
+@media (max-width: 599px) and (prefers-reduced-motion: reduce) { #tab-glance .gti.on { transition: none; } }
 #tab-glance .gtl { flex: none; }
 #tab-glance .gmore { max-width: 100%; white-space: normal; }
 @media (max-width: 599px) { #tab-glance .gtt { max-width: 100%; } #tab-glance .gti { min-width: 0; max-width: 100%; } }
@@ -3068,6 +3071,13 @@ function glanceNews_(d) {
   if (items.length < 3 && d.week_news && d.week_news.topics) d.week_news.topics.forEach(t => (t.items || []).slice(0, 2).forEach(i => { if (/^اليوم/.test(i.when || '')) items.push({ ts: 0, time: String(i.when).replace('اليوم ', ''), text: i.title_ar || i.title, cls: '' }); }));
   return items.filter(i => i.text).slice(0, 8);
 }
+/* شريط الموبايل: مدة كل خبر حسب طول نصه، من 5 إلى 12 ثانية؛ وتحديث البيانات لا يعيده إلى أول خبر */
+let NEWS_T = null, NEWS_K = '';
+function newsRot_(n) {
+  clearTimeout(NEWS_T); const it = [...$('gTT').children].slice(0, n), key = e => e.dataset.k; let k = Math.max(0, it.findIndex(e => key(e) === NEWS_K));
+  const show = () => { it.forEach((e, j) => e.classList.toggle('on', j === k)); NEWS_K = key(it[k]); if (n > 1) NEWS_T = setTimeout(() => { k = (k + 1) % n; show(); }, Math.min(12000, Math.max(5000, 2500 + NEWS_K.length * 75))); };
+  show();
+}
 function renderGlance_(d) { try { renderHol_(); } catch (e) { console.error(e); } if (axOf_()) axGlance_(); else glanceBase_(d); }
 function glanceBase_(d) {
   const v = d.verdict || {}, b = d.bias || {}, hero = $('gHero');
@@ -3120,8 +3130,9 @@ function glanceBase_(d) {
   if (!gs.hidden) { $('gSafeT').textContent = sf.label || 'تنبيه سلامة'; $('gSafeS').textContent = (sf.issues && sf.issues[0] && sf.issues[0].msg) || ''; }
   const nw = glanceNews_(d), tk = $('gTicker'), tt = $('gTT'); tt.innerHTML = ''; tk.hidden = !nw.length;
   if (nw.length) {
-    const mk = (hide) => nw.forEach(i => { const a = el('span', 'gti'); if (hide) a.setAttribute('aria-hidden', 'true'); a.appendChild(el('i', 'gd ' + i.cls)); a.appendChild(el('time', '', i.time)); const s = el('span', '', i.text); s.dir = 'auto'; a.appendChild(s); tt.appendChild(a); });
+    const mk = (hide) => nw.forEach(i => { const a = el('span', 'gti'); if (hide) a.setAttribute('aria-hidden', 'true'); a.appendChild(el('i', 'gd ' + i.cls)); a.appendChild(el('time', '', i.time)); const s = el('span', '', i.text); s.dir = 'auto'; a.dataset.k = i.text; a.appendChild(s); tt.appendChild(a); });
     mk(false); mk(true);
+    newsRot_(nw.length);
     tt.classList.toggle('mv', nw.length > 1); tt.style.setProperty('--gdur', Math.max(24, nw.length * 9) + 's');
   }
 }
@@ -3274,12 +3285,19 @@ function axExp_(a, g0) {
   const now = el('div', 'xnow'); now.appendChild(el('small', '', 'المعروض الآن')); now.appendChild(el('b', '', full ? 'كل العقود' : names)); now.appendChild(el('span', '', open ? 'من ' + (full ? d0 : F.from) + ' وما بعده' : F.from === Z.to ? 'تنتهي ' + F.from : 'من ' + F.from + ' إلى ' + Z.to)); w.appendChild(now);
   return { g: g, tag: ' · ' + (full ? 'كل العقود' : names), node: w };
 }
+/* وقت آخر تحديث لجاما الأصل، كبطاقة S&P 500. الجمع كل 25-30 دقيقة، فالطازجة هنا أقل من ساعة */
+function axFresh_(a, g) {
+  const at = new Date(g.at).getTime(), m = (Date.now() - at) / 60000, st = !(m >= -5) || m > 180 ? 'stale' : m > 60 ? 'late' : 'fresh', c = el('section', 'card gfresh'), dl = el('dl'); c.id = 'xFresh'; c.dataset.s = st;
+  c.appendChild(el('h2', '', { fresh: '✓ بيانات طازجة', late: '⚠ بيانات متأخرة: تحقق من وقتها قبل الاعتماد', stale: '⛔ بيانات قديمة — لا تعتمدها للتداول' }[st]));
+  const add = (k, v) => { const r = el('div'); r.appendChild(el('dt', '', k)); r.appendChild(el('dd', '', v)); dl.appendChild(r); };
+  add('آخر تحديث (بتوقيت بغداد)', bgdDT_(g.at)); add('عمر البيانات', gAge_(Date.now() - at)); if (g.fetched) add('وقت الجمع (بغداد)', bgdDT_(g.fetched)); add('المصدر', g.source || '—'); c.appendChild(dl);
+  const lg = el('p', 'gleg'); [['lg', '● طازجة (أقل من ساعة)'], ['lw', ' ● متأخرة (حتى 3 ساعات)'], ['lc', ' ● قديمة']].forEach(x => lg.appendChild(el('span', x[0], x[1]))); c.appendChild(lg); return c;
+}
 function axGamma_(a) {
   const t = $('tab-xgamma'), c = el('section', 'card'), X = (a.gamma || {}).ok ? axExp_(a, a.gamma) : { g: a.gamma || {}, tag: '', node: null }, g = X.g; t.innerHTML = '';
   c.appendChild(el('h2', '', 'خريطة الغاما — ' + a.name));
   if (!g.ok) { c.appendChild(el('p', 'gempty', g.reason || 'غير متاحة الآن')); t.appendChild(c); return; }
-  const at = new Date(g.at), hrs = (Date.now() - at.getTime()) / 3600000;
-  c.appendChild(el('p', 'src', g.source + ' · وقت البيانات ' + at.toLocaleString('en-GB', { timeZone: 'Asia/Baghdad', day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }) + ' بغداد' + (hrs > 24 ? ' · من جلسة سابقة' : '')));
+  t.appendChild(axFresh_(a, g));
   if (X.node) c.appendChild(X.node);
   const x = el('div', 'axg'), f = v => (v == null ? null : a.asset.startsWith('eur') ? v.toFixed(4) : v.toLocaleString('en-US', { maximumFractionDigits: v > 1000 ? 0 : 2 }));
   x.appendChild(axPair_('السعر عند الحساب', f(g.spot), 'n')); x.appendChild(axPair_('نقطة التحول (Flip)', f(g.flip), 'n')); x.appendChild(axPair_('جدار الشراء', f(g.call_wall), 'n up')); x.appendChild(axPair_('جدار البيع', f(g.put_wall), 'n down'));
