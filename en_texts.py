@@ -10,6 +10,7 @@ import re
 import time
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 from translate import translate_ar
 
@@ -62,24 +63,37 @@ def translate(s):
 
 def ar_titles(docs, cache, tr=translate_ar):
     """العكس: عناوين الأخبار الإنجليزية ← عربية (title_ar وheadlines_ar) في الملفين المنشورين. ما يفشل يبقى بلغته الأصلية حتى التشغيل التالي."""
-    t0, new, left, used = time.time(), 0, 0, {}
+    objs, want = {f: load(os.path.join(docs, f), None) for f in ("data.json", "assets.json")}, []
 
-    def get(s):
-        nonlocal t0, new, left
-        if not isinstance(s, str) or not s.strip() or AR.search(s):
+    def scan(o, news):
+        """عناوين أخبار الأسبوع (الشريط السفلي) أولاً، ثم عناوين التنبيهات."""
+        if isinstance(o, dict):
+            if news and isinstance(o.get("topics"), list):
+                want.extend(it.get("title") for g in o["topics"] for it in g.get("items") or [])
+            if not news and isinstance(o.get("headlines"), list):
+                want.extend(o["headlines"])
+            for v in o.values():
+                scan(v, news)
+        elif isinstance(o, list):
+            for v in o:
+                scan(v, news)
+    for news in (True, False):
+        for o in objs.values():
+            scan(o, news)
+    want = list(dict.fromkeys(s for s in want if isinstance(s, str) and s.strip() and not AR.search(s)))
+    todo, t0, fails = [s for s in want if s not in cache][:MAX_AR], time.time(), []
+
+    def one(s):
+        if len(fails) >= 6 or time.time() - t0 > MAX_SEC:      # الخدمة متوقفة أو انتهى الوقت: الباقي في التشغيل التالي
             return None
-        out = used.get(s) or cache.get(s)
-        if out is None and new < MAX_AR and time.time() - t0 <= MAX_SEC:
-            out = tr(s)
-            if out is None:
-                t0 = 0                                   # الخدمة متوقفة
-            else:
-                new += 1
-        if not out or not AR.search(out):
-            left += 1
-            return None
-        used[s] = out
+        out = tr(s)
+        if not out:
+            fails.append(s)
         return out
+    with ThreadPoolExecutor(5) as ex:
+        got = {s: o for s, o in zip(todo, ex.map(one, todo)) if o}
+    used = {s: v for s in want for v in [got.get(s) or cache.get(s)] if v and AR.search(v)}
+    get = used.get
 
     def walk(o):
         if isinstance(o, dict):
@@ -94,15 +108,14 @@ def ar_titles(docs, cache, tr=translate_ar):
         elif isinstance(o, list):
             for v in o:
                 walk(v)
-    for f in ("data.json", "assets.json"):
+    for f, o in objs.items():
         p = os.path.join(docs, f)
-        o = load(p, None)
         if o:
             walk(o)
             with open(p + ".tmp", "w", encoding="utf-8") as fh:
                 json.dump(o, fh, ensure_ascii=False)
             os.replace(p + ".tmp", p)
-    print(f"العناوين بالعربية: {len(used)} (جديد: {new}، بلا ترجمة بعد: {left})")
+    print(f"العناوين بالعربية: {len(used)} (جديد: {len(got)}، بلا ترجمة بعد: {len(want) - len(used)})")
     return used
 
 
