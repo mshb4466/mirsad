@@ -798,7 +798,7 @@ svg.hov .pk-l, svg.hov .pk-c { opacity: .15; }
 #tab-glance .gtv .gti > span:last-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
 @media (max-width: 599px) { #tab-glance .gtv .gti > span:last-child { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 6; line-height: 1.45; overflow-wrap: anywhere; } }
 @media (max-width: 599px) and (prefers-reduced-motion: reduce) { #tab-glance .gti.on { transition: none; } }
-#tab-glance .gtl { flex: none; }
+#tab-glance .gtl { flex: none; } #tab-glance .gticker { cursor: pointer; -webkit-tap-highlight-color: transparent; user-select: none; } #tab-glance .gticker:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; } #tab-glance .gti time { white-space: nowrap; unicode-bidi: plaintext; }
 #tab-glance .gmore { max-width: 100%; white-space: normal; }
 @media (max-width: 599px) { #tab-glance .gtt { max-width: 100%; } #tab-glance .gti { min-width: 0; max-width: 100%; } }
 @media (max-width: 420px) { #tab-glance .gword { font-size: 38px; } #tab-glance .garrow { font-size: 32px; } }
@@ -848,7 +848,7 @@ svg.hov .pk-l, svg.hov .pk-c { opacity: .15; }
       </div>
     </div>
     <section class="card ew" id="gEarn" hidden></section>
-    <section class="gticker" id="gTicker" hidden aria-label="آخر الأخبار"><span class="gtl" id="gTL">آخر الأخبار</span><div class="gtv"><div class="gtt" id="gTT"></div></div></section>
+    <section class="gticker" id="gTicker" hidden tabindex="0" role="button" aria-label="آخر الأخبار: اضغط للخبر التالي"><span class="gtl" id="gTL">آخر الأخبار</span><div class="gtv"><div class="gtt" id="gTT"></div></div></section>
   </div>
   <div class="tab" id="tab-today">
     <section class="card upd" id="updCard" hidden aria-live="polite" aria-labelledby="updH">
@@ -3068,15 +3068,22 @@ function glanceNews_(d) {
   const now = Date.now(), items = [];
   alertsOf(d).forEach(a => { const age = now - new Date(a.t).getTime(); if (!isFinite(age) || age < 0 || age > 36 * 3600000) return; items.push({ ts: new Date(a.t).getTime(), time: HM(a.t), text: (a.what || a.title || '').trim(), cls: a.important === false ? 'm' : 'h' }); });
   items.sort((x, y) => y.ts - x.ts);
-  if (items.length < 3 && d.week_news && d.week_news.topics) d.week_news.topics.forEach(t => (t.items || []).slice(0, 2).forEach(i => { if (/^اليوم/.test(i.when || '')) items.push({ ts: 0, time: String(i.when).replace('اليوم ', ''), text: i.title_ar || i.title, cls: '' }); }));
-  return items.filter(i => i.text).slice(0, 8);
+  /* يُكمَل إلى 8 بأحدث أخبار اليوم وأمس: بعد منتصف الليل يكاد «اليوم» يخلو فيبقى الشريط واقفاً على خبر واحد */
+  const wk = [], seen = {}; ((d.week_news || {}).topics || []).forEach(t => (t.items || []).forEach(i => { const m = /^(اليوم|أمس) (\d{2}:\d{2})$/.exec(i.when || ''); if (m && !seen[i.title]) { seen[i.title] = 1; wk.push({ o: (m[1] === 'اليوم' ? '1' : '0') + m[2], time: m[1] === 'اليوم' ? m[2] : i.when, text: i.title_ar || i.title, cls: '' }); } }));
+  return items.concat(wk.sort((x, y) => y.o.localeCompare(x.o))).filter(i => i.text).slice(0, 8);
 }
 /* شريط الموبايل: مدة كل خبر حسب طول نصه، من 5 إلى 12 ثانية؛ وتحديث البيانات لا يعيده إلى أول خبر */
-let NEWS_T = null, NEWS_K = '';
+let NEWS_T = null, NEWS_K = '', NEWS_NEXT = null;
 function newsRot_(n) {
   clearTimeout(NEWS_T); const it = [...$('gTT').children].slice(0, n), key = e => e.dataset.k; let k = Math.max(0, it.findIndex(e => key(e) === NEWS_K));
   const show = () => { it.forEach((e, j) => e.classList.toggle('on', j === k)); NEWS_K = key(it[k]); if (n > 1) NEWS_T = setTimeout(() => { k = (k + 1) % n; show(); }, Math.min(12000, Math.max(5000, 2500 + NEWS_K.length * 75))); };
-  show();
+  NEWS_NEXT = n > 1 ? () => { clearTimeout(NEWS_T); k = (k + 1) % n; show(); } : null; show();
+}
+/* الضغط على الشريط نفسه = الخبر التالي فوراً. في الشاشات الأعرض يقفز الشريط المتحرك إلى بداية الخبر التالي */
+function newsNext_() {
+  const tt = $('gTT'), a = window.innerWidth >= 600 && tt.getAnimations ? tt.getAnimations()[0] : null; if (!a) { if (NEWS_NEXT) NEWS_NEXT(); return; }
+  const it = [...tt.children], n = it.length / 2, r0 = it[0].getBoundingClientRect(), rtl = getComputedStyle(tt).direction === 'rtl', half = tt.offsetWidth / 2, dur = a.effect.getComputedTiming().duration, pos = (Number(a.currentTime) || 0) % dur / dur * half;
+  const off = it.slice(0, n + 1).map(e => { const r = e.getBoundingClientRect(); return rtl ? r0.right - r.right : r.left - r0.left; }), nx = off.find(o => o > pos + 4); a.currentTime = (nx == null || nx >= half ? 0 : nx / half) * dur;
 }
 function renderGlance_(d) { try { renderHol_(); } catch (e) { console.error(e); } if (axOf_()) axGlance_(); else glanceBase_(d); }
 function glanceBase_(d) {
@@ -3406,6 +3413,8 @@ function tickGlance_() {
   c.textContent = m <= 0 ? 'الآن' : (m >= 60 ? String(Math.floor(m / 60)).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0') + ' س' : m + ' د');
 }
 setInterval(tickGlance_, 30000); setInterval(() => { try { renderEarn_(); } catch (e) {} }, 60000);
+$('gTicker').addEventListener('click', newsNext_);
+$('gTicker').addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); newsNext_(); } });
 $('gMore').addEventListener('click', () => { showTab('details'); window.scrollTo({ top: 0, behavior: 'smooth' }); });
 const AXMAP_ = { gamma: ['tab-xgamma'], details: ['tab-xdetails'] };
 const TABMAP_ = { today: ['tab-glance'], details: ['tab-today', 'tab-details'] };

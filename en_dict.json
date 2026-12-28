@@ -428,7 +428,7 @@
 "أكثر سعر تداولاً / أعلى / أدنى منطقة القيمة.": "Most traded price / top / bottom of the value area.",
 "عقد E-mini S&P 500 الآجل.": "E-mini S&P 500 futures contract.",
 "انحراف معياري.": "Standard deviation.",
-"إعداد: محمد شاهين": "By Mohammed Shahin",
+"إعداد: محمد شاهين": "By Mohammed Shaheen",
 "معنى المصطلحات": "Term definitions",
 "تفاصيل الحدث": "Event details",
 "وضع المراقبة": "Watch mode",
@@ -3247,6 +3247,7 @@
 "ضغط التحوط بالخيارات وتدفق الأوامر": "Options hedging pressure and order flow",
 "تطبيق في متاجر الهواتف": "An app in the phone stores",
 "الأمريكية": "US",
+"آخر الأخبار: اضغط للخبر التالي": "Latest news: press for the next headline",
 "نقطة التحول": "Flip point",
 "قمة قوية": "Strong peak",
 "قمة متوسطة": "Medium peak",
@@ -3322,6 +3323,7 @@
 "إغلاق السوق الأمريكية": "US market closed"
 },
 "rules": [
+["^أمس (\\d{1,2}:\\d{2})$","Yesterday $1"],
 [
 "^عطلة البنوك (.+?) يوم (.+)$",
 "$1 bank holiday on $2"
