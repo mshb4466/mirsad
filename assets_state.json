@@ -2,7 +2,7 @@
  "sources": {
   "prices": {
    "ok": true,
-   "at": "2026-12-28T07:46:07.450901+00:00",
+   "at": "2026-12-28T08:01:30.533574+00:00",
    "why": ""
   },
   "ez2": {
@@ -63,40 +63,41 @@
   },
   "gamma_eurusd": {
    "ok": false,
-   "at": "2026-12-28T07:46:07.450901+00:00",
+   "at": "2026-12-28T08:01:30.533574+00:00",
    "why": "بيانات قديمة منذ 2026-11-23"
   },
   "news_nq": {
    "ok": true,
-   "at": "2026-12-28T06:31:17.667771+00:00"
+   "at": "2026-12-28T08:01:30.533574+00:00"
   },
   "news_gold": {
    "ok": true,
    "at": "2026-12-28T06:46:17.987603+00:00"
   },
   "news_oil": {
-   "ok": true,
-   "at": "2026-12-28T06:31:17.667771+00:00"
+   "ok": false,
+   "at": "2026-12-28T08:01:30.533574+00:00",
+   "why": "ValueError: لا أخبار"
   },
   "news_btc": {
    "ok": true,
-   "at": "2026-12-28T06:31:17.667771+00:00"
+   "at": "2026-12-28T08:01:30.533574+00:00"
   },
   "news_eurusd": {
    "ok": true,
-   "at": "2026-12-28T06:31:17.667771+00:00"
+   "at": "2026-12-28T08:01:30.533574+00:00"
   },
   "news_eurjpy": {
    "ok": true,
-   "at": "2026-12-28T06:31:17.667771+00:00"
+   "at": "2026-12-28T08:01:30.533574+00:00"
   },
   "news_eurgbp": {
    "ok": true,
-   "at": "2026-12-28T06:31:17.667771+00:00"
+   "at": "2026-12-28T08:01:30.533574+00:00"
   },
   "news_eurnzd": {
    "ok": true,
-   "at": "2026-12-28T06:31:17.667771+00:00"
+   "at": "2026-12-28T08:01:30.533574+00:00"
   },
   "earnings": {
    "ok": true,
@@ -104,7 +105,7 @@
   },
   "hourly": {
    "ok": true,
-   "at": "2026-12-28T07:46:07.450901+00:00"
+   "at": "2026-12-28T08:01:30.533574+00:00"
   }
  },
  "cache": {
@@ -2209,39 +2210,9 @@
    ]
   },
   "news_nq": {
-   "at": "2026-12-28T06:31:17.667771+00:00",
+   "at": "2026-12-28T08:01:30.533574+00:00",
    "v": {
     "data": {
-     "main": {
-      "label": "ناسداك والتقنية",
-      "items": [
-       {
-        "t": "2026-12-27T22:07:00+00:00",
-        "title": "Crypto Market Today, Dec. 27: Bitcoin Holds Near $50,000 as Crypto Markets Search for Direction Ahead of 2027",
-        "src": "Nasdaq"
-       },
-       {
-        "t": "2026-12-27T20:35:00+00:00",
-        "title": "Prediction: $5,000 Invested in Nvidia Will Be Worth This Much by 2030",
-        "src": "Nasdaq"
-       },
-       {
-        "t": "2026-12-27T17:50:00+00:00",
-        "title": "Not Nvidia. Not Taiwan Semi. This Dutch Company Controls the Machines Behind Every AI Chip.",
-        "src": "Nasdaq"
-       },
-       {
-        "t": "2026-12-27T16:38:00+00:00",
-        "title": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027.",
-        "src": "Nasdaq"
-       },
-       {
-        "t": "2026-12-27T16:28:01+00:00",
-        "title": "Here's How Much Nvidia Stock You Need Today to Have $100,000 by Year-End 2027, According to Wall Street",
-        "src": "The Motley Fool"
-       }
-      ]
-     },
      "fed": {
       "label": "الفدرالي",
       "items": [
@@ -2268,8 +2239,10 @@
       ]
      }
     },
-    "at": "2026-12-28T06:31:17.667771+00:00",
-    "failed": []
+    "at": "2026-12-28T08:01:30.533574+00:00",
+    "failed": [
+     "ناسداك والتقنية"
+    ]
    }
   },
   "news_gold": {
@@ -2373,76 +2346,53 @@
    }
   },
   "news_btc": {
-   "at": "2026-12-28T06:31:17.667771+00:00",
+   "at": "2026-12-28T08:01:30.533574+00:00",
    "v": {
     "data": {
      "main": {
       "label": "البيتكوين",
       "items": [
        {
-        "t": "2026-12-28T06:06:16+00:00",
-        "title": "BTC price range on Dec 28, 2026 at 2am EST Crypto Prediction Market",
+        "t": "2026-12-28T07:13:15+00:00",
+        "title": "Bitwise Bitcoin Standard Corporations ETF (OWNB-A) Press Releases",
+        "src": "The Globe and Mail"
+       },
+       {
+        "t": "2026-12-28T07:12:25+00:00",
+        "title": "BTC price at 3 AM EST on Dec 28, 2026",
         "src": "Robinhood"
        },
        {
-        "t": "2026-12-28T06:04:15+00:00",
-        "title": "BTC price at 2 AM EST on Dec 28, 2026",
+        "t": "2026-12-28T07:04:24+00:00",
+        "title": "BTC price range on Dec 28, 2026 at 3am EST Crypto Prediction Market",
         "src": "Robinhood"
        },
        {
-        "t": "2026-12-28T05:26:00+00:00",
-        "title": "Why is Bitcoin price down today after failing at $50K?",
-        "src": "Crypto News"
+        "t": "2026-12-28T07:01:42+00:00",
+        "title": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
+        "src": "The Block"
        },
        {
         "t": "2026-12-28T04:34:00+00:00",
         "title": "Strive Bitcoin Purchases Crash 95%. Then Came 5 Words From Its CEO",
         "src": "TradingView"
-       },
-       {
-        "t": "2026-12-28T03:54:16+00:00",
-        "title": "Where are Bitcoin, Ethereum and XRP price headed?",
-        "src": "FXStreet"
-       }
-      ]
-     },
-     "etf": {
-      "label": "صناديق البيتكوين",
-      "items": [
-       {
-        "t": "2026-12-28T05:24:58+00:00",
-        "title": "Bitcoin ETFs Ended Christmas Week With a Surprise Rebound, BTC Faces Pressure",
-        "src": "Coinpaper"
-       },
-       {
-        "t": "2026-12-27T21:57:00+00:00",
-        "title": "What Would Bitcoin Have to Reach to Make 1 Million Satoshis Worth $10,000?",
-        "src": "24/7 Wall St."
-       },
-       {
-        "t": "2026-12-27T21:50:52+00:00",
-        "title": "U.S. Spot Bitcoin ETFs Post $7.4 Million Weekly Inflow, First Christmas-Week Gain Since Launch",
-        "src": "bloomingbit"
        }
       ]
      }
     },
-    "at": "2026-12-28T06:31:17.667771+00:00",
-    "failed": []
+    "at": "2026-12-28T08:01:30.533574+00:00",
+    "failed": [
+     "صناديق البيتكوين"
+    ]
    }
   },
   "news_eurusd": {
-   "at": "2026-12-28T06:31:17.667771+00:00",
+   "at": "2026-12-28T08:01:30.533574+00:00",
    "v": {
     "data": {
      "main": {
       "label": "اليورو والدولار",
       "items": [
-       {
-        "t": "2026-12-28T04:10:06+00:00",
-        "title": "Currency exchange rates in Pakistan today: Dollar, Riyal, Dirham & Euro 28 December 2026",
-        "src": "Pakistan Observer"
-       },
        {
         "t": "2026-12-28T02:52:58+00:00",
         "title": "EUR/USD forecast: euro stays vulnerable as dollar holds firm | FOREX Friday",
@@ -2457,48 +2407,40 @@
         "t": "2026-12-27T22:05:05+00:00",
         "title": "U.S. Dollar Index Weekly Outlook – Dec. 27, 2026",
         "src": "STL.News"
-       }
-      ]
-     },
-     "central": {
-      "label": "البنك المركزي الأوروبي",
-      "items": [
-       {
-        "t": "2026-12-28T04:58:35+00:00",
-        "title": "Euro heads for worst year against dollar since 2015 as fed-ECB policy gap widens",
-        "src": "Firstpost"
        },
        {
-        "t": "2026-12-28T03:35:35+00:00",
-        "title": "Euro on course for worst year in a decade, trades below S$1.39",
-        "src": "联合早报"
-       },
-       {
-        "t": "2026-12-28T03:05:00+00:00",
-        "title": "Diverging US-Europe Rate Paths May Hand Euro Its Worst Annual Performance Since 2015; Yen Nears 162 Intervention Line",
-        "src": "BigGo Finance"
-       },
-       {
-        "t": "2026-12-27T18:36:09+00:00",
-        "title": "25 years of the euro: a union with pending subjects",
-        "src": "Diari ARA"
+        "t": "2026-12-27T16:02:44+00:00",
+        "title": "Currency Update: How Are Foreign Currencies Faring in Cuba as the Year Ends?",
+        "src": "CubaHeadlines"
        }
       ]
      }
     },
-    "at": "2026-12-28T06:31:17.667771+00:00",
-    "failed": []
+    "at": "2026-12-28T08:01:30.533574+00:00",
+    "failed": [
+     "البنك المركزي الأوروبي"
+    ]
    }
   },
   "news_eurjpy": {
-   "at": "2026-12-28T06:31:17.667771+00:00",
+   "at": "2026-12-28T08:01:30.533574+00:00",
    "v": {
     "data": {
      "main": {
       "label": "الين وبنك اليابان",
       "items": [
        {
-        "t": "2026-12-28T05:34:04+00:00",
+        "t": "2026-12-28T07:20:57+00:00",
+        "title": "Stocks falter on chip worries; yen hits five-month low",
+        "src": "101 WIXX"
+       },
+       {
+        "t": "2026-12-28T07:02:00+00:00",
+        "title": "Yen Slides to Weakest Since July in Thin Holiday Trading",
+        "src": "Bloomberg.com"
+       },
+       {
+        "t": "2026-12-28T07:01:39+00:00",
         "title": "Risk-sensitive currencies slide on chip worries; yen on intervention watch",
         "src": "Reuters"
        },
@@ -2511,16 +2453,6 @@
         "t": "2026-12-28T04:21:00+00:00",
         "title": "Toyota Stock And Other Japanese Exporters Facing The Bank Of Japan Rate Shift",
         "src": "Yahoo Finance"
-       },
-       {
-        "t": "2026-12-28T03:32:49+00:00",
-        "title": "BOJ policymakers at Dec. meeting saw room for further interest rate hikes",
-        "src": "毎日新聞"
-       },
-       {
-        "t": "2026-12-28T03:25:00+00:00",
-        "title": "US-Japan Rate Gap Stuck at 2.75 Points; Yen Breaches 162, Five-Month Low",
-        "src": "BigGo Finance"
        }
       ]
      },
@@ -2528,6 +2460,11 @@
       "label": "البنك المركزي الأوروبي",
       "items": [
        {
+        "t": "2026-12-28T05:20:02+00:00",
+        "title": "EUR/USD Analysis: What’s Next for the Euro After the ECB Decision?",
+        "src": "Forex.com"
+       },
+       {
         "t": "2026-12-28T04:58:35+00:00",
         "title": "Euro heads for worst year against dollar since 2015 as fed-ECB policy gap widens",
         "src": "Firstpost"
@@ -2541,27 +2478,27 @@
         "t": "2026-12-28T03:05:00+00:00",
         "title": "Diverging US-Europe Rate Paths May Hand Euro Its Worst Annual Performance Since 2015; Yen Nears 162 Intervention Line",
         "src": "BigGo Finance"
-       },
-       {
-        "t": "2026-12-28T02:52:58+00:00",
-        "title": "EUR/USD forecast: euro stays vulnerable as dollar holds firm | FOREX Friday",
-        "src": "www.stonex.com"
        }
       ]
      }
     },
-    "at": "2026-12-28T06:31:17.667771+00:00",
+    "at": "2026-12-28T08:01:30.533574+00:00",
     "failed": []
    }
   },
   "news_eurgbp": {
-   "at": "2026-12-28T06:31:17.667771+00:00",
+   "at": "2026-12-28T08:01:30.533574+00:00",
    "v": {
     "data": {
      "central": {
       "label": "البنك المركزي الأوروبي",
       "items": [
        {
+        "t": "2026-12-28T05:20:02+00:00",
+        "title": "EUR/USD Analysis: What’s Next for the Euro After the ECB Decision?",
+        "src": "Forex.com"
+       },
+       {
         "t": "2026-12-28T04:58:35+00:00",
         "title": "Euro heads for worst year against dollar since 2015 as fed-ECB policy gap widens",
         "src": "Firstpost"
@@ -2575,59 +2512,49 @@
         "t": "2026-12-28T03:05:00+00:00",
         "title": "Diverging US-Europe Rate Paths May Hand Euro Its Worst Annual Performance Since 2015; Yen Nears 162 Intervention Line",
         "src": "BigGo Finance"
-       },
-       {
-        "t": "2026-12-28T02:52:58+00:00",
-        "title": "EUR/USD forecast: euro stays vulnerable as dollar holds firm | FOREX Friday",
-        "src": "www.stonex.com"
        }
       ]
      }
     },
-    "at": "2026-12-28T06:31:17.667771+00:00",
+    "at": "2026-12-28T08:01:30.533574+00:00",
     "failed": [
      "الباوند وبنك إنكلترا"
     ]
    }
   },
   "news_eurnzd": {
-   "at": "2026-12-28T06:31:17.667771+00:00",
+   "at": "2026-12-28T08:01:30.533574+00:00",
    "v": {
     "data": {
-     "main": {
-      "label": "النيوزيلندي وبنكه المركزي",
+     "central": {
+      "label": "البنك المركزي الأوروبي",
       "items": [
        {
-        "t": "2026-12-28T04:35:21+00:00",
-        "title": "New Zealand Dollar declines on US-China tensions, economic outlook concerns",
-        "src": "FXStreet"
+        "t": "2026-12-28T05:20:02+00:00",
+        "title": "EUR/USD Analysis: What’s Next for the Euro After the ECB Decision?",
+        "src": "Forex.com"
        },
        {
-        "t": "2026-12-27T15:00:00+00:00",
-        "title": "Pound To New Zealand Dollar Predictions: Comparing Four Banks For 2027",
-        "src": "Exchange Rates UK"
+        "t": "2026-12-28T04:58:35+00:00",
+        "title": "Euro heads for worst year against dollar since 2015 as fed-ECB policy gap widens",
+        "src": "Firstpost"
        },
        {
-        "t": "2026-12-27T08:43:44+00:00",
-        "title": "AUD/NZD Forex Signal 24/12: Rally Tests 200-Day EMA",
-        "src": "Mena FN"
+        "t": "2026-12-28T03:35:35+00:00",
+        "title": "Euro on course for worst year in a decade, trades below S$1.39",
+        "src": "联合早报"
        },
        {
-        "t": "2026-12-27T08:43:42+00:00",
-        "title": "NZD/USD Forecast 24/12: Fed Outlook Limits Recovery",
-        "src": "Mena FN"
-       },
-       {
-        "t": "2026-12-27T02:49:14+00:00",
-        "title": "Convert 1 USDC (USD Coin) to NZD (New Zealand Dollar)",
-        "src": "Bybit"
+        "t": "2026-12-28T03:05:00+00:00",
+        "title": "Diverging US-Europe Rate Paths May Hand Euro Its Worst Annual Performance Since 2015; Yen Nears 162 Intervention Line",
+        "src": "BigGo Finance"
        }
       ]
      }
     },
-    "at": "2026-12-28T06:31:17.667771+00:00",
+    "at": "2026-12-28T08:01:30.533574+00:00",
     "failed": [
-     "البنك المركزي الأوروبي"
+     "النيوزيلندي وبنكه المركزي"
     ]
    }
   },
@@ -4621,7 +4548,7 @@
    {
     "d": "2026-12-28",
     "k": "neutral",
-    "s": -0.03
+    "s": -0.05
    }
   ],
   "eurusd": [
@@ -4645,7 +4572,7 @@
    {
     "d": "2026-12-28",
     "k": "support",
-    "s": 0.27
+    "s": 0.26
    }
   ],
   "eurgbp": [
@@ -4664,7 +4591,7 @@
    {
     "d": "2026-12-28",
     "k": "neutral",
-    "s": -0.23
+    "s": -0.22
    }
   ]
  }
