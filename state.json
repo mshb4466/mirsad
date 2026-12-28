@@ -409,60 +409,60 @@
       "key": "es",
       "name": "ES",
       "short": "ES",
-      "w": 15,
-      "v": -0.04,
-      "th": 0.3,
-      "ratio": 0.15,
-      "val": "-0.04%",
-      "thr": "±0.3%",
-      "c15": "-0.04%",
-      "c60": "-0.04%",
-      "c180": "+0.03%",
+      "w": 180,
+      "v": -0.02,
+      "th": 0.8,
+      "ratio": 0.03,
+      "val": "-0.02%",
+      "thr": "±0.8%",
+      "c15": "+0.00%",
+      "c60": "-0.00%",
+      "c180": "-0.02%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.19,
-      "z": 0.4,
-      "volx": 0.7
+      "eff": 0.02,
+      "z": 0.0,
+      "volx": 0.4
     },
     {
       "key": "nq",
       "name": "ناسداك",
       "short": "NQ",
-      "w": 180,
-      "v": 0.21,
-      "th": 1.0,
-      "ratio": 0.21,
-      "val": "+0.21%",
-      "thr": "±1%",
-      "c15": "-0.04%",
-      "c60": "+0.04%",
-      "c180": "+0.21%",
+      "w": 60,
+      "v": 0.08,
+      "th": 0.6,
+      "ratio": 0.14,
+      "val": "+0.08%",
+      "thr": "±0.6%",
+      "c15": "+0.01%",
+      "c60": "+0.08%",
+      "c180": "+0.05%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
-      "tone": "bull",
-      "eff": 0.08,
-      "z": 0.2,
-      "volx": 0.7
+      "tone": "flat",
+      "eff": 0.26,
+      "z": 0.3,
+      "volx": 0.4
     },
     {
       "key": "vix",
       "name": "VIX",
       "short": "VIX",
       "w": 15,
-      "v": 0.47,
+      "v": -0.17,
       "th": 6.0,
-      "ratio": 0.08,
-      "val": "+0.47%",
+      "ratio": 0.03,
+      "val": "-0.17%",
       "thr": "±6%",
-      "c15": "+0.47%",
-      "c60": "+0.41%",
-      "c180": "+0.18%",
+      "c15": "-0.17%",
+      "c60": "-0.23%",
+      "c180": "+0.06%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.23,
-      "z": 0.5,
+      "eff": 0.15,
+      "z": 0.3,
       "volx": null
     },
     {
@@ -470,120 +470,120 @@
       "name": "النفط",
       "short": "نفط",
       "w": 15,
-      "v": 0.19,
+      "v": -0.11,
       "th": 0.9,
-      "ratio": 0.21,
-      "val": "+0.19%",
+      "ratio": 0.12,
+      "val": "-0.11%",
       "thr": "±0.9%",
-      "c15": "+0.19%",
-      "c60": "-0.11%",
-      "c180": "+0.00%",
+      "c15": "-0.11%",
+      "c60": "-0.09%",
+      "c180": "+0.07%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.12,
+      "eff": 0.06,
       "z": 0.2,
-      "volx": 0.7
+      "volx": 0.6
     },
     {
       "key": "gold",
       "name": "الذهب",
       "short": "ذهب",
       "w": 60,
-      "v": -0.09,
+      "v": 0.03,
       "th": 0.65,
-      "ratio": 0.14,
-      "val": "-0.09%",
+      "ratio": 0.05,
+      "val": "+0.03%",
       "thr": "±0.65%",
-      "c15": "-0.01%",
-      "c60": "-0.09%",
-      "c180": "+0.02%",
+      "c15": "+0.02%",
+      "c60": "+0.03%",
+      "c180": "+0.01%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.23,
-      "z": 0.3,
-      "volx": 0.8
+      "eff": 0.09,
+      "z": 0.1,
+      "volx": 0.6
     },
     {
       "key": "dxy",
       "name": "الدولار DXY",
       "short": "دولار",
       "w": 60,
-      "v": 0.04,
+      "v": 0.07,
       "th": 0.28,
-      "ratio": 0.13,
-      "val": "+0.04%",
+      "ratio": 0.24,
+      "val": "+0.07%",
       "thr": "±0.28%",
-      "c15": "+0.01%",
-      "c60": "+0.04%",
-      "c180": "-0.03%",
+      "c15": "+0.03%",
+      "c60": "+0.07%",
+      "c180": "+0.02%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.31,
-      "z": 0.5,
+      "eff": 0.5,
+      "z": 0.9,
       "volx": null
     },
     {
       "key": "jpy",
       "name": "الدولار/الين",
       "short": "ين",
-      "w": 60,
-      "v": -0.07,
-      "th": 0.4,
-      "ratio": 0.17,
-      "val": "-0.07%",
-      "thr": "±0.4%",
-      "c15": "-0.00%",
-      "c60": "-0.07%",
-      "c180": "-0.07%",
+      "w": 180,
+      "v": -0.09,
+      "th": 0.7,
+      "ratio": 0.13,
+      "val": "-0.09%",
+      "thr": "±0.7%",
+      "c15": "-0.01%",
+      "c60": "+0.03%",
+      "c180": "-0.09%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.29,
-      "z": 1.0,
+      "eff": 0.21,
+      "z": 0.5,
       "volx": null
     }
   ],
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-28T11:30:48.274566+00:00",
-        "ok_at": "2026-12-28T11:30:48.274566+00:00"
+        "last_try": "2026-12-28T11:45:50.596271+00:00",
+        "ok_at": "2026-12-28T11:45:50.596271+00:00"
       },
       "fred": {
-        "last_try": "2026-12-28T11:30:48.274566+00:00",
-        "ok_at": "2026-12-28T11:30:48.274566+00:00"
+        "last_try": "2026-12-28T11:45:50.596271+00:00",
+        "ok_at": "2026-12-28T11:45:50.596271+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-28T11:30:48.274566+00:00",
-        "ok_at": "2026-12-28T11:30:48.274566+00:00"
+        "last_try": "2026-12-28T11:45:50.596271+00:00",
+        "ok_at": "2026-12-28T11:45:50.596271+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-28T11:30:48.274566+00:00",
-        "ok_at": "2026-12-28T11:30:48.274566+00:00"
+        "last_try": "2026-12-28T11:45:50.596271+00:00",
+        "ok_at": "2026-12-28T11:45:50.596271+00:00"
       },
       "oil": {
-        "last_try": "2026-12-28T11:30:48.274566+00:00",
-        "ok_at": "2026-12-28T11:30:48.274566+00:00"
+        "last_try": "2026-12-28T11:45:50.596271+00:00",
+        "ok_at": "2026-12-28T11:45:50.596271+00:00"
       },
       "news": {
-        "last_try": "2026-12-28T11:30:48.274566+00:00",
-        "ok_at": "2026-12-28T11:30:48.274566+00:00"
+        "last_try": "2026-12-28T11:45:50.596271+00:00",
+        "ok_at": "2026-12-28T11:45:50.596271+00:00"
       },
       "cot": {
-        "last_try": "2026-12-28T11:30:48.274566+00:00",
-        "ok_at": "2026-12-28T11:30:48.274566+00:00"
+        "last_try": "2026-12-28T11:45:50.596271+00:00",
+        "ok_at": "2026-12-28T11:45:50.596271+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-28T11:30:48.274566+00:00",
-        "ok_at": "2026-12-28T11:30:48.274566+00:00"
+        "last_try": "2026-12-28T11:45:50.596271+00:00",
+        "ok_at": "2026-12-28T11:45:50.596271+00:00"
       }
     },
     "last": {
       "state": "warn",
-      "at": "2026-12-28T11:30:48.274566+00:00"
+      "at": "2026-12-28T11:45:50.596271+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 2.6% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -591,46 +591,16 @@
     }
   },
   "week_news": {
-    "at": "2026-12-28T10:45:42.536760+00:00",
+    "at": "2026-12-28T11:45:50.596271+00:00",
     "asset": "es",
     "data": {
-      "fed": {
-        "label": "الفدرالي والفائدة",
-        "items": [
-          {
-            "t": "2026-12-28T10:10:44+00:00",
-            "title": "Firm dollar, Fed rate hike bets keep gold under pressure",
-            "src": "Reuters"
-          },
-          {
-            "t": "2026-12-28T09:23:18+00:00",
-            "title": "Trump: Fed is the 'biggest' enemy of the US, ahead of China and Russia",
-            "src": "Euronews.com"
-          },
-          {
-            "t": "2026-12-28T08:02:15+00:00",
-            "title": "Trump calls Fed US’ ‘biggest and most dangerous enemy’ over interest rates",
-            "src": "Anadolu Ajansı"
-          },
-          {
-            "t": "2026-12-28T05:55:35+00:00",
-            "title": "Gold slips as firm dollar, Fed rate-hike bets weigh",
-            "src": "CNBC"
-          },
-          {
-            "t": "2026-12-28T04:02:30+00:00",
-            "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
-            "src": "Al Jazeera"
-          }
-        ]
-      },
       "stocks": {
         "label": "الأسهم الأمريكية و S&P 500",
         "items": [
           {
-            "t": "2026-12-28T10:31:17+00:00",
-            "title": "The Clue Linking a Chain of European Disasters to Sabotage",
-            "src": "WSJ"
+            "t": "2026-12-28T10:56:23+00:00",
+            "title": "US stock futures fall as Cuba strikes, looming chip curbs sap risk appetite",
+            "src": "Reuters"
           },
           {
             "t": "2026-12-28T09:37:00+00:00",
@@ -638,19 +608,49 @@
             "src": "Bloomberg.com"
           },
           {
+            "t": "2026-12-28T09:35:00+00:00",
+            "title": "The S&P 500 Value Index Just Changed Its Rules. Here's What Investors Need to Know.",
+            "src": "Nasdaq"
+          },
+          {
             "t": "2026-12-28T09:29:00+00:00",
             "title": "U.S. Stock Futures Fall After Trump Says U.S. Struck Cuba",
             "src": "WSJ"
           },
           {
-            "t": "2026-12-28T09:06:31+00:00",
-            "title": "Stock futures fall after U.S. strikes Cuba (SPX)",
-            "src": "Seeking Alpha"
-          },
-          {
-            "t": "2026-12-28T05:53:41+00:00",
+            "t": "2026-12-28T07:34:43+00:00",
             "title": "DHS Agents Failed to Aid Many People They Shot—and Left Some to Die",
             "src": "WSJ"
+          }
+        ]
+      },
+      "companies": {
+        "label": "الشركات الكبرى والأرباح",
+        "items": [
+          {
+            "t": "2026-12-28T10:20:00+00:00",
+            "title": "A Once-in-a-Decade Investment Opportunity: How a $10,000 Investment in Nvidia Made Now Could Double Your Money by the End of 2027",
+            "src": "Nasdaq"
+          },
+          {
+            "t": "2026-12-28T09:40:47+00:00",
+            "title": "Watch Megaspeed Charged in Singapore Probe of Nvidia Diversion",
+            "src": "Bloomberg.com"
+          },
+          {
+            "t": "2026-12-28T09:20:39+00:00",
+            "title": "Indian-origin lawyer represents Megaspeed in Nvidia chip probe",
+            "src": "New India Abroad"
+          },
+          {
+            "t": "2026-12-28T08:19:00+00:00",
+            "title": "Singapore brings first criminal charges against Megaspeed in Nvidia server probe",
+            "src": "MLex"
+          },
+          {
+            "t": "2026-12-28T07:31:00+00:00",
+            "title": "Where will Tesla stock go in 2027?",
+            "src": "Yahoo Finance UK"
           }
         ]
       },
@@ -688,6 +688,16 @@
         "label": "السياسة التجارية والمالية",
         "items": [
           {
+            "t": "2026-12-28T11:11:03+00:00",
+            "title": "Opinion | Trump’s tariff report card: It’s ugly",
+            "src": "The Washington Post"
+          },
+          {
+            "t": "2026-12-28T11:00:17+00:00",
+            "title": "It’s Time for Lawmakers to Reclaim Their Power Over Tariffs",
+            "src": "Bloomberg.com"
+          },
+          {
             "t": "2026-12-28T10:13:14+00:00",
             "title": "Floods, tariffs and rising costs challenge Noblesville's Full Hand Farm",
             "src": "IndyStar"
@@ -696,16 +706,6 @@
             "t": "2026-12-28T10:00:00+00:00",
             "title": "Debt Ceiling Fight Awaits Democrats and White House Next Year",
             "src": "Bloomberg Government News"
-          },
-          {
-            "t": "2026-12-28T09:26:12+00:00",
-            "title": "Treasury yields are slightly lower as traders return from holidays",
-            "src": "CNBC"
-          },
-          {
-            "t": "2026-12-28T09:03:47+00:00",
-            "title": "U.S. auto sector dreads Trump's 'catastrophic' Jan. 1 tariffs — just like Canadians",
-            "src": "CBC"
           }
         ]
       },
@@ -713,34 +713,34 @@
         "label": "الجيوسياسة والنفط",
         "items": [
           {
+            "t": "2026-12-28T08:50:25+00:00",
+            "title": "Iraq Shifts the Risks of Hormuz Oil Shipments to Buyers",
+            "src": "Crude Oil Prices Today | OilPrice.com"
+          },
+          {
             "t": "2026-12-28T05:43:00+00:00",
             "title": "Trump Warns Chinese Attack on Taiwan ‘Inevitable’ Due to Chip Bill",
             "src": "WSJ"
           },
           {
+            "t": "2026-12-28T04:00:14+00:00",
+            "title": "Trump lets chip export bill become law despite Taiwan risk",
+            "src": "Israel Hayom"
+          },
+          {
             "t": "2026-12-28T02:09:09+00:00",
             "title": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
             "src": "The Block"
-          },
-          {
-            "t": "2026-12-28T01:35:31+00:00",
-            "title": "Is China going to attack Taiwan? The 'inevitable' warning sent for Trump, and what US intelligence has said",
-            "src": "Nacionale"
-          },
-          {
-            "t": "2026-12-27T23:15:00+00:00",
-            "title": "Russia-Ukraine Ceasefire Ends, Kyiv Gets Missile Alert",
-            "src": "Newsweek"
           }
         ]
       }
     },
     "failed": [
-      "الشركات الكبرى والأرباح"
+      "الفدرالي والفائدة"
     ]
   },
   "cal_cache": {
-    "at": "2026-12-28T11:30:48.274566+00:00",
+    "at": "2026-12-28T11:45:50.596271+00:00",
     "events": [
       {
         "title": "Goods Trade Balance",
@@ -10328,10 +10328,10 @@
       "note": "لم يصل الرقم من FRED بعد"
     }
   ],
-  "last_publish_ok": "2026-12-28T11:30:48.274566+00:00",
+  "last_publish_ok": "2026-12-28T11:45:50.596271+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-28T11:31:17.711881+00:00"
+    "at": "2026-12-28T11:46:21.573668+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -10544,12 +10544,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-28T11:30:48.274566+00:00",
-    "ok_at": "2026-12-28T11:30:48.274566+00:00",
+    "at": "2026-12-28T11:45:50.596271+00:00",
+    "ok_at": "2026-12-28T11:45:50.596271+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-28T11:30:48.274566+00:00",
+    "at": "2026-12-28T11:45:50.596271+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
