@@ -406,102 +406,22 @@
   ],
   "pulse": [
     {
-      "key": "es",
-      "name": "ES",
-      "short": "ES",
-      "w": 180,
-      "v": 0.1,
-      "th": 0.8,
-      "ratio": 0.12,
-      "val": "+0.10%",
-      "thr": "±0.8%",
-      "c15": "-0.02%",
-      "c60": "+0.01%",
-      "c180": "+0.10%",
-      "confirmed": false,
-      "why": "لم يتجاوز الحد",
-      "tone": "flat",
-      "eff": 0.1,
-      "z": 0.1,
-      "volx": 0.1
-    },
-    {
-      "key": "nq",
-      "name": "ناسداك",
-      "short": "NQ",
-      "w": 180,
-      "v": 0.23,
-      "th": 1.0,
-      "ratio": 0.23,
-      "val": "+0.23%",
-      "thr": "±1%",
-      "c15": "-0.01%",
-      "c60": "+0.05%",
-      "c180": "+0.23%",
-      "confirmed": false,
-      "why": "لم يتجاوز الحد",
-      "tone": "bull",
-      "eff": 0.28,
-      "z": 0.2,
-      "volx": 0.2
-    },
-    {
-      "key": "oil",
-      "name": "النفط",
-      "short": "نفط",
-      "w": 180,
-      "v": 0.44,
-      "th": 2.4,
-      "ratio": 0.18,
-      "val": "+0.44%",
-      "thr": "±2.4%",
-      "c15": "+0.00%",
-      "c60": "-0.11%",
-      "c180": "+0.44%",
-      "confirmed": false,
-      "why": "لم يتجاوز الحد",
-      "tone": "flat",
-      "eff": 0.39,
-      "z": 0.2,
-      "volx": 0.1
-    },
-    {
-      "key": "gold",
-      "name": "الذهب",
-      "short": "ذهب",
-      "w": 180,
-      "v": 0.17,
-      "th": 1.2,
-      "ratio": 0.15,
-      "val": "+0.17%",
-      "thr": "±1.2%",
-      "c15": "+0.03%",
-      "c60": "+0.00%",
-      "c180": "+0.17%",
-      "confirmed": false,
-      "why": "لم يتجاوز الحد",
-      "tone": "flat",
-      "eff": 0.01,
-      "z": 0.0,
-      "volx": 0.3
-    },
-    {
       "key": "dxy",
       "name": "الدولار DXY",
       "short": "دولار",
-      "w": 15,
-      "v": -0.02,
-      "th": 0.18,
-      "ratio": 0.09,
-      "val": "-0.02%",
-      "thr": "±0.18%",
-      "c15": "-0.02%",
+      "w": 60,
+      "v": -0.01,
+      "th": 0.28,
+      "ratio": 0.03,
+      "val": "-0.01%",
+      "thr": "±0.28%",
+      "c15": "-0.00%",
       "c60": "-0.01%",
       "c180": "+0.01%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.2,
+      "eff": 0.18,
       "z": 0.1,
       "volx": null
     },
@@ -510,60 +430,60 @@
       "name": "الدولار/الين",
       "short": "ين",
       "w": 60,
-      "v": -0.06,
+      "v": -0.05,
       "th": 0.4,
-      "ratio": 0.15,
-      "val": "-0.06%",
+      "ratio": 0.13,
+      "val": "-0.05%",
       "thr": "±0.4%",
-      "c15": "-0.03%",
-      "c60": "-0.06%",
-      "c180": "+0.02%",
+      "c15": "+0.03%",
+      "c60": "-0.05%",
+      "c180": "+0.03%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.24,
-      "z": 0.9,
+      "eff": 0.2,
+      "z": 0.8,
       "volx": null
     }
   ],
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-28T22:30:48.938062+00:00",
-        "ok_at": "2026-12-28T22:30:48.938062+00:00"
+        "last_try": "2026-12-28T22:46:03.523501+00:00",
+        "ok_at": "2026-12-28T22:46:03.523501+00:00"
       },
       "fred": {
-        "last_try": "2026-12-28T22:30:48.938062+00:00",
-        "ok_at": "2026-12-28T22:30:48.938062+00:00"
+        "last_try": "2026-12-28T22:46:03.523501+00:00",
+        "ok_at": "2026-12-28T22:46:03.523501+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-28T22:30:48.938062+00:00",
-        "ok_at": "2026-12-28T22:30:48.938062+00:00"
+        "last_try": "2026-12-28T22:46:03.523501+00:00",
+        "ok_at": "2026-12-28T22:46:03.523501+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-28T22:30:48.938062+00:00",
-        "ok_at": "2026-12-28T22:30:48.938062+00:00"
+        "last_try": "2026-12-28T22:46:03.523501+00:00",
+        "ok_at": "2026-12-28T22:46:03.523501+00:00"
       },
       "oil": {
-        "last_try": "2026-12-28T22:30:48.938062+00:00",
-        "ok_at": "2026-12-28T22:30:48.938062+00:00"
+        "last_try": "2026-12-28T22:46:03.523501+00:00",
+        "ok_at": "2026-12-28T22:46:03.523501+00:00"
       },
       "news": {
-        "last_try": "2026-12-28T22:30:48.938062+00:00",
-        "ok_at": "2026-12-28T22:30:48.938062+00:00"
+        "last_try": "2026-12-28T22:46:03.523501+00:00",
+        "ok_at": "2026-12-28T22:46:03.523501+00:00"
       },
       "cot": {
-        "last_try": "2026-12-28T22:30:48.938062+00:00",
-        "ok_at": "2026-12-28T22:30:48.938062+00:00"
+        "last_try": "2026-12-28T22:46:03.523501+00:00",
+        "ok_at": "2026-12-28T22:46:03.523501+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-28T22:30:48.938062+00:00",
-        "ok_at": "2026-12-28T22:30:48.938062+00:00"
+        "last_try": "2026-12-28T22:46:03.523501+00:00",
+        "ok_at": "2026-12-28T22:46:03.523501+00:00"
       }
     },
     "last": {
       "state": "warn",
-      "at": "2026-12-28T22:30:48.938062+00:00"
+      "at": "2026-12-28T22:46:03.523501+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 2.6% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -571,7 +491,7 @@
     }
   },
   "week_news": {
-    "at": "2026-12-28T21:38:43.783077+00:00",
+    "at": "2026-12-28T22:46:03.523501+00:00",
     "asset": "es",
     "data": {
       "fed": {
@@ -613,14 +533,14 @@
             "src": "WSJ"
           },
           {
-            "t": "2026-12-28T21:01:49+00:00",
-            "title": "Nasdaq, S&P 500 end lower as Cuba attack dampens risk appetite",
+            "t": "2026-12-28T21:26:38+00:00",
+            "title": "Wall Street ends lower as Cuba attack dampens risk appetite",
             "src": "Reuters"
           },
           {
-            "t": "2026-12-28T21:01:18+00:00",
-            "title": "The Clue Linking a Chain of European Disasters to Sabotage",
-            "src": "WSJ"
+            "t": "2026-12-28T21:10:02+00:00",
+            "title": "US Stock Futures Drop as China Curbs, Cuba Strike Hit Sentiment",
+            "src": "Bloomberg.com"
           },
           {
             "t": "2026-12-28T20:52:29+00:00",
@@ -628,15 +548,20 @@
             "src": "Forbes"
           },
           {
-            "t": "2026-12-28T20:35:32+00:00",
-            "title": "US Premarket Movers for December 28, 2026",
-            "src": "Bloomberg.com"
+            "t": "2026-12-28T19:55:41+00:00",
+            "title": "Nasdaq Sent Lower By Cuba Strike, Chip Bill",
+            "src": "WSJ"
           }
         ]
       },
       "companies": {
         "label": "الشركات الكبرى والأرباح",
         "items": [
+          {
+            "t": "2026-12-28T22:10:53+00:00",
+            "title": "Pagaya Technologies (PGY): AI Underwriting at 9.4x Earnings, With Fee Margins Under Pressure",
+            "src": "Yahoo Finance"
+          },
           {
             "t": "2026-12-28T19:38:24+00:00",
             "title": "Megaspeed Faces Charges in Singapore as the Nvidia Chip Diversion Probe Widens. The Overhang on Nvidia Is Still Just in the Headlines.",
@@ -646,11 +571,6 @@
             "t": "2026-12-28T19:27:54+00:00",
             "title": "Better-Than-Expected Earnings Reaffirm Growth Prospects in Microsoft Corp. (MSFT)",
             "src": "Yahoo Finance"
-          },
-          {
-            "t": "2026-12-28T15:51:40+00:00",
-            "title": "Auto tariffs hit $40.4B, Ford updates recalled SUV safety guidance, Amazon Autos inventory surges 2,300%",
-            "src": "CBT News"
           },
           {
             "t": "2026-12-28T15:04:44+00:00",
@@ -688,15 +608,20 @@
             "src": "Trefis"
           },
           {
-            "t": "2026-12-28T13:46:21+00:00",
-            "title": "Inflation Could Fall To Near 2%. Buy Long Bonds?",
-            "src": "Trefis"
+            "t": "2026-12-28T14:00:16+00:00",
+            "title": "Financial predictions: What's next for inflation, interest rates, home prices and credit scores",
+            "src": "Lake Chelan Mirror"
           }
         ]
       },
       "policy": {
         "label": "السياسة التجارية والمالية",
         "items": [
+          {
+            "t": "2026-12-28T22:11:00+00:00",
+            "title": "Chicago City Council again fails to pass budget with government shutdown a day away",
+            "src": "CBS News"
+          },
           {
             "t": "2026-12-28T21:02:07+00:00",
             "title": "With Chicago government shutdown a day away, City Council again fails to pass budget",
@@ -708,24 +633,42 @@
             "src": "Finimize"
           },
           {
-            "t": "2026-12-28T19:21:21+00:00",
-            "title": "City Council buys time for budget talks as shutdown deadline looms",
-            "src": "Crain's Chicago Business"
+            "t": "2026-12-28T20:03:21+00:00",
+            "title": "US Treasury yields rise after weak auctions revive supply worries",
+            "src": "TradingView"
+          }
+        ]
+      },
+      "geo": {
+        "label": "الجيوسياسة والنفط",
+        "items": [
+          {
+            "t": "2026-12-28T19:09:12+00:00",
+            "title": "European leaders condemn US attack on Cuba, Ukraine highlights Havana's support for Russia",
+            "src": "The Kyiv Independent"
           },
           {
-            "t": "2026-12-28T19:18:20+00:00",
-            "title": "Chicago on brink of government shutdown as budget battle drags on",
-            "src": "Heartlander News"
+            "t": "2026-12-28T18:26:55+00:00",
+            "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+            "src": "Al Jazeera"
+          },
+          {
+            "t": "2026-12-28T17:28:03+00:00",
+            "title": "China, Russia condemn U.S. strikes on Cuba, pledge support for Havana",
+            "src": "Axios"
+          },
+          {
+            "t": "2026-12-28T17:00:00+00:00",
+            "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
+            "src": "Crude Oil Prices Today | OilPrice.com"
           }
         ]
       }
     },
-    "failed": [
-      "الجيوسياسة والنفط"
-    ]
+    "failed": []
   },
   "cal_cache": {
-    "at": "2026-12-28T22:30:48.938062+00:00",
+    "at": "2026-12-28T22:46:03.523501+00:00",
     "events": [
       {
         "title": "Goods Trade Balance",
@@ -779,7 +722,7 @@
         "title": "Chicago PMI",
         "impact": "Low",
         "time": "2026-12-30T14:45:00+00:00",
-        "forecast": "56.1",
+        "forecast": "56.2",
         "previous": "57.4",
         "type": "OTHER"
       },
@@ -803,7 +746,7 @@
         "title": "Unemployment Claims",
         "impact": "Low",
         "time": "2026-12-31T13:30:00+00:00",
-        "forecast": "189K",
+        "forecast": "188K",
         "previous": "181K",
         "type": "OTHER"
       },
@@ -10321,10 +10264,10 @@
       "note": "لم يصل الرقم من FRED بعد"
     }
   ],
-  "last_publish_ok": "2026-12-28T22:30:48.938062+00:00",
+  "last_publish_ok": "2026-12-28T22:46:03.523501+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-28T22:31:35.897380+00:00"
+    "at": "2026-12-28T22:46:31.107493+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -10537,12 +10480,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-28T22:30:48.938062+00:00",
-    "ok_at": "2026-12-28T22:30:48.938062+00:00",
+    "at": "2026-12-28T22:46:03.523501+00:00",
+    "ok_at": "2026-12-28T22:46:03.523501+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-28T22:30:48.938062+00:00",
+    "at": "2026-12-28T22:46:03.523501+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
