@@ -555,8 +555,8 @@
   #gLine2 svg { width: 100%; height: auto; display: block; direction: ltr; touch-action: pan-y; } #gLine2 .pk-l { font: 800 12px var(--font-mono); fill: var(--fg); } #gLine2 .hv-l { font: 800 13px var(--font-mono); fill: #6c93ff; } #gLine2 text { unicode-bidi: isolate; }
   #gLine .hv-bg, #gLine2 .hv-bg { fill: var(--card); stroke: var(--line); } #gLine .hv-t, #gLine2 .hv-t { font: 800 10px var(--font-mono); fill: var(--fg); } #gLine .hv-t2, #gLine2 .hv-t2 { font: 700 10px var(--font-body); fill: var(--muted); }
   #gCtl h3 { margin: 0 0 6px; font-size: 15px; } #gCtl h3 ~ h3 { margin-top: 12px; } .gseg { display: flex; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; } .gseg .gb { flex: 1; min-height: 44px; border: 0; background: transparent; color: var(--fg); font: 600 15px var(--font-body); cursor: pointer; } .gseg .gb.on { background: color-mix(in srgb, var(--brand) 25%, transparent); font-weight: 800; } .gseg .gb:disabled { color: var(--muted); cursor: not-allowed; } .gseg .gb + .gb { border-inline-start: 1px solid var(--line); }
-  #gChg { border-inline-start: 4px solid #ffb02e; } #gChg h2 { margin: 0 0 6px; font-size: 16px; } #gChg .gcb { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; } #gChg .gcb button { min-height: 44px; padding: 4px 14px; border-radius: 12px; border: 1px solid var(--line); background: transparent; color: var(--fg); font: 700 14px var(--font-body); cursor: pointer; } #gChg .gcb button.pri { background: color-mix(in srgb, var(--brand) 25%, transparent); border-color: var(--brand); }
-  #gChg table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 14px; } #gChg th, #gChg td { padding: 6px 4px; text-align: center; border-bottom: 1px solid var(--line); } #gChg td.lv { text-align: start; font-weight: 700; } #gChg small.rl { color: var(--muted); font-weight: 600; font-size: 11.5px; } #gChg .gdr { margin-top: 8px; } #gChg td.up, #gChg td.dn { direction: ltr; unicode-bidi: isolate; } #gChg .up { color: #2fe0a0; font-weight: 800; } #gChg .dn { color: #ff5c7a; font-weight: 800; } #gChg .cpy { min-height: 36px; padding: 2px 10px; border-radius: 8px; border: 1px solid var(--line); background: transparent; color: var(--fg); cursor: pointer; font: 600 13px var(--font-body); }
+  :is(#gChg, #xChg) { border-inline-start: 4px solid #ffb02e; } :is(#gChg, #xChg) h2 { margin: 0 0 6px; font-size: 16px; } :is(#gChg, #xChg) .gcb { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; } :is(#gChg, #xChg) .gcb button { min-height: 44px; padding: 4px 14px; border-radius: 12px; border: 1px solid var(--line); background: transparent; color: var(--fg); font: 700 14px var(--font-body); cursor: pointer; } :is(#gChg, #xChg) .gcb button.pri { background: color-mix(in srgb, var(--brand) 25%, transparent); border-color: var(--brand); }
+  :is(#gChg, #xChg) table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 14px; } :is(#gChg, #xChg) th, :is(#gChg, #xChg) td { padding: 6px 4px; text-align: center; border-bottom: 1px solid var(--line); } :is(#gChg, #xChg) td.lv { text-align: start; font-weight: 700; } :is(#gChg, #xChg) small.rl { color: var(--muted); font-weight: 600; font-size: 11.5px; } :is(#gChg, #xChg) .gdr { margin-top: 8px; } :is(#gChg, #xChg) td.up, :is(#gChg, #xChg) td.dn { direction: ltr; unicode-bidi: isolate; } :is(#gChg, #xChg) .up { color: #2fe0a0; font-weight: 800; } :is(#gChg, #xChg) .dn { color: #ff5c7a; font-weight: 800; } :is(#gChg, #xChg) .cpy { min-height: 36px; padding: 2px 10px; border-radius: 8px; border: 1px solid var(--line); background: transparent; color: var(--fg); cursor: pointer; font: 600 13px var(--font-body); }
   #xExp { margin: 6px 0 14px; } #xExp h3 { font-size: 15px; margin: 10px 0 8px; } #xExp .gchip:disabled { opacity: .4; cursor: default; }
   #xExp .xnow { display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, var(--brand) 9%, var(--card)); border-inline-start: 4px solid var(--brand); } #xExp .xnow small, #xExp .xnow span { color: var(--muted); font-size: 14px; } #xExp .xnow b { font-size: 17px; }
   .plan .plan-later { margin-top: 16px; }
@@ -598,8 +598,8 @@
   .georow .t { font-size: 17px !important; line-height: 1.5; } .georow details.geoen { margin-top: 4px; } .georow .geoen summary { font-size: 12px; color: var(--muted); cursor: pointer; } .georow .en { direction: ltr; text-align: left; font-size: 12px; color: var(--muted); margin-top: 3px; }
   .georow {  padding: 10px 12px; border: 1px solid var(--line); border-inline-start: 4px solid var(--muted); border-radius: 10px; margin-top: 8px; background: var(--card); }
   .georow.es { border-inline-start-color: var(--bad, #ff5c7a); } .georow.de { border-inline-start-color: var(--good, #2fe0a0); } .georow .t { font-weight: 700; font-size: 14px; } .georow .m { color: var(--muted); font-size: 12.5px; margin-top: 3px; }
-  #gTime svg { width: 100%; height: auto; display: block; direction: ltr; } #gTime .tl-ax { font: 700 11px var(--font-mono); fill: var(--muted); } #gTime .tl-tr { stroke-width: 1.2; stroke-dasharray: 3 3; } #gTime .tl-times { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: 8px 0; font-size: 13px; } #gTime .tl-chip { font: 800 13px var(--font-mono); padding: 3px 10px; border-radius: 999px; border: 1px solid var(--line); direction: ltr; } #gTime .tl-chip.on { background: var(--fg); color: var(--bg); } #gTime .tl-ct { font: 800 11px var(--font-mono); fill: var(--fg); } #gTime .tl-tag { font: 800 11px var(--font-mono); fill: #0b1220; } #gTime .tl-ev { font: 700 11px var(--font-body); fill: var(--fg); } #gTime .tl-tt { font: 800 11px var(--font-mono); }
-  #gTime .tl-lg { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 6px 0; font-size: 12.5px; color: var(--muted); } #gTime .tl-lg i { display: inline-block; width: 18px; height: 0; border-top: 3px solid; margin-inline-end: 5px; vertical-align: middle; }
+  :is(#gTime, #xTime) svg { width: 100%; height: auto; display: block; direction: ltr; } :is(#gTime, #xTime) .tl-ax { font: 700 11px var(--font-mono); fill: var(--muted); } :is(#gTime, #xTime) .tl-tr { stroke-width: 1.2; stroke-dasharray: 3 3; } :is(#gTime, #xTime) .tl-times { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: 8px 0; font-size: 13px; } :is(#gTime, #xTime) .tl-chip { font: 800 13px var(--font-mono); padding: 3px 10px; border-radius: 999px; border: 1px solid var(--line); direction: ltr; } :is(#gTime, #xTime) .tl-chip.on { background: var(--fg); color: var(--bg); } :is(#gTime, #xTime) .tl-ct { font: 800 11px var(--font-mono); fill: var(--fg); } :is(#gTime, #xTime) .tl-tag { font: 800 11px var(--font-mono); fill: #0b1220; } :is(#gTime, #xTime) .tl-ev { font: 700 11px var(--font-body); fill: var(--fg); } :is(#gTime, #xTime) .tl-tt { font: 800 11px var(--font-mono); }
+  :is(#gTime, #xTime) .tl-lg { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 6px 0; font-size: 12.5px; color: var(--muted); } :is(#gTime, #xTime) .tl-lg i { display: inline-block; width: 18px; height: 0; border-top: 3px solid; margin-inline-end: 5px; vertical-align: middle; }
   /* الشريط الجانبي (الحاسب) */
   @media (min-width: 900px) { .statusrow.deskonly { position: fixed; right: 12px; bottom: 14px; width: 216px; margin: 0; z-index: 21; display: grid; grid-template-columns: 1fr 1fr; gap: 6px; } .statusrow.deskonly .chip { justify-content: center; min-height: 40px; } }
   @media (min-width: 900px) and (max-width: 1099px) { .statusrow.deskonly { width: 56px; grid-template-columns: 1fr; right: 8px; } .statusrow.deskonly #watchBtn2 { font-size: 0; } .statusrow.deskonly #watchBtn2::before { content: '🖥'; font-size: 16px; } }
@@ -635,7 +635,7 @@
     #gammaHead { order: 0; } #gFresh { order: 1; grid-column: span 6; align-self: stretch; } #gLevels { order: 2; grid-column: span 6; align-self: stretch; } #gCmp { order: 2; grid-column: span 6; align-self: stretch; } #gChg { order: 4; grid-column: 1 / -1; } #gCtl { order: 5; } #gMap { order: 6; } #gLine { order: 7; } #gChart { order: 8; } #gLine2 { order: 9; } #gEsNote { order: 10; } #gSpy { order: 11; }
     #gFresh dl { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; } #gFresh dl > div { padding: 6px 8px; } #gFresh dl dd { font-size: 14px; }
     #gLevels .glv { grid-template-columns: repeat(4, minmax(0, 1fr)); } #gLevels .glv > div { padding: 12px 8px; }
-    #gChg table { table-layout: auto; } #gChg td, #gChg th { white-space: nowrap; padding: 6px 12px; } #gChg td.lv { width: 28%; } #gChg td br { display: none; } #gChg td small.rl { display: inline; margin-inline-start: 8px; }
+    :is(#gChg, #xChg) table { table-layout: auto; } :is(#gChg, #xChg) td, :is(#gChg, #xChg) th { white-space: nowrap; padding: 6px 12px; } :is(#gChg, #xChg) td.lv { width: 28%; } :is(#gChg, #xChg) td br { display: none; } :is(#gChg, #xChg) td small.rl { display: inline; margin-inline-start: 8px; }
     #gChg .gcb { margin-top: 10px; }
     #gLine, #gLine2 { grid-column: 1 / span 8; } #gChart { grid-column: 9 / span 4; grid-row: span 2; }
     #tab-gamma:has(#gChart[hidden]) #gLine, #tab-gamma:has(#gChart[hidden]) #gLine2 { grid-column: 1 / -1; }
@@ -3224,13 +3224,13 @@ function renderEarn_() {
   c.appendChild(el('p', 'src', note));
 }
 /* ---- منحنى الجاما للأصول: خط الصفر، والمستوى والقيمة تحت المؤشر أو الإصبع ---- */
-function axCurve_(g, f) {
+function axCurve_(g, f, o) {
   const pr = g.strikes.slice().sort((a, b) => a.k - b.k); if (pr.length < 5) return null;
   const box = el('div', 'xcv'), sm = window.innerWidth < 900, W = 720, H = sm ? 560 : 300, L = sm ? 84 : 60, R = 14, B = sm ? 46 : 32, fs = sm ? 21 : 12, NS = 'http://www.w3.org/2000/svg';
   /* كل اسم مستوى في أول سطر يتسع له، فلا تتداخل الأسماء مهما تقاربت المستويات */
   const q0 = pr[0].k, q1 = pr[pr.length - 1].k, ends = [], mk = [['جدار البيع', g.put_wall, 'var(--crit)'], ['التحول', g.flip, '#4f74e0'], ['السعر', g.spot, 'var(--fg)'], ['جدار الشراء', g.call_wall, 'var(--ok)']].filter(m => m[1] != null && m[1] >= q0 && m[1] <= q1).sort((a, b) => a[1] - b[1])
     .map(m => { const x = L + (m[1] - q0) / (q1 - q0) * (W - L - R), hw = tr_(m[0]).length * fs * .29 + 5, tx = Math.max(L + hw, Math.min(W - R - hw, x)); let r = 0; while (ends[r] != null && ends[r] > tx - hw) r++; ends[r] = tx + hw; return { n: m[0], x: x, tx: tx, r: r, c: m[2] }; }), T = (sm ? 74 : 44) + Math.max(0, ends.length - 2) * (fs + 3);
-  const v = pr.map(s => s.net), top = Math.max(1, ...v.map(Math.abs)), u = top >= 1e9 ? [1e9, 'B'] : top >= 1e6 ? [1e6, 'M'] : [1e3, 'K'], sc = n => (n > 0 ? '+' : '') + (n / u[0]).toFixed(Math.abs(n / u[0]) < 10 ? 1 : 0) + u[1];
+  const oc = o && GOLD ? o.old.filter(s => s.k >= q0 && s.k <= q1).sort((a, b) => a.k - b.k) : [], v = pr.map(s => s.net).concat(oc.map(s => s.net)), top = Math.max(1, ...v.map(Math.abs)), u = top >= 1e9 ? [1e9, 'B'] : top >= 1e6 ? [1e6, 'M'] : [1e3, 'K'], sc = n => (n > 0 ? '+' : '') + (n / u[0]).toFixed(Math.abs(n / u[0]) < 10 ? 1 : 0) + u[1];
   const mx = Math.max(0, ...v) + top * .1, mn = Math.min(0, ...v) - top * .1, k0 = pr[0].k, k1 = pr[pr.length - 1].k, X = k => L + (k - k0) / (k1 - k0) * (W - L - R), Y = y => T + (mx - y) / (mx - mn) * (H - B - T), z = Y(0);
   const svg = document.createElementNS(NS, 'svg'); svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', 'منحنى الجاما وخط الصفر');
   const add = (tag, at, txt, to) => { const n = document.createElementNS(NS, tag); Object.keys(at).forEach(k => n.setAttribute(k, at[k])); if (txt != null) n.textContent = txt; (to || svg).appendChild(n); return n; };
@@ -3239,6 +3239,12 @@ function axCurve_(g, f) {
   area(Math.min, 'ok'); area(Math.max, 'crit');
   add('line', { x1: L, x2: W - R, y1: z, y2: z, stroke: 'var(--fg)', 'stroke-width': 2.6, class: 'zero' }); add('text', { x: L - 8, y: z + 6, 'text-anchor': 'end', 'font-size': fs, 'font-weight': 800, fill: 'currentColor' }, '0');
   add('polyline', { points: P.map(p => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join(' '), fill: 'none', stroke: 'var(--fg)', 'stroke-width': 2.2 });
+  if (oc.length > 4) {
+    add('polyline', { points: oc.map(s => X(s.k).toFixed(1) + ',' + Y(s.net).toFixed(1)).join(' '), fill: 'none', stroke: '#8f9db5', 'stroke-width': 2, 'stroke-dasharray': '7 5', class: 'oldc' });
+    const nr = (rs, k) => rs.reduce((p, q) => Math.abs(q.k - k) < Math.abs(p.k - k) ? q : p), rr = sm ? 11 : 7, IN = k => k >= k0 && k <= k1;
+    o.chg.forEach((q, i) => { if (q.change === 'moved') { if (!IN(q.old) || !IN(q.nw)) return; const xa = X(q.old), xb = X(q.nw), y = H - B - 10 - (i % 4) * (sm ? 16 : 10), h = (xb > xa ? -1 : 1) * Math.min(rr, Math.abs(xb - xa)); add('path', { d: 'M' + xa + ' ' + y + 'H' + xb + 'm' + h + ' ' + -rr / 2 + 'L' + xb + ' ' + y + 'L' + (xb + h) + ' ' + (y + rr / 2), fill: 'none', stroke: '#e08a00', 'stroke-width': 3, class: 'chg-mv' }); add('circle', { cx: xa, cy: y, r: 3.5, fill: '#e08a00' }); }
+      else { const nw = q.change === 'new', k = nw ? q.nw : q.old; if (IN(k)) add('circle', { cx: X(k), cy: Y(nr(nw ? pr : oc, k).net), r: rr, fill: 'none', stroke: nw ? '#e08a00' : '#8f5ce0', 'stroke-width': 2.4, 'stroke-dasharray': nw ? 'none' : '4 3', class: 'chg-' + q.change }); } });
+  }
   mk.forEach(m => { add('line', { x1: m.x, x2: m.x, y1: T - 6, y2: H - B, stroke: m.c, 'stroke-width': 1.8, 'stroke-dasharray': '3 5' }); add('text', { x: m.tx, y: T - 14 - m.r * (fs + 3), 'text-anchor': 'middle', 'font-size': fs - 2, 'font-weight': 800, fill: m.c, class: 'lvl' }, m.n); });
   [0, .25, .5, .75, 1].forEach((q, i) => add('text', { x: L + q * (W - L - R), y: H - B + fs + 6, 'text-anchor': i === 0 ? 'start' : i === 4 ? 'end' : 'middle', 'font-size': fs - 3, fill: 'currentColor', 'fill-opacity': .65 }, f(k0 + q * (k1 - k0))));
   const hv = add('g', { class: 'hv', visibility: 'hidden' }), hl = add('line', { y1: T, y2: H - B, stroke: '#4f74e0', 'stroke-width': 2 }, null, hv), hc = add('circle', { r: sm ? 8 : 5, fill: '#4f74e0' }, null, hv), bw = sm ? 190 : 118, bh = sm ? 66 : 40;
@@ -3293,6 +3299,51 @@ function axFresh_(a, g) {
   add('آخر تحديث (بتوقيت بغداد)', bgdDT_(g.at)); add('عمر البيانات', gAge_(Date.now() - at)); if (g.fetched) add('وقت الجمع (بغداد)', bgdDT_(g.fetched)); add('المصدر', g.source || '—'); c.appendChild(dl);
   const lg = el('p', 'gleg'); [['lg', '● طازجة (أقل من ساعة)'], ['lw', ' ● متأخرة (حتى 3 ساعات)'], ['lc', ' ● قديمة']].forEach(x => lg.appendChild(el('span', x[0], x[1]))); c.appendChild(lg); return c;
 }
+/* تغيّر مستويات الأصل منذ أول لقطة في يومه (assets.py: gamma_day)، بعقود العرض نفسها وبسعر التحويل الحالي */
+function axPeaks_(g) {
+  const rs = g.strikes.slice().sort((a, b) => a.k - b.k), mx = Math.max(1, ...rs.map(r => Math.abs(r.net))), st = rs.slice(1).map((r, i) => r.k - rs[i].k).sort((a, b) => a - b)[rs.length >> 1] || 1;
+  return { st, pk: rs.filter((r, i) => { const v = r.net, p = i ? rs[i - 1].net : 0, n = i < rs.length - 1 ? rs[i + 1].net : 0; return Math.abs(v) >= .25 * mx && (v > 0 ? v >= p && v >= n : v <= p && v <= n) && ![g.call_wall, g.put_wall].some(w => w != null && Math.abs(w - r.k) < st * .5); }).map(r => ({ k: r.k, s: r.net > 0 ? 1 : -1, strong: Math.abs(r.net) >= .6 * mx })) };
+}
+function axBase_(a, g) {
+  const B = ((a.gamma || {}).day || {}).base; if (!B || !B.exp) return null; const e = a.gamma.exp, on = AXB[a.asset];
+  if (on && !(B.exp.first === e.first && on.every(k => B.exp.buckets[k] && B.exp.buckets[k].ok && B.exp.buckets[k].to === e.buckets[k].to))) return null;
+  return axExp_(a, B).g;
+}
+function axChanges_(g, b) {
+  const out = [], thr = g.spot * .001; [['call_wall', 'جدار الشراء'], ['put_wall', 'جدار البيع'], ['flip', 'نقطة التحول']].forEach(([k, n]) => { const o = b[k], v = g[k]; if (o != null && v != null && Math.abs(v - o) >= thr) out.push({ n, change: 'moved', old: o, nw: v, r: 0 }); });
+  const N = axPeaks_(g), O = axPeaks_(b), nm = x => (x.s > 0 ? 'قمة ' : 'قاع ') + (x.s > 0 ? (x.strong ? 'قوية' : 'متوسطة') : (x.strong ? 'قوي' : 'متوسط')), rk = x => x.strong ? 1 : 2;
+  const wl = (x, q) => [q.call_wall, q.put_wall].some(w => w != null && Math.abs(w - x.k) < N.st * .5);      /* قمة صارت جداراً أو العكس تظهر بسطر الجدار فقط */
+  [1, -1].forEach(s => { let os = O.pk.filter(x => x.s === s && !wl(x, g)), ns = N.pk.filter(x => x.s === s && !wl(x, b)); os.slice().forEach(x => { const m = ns.find(y => Math.abs(y.k - x.k) < N.st * .5); if (m) { os = os.filter(z => z !== x); ns = ns.filter(z => z !== m); } });
+    const pr = []; os.forEach(x => ns.forEach(y => { const d = Math.abs(x.k - y.k); if (d <= N.st * 2.5) pr.push([d, x, y]); })); pr.sort((p, q) => p[0] - q[0]).forEach(([, x, y]) => { if (os.includes(x) && ns.includes(y)) { os = os.filter(z => z !== x); ns = ns.filter(z => z !== y); out.push({ n: nm(y), change: 'moved', old: x.k, nw: y.k, r: rk(y) }); } });
+    ns.forEach(y => out.push({ n: nm(y), change: 'new', old: null, nw: y.k, r: rk(y) })); os.forEach(x => out.push({ n: nm(x), change: 'gone', old: x.k, nw: null, r: rk(x) })); });
+  return out.sort((p, q) => p.r - q.r);
+}
+let XCHGALL = false;
+function axChg_(a, g, b, ch, f) {
+  const c = el('section', 'card'), n = ch.length; c.id = 'xChg';
+  if (!b) { c.appendChild(el('h2', '', 'تنبيه تغيّر المستويات')); c.appendChild(el('p', 'src', AXB[a.asset] ? 'لا مقارنة لهذه العقود اليوم. اختر كل العقود لترى التغيّر.' : 'هذه أول لقطة في اليوم. تظهر المقارنة مع اللقطة التالية.')); return c; }
+  const at = bgdDT_(a.gamma.day.base.at).slice(11); c.appendChild(el('h2', '', n ? '⚠ تغيّرت المستويات: ' + n + ' منذ أول لقطة اليوم (' + at + ' بغداد)' : '✓ لا تغيّر مهم منذ أول لقطة اليوم (' + at + ' بغداد)')); if (!n) return c;
+  const tb = el('table'), hr = el('tr'), dg = v => (v > 0 ? '+' : v < 0 ? '−' : '') + f(Math.abs(v)); ['المستوى', 'كان', 'صار', 'الفرق'].forEach(x => hr.appendChild(el('th', '', x))); tb.appendChild(hr);
+  (XCHGALL ? ch : ch.slice(0, 6)).forEach(x => { const r = el('tr'), d = x.old != null && x.nw != null ? x.nw - x.old : null; r.appendChild(el('td', 'lv', x.n)); r.appendChild(el('td', '', x.old == null ? '—' : f(x.old))); r.appendChild(el('td', '', x.nw == null ? '—' : f(x.nw))); r.appendChild(el('td', d == null ? '' : d > 0 ? 'up' : 'dn', d == null ? (x.nw == null ? 'اختفى' : 'جديد') : dg(d))); tb.appendChild(r); }); c.appendChild(tb);
+  if (n > 6) { const m = el('button', 'gmore', XCHGALL ? 'إظهار الأهم فقط' : 'عرض الكل (' + n + ')'); m.type = 'button'; m.onclick = () => { XCHGALL = !XCHGALL; axGamma_(a); }; c.appendChild(m); }
+  return c;
+}
+function axTime_(a, f) {
+  const pts = ((a.gamma.day || {}).pts) || [], c = el('section', 'card'); c.id = 'xTime'; c.appendChild(el('h2', '', 'تغيّر مستويات جاما خلال اليوم'));
+  if (pts.length < 2) { c.appendChild(el('p', 'src', 'بانتظار لقطات اليوم: يظهر المخطط حين تتوفر لقطتان على الأقل.')); return c; }
+  const KS = [['call_wall', 'جدار الشراء', 'var(--ok)'], ['put_wall', 'جدار البيع', 'var(--crit)'], ['flip', 'نقطة التحول', '#4f74e0'], ['s', 'السعر', 'var(--fg)']], sm = window.innerWidth < 900, W = 760, H = sm ? 560 : 320, fs = sm ? 22 : 12, Lm = sm ? 112 : 74, R = 12, T = 16, B = sm ? 48 : 30, NS = 'http://www.w3.org/2000/svg', last = pts[pts.length - 1];
+  const all = pts.flatMap(p => KS.map(k => p[k[0]]).filter(v => v != null)); let lo = Math.min(...all), hi = Math.max(...all); const pad = (hi - lo) * .06 || hi * .002; lo -= pad; hi += pad;
+  const t0 = Date.parse(pts[0].t), sp = Math.max(1, Date.parse(last.t) - t0), X = t => Lm + (Date.parse(t) - t0) / sp * (W - Lm - R), Y = v => T + (hi - v) / (hi - lo) * (H - T - B), svg = document.createElementNS(NS, 'svg'), add = (n, at, tx) => { const e = document.createElementNS(NS, n); Object.keys(at).forEach(k => e.setAttribute(k, at[k])); if (tx != null) e.textContent = tx; svg.appendChild(e); return e; };
+  svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', 'تغيّر مستويات جاما خلال اليوم');
+  [0, .25, .5, .75, 1].forEach(q => add('line', { x1: Lm, x2: W - R, y1: Y(lo + (hi - lo) * q), y2: Y(lo + (hi - lo) * q), stroke: 'var(--line)', 'stroke-width': .8 }));
+  KS.forEach(([k, , col]) => { let d = '', pv = null; pts.forEach(p => { if (p[k] == null) return; const x = X(p.t).toFixed(1), y = Y(p[k]).toFixed(1); d += pv == null ? 'M' + x + ' ' + y : k === 's' ? 'L' + x + ' ' + y : 'L' + x + ' ' + pv + 'L' + x + ' ' + y; pv = y; }); if (d) add('path', { d, fill: 'none', stroke: col, 'stroke-width': k === 's' ? 3 : 2.8, 'stroke-linejoin': 'round' }); });
+  const tg = KS.filter(k => last[k[0]] != null).map(k => ({ v: last[k[0]], c: k[2], y: Y(last[k[0]]) })).sort((p, q) => p.y - q.y), gp = fs + 8; tg.forEach((t, i) => { if (i) t.y = Math.max(t.y, tg[i - 1].y + gp); }); for (let i = tg.length - 1; i >= 0; i--) tg[i].y = Math.min(tg[i].y, i === tg.length - 1 ? H - B : tg[i + 1].y - gp);
+  tg.forEach(t => { add('rect', { x: 1, y: t.y - gp / 2 + 1, width: Lm - 8, height: gp - 2, rx: 5, fill: t.c }); add('text', { x: (Lm - 6) / 2, y: t.y + fs * .36, 'text-anchor': 'middle', 'font-size': fs, 'font-weight': 800, fill: 'var(--card)' }, f(t.v)); });
+  (sm ? [0, .5, 1] : [0, .25, .5, .75, 1]).forEach(q => add('text', { x: Lm + q * (W - Lm - R), y: H - 8, 'text-anchor': q === 0 ? 'start' : q === 1 ? 'end' : 'middle', 'font-size': fs - 2, fill: 'var(--muted)' }, bgdDT_(new Date(t0 + sp * q).toISOString()).slice(11)));
+  const lg = el('div', 'tl-lg'); KS.forEach(k => { const x = el('span'), i = document.createElement('i'); i.style.borderColor = k[2]; x.appendChild(i); x.appendChild(document.createTextNode(k[1])); lg.appendChild(x); }); c.appendChild(lg); c.appendChild(svg);
+  const mv = []; pts.forEach((p, i) => { if (i && KS.slice(0, 3).some(k => p[k[0]] != null && pts[i - 1][k[0]] != null && Math.abs(p[k[0]] - pts[i - 1][k[0]]) >= p.s * .001)) mv.push(bgdDT_(p.t).slice(11)); });
+  const tm = el('div', 'tl-times'); tm.appendChild(el('b', '', 'أوقات تغيّر المستويات (بغداد): ')); if (!mv.length) tm.appendChild(el('span', '', 'لا تغيّر حتى الآن')); mv.forEach(x => tm.appendChild(el('span', 'tl-chip', x))); c.appendChild(tm); c.appendChild(el('p', 'src', 'لكل العقود معاً، بسعر التحويل الحالي.')); return c;
+}
 function axGamma_(a) {
   const t = $('tab-xgamma'), c = el('section', 'card'), X = (a.gamma || {}).ok ? axExp_(a, a.gamma) : { g: a.gamma || {}, tag: '', node: null }, g = X.g; t.innerHTML = '';
   c.appendChild(el('h2', '', 'خريطة الغاما — ' + a.name));
@@ -3302,9 +3353,11 @@ function axGamma_(a) {
   const x = el('div', 'axg'), f = v => (v == null ? null : a.asset.startsWith('eur') ? v.toFixed(4) : v.toLocaleString('en-US', { maximumFractionDigits: v > 1000 ? 0 : 2 }));
   x.appendChild(axPair_('السعر عند الحساب', f(g.spot), 'n')); x.appendChild(axPair_('نقطة التحول (Flip)', f(g.flip), 'n')); x.appendChild(axPair_('جدار الشراء', f(g.call_wall), 'n up')); x.appendChild(axPair_('جدار البيع', f(g.put_wall), 'n down'));
   x.appendChild(axPair_('حالة الغاما' + X.tag, g.regime === 'positive' ? 'موجبة' : 'سالبة', g.regime === 'positive' ? 'up' : 'down')); c.appendChild(x);
-  const cv = axCurve_(g, f); c.appendChild(el('h2', 'xh', 'منحنى الجاما وخط الصفر'));
-  if (cv) { c.appendChild(cv); c.appendChild(el('p', 'src', 'فوق خط الصفر جاما موجبة، وتحته سالبة. حرّك المؤشر أو إصبعك على المنحنى ليظهر السعر وقيمة الجاما عنده.')); } else c.appendChild(el('p', 'gempty', 'نقاط قليلة لا تكفي لرسم المنحنى'));
-  if (g.note) c.appendChild(el('p', 'src', g.note)); c.appendChild(el('p', 'src', 'تقدير لمراكز صناع السوق، سياق وليس إشارة دخول.')); t.appendChild(c);
+  const b = axBase_(a, g), ch = b ? axChanges_(g, b) : []; t.appendChild(axChg_(a, g, b, ch, f));
+  const cv = axCurve_(g, f, b ? { old: b.strikes, chg: ch } : null); c.appendChild(el('h2', 'xh', 'منحنى الجاما وخط الصفر'));
+  if (cv && b) { const tg = el('button', 'goldt', GOLD ? 'إخفاء المنحنى القديم' : 'إظهار المنحنى القديم'); tg.type = 'button'; tg.setAttribute('aria-pressed', String(GOLD)); tg.onclick = () => { GOLD = !GOLD; axGamma_(a); }; c.appendChild(tg); }
+  if (cv) { c.appendChild(cv); if (b && GOLD) { c.appendChild(el('p', 'src', 'المتقطع الرمادي = منحنى أول لقطة اليوم')); if (ch.length) c.appendChild(el('p', 'src', 'السهم البرتقالي = مستوى تحرّك من مكانه القديم إلى الجديد، والدائرة = قمة جديدة أو مختفية (متقطعة).')); } c.appendChild(el('p', 'src', 'فوق خط الصفر جاما موجبة، وتحته سالبة. حرّك المؤشر أو إصبعك على المنحنى ليظهر السعر وقيمة الجاما عنده.')); } else c.appendChild(el('p', 'gempty', 'نقاط قليلة لا تكفي لرسم المنحنى'));
+  if (g.note) c.appendChild(el('p', 'src', g.note)); c.appendChild(el('p', 'src', 'تقدير لمراكز صناع السوق، سياق وليس إشارة دخول.')); t.appendChild(c); t.appendChild(axTime_(a, f));
 }
 function axDetails_(a) {
   const t = $('tab-xdetails'), b = a.bias || {}; t.innerHTML = '';
