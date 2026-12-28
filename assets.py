@@ -34,6 +34,7 @@ import earnings
 import events_ctx
 import gamma as gm
 import geo as geo_mod
+import holidays
 import macro
 import runner
 import values
@@ -896,6 +897,7 @@ def build(now, px, st, main_state, view, rates, funding, cal, texts, gammas, new
                     "change": change, "quiet": not any(e["importance"] == "High" and timedelta(0) <= abs(now - datetime.fromisoformat(e["at"])) <= timedelta(hours=24) for e in past + up),
                     "cot": cot, "cot_basis": "الأموال المُدارة" if a["cot"][0] == "dis" else "الصناديق ذات الرافعة",
                     "events_past": past, "events": up, "events_next": later[:3], "next_event": nxt,
+                    "holidays": holidays.upcoming(key, now),
                     "week_news": dashboard._week_news(news.get(key), now) if news.get(key) else None,
                     "gamma": gammas.get(key) or ({"ok": False, "reason": NO_GAMMA} if not a.get("etf") else {"ok": False, "reason": "تعذّر جلب بيانات الخيارات الآن"})}
     return {"published_at": now.isoformat(), "experimental": True, "note": "تجريبي: الأوزان تقديرية غير معايَرة", "order": list(ASSETS), "assets": out, "earnings": earn or [],

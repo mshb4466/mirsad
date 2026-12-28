@@ -56,10 +56,12 @@ FRED_SERIES = {"t10y2y": "T10Y2Y", "dgs2": "DGS2", "hy_oas": "BAMLH0A0HYM2", "tp
 COT_URL = "https://www.cftc.gov/dea/newcot/FinComWk.txt"   # TFF موحّد (العقود الآجلة والخيارات)؛ الجلب الفعلي في cot.py
 UA = {"User-Agent": "Mozilla/5.0 (mirsad-collector)"}
 
-# تقويم بورصة نيويورك 2026 (يُراجع سنوياً)
+# تقويم بورصة نيويورك 2026 و2027 (يُراجع سنوياً)
 HOLIDAYS = {"2026-01-01", "2026-01-19", "2026-02-16", "2026-04-03", "2026-05-25",
-            "2026-06-19", "2026-07-03", "2026-09-07", "2026-11-26", "2026-12-25"}
-EARLY_CLOSE = {"2026-11-27", "2026-12-24"}
+            "2026-06-19", "2026-07-03", "2026-09-07", "2026-11-26", "2026-12-25",
+            "2027-01-01", "2027-01-18", "2027-02-15", "2027-03-26", "2027-05-31",
+            "2027-06-18", "2027-07-05", "2027-09-06", "2027-11-25", "2027-12-24"}
+EARLY_CLOSE = {"2026-11-27", "2026-12-24", "2027-11-26"}
 
 # الأوزان الأساسية (تقديرية؛ تُعايَر بسجل الأداء لاحقاً)
 BASE_WEIGHTS = {
@@ -838,7 +840,7 @@ def build_report(prices, events, now, problems=None, extras=None):
     earn_names = earnings_within(extras.get("earnings"), now)
     # مراقب السلامة: فحص المدخلات قبل الحساب (يستبعد المعيب ويُفصح، ولا يستبدل بأرقام مفترضة)
     prices, sissues = safety.check_inputs(prices, events, fred, now, {int(d[:4]) for d in HOLIDAYS},
-                                          {int(d[:4]) for d in macro.FOMC_2026})
+                                          {int(d[:4]) for d in macro.FOMC_DATES})
     for i in sissues:
         if i["sev"] != safety.WARN:
             problems.append(f"{i['sev_ar']}: {i['msg']}")

@@ -10,6 +10,7 @@ import cot as cot_mod
 import events_ctx
 import verdict
 import impact
+import holidays
 import os
 
 VERSION = "0.24.6"      # يُعرض في الإعدادات ويُقارَن بإصدار الواجهة: يكشف رفعاً ناقصاً أو ملف بيانات أقدم من الواجهة
@@ -526,6 +527,7 @@ def build_view(report, events, now, news_labels=None, alerts=None, pulse=None, e
         "week": _week(events, now, report),
         "week_earnings": _week_earnings(report),
         "week_news": _week_news(week_news, now),
+        "holidays": holidays.upcoming("es", now),
         "asset": "ES",
         "version": VERSION,
     }

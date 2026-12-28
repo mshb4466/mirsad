@@ -11,10 +11,13 @@ import time
 import urllib.parse
 import urllib.request
 
+from translate import translate_ar
+
 AR = re.compile("[\u0621-\u064a]")
 NUM = re.compile(r"\d[\d.,:]*")
 B = "\u0610-\u061a\u0620-\u065f"
 MAX_NEW, MAX_SEC, KEEP = 60, 40, 1500
+MAX_AR, AR_KEY = 140, "__ar"                             # ذاكرة العناوين العربية داخل en_cache.json نفسه
 URL = "https://translate.googleapis.com/translate_a/single?client=gtx&sl=ar&tl=en&dt=t&q="
 
 
@@ -41,7 +44,7 @@ def engine(d):
 def strings(o, key=""):
     if isinstance(o, dict):
         for k, v in o.items():
-            if k != "title_ar":
+            if k not in ("title_ar", "headlines_ar"):
                 yield from strings(v, k)
     elif isinstance(o, list):
         for v in o:
@@ -55,6 +58,52 @@ def translate(s):
     with urllib.request.urlopen(req, timeout=8) as r:
         data = json.loads(r.read().decode("utf-8"))
     return "".join(x[0] for x in data[0] if x and x[0]).strip()
+
+
+def ar_titles(docs, cache, tr=translate_ar):
+    """العكس: عناوين الأخبار الإنجليزية ← عربية (title_ar وheadlines_ar) في الملفين المنشورين. ما يفشل يبقى بلغته الأصلية حتى التشغيل التالي."""
+    t0, new, left, used = time.time(), 0, 0, {}
+
+    def get(s):
+        nonlocal t0, new, left
+        if not isinstance(s, str) or not s.strip() or AR.search(s):
+            return None
+        out = used.get(s) or cache.get(s)
+        if out is None and new < MAX_AR and time.time() - t0 <= MAX_SEC:
+            out = tr(s)
+            if out is None:
+                t0 = 0                                   # الخدمة متوقفة
+            else:
+                new += 1
+        if not out or not AR.search(out):
+            left += 1
+            return None
+        used[s] = out
+        return out
+
+    def walk(o):
+        if isinstance(o, dict):
+            if isinstance(o.get("topics"), list):
+                for g in o["topics"]:
+                    for it in g.get("items") or []:
+                        it["title_ar"] = it.get("title_ar") or get(it.get("title"))
+            if isinstance(o.get("headlines"), list):
+                o["headlines_ar"] = [get(h) for h in o["headlines"]]
+            for v in o.values():
+                walk(v)
+        elif isinstance(o, list):
+            for v in o:
+                walk(v)
+    for f in ("data.json", "assets.json"):
+        p = os.path.join(docs, f)
+        o = load(p, None)
+        if o:
+            walk(o)
+            with open(p + ".tmp", "w", encoding="utf-8") as fh:
+                json.dump(o, fh, ensure_ascii=False)
+            os.replace(p + ".tmp", p)
+    print(f"العناوين بالعربية: {len(used)} (جديد: {new}، بلا ترجمة بعد: {left})")
+    return used
 
 
 def template(src, out):
@@ -72,10 +121,15 @@ def load(p, d):
         return d
 
 
-def run(docs="docs", mt=translate):
+def run(docs="docs", mt=translate, tr=translate_ar):
     d, cache = load("en_dict.json", None), load("en_cache.json", {})
     if not d:
         raise SystemExit("en_dict.json مفقود")
+    ar = cache.pop(AR_KEY, {})
+    try:
+        ar = ar_titles(docs, ar, tr)
+    except Exception as e:  # noqa: BLE001
+        print("تعذّرت ترجمة العناوين:", str(e)[:120])
     eng, t0, new, seen = engine(d), time.time(), 0, set()
     for f in ("data.json", "assets.json"):
         for s in strings(load(os.path.join(docs, f), {})):
@@ -95,7 +149,7 @@ def run(docs="docs", mt=translate):
                 cache[a] = b
                 new += 1
     cache = dict(list(cache.items())[-KEEP:])
-    for p, o in (("en_cache.json", cache), (os.path.join(docs, "en.json"), {**d, "texts": cache})):
+    for p, o in (("en_cache.json", {**cache, AR_KEY: ar}), (os.path.join(docs, "en.json"), {**d, "texts": cache})):
         with open(p, "w", encoding="utf-8") as f:
             json.dump(o, f, ensure_ascii=False, separators=(",", ":") if p != "en_cache.json" else None, indent=0 if p == "en_cache.json" else None)
     print(f"الإنجليزية: {len(d['phrases'])} عبارة يدوية، {len(cache)} نص آلي (جديد: {new}، بلا ترجمة بعد: {len(seen) - new})")
