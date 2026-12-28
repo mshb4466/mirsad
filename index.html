@@ -788,11 +788,11 @@ svg.hov .pk-l, svg.hov .pk-c { opacity: .15; }
 #tab-glance .gtv { flex: 1; min-width: 0; overflow: hidden; display: flex; align-items: center; }
 #tab-glance .gtt { display: flex; gap: 28px; padding-inline: 14px; white-space: nowrap; width: max-content; }
 #tab-glance .gti { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; } #tab-glance .gti time { color: var(--muted); font-size: 12.5px; direction: ltr; font-variant-numeric: tabular-nums; } #tab-glance .gti .gd { width: 9px; height: 9px; border-radius: 50%; background: var(--ok); } #tab-glance .gti .gd.h { background: var(--crit); } #tab-glance .gti .gd.m { background: var(--warn); }
-@media (max-width: 899px) { #tab-glance .gtt { width: auto; } #tab-glance .gtv .gti:not(:first-child) { display: none; } #tab-glance .gtv { overflow: hidden; } #tab-glance .gti > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } #tab-glance .gtt { min-width: 0; } #tab-glance .gticker { margin-top: 0; } }
+@media (max-width: 599px) { #tab-glance .gtt { width: auto; } #tab-glance .gtv .gti:not(:first-child) { display: none; } #tab-glance .gtv { overflow: hidden; } #tab-glance .gti > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } #tab-glance .gtt { min-width: 0; } #tab-glance .gticker { margin-top: 0; } }
 #tab-glance .gtv .gti > span:last-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
 #tab-glance .gtl { flex: none; }
 #tab-glance .gmore { max-width: 100%; white-space: normal; }
-@media (max-width: 899px) { #tab-glance .gtt { max-width: 100%; } #tab-glance .gti { min-width: 0; max-width: 100%; } }
+@media (max-width: 599px) { #tab-glance .gtt { max-width: 100%; } #tab-glance .gti { min-width: 0; max-width: 100%; } }
 @media (max-width: 420px) { #tab-glance .gword { font-size: 38px; } #tab-glance .garrow { font-size: 32px; } }
 @media (max-width: 360px) {
   #tab-glance .gword { font-size: 28px; } #tab-glance .garrow { font-size: 24px; } #tab-glance .gdir { flex-wrap: wrap; gap: 6px; } #tab-glance .ghead { flex-wrap: wrap; gap: 2px 8px; }
@@ -807,12 +807,14 @@ svg.hov .pk-l, svg.hov .pk-c { opacity: .15; }
   #tab-glance .ghero { flex: 1; justify-content: space-around; padding: 22px 24px; } #tab-glance .gword { font-size: 64px; } #tab-glance .garrow { font-size: 54px; } #tab-glance .gv { font-size: 24px; } #tab-glance .gs { font-size: 15.5px; }
   #tab-glance .gdrv { flex: 1; display: flex; flex-direction: column; } #tab-glance .gdi { padding: 12px 14px; } #tab-glance .gdi .t b { font-size: 16.5px; }
   #tab-glance .gev { flex: none; }
-  #tab-glance .gtv:hover .gtt, #tab-glance .gtv:focus-within .gtt { animation-play-state: paused; }
-  #tab-glance .gtt.mv { animation: gtscroll var(--gdur, 40s) linear infinite; }
-  @keyframes gtscroll { from { transform: translateX(0); } to { transform: translateX(50%); } }
+}
+@media (min-width: 600px) {
+  #tab-glance .gtt.mv { animation: gtscroll var(--gdur, 40s) linear infinite; } @keyframes gtscroll { from { transform: translateX(0); } to { transform: translateX(50%); } }
   :root[dir="ltr"] #tab-glance .gtt.mv { animation-name: gtscrollL; } @keyframes gtscrollL { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 }
-@media (min-width: 900px) and (prefers-reduced-motion: reduce) { #tab-glance .gtt.mv { animation: none; } #tab-glance .gtv { overflow-x: auto; } }
+@media (min-width: 600px) and (hover: hover) { #tab-glance .gtv:hover .gtt { animation-play-state: paused; } }
+@media (min-width: 600px) and (max-width: 899px) { #tab-glance .gticker { position: sticky; bottom: calc(76px + env(safe-area-inset-bottom, 0px)); z-index: 5; box-shadow: 0 14px 0 var(--bg), 0 -4px 14px rgba(0,0,0,.10); } }
+@media (min-width: 600px) and (prefers-reduced-motion: reduce) { #tab-glance .gtt.mv { animation: none; } #tab-glance .gtv { overflow-x: auto; } }
 </style>
 <div class="tab" id="tab-glance">
     <section class="card hol" id="gHol" hidden role="status"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 19 24 7l18 12v3H6zM10 25h6v11h-6zM21 25h6v11h-6zM32 25h6v11h-6zM6 39h36v4H6z" fill="currentColor"/></svg><div><b></b><span></span></div></section>
