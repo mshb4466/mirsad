@@ -2,7 +2,7 @@
  "sources": {
   "prices": {
    "ok": true,
-   "at": "2026-12-28T21:01:51.012902+00:00",
+   "at": "2026-12-28T21:16:22.916001+00:00",
    "why": ""
   },
   "ez2": {
@@ -39,7 +39,7 @@
   },
   "calendar": {
    "ok": true,
-   "at": "2026-12-28T17:02:03.849157+00:00"
+   "at": "2026-12-28T21:16:22.916001+00:00"
   },
   "cot": {
    "ok": true,
@@ -63,40 +63,40 @@
   },
   "gamma_eurusd": {
    "ok": false,
-   "at": "2026-12-28T21:01:51.012902+00:00",
+   "at": "2026-12-28T21:16:22.916001+00:00",
    "why": "بيانات قديمة منذ 2026-11-23"
   },
   "news_nq": {
    "ok": true,
-   "at": "2026-12-28T19:46:18.026000+00:00"
+   "at": "2026-12-28T21:16:22.916001+00:00"
   },
   "news_gold": {
    "ok": true,
-   "at": "2026-12-28T19:46:18.026000+00:00"
+   "at": "2026-12-28T21:16:22.916001+00:00"
   },
   "news_oil": {
    "ok": true,
-   "at": "2026-12-28T19:46:18.026000+00:00"
+   "at": "2026-12-28T21:16:22.916001+00:00"
   },
   "news_btc": {
    "ok": true,
-   "at": "2026-12-28T19:46:18.026000+00:00"
+   "at": "2026-12-28T21:16:22.916001+00:00"
   },
   "news_eurusd": {
    "ok": true,
-   "at": "2026-12-28T19:46:18.026000+00:00"
+   "at": "2026-12-28T21:16:22.916001+00:00"
   },
   "news_eurjpy": {
    "ok": true,
-   "at": "2026-12-28T19:46:18.026000+00:00"
+   "at": "2026-12-28T21:16:22.916001+00:00"
   },
   "news_eurgbp": {
    "ok": true,
-   "at": "2026-12-28T19:46:18.026000+00:00"
+   "at": "2026-12-28T21:16:22.916001+00:00"
   },
   "news_eurnzd": {
    "ok": true,
-   "at": "2026-12-28T19:46:18.026000+00:00"
+   "at": "2026-12-28T21:16:22.916001+00:00"
   },
   "earnings": {
    "ok": true,
@@ -104,7 +104,7 @@
   },
   "hourly": {
    "ok": true,
-   "at": "2026-12-28T21:01:51.012902+00:00"
+   "at": "2026-12-28T21:16:22.916001+00:00"
   }
  },
  "cache": {
@@ -1980,7 +1980,7 @@
    "v": 4.1222244142673694e-05
   },
   "calendar": {
-   "at": "2026-12-28T17:02:03.849157+00:00",
+   "at": "2026-12-28T21:16:22.916001+00:00",
    "v": [
     {
      "c": "NZD",
@@ -2217,12 +2217,22 @@
    ]
   },
   "news_nq": {
-   "at": "2026-12-28T19:46:18.026000+00:00",
+   "at": "2026-12-28T21:16:22.916001+00:00",
    "v": {
     "data": {
      "main": {
       "label": "ناسداك والتقنية",
       "items": [
+       {
+        "t": "2026-12-28T21:00:00+00:00",
+        "title": "Stocks Retreat on China Chip Curbs and Cuba Airstrike",
+        "src": "Nasdaq"
+       },
+       {
+        "t": "2026-12-28T19:03:14+00:00",
+        "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+        "src": "The New York Times"
+       },
        {
         "t": "2026-12-28T18:20:00+00:00",
         "title": "Prediction: Here's What a $10,000 Investment in Nvidia Made Now Will Be Worth by the End of 2027 in a Best-Case and Worst-Case Scenario",
@@ -2237,16 +2247,6 @@
         "t": "2026-12-28T15:03:48+00:00",
         "title": "Elon Musk is getting the Nvidia treatment that most companies can only dream of",
         "src": "Yahoo Finance"
-       },
-       {
-        "t": "2026-12-28T14:20:00+00:00",
-        "title": "Not Nvidia. Not Broadcom. This Is the AI Chip Stock I Would Buy and Hold for the Next 10 Years",
-        "src": "Nasdaq"
-       },
-       {
-        "t": "2026-12-28T14:17:03+00:00",
-        "title": "Nvidia stock price in 2030: What a $1,000 investment could be worth",
-        "src": "Yahoo Finance"
        }
       ]
      },
@@ -2254,14 +2254,14 @@
       "label": "الفدرالي",
       "items": [
        {
+        "t": "2026-12-28T20:59:00+00:00",
+        "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+        "src": "MarketWatch"
+       },
+       {
         "t": "2026-12-28T19:10:38+00:00",
         "title": "Trump demands lower rates, says the Fed – not China or Russia – is the country’s ‘most dangerous enemy’",
         "src": "Deseret News"
-       },
-       {
-        "t": "2026-12-28T19:04:48+00:00",
-        "title": "WTOP Explains: Fed rate hike will hit those with credit card debt hardest – WTOP News",
-        "src": "WTOP News"
        },
        {
         "t": "2026-12-28T18:29:23+00:00",
@@ -2276,44 +2276,14 @@
       ]
      }
     },
-    "at": "2026-12-28T19:46:18.026000+00:00",
+    "at": "2026-12-28T21:16:22.916001+00:00",
     "failed": []
    }
   },
   "news_gold": {
-   "at": "2026-12-28T19:46:18.026000+00:00",
+   "at": "2026-12-28T21:16:22.916001+00:00",
    "v": {
     "data": {
-     "main": {
-      "label": "الذهب",
-      "items": [
-       {
-        "t": "2026-12-28T19:38:00+00:00",
-        "title": "Gold prices on track for worst year in over a decade — here’s where they could go in 2027",
-        "src": "New York Post"
-       },
-       {
-        "t": "2026-12-28T19:21:34+00:00",
-        "title": "Form D/A C3 Bullion, Inc.",
-        "src": "StreetInsider"
-       },
-       {
-        "t": "2026-12-28T18:04:45+00:00",
-        "title": "Firm dollar and Fed rate hike bets pressure gold prices",
-        "src": "Mining.com"
-       },
-       {
-        "t": "2026-12-28T17:40:00+00:00",
-        "title": "TUC Concerns, 20 Banks Cleared for Forex Trade, Gold Prices Set to Surge | 28-12-2026",
-        "src": "Modern Ghana"
-       },
-       {
-        "t": "2026-12-28T15:27:37+00:00",
-        "title": "Crude oil, gold prices fall in early US trade amid geopolitical tensions following US strike on Cuba",
-        "src": "The Tribune"
-       }
-      ]
-     },
      "cb": {
       "label": "مشتريات البنوك المركزية",
       "items": [
@@ -2335,41 +2305,43 @@
       ]
      }
     },
-    "at": "2026-12-28T19:46:18.026000+00:00",
-    "failed": []
+    "at": "2026-12-28T21:16:22.916001+00:00",
+    "failed": [
+     "الذهب"
+    ]
    }
   },
   "news_oil": {
-   "at": "2026-12-28T19:46:18.026000+00:00",
+   "at": "2026-12-28T21:16:22.916001+00:00",
    "v": {
     "data": {
      "main": {
       "label": "النفط",
       "items": [
        {
+        "t": "2026-12-28T20:40:17+00:00",
+        "title": "Oil prices settle lower, shaking off US strike on Cuba",
+        "src": "Reuters"
+       },
+       {
+        "t": "2026-12-28T19:32:00+00:00",
+        "title": "Crude Oil Prices Pull Back Sharply After Overnight Surge",
+        "src": "Nasdaq"
+       },
+       {
         "t": "2026-12-28T19:30:00+00:00",
         "title": "U.S. Goods Trade Deficit Hits Record as Gulf Coast Crude Exports Slump",
         "src": "Crude Oil Prices Today | OilPrice.com"
        },
        {
+        "t": "2026-12-28T18:27:26+00:00",
+        "title": "Efficient separation of pyridine compounds from coal-based crude phenol via acidic deep eutectic solvents",
+        "src": "EurekAlert!"
+       },
+       {
         "t": "2026-12-28T18:22:00+00:00",
         "title": "Brent Vigen's first CSU football staff brings big Montana State flavor",
         "src": "The Coloradoan"
-       },
-       {
-        "t": "2026-12-28T17:33:29+00:00",
-        "title": "Maine heating oil prices continue to fall below $5 per gallon",
-        "src": "WABI"
-       },
-       {
-        "t": "2026-12-28T17:24:42+00:00",
-        "title": "Oil prices edge lower, shaking off US strike on Cuba",
-        "src": "Reuters"
-       },
-       {
-        "t": "2026-12-28T17:21:00+00:00",
-        "title": "Cuba Strike, Chip Bill Send Nasdaq Lower",
-        "src": "WSJ"
        }
       ]
      },
@@ -2377,7 +2349,12 @@
       "label": "أوبك والإمدادات",
       "items": [
        {
-        "t": "2026-12-28T19:39:25+00:00",
+        "t": "2026-12-28T20:01:00+00:00",
+        "title": "First the Strait of Hormuz, now Straits of Florida: Cuba strike highlights another energy chokepoint",
+        "src": "Fortune"
+       },
+       {
+        "t": "2026-12-28T19:38:38+00:00",
         "title": "Iraq transfers oil shipping risks to buyers amid Hormuz disruptions",
         "src": "Oil & Gas 360"
        },
@@ -2390,34 +2367,29 @@
         "t": "2026-12-28T18:36:56+00:00",
         "title": "Oil shrugs off Cuba strikes despite risk of Hormuz replay",
         "src": "Al-Monitor"
-       },
-       {
-        "t": "2026-12-28T17:46:49+00:00",
-        "title": "Tanker struck by projectile while leaving Strait of Hormuz",
-        "src": "Middle East Online"
        }
       ]
      }
     },
-    "at": "2026-12-28T19:46:18.026000+00:00",
+    "at": "2026-12-28T21:16:22.916001+00:00",
     "failed": []
    }
   },
   "news_btc": {
-   "at": "2026-12-28T19:46:18.026000+00:00",
+   "at": "2026-12-28T21:16:22.916001+00:00",
    "v": {
     "data": {
      "main": {
       "label": "البيتكوين",
       "items": [
        {
-        "t": "2026-12-28T19:03:24+00:00",
-        "title": "BTC price at 3 PM EST on Dec 28, 2026",
+        "t": "2026-12-28T21:03:44+00:00",
+        "title": "BTC price range on Dec 29, 2026 at 5pm EST Prediction Market",
         "src": "Robinhood"
        },
        {
-        "t": "2026-12-28T19:03:23+00:00",
-        "title": "BTC price range on Dec 28, 2026 at 3pm EST Crypto Prediction Market",
+        "t": "2026-12-28T21:03:44+00:00",
+        "title": "BTC price at 5 PM EST on Dec 29, 2026",
         "src": "Robinhood"
        },
        {
@@ -2458,12 +2430,12 @@
       ]
      }
     },
-    "at": "2026-12-28T19:46:18.026000+00:00",
+    "at": "2026-12-28T21:16:22.916001+00:00",
     "failed": []
    }
   },
   "news_eurusd": {
-   "at": "2026-12-28T19:46:18.026000+00:00",
+   "at": "2026-12-28T21:16:22.916001+00:00",
    "v": {
     "data": {
      "main": {
@@ -2480,14 +2452,14 @@
         "src": "CubaHeadlines"
        },
        {
+        "t": "2026-12-28T11:51:11+00:00",
+        "title": "Rubel down against US dollar, euro, yuan at BCSE",
+        "src": "Позірк"
+       },
+       {
         "t": "2026-12-28T09:24:23+00:00",
         "title": "EURUSD: Euro Heads for Worst Year Since 2015 as King Dollar Reigns. Can 2027 Turn the Tide?",
         "src": "TradingView"
-       },
-       {
-        "t": "2026-12-28T08:48:29+00:00",
-        "title": "Ukraine’s Central Bank to Switch Official Hryvnia Exchange Rate from Dollar to Euro Starting in 2027",
-        "src": "Inkorr"
        }
       ]
      },
@@ -2517,20 +2489,25 @@
       ]
      }
     },
-    "at": "2026-12-28T19:46:18.026000+00:00",
+    "at": "2026-12-28T21:16:22.916001+00:00",
     "failed": []
    }
   },
   "news_eurjpy": {
-   "at": "2026-12-28T19:46:18.026000+00:00",
+   "at": "2026-12-28T21:16:22.916001+00:00",
    "v": {
     "data": {
      "main": {
       "label": "الين وبنك اليابان",
       "items": [
        {
+        "t": "2026-12-28T20:18:02+00:00",
+        "title": "Dollar climbs on chip curbs, Cuba strikes",
+        "src": "Reuters"
+       },
+       {
         "t": "2026-12-28T19:30:00+00:00",
-        "title": "Yen Nears Summer Low Amid Intervention Watch",
+        "title": "Yen Nears Summer Low as Traders Brace for Intervention in Thin Holiday Trading",
         "src": "Briefs Finance"
        },
        {
@@ -2547,11 +2524,6 @@
         "t": "2026-12-28T16:54:02+00:00",
         "title": "Yen Slides to Weakest Since July in Thin Holiday Trading",
         "src": "Bloomberg.com"
-       },
-       {
-        "t": "2026-12-28T15:37:00+00:00",
-        "title": "Yen Drops to 162.78 After U.S. Airstrike",
-        "src": "Briefs Finance"
        }
       ]
      },
@@ -2581,12 +2553,12 @@
       ]
      }
     },
-    "at": "2026-12-28T19:46:18.026000+00:00",
+    "at": "2026-12-28T21:16:22.916001+00:00",
     "failed": []
    }
   },
   "news_eurgbp": {
-   "at": "2026-12-28T19:46:18.026000+00:00",
+   "at": "2026-12-28T21:16:22.916001+00:00",
    "v": {
     "data": {
      "main": {
@@ -2618,39 +2590,16 @@
         "src": "CurrencyNews.co.uk"
        }
       ]
-     },
-     "central": {
-      "label": "البنك المركزي الأوروبي",
-      "items": [
-       {
-        "t": "2026-12-28T19:12:16+00:00",
-        "title": "ECB Interest Rates: February 2027 Odds & Prediction Market Analysis",
-        "src": "CryptoSlate"
-       },
-       {
-        "t": "2026-12-28T16:03:11+00:00",
-        "title": "Euro zone yields retreat as market digests Cuba attacks",
-        "src": "marketscreener.com"
-       },
-       {
-        "t": "2026-12-28T14:33:21+00:00",
-        "title": "Euro zone yields tick up, all eyes on fallout from US strikes on Cuba",
-        "src": "The Standard (HK)"
-       },
-       {
-        "t": "2026-12-28T14:12:18+00:00",
-        "title": "Euro struggles near 21-month lows ahead of year-end",
-        "src": "FXStreet"
-       }
-      ]
      }
     },
-    "at": "2026-12-28T19:46:18.026000+00:00",
-    "failed": []
+    "at": "2026-12-28T21:16:22.916001+00:00",
+    "failed": [
+     "البنك المركزي الأوروبي"
+    ]
    }
   },
   "news_eurnzd": {
-   "at": "2026-12-28T19:46:18.026000+00:00",
+   "at": "2026-12-28T21:16:22.916001+00:00",
    "v": {
     "data": {
      "main": {
@@ -2677,8 +2626,8 @@
         "src": "Mena FN"
        },
        {
-        "t": "2026-12-27T03:19:53+00:00",
-        "title": "Convert 1 NZD (New Zealand Dollar) to BTC (Bitcoin)",
+        "t": "2026-12-27T02:49:14+00:00",
+        "title": "Convert 1 USDC (USD Coin) to NZD (New Zealand Dollar)",
         "src": "Bybit"
        }
       ]
@@ -2709,7 +2658,7 @@
       ]
      }
     },
-    "at": "2026-12-28T19:46:18.026000+00:00",
+    "at": "2026-12-28T21:16:22.916001+00:00",
     "failed": []
    }
   },
@@ -4689,7 +4638,7 @@
    {
     "d": "2026-12-28",
     "k": "neutral",
-    "s": 0.02
+    "s": 0.03
    }
   ],
   "eurusd": [
@@ -4713,7 +4662,7 @@
    {
     "d": "2026-12-28",
     "k": "neutral",
-    "s": 0.12
+    "s": 0.13
    }
   ],
   "eurgbp": [
@@ -4732,7 +4681,7 @@
    {
     "d": "2026-12-28",
     "k": "pressure",
-    "s": -0.32
+    "s": -0.33
    }
   ]
  }
