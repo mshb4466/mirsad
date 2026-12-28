@@ -2,7 +2,7 @@
  "sources": {
   "prices": {
    "ok": true,
-   "at": "2026-12-28T09:46:13.544536+00:00",
+   "at": "2026-12-28T10:01:34.330857+00:00",
    "why": ""
   },
   "ez2": {
@@ -63,7 +63,7 @@
   },
   "gamma_eurusd": {
    "ok": false,
-   "at": "2026-12-28T09:46:13.544536+00:00",
+   "at": "2026-12-28T10:01:34.330857+00:00",
    "why": "بيانات قديمة منذ 2026-11-23"
   },
   "news_nq": {
@@ -72,11 +72,11 @@
   },
   "news_gold": {
    "ok": true,
-   "at": "2026-12-28T08:16:22.468086+00:00"
+   "at": "2026-12-28T10:01:34.330857+00:00"
   },
   "news_oil": {
    "ok": true,
-   "at": "2026-12-28T08:16:22.468086+00:00"
+   "at": "2026-12-28T10:01:34.330857+00:00"
   },
   "news_btc": {
    "ok": true,
@@ -104,7 +104,7 @@
   },
   "hourly": {
    "ok": true,
-   "at": "2026-12-28T09:46:13.544536+00:00"
+   "at": "2026-12-28T10:01:34.330857+00:00"
   }
  },
  "cache": {
@@ -2273,39 +2273,9 @@
    }
   },
   "news_gold": {
-   "at": "2026-12-28T08:16:22.468086+00:00",
+   "at": "2026-12-28T10:01:34.330857+00:00",
    "v": {
     "data": {
-     "main": {
-      "label": "الذهب",
-      "items": [
-       {
-        "t": "2026-12-28T07:36:18+00:00",
-        "title": "Will Gold Prices Rise Or Fall Ahead Of New Year? Should You Buy Now Or Wait? Here's What To Watch",
-        "src": "News18"
-       },
-       {
-        "t": "2026-12-28T07:08:00+00:00",
-        "title": "News by CNBC TV18 on TradingView, 2026-12-28 — cnbctv:929d41b0e094b:0",
-        "src": "TradingView"
-       },
-       {
-        "t": "2026-12-28T07:05:35+00:00",
-        "title": "Gold prices fall to JD74 per gram in local market",
-        "src": "Ammon News"
-       },
-       {
-        "t": "2026-12-28T06:35:00+00:00",
-        "title": "Gold Slips as Dollar Strength, January Fed Rate-Hike Bets Weigh on Bullion",
-        "src": "BigGo Finance"
-       },
-       {
-        "t": "2026-12-28T06:06:19+00:00",
-        "title": "Gold drops 1% as Fed rate-hike bets, firm dollar weigh",
-        "src": "Reuters"
-       }
-      ]
-     },
      "cb": {
       "label": "مشتريات البنوك المركزية",
       "items": [
@@ -2327,47 +2297,59 @@
       ]
      }
     },
-    "at": "2026-12-28T08:16:22.468086+00:00",
-    "failed": []
+    "at": "2026-12-28T10:01:34.330857+00:00",
+    "failed": [
+     "الذهب"
+    ]
    }
   },
   "news_oil": {
-   "at": "2026-12-28T08:16:22.468086+00:00",
+   "at": "2026-12-28T10:01:34.330857+00:00",
    "v": {
     "data": {
      "main": {
       "label": "النفط",
       "items": [
        {
+        "t": "2026-12-28T08:21:21+00:00",
+        "title": "Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down",
+        "src": "ABC News - Breaking News, Latest News and Videos"
+       },
+       {
+        "t": "2026-12-28T08:07:28+00:00",
+        "title": "Brent crude oil price on Dec 28, 2026 at 5:00 PM EST",
+        "src": "Robinhood"
+       },
+       {
         "t": "2026-12-28T07:58:30+00:00",
         "title": "Brent falls to $90.67 as US-Iran talks loom",
         "src": "grafa.com"
        },
        {
-        "t": "2026-12-28T05:55:00+00:00",
-        "title": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
-        "src": "Crude Oil Prices Today | OilPrice.com"
-       },
-       {
-        "t": "2026-12-28T05:32:54+00:00",
+        "t": "2026-12-28T07:40:03+00:00",
         "title": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks",
         "src": "Reuters"
        },
        {
-        "t": "2026-12-28T05:22:08+00:00",
-        "title": "Oil Price (WTI) on Dec 29, 2026",
-        "src": "Robinhood"
-       },
-       {
-        "t": "2026-12-28T05:13:40+00:00",
-        "title": "Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down",
-        "src": "News4JAX"
+        "t": "2026-12-28T05:55:00+00:00",
+        "title": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
+        "src": "Crude Oil Prices Today | OilPrice.com"
        }
       ]
      },
      "opec": {
       "label": "أوبك والإمدادات",
       "items": [
+       {
+        "t": "2026-12-28T09:05:00+00:00",
+        "title": "OPEC Monthly Oil Market Report, December 2026",
+        "src": "Seeking Alpha"
+       },
+       {
+        "t": "2026-12-28T08:50:25+00:00",
+        "title": "Iraq Shifts the Risks of Hormuz Oil Shipments to Buyers",
+        "src": "Crude Oil Prices Today | OilPrice.com"
+       },
        {
         "t": "2026-12-28T07:10:41+00:00",
         "title": "Strait of Hormuz: Iran Claims Three More Tankers Caught Fire After Hitting Naval Mines",
@@ -2377,21 +2359,11 @@
         "t": "2026-12-28T06:48:26+00:00",
         "title": "Three More Tankers Strike Mines in Strait of Hormuz",
         "src": "Tasnim"
-       },
-       {
-        "t": "2026-12-28T04:23:24+00:00",
-        "title": "Tanker Struck by Unknown Projectile While Transiting Strait of Hormuz: UKMTO",
-        "src": "Ship & Bunker"
-       },
-       {
-        "t": "2026-12-28T03:47:29+00:00",
-        "title": "Iranian army says it downed US drone near Strait of Hormuz",
-        "src": "A News"
        }
       ]
      }
     },
-    "at": "2026-12-28T08:16:22.468086+00:00",
+    "at": "2026-12-28T10:01:34.330857+00:00",
     "failed": []
    }
   },
@@ -4623,7 +4595,7 @@
    {
     "d": "2026-12-28",
     "k": "neutral",
-    "s": 0.24
+    "s": 0.23
    }
   ],
   "btc": [
@@ -4678,7 +4650,7 @@
    {
     "d": "2026-12-28",
     "k": "neutral",
-    "s": -0.04
+    "s": -0.03
    }
   ]
  }
