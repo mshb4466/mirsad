@@ -2,7 +2,7 @@
  "sources": {
   "prices": {
    "ok": true,
-   "at": "2026-12-28T13:02:02.663929+00:00",
+   "at": "2026-12-28T13:21:07.689373+00:00",
    "why": ""
   },
   "ez2": {
@@ -63,21 +63,20 @@
   },
   "gamma_eurusd": {
    "ok": false,
-   "at": "2026-12-28T13:02:02.663929+00:00",
+   "at": "2026-12-28T13:21:07.689373+00:00",
    "why": "بيانات قديمة منذ 2026-11-23"
   },
   "news_nq": {
-   "ok": false,
-   "at": "2026-12-28T13:02:02.663929+00:00",
-   "why": "ValueError: لا أخبار"
+   "ok": true,
+   "at": "2026-12-28T13:21:07.689373+00:00"
   },
   "news_gold": {
    "ok": true,
-   "at": "2026-12-28T11:46:21.831313+00:00"
+   "at": "2026-12-28T13:21:07.689373+00:00"
   },
   "news_oil": {
    "ok": true,
-   "at": "2026-12-28T11:46:21.831313+00:00"
+   "at": "2026-12-28T13:21:07.689373+00:00"
   },
   "news_btc": {
    "ok": true,
@@ -105,7 +104,7 @@
   },
   "hourly": {
    "ok": true,
-   "at": "2026-12-28T13:02:02.663929+00:00"
+   "at": "2026-12-28T13:21:07.689373+00:00"
   }
  },
  "cache": {
@@ -2210,12 +2209,17 @@
    ]
   },
   "news_nq": {
-   "at": "2026-12-28T11:31:17.877342+00:00",
+   "at": "2026-12-28T13:21:07.689373+00:00",
    "v": {
     "data": {
      "main": {
       "label": "ناسداك والتقنية",
       "items": [
+       {
+        "t": "2026-12-28T10:56:26+00:00",
+        "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+        "src": "Reuters"
+       },
        {
         "t": "2026-12-28T06:31:56+00:00",
         "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
@@ -2235,117 +2239,127 @@
         "t": "2026-12-28T00:17:00+00:00",
         "title": "Is Nvidia (NVDA) $12.93 Billion AI Deal About To Redraw Open Source AI?",
         "src": "Yahoo Finance"
+       }
+      ]
+     },
+     "fed": {
+      "label": "الفدرالي",
+      "items": [
+       {
+        "t": "2026-12-28T12:22:09+00:00",
+        "title": "Firm dollar and Fed rate hike bets pressure gold",
+        "src": "Reuters"
        },
        {
-        "t": "2026-12-27T20:15:01+00:00",
-        "title": "Prediction: $5,000 Invested in Nvidia Will Be Worth This Much by 2030",
-        "src": "The Motley Fool"
+        "t": "2026-12-28T10:23:28+00:00",
+        "title": "Gold Weekly Forecast: Fed Rate Hike Bets Fuel Year-End Selloff",
+        "src": "FXEmpire"
+       },
+       {
+        "t": "2026-12-28T08:02:19+00:00",
+        "title": "Claude AI's viral 2027 forecast puts odds on Fed rate hikes, Amazon layoffs and OpenAI IPO (ANT)",
+        "src": "Seeking Alpha"
+       },
+       {
+        "t": "2026-12-28T05:55:35+00:00",
+        "title": "Gold slips as firm dollar, Fed rate-hike bets weigh",
+        "src": "CNBC"
        }
       ]
      }
     },
-    "at": "2026-12-28T11:31:17.877342+00:00",
-    "failed": [
-     "الفدرالي"
-    ]
+    "at": "2026-12-28T13:21:07.689373+00:00",
+    "failed": []
    }
   },
   "news_gold": {
-   "at": "2026-12-28T11:46:21.831313+00:00",
+   "at": "2026-12-28T13:21:07.689373+00:00",
    "v": {
     "data": {
      "main": {
       "label": "الذهب",
       "items": [
        {
-        "t": "2026-12-28T10:09:14+00:00",
-        "title": "Gold Rate Today In Patna: Check 24K, 22K, 18K Prices In Bihar Cities",
-        "src": "NDTV Profit"
+        "t": "2026-12-28T13:06:25+00:00",
+        "title": "Gold prices fall Rs 1,500 to one-week low of Rs 1.27 lakh; silver declines Rs 1,000",
+        "src": "The Pioneer"
        },
        {
-        "t": "2026-12-28T09:14:17+00:00",
-        "title": "Shafaq News..Gold prices fall in Baghdad and Erbil",
-        "src": "شفق نيوز"
+        "t": "2026-12-28T12:41:50+00:00",
+        "title": "Gold prices drop below $3,600, heading for worst year since 2013",
+        "src": "Latest news from Azerbaijan"
        },
        {
-        "t": "2026-12-28T08:17:07+00:00",
-        "title": "EXPLAINED | Gold Prices Are Heading for Their Worst Year Since 2013. Why Has the Fall Been Smaller in India?",
-        "src": "Open Magazine"
+        "t": "2026-12-28T12:30:09+00:00",
+        "title": "How to sell $300,000 in gifted gold bullion in Canada without losing thousands to fees, taxes and bad timing",
+        "src": "Money.ca"
        },
        {
-        "t": "2026-12-28T07:36:18+00:00",
-        "title": "Will Gold Prices Rise Or Fall Ahead Of New Year? Should You Buy Now Or Wait? Here's What To Watch",
-        "src": "News18"
+        "t": "2026-12-28T12:22:09+00:00",
+        "title": "Firm dollar and Fed rate hike bets pressure gold",
+        "src": "Reuters"
        },
        {
-        "t": "2026-12-28T07:08:00+00:00",
-        "title": "News by CNBC TV18 on TradingView, 2026-12-28 — cnbctv:929d41b0e094b:0",
-        "src": "TradingView"
-       }
-      ]
-     },
-     "cb": {
-      "label": "مشتريات البنوك المركزية",
-      "items": [
-       {
-        "t": "2026-12-28T10:37:17+00:00",
-        "title": "Gold may return to Armenia’s international reserves after 23 years",
-        "src": "ArmBanks.am"
-       },
-       {
-        "t": "2026-12-28T05:01:11+00:00",
-        "title": "The Gold Market's Invisible Buyer",
-        "src": "The Dark Side Of The Boom"
-       },
-       {
-        "t": "2026-12-28T02:58:09+00:00",
-        "title": "Gold 2027 outlook: can XAU/USD regain its shine?",
-        "src": "www.stonex.com"
+        "t": "2026-12-28T10:40:01+00:00",
+        "title": "Gold - Miners Fall As Bullion Prices Slip On Firm Dollar, Fed Rate Hike Bets",
+        "src": "eFXdata"
        }
       ]
      }
     },
-    "at": "2026-12-28T11:46:21.831313+00:00",
-    "failed": []
+    "at": "2026-12-28T13:21:07.689373+00:00",
+    "failed": [
+     "مشتريات البنوك المركزية"
+    ]
    }
   },
   "news_oil": {
-   "at": "2026-12-28T11:46:21.831313+00:00",
+   "at": "2026-12-28T13:21:07.689373+00:00",
    "v": {
     "data": {
      "main": {
       "label": "النفط",
       "items": [
        {
+        "t": "2026-12-28T12:00:00+00:00",
+        "title": "Oil Prices Rise After Trump Says U.S. Launched Strike on Cuba",
+        "src": "WSJ"
+       },
+       {
+        "t": "2026-12-28T11:26:00+00:00",
+        "title": "Oil Prices Stabilize After U.S. Strikes on Cuba as Prospects for Iran Talks Offset Middle East Supply Risks",
+        "src": "EnergyNow.com"
+       },
+       {
         "t": "2026-12-28T11:21:04+00:00",
         "title": "Oil futures stabilise after spike from US strike on Cuba",
         "src": "Reuters"
        },
        {
+        "t": "2026-12-28T11:17:50+00:00",
+        "title": "Oil futures stabilize after spike following U.S. strike on Cuba",
+        "src": "CNBC"
+       },
+       {
         "t": "2026-12-28T10:42:00+00:00",
         "title": "Oil Prices Shrug Off Cuba Strikes",
         "src": "Rigzone"
-       },
-       {
-        "t": "2026-12-28T10:22:55+00:00",
-        "title": "Brent crude oil price on Dec 29, 2026 at 5:00 PM EST",
-        "src": "Robinhood"
-       },
-       {
-        "t": "2026-12-28T09:16:00+00:00",
-        "title": "Oil Rises After Trump Says U.S. Struck Cuba",
-        "src": "WSJ"
-       },
-       {
-        "t": "2026-12-28T08:21:21+00:00",
-        "title": "Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down",
-        "src": "ABC News - Breaking News, Latest News and Videos"
        }
       ]
      },
      "opec": {
       "label": "أوبك والإمدادات",
       "items": [
+       {
+        "t": "2026-12-28T13:00:00+00:00",
+        "title": "Two oil tankers explode near Oman on Strait of Hormuz: IRGC",
+        "src": "Middle East Eye"
+       },
+       {
+        "t": "2026-12-28T12:59:43+00:00",
+        "title": "Tankers Catch Fire in Strait of Hormuz: IRGC Navy",
+        "src": "Tasnim"
+       },
        {
         "t": "2026-12-28T09:05:00+00:00",
         "title": "OPEC Monthly Oil Market Report, December 2026",
@@ -2355,21 +2369,11 @@
         "t": "2026-12-28T08:50:25+00:00",
         "title": "Iraq Shifts the Risks of Hormuz Oil Shipments to Buyers",
         "src": "Crude Oil Prices Today | OilPrice.com"
-       },
-       {
-        "t": "2026-12-28T07:10:41+00:00",
-        "title": "Strait of Hormuz: Iran Claims Three More Tankers Caught Fire After Hitting Naval Mines",
-        "src": "Open Magazine"
-       },
-       {
-        "t": "2026-12-28T06:48:26+00:00",
-        "title": "Three More Tankers Strike Mines in Strait of Hormuz",
-        "src": "Tasnim"
        }
       ]
      }
     },
-    "at": "2026-12-28T11:46:21.831313+00:00",
+    "at": "2026-12-28T13:21:07.689373+00:00",
     "failed": []
    }
   },
@@ -4631,7 +4635,7 @@
    {
     "d": "2026-12-28",
     "k": "neutral",
-    "s": -0.07
+    "s": -0.06
    }
   ],
   "eurusd": [
@@ -4643,7 +4647,7 @@
    {
     "d": "2026-12-28",
     "k": "neutral",
-    "s": -0.18
+    "s": -0.19
    }
   ],
   "eurjpy": [
@@ -4655,7 +4659,7 @@
    {
     "d": "2026-12-28",
     "k": "neutral",
-    "s": 0.15
+    "s": 0.16
    }
   ],
   "eurgbp": [
@@ -4674,7 +4678,7 @@
    {
     "d": "2026-12-28",
     "k": "neutral",
-    "s": -0.03
+    "s": -0.04
    }
   ]
  }
