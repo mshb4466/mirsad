@@ -410,19 +410,19 @@
       "name": "ES",
       "short": "ES",
       "w": 180,
-      "v": 0.2,
+      "v": 0.16,
       "th": 0.8,
-      "ratio": 0.25,
-      "val": "+0.20%",
+      "ratio": 0.2,
+      "val": "+0.16%",
       "thr": "±0.8%",
-      "c15": "+0.01%",
-      "c60": "+0.10%",
-      "c180": "+0.20%",
+      "c15": "+0.03%",
+      "c60": "+0.00%",
+      "c180": "+0.16%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "bull",
-      "eff": 0.37,
-      "z": 0.8,
+      "eff": 0.02,
+      "z": 0.0,
       "volx": 0.6
     },
     {
@@ -435,14 +435,14 @@
       "ratio": 0.29,
       "val": "+0.29%",
       "thr": "±1%",
-      "c15": "+0.02%",
-      "c60": "+0.11%",
+      "c15": "+0.04%",
+      "c60": "-0.02%",
       "c180": "+0.29%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "bull",
-      "eff": 0.26,
-      "z": 0.5,
+      "eff": 0.05,
+      "z": 0.1,
       "volx": 0.6
     },
     {
@@ -450,40 +450,40 @@
       "name": "VIX",
       "short": "VIX",
       "w": 180,
-      "v": -2.68,
+      "v": -2.45,
       "th": 14.0,
-      "ratio": 0.19,
-      "val": "-2.68%",
+      "ratio": 0.17,
+      "val": "-2.45%",
       "thr": "±14%",
-      "c15": "-0.32%",
-      "c60": "-1.20%",
-      "c180": "-2.68%",
+      "c15": "-0.26%",
+      "c60": "-1.08%",
+      "c180": "-2.45%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.46,
-      "z": 1.0,
+      "eff": 0.63,
+      "z": 0.9,
       "volx": null
     },
     {
       "key": "oil",
       "name": "النفط",
       "short": "نفط",
-      "w": 180,
-      "v": 0.81,
-      "th": 2.4,
-      "ratio": 0.34,
-      "val": "+0.81%",
-      "thr": "±2.4%",
-      "c15": "+0.24%",
-      "c60": "+0.17%",
-      "c180": "+0.81%",
+      "w": 60,
+      "v": 0.7,
+      "th": 1.3,
+      "ratio": 0.54,
+      "val": "+0.70%",
+      "thr": "±1.3%",
+      "c15": "+0.15%",
+      "c60": "+0.70%",
+      "c180": "+0.94%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.15,
-      "z": 0.3,
-      "volx": 0.3
+      "eff": 0.62,
+      "z": 1.3,
+      "volx": 0.2
     },
     {
       "key": "gold",
@@ -492,37 +492,37 @@
       "w": 15,
       "v": 0.04,
       "th": 0.45,
-      "ratio": 0.09,
+      "ratio": 0.08,
       "val": "+0.04%",
       "thr": "±0.45%",
       "c15": "+0.04%",
-      "c60": "+0.04%",
+      "c60": "+0.00%",
       "c180": "+0.06%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.09,
-      "z": 0.1,
+      "eff": 0.01,
+      "z": 0.0,
       "volx": 0.4
     },
     {
       "key": "dxy",
       "name": "الدولار DXY",
       "short": "دولار",
-      "w": 15,
-      "v": 0.01,
-      "th": 0.18,
-      "ratio": 0.07,
-      "val": "+0.01%",
-      "thr": "±0.18%",
-      "c15": "+0.01%",
-      "c60": "-0.01%",
-      "c180": "-0.03%",
+      "w": 180,
+      "v": -0.04,
+      "th": 0.5,
+      "ratio": 0.08,
+      "val": "-0.04%",
+      "thr": "±0.5%",
+      "c15": "-0.01%",
+      "c60": "+0.02%",
+      "c180": "-0.04%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.11,
-      "z": 0.2,
+      "eff": 0.2,
+      "z": 0.3,
       "volx": null
     },
     {
@@ -530,19 +530,19 @@
       "name": "الدولار/الين",
       "short": "ين",
       "w": 60,
-      "v": 0.07,
+      "v": 0.06,
       "th": 0.4,
-      "ratio": 0.17,
-      "val": "+0.07%",
+      "ratio": 0.14,
+      "val": "+0.06%",
       "thr": "±0.4%",
       "c15": "+0.02%",
-      "c60": "+0.07%",
-      "c180": "+0.01%",
+      "c60": "+0.06%",
+      "c180": "+0.02%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.55,
-      "z": 1.0,
+      "eff": 0.75,
+      "z": 0.9,
       "volx": null
     },
     {
@@ -609,81 +609,81 @@
       "key": "hyg",
       "name": "سندات عالية العائد HYG",
       "short": "HYG",
-      "w": 180,
-      "v": -0.01,
-      "th": 0.45,
-      "ratio": 0.01,
-      "val": "-0.01%",
-      "thr": "±0.45%",
-      "c15": "+0.00%",
-      "c60": "+0.00%",
-      "c180": "-0.01%",
+      "w": 15,
+      "v": 0.01,
+      "th": 0.15,
+      "ratio": 0.04,
+      "val": "+0.01%",
+      "thr": "±0.15%",
+      "c15": "+0.01%",
+      "c60": "-0.01%",
+      "c180": "+0.01%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.0,
-      "z": 0.0,
-      "volx": 2.3
+      "eff": 0.11,
+      "z": 0.1,
+      "volx": 2.4
     },
     {
       "key": "kre",
       "name": "البنوك الإقليمية KRE",
       "short": "KRE",
-      "w": 60,
-      "v": 0.1,
-      "th": 1.1,
-      "ratio": 0.09,
-      "val": "+0.10%",
-      "thr": "±1.1%",
-      "c15": "-0.03%",
-      "c60": "+0.10%",
-      "c180": "+0.15%",
+      "w": 180,
+      "v": 0.14,
+      "th": 1.9,
+      "ratio": 0.07,
+      "val": "+0.14%",
+      "thr": "±1.9%",
+      "c15": "+0.00%",
+      "c60": "-0.07%",
+      "c180": "+0.14%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.21,
+      "eff": 0.14,
       "z": 0.3,
-      "volx": 0.4
+      "volx": 1.7
     }
   ],
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-28T20:15:47.449250+00:00",
-        "ok_at": "2026-12-28T20:15:47.449250+00:00"
+        "last_try": "2026-12-28T20:31:01.011227+00:00",
+        "ok_at": "2026-12-28T20:31:01.011227+00:00"
       },
       "fred": {
-        "last_try": "2026-12-28T20:15:47.449250+00:00",
-        "ok_at": "2026-12-28T20:15:47.449250+00:00"
+        "last_try": "2026-12-28T20:31:01.011227+00:00",
+        "ok_at": "2026-12-28T20:31:01.011227+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-28T20:15:47.449250+00:00",
-        "ok_at": "2026-12-28T20:15:47.449250+00:00"
+        "last_try": "2026-12-28T20:31:01.011227+00:00",
+        "ok_at": "2026-12-28T20:31:01.011227+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-28T20:15:47.449250+00:00",
-        "ok_at": "2026-12-28T20:15:47.449250+00:00"
+        "last_try": "2026-12-28T20:31:01.011227+00:00",
+        "ok_at": "2026-12-28T20:31:01.011227+00:00"
       },
       "oil": {
-        "last_try": "2026-12-28T20:15:47.449250+00:00",
-        "ok_at": "2026-12-28T20:15:47.449250+00:00"
+        "last_try": "2026-12-28T20:31:01.011227+00:00",
+        "ok_at": "2026-12-28T20:31:01.011227+00:00"
       },
       "news": {
-        "last_try": "2026-12-28T20:15:47.449250+00:00",
-        "ok_at": "2026-12-28T20:15:47.449250+00:00"
+        "last_try": "2026-12-28T20:31:01.011227+00:00",
+        "ok_at": "2026-12-28T20:31:01.011227+00:00"
       },
       "cot": {
-        "last_try": "2026-12-28T20:15:47.449250+00:00",
-        "ok_at": "2026-12-28T20:15:47.449250+00:00"
+        "last_try": "2026-12-28T20:31:01.011227+00:00",
+        "ok_at": "2026-12-28T20:31:01.011227+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-28T20:15:47.449250+00:00",
-        "ok_at": "2026-12-28T20:15:47.449250+00:00"
+        "last_try": "2026-12-28T20:31:01.011227+00:00",
+        "ok_at": "2026-12-28T20:31:01.011227+00:00"
       }
     },
     "last": {
       "state": "warn",
-      "at": "2026-12-28T20:15:47.449250+00:00"
+      "at": "2026-12-28T20:31:01.011227+00:00"
     },
     "notified": {
       "sig": "ES يختلف عن SPY بنحو 2.6% في اليوم نفسه: غالباً تدوير عقد أو",
@@ -691,36 +691,36 @@
     }
   },
   "week_news": {
-    "at": "2026-12-28T19:16:02.617680+00:00",
+    "at": "2026-12-28T20:31:01.011227+00:00",
     "asset": "es",
     "data": {
       "fed": {
         "label": "الفدرالي والفائدة",
         "items": [
           {
+            "t": "2026-12-28T19:10:38+00:00",
+            "title": "Trump demands lower rates, says the Fed – not China or Russia – is the country’s ‘most dangerous enemy’",
+            "src": "Deseret News"
+          },
+          {
+            "t": "2026-12-28T19:04:48+00:00",
+            "title": "WTOP Explains: Fed rate hike will hit those with credit card debt hardest – WTOP News",
+            "src": "WTOP News"
+          },
+          {
+            "t": "2026-12-28T18:38:46+00:00",
+            "title": "President Trump: The Fed is the enemy",
+            "src": "CNBC"
+          },
+          {
+            "t": "2026-12-28T18:11:41+00:00",
+            "title": "President Donald Trump Just Labeled the Federal Reserve as the Country’s ‘Most Dangerous Enemy.’ But Fed Chair Kevin Warsh Has Bigger Problems to Deal With",
+            "src": "The Motley Fool"
+          },
+          {
             "t": "2026-12-28T18:06:07+00:00",
             "title": "Dominion becomes second SC utility to seek rate hike under new program",
             "src": "South Carolina Daily Gazette"
-          },
-          {
-            "t": "2026-12-28T17:42:00+00:00",
-            "title": "Trump says Fed a bigger enemy to US than China, Russia",
-            "src": "The Hill"
-          },
-          {
-            "t": "2026-12-28T17:37:34+00:00",
-            "title": "Trump calls Fed ‘most dangerous enemy’ of the U.S.",
-            "src": "American Banker"
-          },
-          {
-            "t": "2026-12-28T16:26:24+00:00",
-            "title": "Trump calls Federal Reserve the US's 'biggest, most dangerous enemy'",
-            "src": "Yahoo Finance"
-          },
-          {
-            "t": "2026-12-28T16:11:22+00:00",
-            "title": "Fed Rate Hike Could Raise the Cost of Holiday Card Debt",
-            "src": "ACA International"
           }
         ]
       },
@@ -728,9 +728,14 @@
         "label": "الأسهم الأمريكية و S&P 500",
         "items": [
           {
-            "t": "2026-12-28T18:31:25+00:00",
-            "title": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto",
+            "t": "2026-12-28T19:49:00+00:00",
+            "title": "Nasdaq Sent Lower By Cuba Strike, Chip Bill",
             "src": "WSJ"
+          },
+          {
+            "t": "2026-12-28T19:35:06+00:00",
+            "title": "Wall Street dips as China chip curbs, Cuba attack dampen risk appetite",
+            "src": "Reuters"
           },
           {
             "t": "2026-12-28T18:29:23+00:00",
@@ -738,25 +743,30 @@
             "src": "The Journal Record"
           },
           {
-            "t": "2026-12-28T17:28:16+00:00",
-            "title": "US Stock Futures Drop as China Curbs, Cuba Strike Hit Sentiment",
-            "src": "Bloomberg.com"
-          },
-          {
-            "t": "2026-12-28T17:26:04+00:00",
+            "t": "2026-12-28T17:23:00+00:00",
             "title": "In a Weird 2026, Gold Often Traded More Like a Stock Than a Safe Haven",
             "src": "WSJ"
           },
           {
-            "t": "2026-12-28T17:24:48+00:00",
-            "title": "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.",
-            "src": "WSJ"
+            "t": "2026-12-28T15:44:00+00:00",
+            "title": "Wall Street drops on China bill jitters, Cuba strikes; chipmakers fall",
+            "src": "The Detroit News"
           }
         ]
       },
       "companies": {
         "label": "الشركات الكبرى والأرباح",
         "items": [
+          {
+            "t": "2026-12-28T19:38:24+00:00",
+            "title": "Megaspeed Faces Charges in Singapore as the Nvidia Chip Diversion Probe Widens. The Overhang on Nvidia Is Still Just in the Headlines.",
+            "src": "Barchart.com"
+          },
+          {
+            "t": "2026-12-28T19:27:54+00:00",
+            "title": "Better-Than-Expected Earnings Reaffirm Growth Prospects in Microsoft Corp. (MSFT)",
+            "src": "Yahoo Finance"
+          },
           {
             "t": "2026-12-28T16:01:57+00:00",
             "title": "Singapore charges Megaspeed over Nvidia chips: Why this probe 'will continue to unravel' in Congress",
@@ -771,16 +781,6 @@
             "t": "2026-12-28T15:04:44+00:00",
             "title": "Turkish antitrust body steps up AI market oversight targeting Google, Meta",
             "src": "Anadolu Ajansı"
-          },
-          {
-            "t": "2026-12-28T15:03:00+00:00",
-            "title": "Apple Led the Magnificent Seven in 2026, but It Has 6 Sell Ratings Heading Into 2027. Here's Why",
-            "src": "24/7 Wall St."
-          },
-          {
-            "t": "2026-12-28T14:27:54+00:00",
-            "title": "Micron Just Landed Apple—Why 2027 Earnings Power Still Re-Rates It",
-            "src": "The Globe and Mail"
           }
         ]
       },
@@ -818,34 +818,57 @@
         "label": "السياسة التجارية والمالية",
         "items": [
           {
-            "t": "2026-12-28T18:39:39+00:00",
-            "title": "Opinion | Trump’s tariff report card: It’s ugly",
-            "src": "The Washington Post"
-          },
-          {
-            "t": "2026-12-28T16:11:40+00:00",
-            "title": "BYD asks the US to let it build cars there as a 15-year ban nears",
-            "src": "The Next Web"
-          },
-          {
-            "t": "2026-12-28T16:02:20+00:00",
-            "title": "Treasury Yields Edge Lower After Cuba Attack",
+            "t": "2026-12-28T20:07:30+00:00",
+            "title": "US Treasury Yields Rise After Weak Auction Demand",
             "src": "Finimize"
           },
           {
-            "t": "2026-12-28T15:01:22+00:00",
-            "title": "Who pays for a tariff?",
-            "src": "Korea JoongAng Daily"
+            "t": "2026-12-28T19:21:21+00:00",
+            "title": "City Council buys time for budget talks as shutdown deadline looms",
+            "src": "Crain's Chicago Business"
+          },
+          {
+            "t": "2026-12-28T19:18:20+00:00",
+            "title": "Chicago on brink of government shutdown as budget battle drags on",
+            "src": "Heartlander News"
+          },
+          {
+            "t": "2026-12-28T19:00:00+00:00",
+            "title": "Opinion | Trump’s tariff report card: It’s ugly",
+            "src": "The Washington Post"
+          }
+        ]
+      },
+      "geo": {
+        "label": "الجيوسياسة والنفط",
+        "items": [
+          {
+            "t": "2026-12-28T18:26:55+00:00",
+            "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+            "src": "Al Jazeera"
+          },
+          {
+            "t": "2026-12-28T17:38:26+00:00",
+            "title": "China, Russia condemn U.S. strikes on Cuba, pledge support for Havana",
+            "src": "Axios"
+          },
+          {
+            "t": "2026-12-28T16:59:00+00:00",
+            "title": "Russia preparing massive strike on Ukraine within 48 hours, Kyiv says",
+            "src": "POLITICO.eu"
+          },
+          {
+            "t": "2026-12-28T15:15:00+00:00",
+            "title": "Russia-Ukraine ceasefire ends",
+            "src": "KXLY.com"
           }
         ]
       }
     },
-    "failed": [
-      "الجيوسياسة والنفط"
-    ]
+    "failed": []
   },
   "cal_cache": {
-    "at": "2026-12-28T20:15:47.449250+00:00",
+    "at": "2026-12-28T20:31:01.011227+00:00",
     "events": [
       {
         "title": "Goods Trade Balance",
@@ -10441,10 +10464,10 @@
       "note": "لم يصل الرقم من FRED بعد"
     }
   ],
-  "last_publish_ok": "2026-12-28T20:15:47.449250+00:00",
+  "last_publish_ok": "2026-12-28T20:31:01.011227+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-28T20:16:16.929057+00:00"
+    "at": "2026-12-28T20:31:29.926367+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -10657,12 +10680,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-28T20:15:47.449250+00:00",
-    "ok_at": "2026-12-28T20:15:47.449250+00:00",
+    "at": "2026-12-28T20:31:01.011227+00:00",
+    "ok_at": "2026-12-28T20:31:01.011227+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-28T20:15:47.449250+00:00",
+    "at": "2026-12-28T20:31:01.011227+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
