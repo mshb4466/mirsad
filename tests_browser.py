@@ -203,7 +203,7 @@ def main(shots):
         adv = pg.locator("#mAdvice").inner_text()
         check(adv.startswith("النصيحة الآن:"), "التقرير يبدأ بـ «النصيحة الآن:»")
         mt = pg.locator("#mainCard").inner_text()
-        for needle, name in (("الميل", "الميل"), ("الانحياز الماكروي", "الانحياز"), ("الثقة", "الثقة"), ("الحدة", "الحدة"), ("يؤكّد السيناريو", "يؤكد"), ("يُبطله", "يبطل"),
+        for needle, name in (("الميل", "الميل"), ("الانحياز الماكروي", "الانحياز"), ("الثقة", "الثقة"), ("الشدة", "الشدة"), ("يؤكّد السيناريو", "يؤكد"), ("يُبطله", "يبطل"),
                              ("آخر تقييم ناجح", "وقت آخر تقييم"), ("أُخذ آخر خبر مهم بالحسبان", "حالة آخر خبر"), ("الخبر (CPI m/m) ضاغط، لكن التقييم العام ما زال مختلطًا لأن", "علاقة الخبر بالتقييم")):
             check(needle in mt, f"التقرير الرئيسي يعرض: {name}")
         check(pg.locator("#mDrivers li").count() <= 3, "أهم العوامل: ثلاثة كحد أقصى")
@@ -525,7 +525,7 @@ def main(shots):
         check(abs(h1 - h2) < 1, f"الثقة والحدة بارتفاع متساوٍ ({h1:.0f}/{h2:.0f})")
         q4.click("#defBtn"); q4.wait_for_timeout(100)
         dt = q4.locator("#defDlg").inner_text()
-        check(q4.evaluate("document.getElementById('defDlg').open") and all(k in dt for k in ("الميل", "الانحياز الماكروي", "الثقة", "الحدة", "المخاطر", "النظام", "تأكيد الأسواق")), "التعريفات: نافذة تشرح كل المصطلحات")
+        check(q4.evaluate("document.getElementById('defDlg').open") and all(k in dt for k in ("الميل", "الانحياز الماكروي", "الثقة", "الشدة", "المخاطر", "النظام", "تأكيد الأسواق")), "التعريفات: نافذة تشرح كل المصطلحات")
         q4.click("#defClose"); q4.wait_for_timeout(50)
         bgs = q4.evaluate("(()=>{const g=n=>getComputedStyle(document.querySelector(n)).backgroundColor; return [g('#pcards .pc.i2'), g('#pcards .pc.na'), g('#pcards .pc.i1')]})()")
         check(bgs[0] != bgs[1] and bgs[0] != bgs[2], f"نبض الأسواق: خلفية خفيفة تتدرج بالحدة {bgs}")
