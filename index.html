@@ -728,6 +728,7 @@
 @media (max-width: 599px) { .top .brand { flex-wrap: nowrap; gap: 5px; } .top .brand > div { flex: none; } .top .brand h1 { font-size: 22px; } .top .brand .help { width: 34px; min-width: 34px; padding: 0; margin: 0; flex: none; } .hlang { min-width: 38px; padding: 0 6px; font-size: 14px; } .hlang + .asel { margin-inline-start: 0; padding: 8px 10px; gap: 5px; font-size: 14px; min-width: 0; } .hlang + .asel span { overflow: hidden; text-overflow: ellipsis; } }
 @media (max-width: 380px) { .top .brand { gap: 3px; } .top .brand h1 { font-size: 19px; } .top .brand .logoimg { width: 34px; height: 34px; } .top .brand .help { width: 28px; min-width: 28px; } .hlang { min-width: 34px; } .hlang + .asel { padding: 8px; font-size: 12.5px; } }
 @media (max-width: 299px) { .top .brand { flex-wrap: wrap; } }
+.acb { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 6px; border-top: 1px solid var(--line); padding: 9px 12px 7px; color: var(--muted); cursor: default; } .acb b { display: block; font-size: 15px; font-weight: 700; } .acb svg { flex: none; } .amenu .acb small { padding: 0; }
 .aopt i { font-style: normal; font-size: 13px; color: var(--muted); } .aopt i.support { color: var(--ok); } .aopt i.pressure { color: var(--crit); } .aopt i.neutral { color: var(--warn); } .aopt u { text-decoration: none; color: var(--brand); }
 @media (max-width: 899px) { .top .brand small { display: none; } } @media (max-width: 350px) { .asel { padding: 8px 10px; font-size: 13.5px; gap: 5px; } .top .brand { gap: 4px; } }
 .ew { padding: 14px 16px; } .er { border: 1px solid var(--line); border-radius: 14px; background: var(--card-2); padding: 12px 14px; margin-top: 10px; } .er.nx { border-color: var(--brand); background: color-mix(in srgb, var(--brand) 9%, var(--card)); }
@@ -3147,6 +3148,9 @@ function axChips_() {
       b.onclick = () => { ASSET = k; try { localStorage.setItem('mirsad-asset', k); } catch (e) {} axMenu_(false); axApply_(); $('aSel').focus(); }; m.appendChild(b);
     });
   });
+  /* مكان تحميل الشارت بوك: مقفول إلى أن يعمل تسجيل دخول المشتركين (ROADMAP) */
+  const c = el('div', 'acb'), t = el('div'); t.appendChild(el('b', '', 'شارت بوك مرصاد')); t.appendChild(el('small', '', 'للمشتركين · قريباً')); c.appendChild(t);
+  c.insertAdjacentHTML('beforeend', '<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>'); c.setAttribute('role', 'option'); c.setAttribute('aria-disabled', 'true'); c.setAttribute('aria-selected', 'false'); m.appendChild(c);
 }
 $('aSel').onclick = () => axMenu_($('aMenu').hidden);
 document.addEventListener('click', e => { if (!$('aMenu').hidden && !e.target.closest('#aMenu, #aSel')) axMenu_(false); });
