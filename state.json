@@ -410,19 +410,19 @@
       "name": "ES",
       "short": "ES",
       "w": 15,
-      "v": -0.01,
+      "v": -0.04,
       "th": 0.3,
-      "ratio": 0.02,
-      "val": "-0.01%",
+      "ratio": 0.14,
+      "val": "-0.04%",
       "thr": "±0.3%",
-      "c15": "-0.01%",
-      "c60": "-0.00%",
+      "c15": "-0.04%",
+      "c60": "-0.01%",
       "c180": "-0.02%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.02,
-      "z": 0.0,
+      "eff": 0.08,
+      "z": 0.1,
       "volx": 0.1
     },
     {
@@ -430,38 +430,38 @@
       "name": "ناسداك",
       "short": "NQ",
       "w": 180,
-      "v": 0.12,
+      "v": 0.14,
       "th": 1.0,
-      "ratio": 0.12,
-      "val": "+0.12%",
+      "ratio": 0.14,
+      "val": "+0.14%",
       "thr": "±1%",
-      "c15": "+0.02%",
-      "c60": "+0.03%",
-      "c180": "+0.12%",
+      "c15": "-0.04%",
+      "c60": "+0.04%",
+      "c180": "+0.14%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "bull",
-      "eff": 0.09,
-      "z": 0.1,
-      "volx": 0.3
+      "eff": 0.13,
+      "z": 0.2,
+      "volx": 0.2
     },
     {
       "key": "oil",
       "name": "النفط",
       "short": "نفط",
       "w": 180,
-      "v": -0.21,
+      "v": -0.07,
       "th": 2.4,
-      "ratio": 0.09,
-      "val": "-0.21%",
+      "ratio": 0.03,
+      "val": "-0.07%",
       "thr": "±2.4%",
-      "c15": "+0.01%",
-      "c60": "+0.02%",
-      "c180": "-0.21%",
+      "c15": "+0.02%",
+      "c60": "+0.04%",
+      "c180": "-0.07%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.2,
+      "eff": 0.27,
       "z": 0.1,
       "volx": 0.0
     },
@@ -470,20 +470,20 @@
       "name": "الذهب",
       "short": "ذهب",
       "w": 60,
-      "v": 0.22,
+      "v": 0.24,
       "th": 0.65,
-      "ratio": 0.34,
-      "val": "+0.22%",
+      "ratio": 0.38,
+      "val": "+0.24%",
       "thr": "±0.65%",
-      "c15": "+0.13%",
-      "c60": "+0.22%",
-      "c180": "+0.28%",
+      "c15": "+0.10%",
+      "c60": "+0.24%",
+      "c180": "+0.31%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.89,
-      "z": 1.1,
-      "volx": 0.8
+      "eff": 0.9,
+      "z": 1.2,
+      "volx": 0.7
     },
     {
       "key": "jpy",
@@ -501,7 +501,7 @@
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.33,
+      "eff": 0.35,
       "z": 0.7,
       "volx": null
     }
@@ -509,41 +509,41 @@
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-28T23:45:03.335842+00:00",
-        "ok_at": "2026-12-28T23:45:03.335842+00:00"
+        "last_try": "2026-12-28T23:48:53.095671+00:00",
+        "ok_at": "2026-12-28T23:48:53.095671+00:00"
       },
       "fred": {
-        "last_try": "2026-12-28T23:45:03.335842+00:00",
-        "ok_at": "2026-12-28T23:45:03.335842+00:00"
+        "last_try": "2026-12-28T23:48:53.095671+00:00",
+        "ok_at": "2026-12-28T23:48:53.095671+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-28T23:45:03.335842+00:00",
-        "ok_at": "2026-12-28T23:45:03.335842+00:00"
+        "last_try": "2026-12-28T23:48:53.095671+00:00",
+        "ok_at": "2026-12-28T23:48:53.095671+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-28T23:45:03.335842+00:00",
-        "ok_at": "2026-12-28T23:45:03.335842+00:00"
+        "last_try": "2026-12-28T23:48:53.095671+00:00",
+        "ok_at": "2026-12-28T23:48:53.095671+00:00"
       },
       "oil": {
-        "last_try": "2026-12-28T23:45:03.335842+00:00",
-        "ok_at": "2026-12-28T23:45:03.335842+00:00"
+        "last_try": "2026-12-28T23:48:53.095671+00:00",
+        "ok_at": "2026-12-28T23:48:53.095671+00:00"
       },
       "news": {
-        "last_try": "2026-12-28T23:45:03.335842+00:00",
-        "ok_at": "2026-12-28T23:45:03.335842+00:00"
+        "last_try": "2026-12-28T23:48:53.095671+00:00",
+        "ok_at": "2026-12-28T23:48:53.095671+00:00"
       },
       "cot": {
-        "last_try": "2026-12-28T23:45:03.335842+00:00",
-        "ok_at": "2026-12-28T23:45:03.335842+00:00"
+        "last_try": "2026-12-28T23:48:53.095671+00:00",
+        "ok_at": "2026-12-28T23:48:53.095671+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-28T23:45:03.335842+00:00",
-        "ok_at": "2026-12-28T23:45:03.335842+00:00"
+        "last_try": "2026-12-28T23:48:53.095671+00:00",
+        "ok_at": "2026-12-28T23:48:53.095671+00:00"
       }
     },
     "last": {
       "state": "major",
-      "at": "2026-12-28T23:45:03.335842+00:00"
+      "at": "2026-12-28T23:48:53.095671+00:00"
     },
     "notified": {
       "sig": "dax: آخر بيان قبل 6 أيام (قديم). استُبعد المدخل.",
@@ -551,36 +551,36 @@
     }
   },
   "week_news": {
-    "at": "2026-12-28T22:46:03.523501+00:00",
+    "at": "2026-12-28T23:48:53.095671+00:00",
     "asset": "es",
     "data": {
       "fed": {
         "label": "الفدرالي والفائدة",
         "items": [
           {
+            "t": "2026-12-28T23:26:33+00:00",
+            "title": "Kalani Sitake adds Lewis Powell to BYU defensive staff",
+            "src": "BYU Athletics"
+          },
+          {
+            "t": "2026-12-28T23:26:16+00:00",
+            "title": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
+            "src": "ABC News - Breaking News, Latest News and Videos"
+          },
+          {
+            "t": "2026-12-28T22:03:10+00:00",
+            "title": "Dominion becomes second SC utility to seek rate hike under new program",
+            "src": "South Carolina Daily Gazette"
+          },
+          {
+            "t": "2026-12-28T21:46:36+00:00",
+            "title": "Glen Powell Spends Christmas with Girlfriend Michelle Randolph and Her Family in Matching Outfits",
+            "src": "People.com"
+          },
+          {
             "t": "2026-12-28T20:59:00+00:00",
             "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
             "src": "MarketWatch"
-          },
-          {
-            "t": "2026-12-28T19:45:46+00:00",
-            "title": "Gold slides over 1% as strong dollar, Fed hike bets weigh",
-            "src": "Reuters"
-          },
-          {
-            "t": "2026-12-28T18:45:00+00:00",
-            "title": "Texas manufacturing activity accelerates despite weakening perceptions of general business activity",
-            "src": "Federal Reserve Bank of Dallas"
-          },
-          {
-            "t": "2026-12-28T18:38:46+00:00",
-            "title": "President Trump: The Fed is the enemy",
-            "src": "CNBC"
-          },
-          {
-            "t": "2026-12-28T18:11:41+00:00",
-            "title": "President Donald Trump Just Labeled the Federal Reserve as the Country’s ‘Most Dangerous Enemy.’ But Fed Chair Kevin Warsh Has Bigger Problems to Deal With",
-            "src": "The Motley Fool"
           }
         ]
       },
@@ -588,9 +588,14 @@
         "label": "الأسهم الأمريكية و S&P 500",
         "items": [
           {
-            "t": "2026-12-28T21:31:25+00:00",
-            "title": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto",
-            "src": "WSJ"
+            "t": "2026-12-28T23:35:32+00:00",
+            "title": "US Premarket Movers for December 28, 2026",
+            "src": "Bloomberg.com"
+          },
+          {
+            "t": "2026-12-28T22:18:12+00:00",
+            "title": "Wall Street stocks fall amid Cuba strikes, tech losses",
+            "src": "The Business Journal"
           },
           {
             "t": "2026-12-28T21:26:38+00:00",
@@ -606,11 +611,6 @@
             "t": "2026-12-28T20:52:29+00:00",
             "title": "From 23/5 Trading To AI—Wall Street Is Changing In Ways Big And Small",
             "src": "Forbes"
-          },
-          {
-            "t": "2026-12-28T19:55:41+00:00",
-            "title": "Nasdaq Sent Lower By Cuba Strike, Chip Bill",
-            "src": "WSJ"
           }
         ]
       },
@@ -688,14 +688,14 @@
             "src": "Chicago Tribune"
           },
           {
+            "t": "2026-12-28T20:45:00+00:00",
+            "title": "City Council again fails to pass budget with 1 day left to avoid shutdown",
+            "src": "Chicago Sun-Times"
+          },
+          {
             "t": "2026-12-28T20:07:30+00:00",
             "title": "US Treasury Yields Rise After Weak Auction Demand",
             "src": "Finimize"
-          },
-          {
-            "t": "2026-12-28T20:03:21+00:00",
-            "title": "US Treasury yields rise after weak auctions revive supply worries",
-            "src": "TradingView"
           }
         ]
       },
@@ -718,9 +718,9 @@
             "src": "Axios"
           },
           {
-            "t": "2026-12-28T17:00:00+00:00",
-            "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
-            "src": "Crude Oil Prices Today | OilPrice.com"
+            "t": "2026-12-28T16:59:00+00:00",
+            "title": "Russia preparing massive strike on Ukraine within 48 hours, Kyiv says",
+            "src": "POLITICO.eu"
           }
         ]
       }
@@ -728,7 +728,7 @@
     "failed": []
   },
   "cal_cache": {
-    "at": "2026-12-28T23:45:03.335842+00:00",
+    "at": "2026-12-28T23:48:53.095671+00:00",
     "events": [
       {
         "title": "Goods Trade Balance",
@@ -10324,10 +10324,10 @@
       "note": "لم يصل الرقم من FRED بعد"
     }
   ],
-  "last_publish_ok": "2026-12-28T23:45:03.335842+00:00",
+  "last_publish_ok": "2026-12-28T23:48:53.095671+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-28T23:45:27.807116+00:00"
+    "at": "2026-12-28T23:49:20.278562+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -10540,12 +10540,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-28T23:45:03.335842+00:00",
-    "ok_at": "2026-12-28T23:45:03.335842+00:00",
+    "at": "2026-12-28T23:48:53.095671+00:00",
+    "ok_at": "2026-12-28T23:48:53.095671+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-28T23:45:03.335842+00:00",
+    "at": "2026-12-28T23:48:53.095671+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
