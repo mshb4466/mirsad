@@ -12,7 +12,7 @@ import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
-from translate import translate_ar
+from translate import translate_ar, translate_many
 
 AR = re.compile("[\u0621-\u064a]")
 NUM = re.compile(r"\d[\d.,:]*")
@@ -61,7 +61,7 @@ def translate(s):
     return "".join(x[0] for x in data[0] if x and x[0]).strip()
 
 
-def ar_titles(docs, cache, tr=translate_ar):
+def ar_titles(docs, cache, tr=None):
     """العكس: عناوين الأخبار الإنجليزية ← عربية (title_ar وheadlines_ar) في الملفين المنشورين. ما يفشل يبقى بلغته الأصلية حتى التشغيل التالي."""
     objs, want = {f: load(os.path.join(docs, f), None) for f in ("data.json", "assets.json")}, []
 
@@ -90,8 +90,13 @@ def ar_titles(docs, cache, tr=translate_ar):
         if not out:
             fails.append(s)
         return out
-    with ThreadPoolExecutor(5) as ex:
-        got = {s: o for s, o in zip(todo, ex.map(one, todo)) if o}
+    why = []
+    if tr is None:                                           # الوضع الفعلي: دفعات قليلة بدل طلب لكل عنوان (كان يُرفض 429)
+        res = translate_many(todo, log=why) if todo else {}
+        got = {s: res[k] for s in todo for k in [" ".join(s.split())] if k in res}
+    else:
+        with ThreadPoolExecutor(5) as ex:
+            got = {s: o for s, o in zip(todo, ex.map(one, todo)) if o}
     used = {s: v for s in want for v in [got.get(s) or cache.get(s)] if v and AR.search(v)}
     get = used.get
 
@@ -115,8 +120,9 @@ def ar_titles(docs, cache, tr=translate_ar):
             with open(p + ".tmp", "w", encoding="utf-8") as fh:
                 json.dump(o, fh, ensure_ascii=False)
             os.replace(p + ".tmp", p)
-    print(f"العناوين بالعربية: {len(used)} (جديد: {len(got)}، بلا ترجمة بعد: {len(want) - len(used)})")
-    return used
+    print(f"العناوين بالعربية: {len(used)} (جديد: {len(got)}، بلا ترجمة بعد: {len(want) - len(used)})" + (" · رُفض: " + " | ".join(why) if why else ""))
+    rest = [(s, v) for s, v in cache.items() if s not in used and isinstance(v, str)][-400:]      # عنوان يغيب ثم يعود لا يُترجم مرتين
+    return {**dict(rest), **used}
 
 
 def template(src, out):
@@ -134,7 +140,7 @@ def load(p, d):
         return d
 
 
-def run(docs="docs", mt=translate, tr=translate_ar):
+def run(docs="docs", mt=translate, tr=None):
     d, cache = load("en_dict.json", None), load("en_cache.json", {})
     if not d:
         raise SystemExit("en_dict.json مفقود")
