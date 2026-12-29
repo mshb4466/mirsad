@@ -121,7 +121,7 @@ jobs:
         run: |
           if [ -z "$CLOUDFLARE_API_TOKEN" ]; then echo "القفل غير مفعّل بعد"; exit 0; fi
           npx --yes wrangler@4 deploy
-          if [ -n "$MIRSAD_URL" ]; then python verify.py locked "$MIRSAD_URL"; fi
+          python verify.py locked "${MIRSAD_URL:-https://mirsad.mshb4466.workers.dev}"
 
       - name: التحقق من أن الصفحة المنشورة ليست نسخة قديمة
         if: always() && steps.deploy.outcome == 'success'
