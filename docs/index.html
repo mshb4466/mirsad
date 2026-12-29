@@ -2878,7 +2878,7 @@ function bellRecovered_() { let ch = false; Array.from(BELLED).forEach(k => { if
 
 /* ---- تلوين الخلفية ووضع المراقبة ---- */
 function applyTint_() {
-  const on = store_.get('mirsad-tint', '0') === '1', d = LIVE; const cl = document.body.classList;
+  const on = store_.get('mirsad-tint', '1') === '1', d = LIVE; const cl = document.body.classList;
   ['tint-support', 'tint-pressure', 'tint-mixed', 'tint-invalid'].forEach(c => cl.remove(c));
   $('tintOpt').checked = on;
   if (!on || !d) return;

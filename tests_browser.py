@@ -321,6 +321,7 @@ def main(shots):
         dp.screenshot(path=os.path.join(shots, "desktop_1366.png"))
         # تلوين
         dp.evaluate("showTab('settings')")
+        check(dp.is_checked("#tintOpt"), "تلوين الخلفية شغّال افتراضياً"); dp.uncheck("#tintOpt"); dp.wait_for_timeout(100)
         bg0 = dp.evaluate("getComputedStyle(document.body).backgroundColor")
         dp.check("#tintOpt"); dp.wait_for_timeout(100)
         check(dp.evaluate("document.body.classList.contains('tint-mixed')") and dp.evaluate("getComputedStyle(document.body).backgroundColor") != bg0, "تلوين الخلفية: مختلط = كهرماني")
