@@ -2,7 +2,7 @@
  "sources": {
   "prices": {
    "ok": true,
-   "at": "2026-12-29T01:55:43.825265+00:00",
+   "at": "2026-12-29T02:01:33.376383+00:00",
    "why": ""
   },
   "ez2": {
@@ -63,40 +63,41 @@
   },
   "gamma_eurusd": {
    "ok": false,
-   "at": "2026-12-29T01:55:43.825265+00:00",
+   "at": "2026-12-29T02:01:33.376383+00:00",
    "why": "بيانات قديمة منذ 2026-11-23"
   },
   "news_nq": {
    "ok": true,
-   "at": "2026-12-29T00:31:20.829568+00:00"
+   "at": "2026-12-29T02:01:33.376383+00:00"
   },
   "news_gold": {
    "ok": true,
-   "at": "2026-12-29T00:31:20.829568+00:00"
+   "at": "2026-12-29T02:01:33.376383+00:00"
   },
   "news_oil": {
    "ok": true,
-   "at": "2026-12-29T00:31:20.829568+00:00"
+   "at": "2026-12-29T02:01:33.376383+00:00"
   },
   "news_btc": {
    "ok": true,
-   "at": "2026-12-29T00:31:20.829568+00:00"
+   "at": "2026-12-29T02:01:33.376383+00:00"
   },
   "news_eurusd": {
    "ok": true,
-   "at": "2026-12-29T00:31:20.829568+00:00"
+   "at": "2026-12-29T02:01:33.376383+00:00"
   },
   "news_eurjpy": {
    "ok": true,
-   "at": "2026-12-29T00:31:20.829568+00:00"
+   "at": "2026-12-29T02:01:33.376383+00:00"
   },
   "news_eurgbp": {
-   "ok": true,
-   "at": "2026-12-29T00:31:20.829568+00:00"
+   "ok": false,
+   "at": "2026-12-29T02:01:33.376383+00:00",
+   "why": "ValueError: لا أخبار"
   },
   "news_eurnzd": {
    "ok": true,
-   "at": "2026-12-29T00:31:20.829568+00:00"
+   "at": "2026-12-29T02:01:33.376383+00:00"
   },
   "earnings": {
    "ok": true,
@@ -104,7 +105,7 @@
   },
   "hourly": {
    "ok": true,
-   "at": "2026-12-29T01:55:43.825265+00:00"
+   "at": "2026-12-29T02:01:33.376383+00:00"
   }
  },
  "cache": {
@@ -2217,12 +2218,47 @@
    ]
   },
   "news_nq": {
-   "at": "2026-12-29T00:31:20.829568+00:00",
+   "at": "2026-12-29T02:01:33.376383+00:00",
    "v": {
     "data": {
+     "main": {
+      "label": "ناسداك والتقنية",
+      "items": [
+       {
+        "t": "2026-12-28T23:00:02+00:00",
+        "title": "Would Warren Buffett Buy Nvidia Right Now?",
+        "src": "The Motley Fool"
+       },
+       {
+        "t": "2026-12-28T19:56:05+00:00",
+        "title": "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here’s Why",
+        "src": "Yahoo Finance"
+       },
+       {
+        "t": "2026-12-28T19:03:14+00:00",
+        "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+        "src": "The New York Times"
+       },
+       {
+        "t": "2026-12-28T15:03:48+00:00",
+        "title": "Elon Musk is getting the Nvidia treatment that most companies can only dream of",
+        "src": "Yahoo Finance"
+       },
+       {
+        "t": "2026-12-28T14:07:00+00:00",
+        "title": "7 Things Nvidia Stock Investors Should Look Forward To in 2027",
+        "src": "Nasdaq"
+       }
+      ]
+     },
      "fed": {
       "label": "الفدرالي",
       "items": [
+       {
+        "t": "2026-12-28T23:37:49+00:00",
+        "title": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
+        "src": "ABC News - Breaking News, Latest News and Videos"
+       },
        {
         "t": "2026-12-28T21:50:02+00:00",
         "title": "2027 outlook: Fed rate hikes and slow housing ahead",
@@ -2237,78 +2273,94 @@
         "t": "2026-12-28T19:45:46+00:00",
         "title": "Gold slides over 1% as strong dollar, Fed hike bets weigh",
         "src": "Reuters"
-       },
-       {
-        "t": "2026-12-28T19:10:38+00:00",
-        "title": "Trump demands lower rates, says the Fed – not China or Russia – is the country’s ‘most dangerous enemy’",
-        "src": "Deseret News"
        }
       ]
      }
     },
-    "at": "2026-12-29T00:31:20.829568+00:00",
-    "failed": [
-     "ناسداك والتقنية"
-    ]
+    "at": "2026-12-29T02:01:33.376383+00:00",
+    "failed": []
    }
   },
   "news_gold": {
-   "at": "2026-12-29T00:31:20.829568+00:00",
+   "at": "2026-12-29T02:01:33.376383+00:00",
    "v": {
     "data": {
      "main": {
       "label": "الذهب",
       "items": [
        {
+        "t": "2026-12-29T00:46:11+00:00",
+        "title": "\"May Go to Prison\": What Happened When Gold Prices Soared After a Spouse Goes Into Hiding",
+        "src": "news.sbs.co.kr"
+       },
+       {
+        "t": "2026-12-29T00:33:00+00:00",
+        "title": "Gold slides below US$3,600 as traders bet on higher US rates",
+        "src": "Nation Thailand"
+       },
+       {
+        "t": "2026-12-29T00:21:50+00:00",
+        "title": "Gold Price Outlook Hinges on Fed Rates as Spot Slips to $3,621.",
+        "src": "CEOWORLD magazine"
+       },
+       {
+        "t": "2026-12-28T23:51:34+00:00",
+        "title": "Australian gold stocks fall on weaker bullion prices",
+        "src": "TradingView"
+       },
+       {
         "t": "2026-12-28T20:05:48+00:00",
         "title": "Why Gold’s Liquidity Crunch Could Fuel the Next Rally",
         "src": "ETF Database"
+       }
+      ]
+     },
+     "cb": {
+      "label": "مشتريات البنوك المركزية",
+      "items": [
+       {
+        "t": "2026-12-28T18:21:01+00:00",
+        "title": "China discovers over 27 tons of gold mine in Xinjiang.",
+        "src": "Vietnam.vn"
        },
        {
-        "t": "2026-12-28T19:45:46+00:00",
-        "title": "Gold slides over 1% as strong dollar, Fed hike bets weigh",
-        "src": "Reuters"
+        "t": "2026-12-28T14:40:00+00:00",
+        "title": "Gold reserves in Africa: Algeria leads with 173.6 tonnes",
+        "src": "DNE Africa"
        },
        {
-        "t": "2026-12-28T19:38:00+00:00",
-        "title": "Gold prices on track for worst year in over a decade — here’s where they could go in 2027",
-        "src": "New York Post"
-       },
-       {
-        "t": "2026-12-28T19:21:34+00:00",
-        "title": "Form D/A C3 Bullion, Inc.",
-        "src": "StreetInsider"
-       },
-       {
-        "t": "2026-12-28T18:43:00+00:00",
-        "title": "Gold Prices Slump Amid Increase In Value Of U.S. Dollar",
-        "src": "Nasdaq"
+        "t": "2026-12-28T13:14:56+00:00",
+        "title": "Global Debt and Gold",
+        "src": "GoldSeek"
        }
       ]
      }
     },
-    "at": "2026-12-29T00:31:20.829568+00:00",
-    "failed": [
-     "مشتريات البنوك المركزية"
-    ]
+    "at": "2026-12-29T02:01:33.376383+00:00",
+    "failed": []
    }
   },
   "news_oil": {
-   "at": "2026-12-29T00:31:20.829568+00:00",
+   "at": "2026-12-29T02:01:33.376383+00:00",
    "v": {
     "data": {
      "main": {
       "label": "النفط",
       "items": [
        {
-        "t": "2026-12-28T22:16:04+00:00",
-        "title": "Oil Prices Rise as Middle East Shipping Risks Escalate",
+        "t": "2026-12-29T00:42:02+00:00",
+        "title": "Oil Futures End Mixed Ahead of Holiday Weekend",
         "src": "WSJ"
        },
        {
-        "t": "2026-12-28T22:08:00+00:00",
-        "title": "Crude Oil Prices Decline on US-Iran Peace Hopes and Dollar Strength",
-        "src": "Nasdaq"
+        "t": "2026-12-29T00:09:00+00:00",
+        "title": "Oil prices fall after US strike on Havana sparks brief rally",
+        "src": "Nation Thailand"
+       },
+       {
+        "t": "2026-12-28T22:16:04+00:00",
+        "title": "Oil Prices Rise as Middle East Shipping Risks Escalate",
+        "src": "WSJ"
        },
        {
         "t": "2026-12-28T20:40:17+00:00",
@@ -2319,11 +2371,6 @@
         "t": "2026-12-28T20:35:00+00:00",
         "title": "Crude Falls as Stronger Dollar Limits Gains",
         "src": "Rigzone"
-       },
-       {
-        "t": "2026-12-28T20:21:00+00:00",
-        "title": "Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba",
-        "src": "WSJ"
        }
       ]
      },
@@ -2331,66 +2378,36 @@
       "label": "أوبك والإمدادات",
       "items": [
        {
+        "t": "2026-12-29T01:44:51+00:00",
+        "title": "Oil edges up as Hormuz attacks stoke supply concern",
+        "src": "Reuters"
+       },
+       {
+        "t": "2026-12-29T00:45:00+00:00",
+        "title": "US military strikes Iranian sea drone possibly trying ‘to lay mines’ in Strait of Hormuz",
+        "src": "The Hill"
+       },
+       {
+        "t": "2026-12-28T23:42:23+00:00",
+        "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
+        "src": "Reuters"
+       },
+       {
         "t": "2026-12-28T23:00:00+00:00",
         "title": "Why Iraq Won't Leave OPEC in 2027",
         "src": "Crude Oil Prices Today | OilPrice.com"
-       },
-       {
-        "t": "2026-12-28T22:39:35+00:00",
-        "title": "Two tankers hit by projectiles near Oman in Strait of Hormuz, UKMTO reports",
-        "src": "The Jerusalem Post"
-       },
-       {
-        "t": "2026-12-28T22:21:49+00:00",
-        "title": "Tanker struck by unknown projectile in Strait of Hormuz: UKMTO",
-        "src": "Anadolu Ajansı"
-       },
-       {
-        "t": "2026-12-28T21:55:00+00:00",
-        "title": "Tanker hit by 'unknown projectile' in Hormuz: UKMTO",
-        "src": "Middle East Eye"
        }
       ]
      }
     },
-    "at": "2026-12-29T00:31:20.829568+00:00",
+    "at": "2026-12-29T02:01:33.376383+00:00",
     "failed": []
    }
   },
   "news_btc": {
-   "at": "2026-12-29T00:31:20.829568+00:00",
+   "at": "2026-12-29T02:01:33.376383+00:00",
    "v": {
     "data": {
-     "main": {
-      "label": "البيتكوين",
-      "items": [
-       {
-        "t": "2026-12-29T00:05:10+00:00",
-        "title": "BTC price at 8 PM EST on Dec 28, 2026",
-        "src": "Robinhood"
-       },
-       {
-        "t": "2026-12-29T00:03:07+00:00",
-        "title": "BTC price range on Dec 28, 2026 at 8pm EST Crypto Prediction Market",
-        "src": "Robinhood"
-       },
-       {
-        "t": "2026-12-28T23:38:34+00:00",
-        "title": "BTC Price Analysis: These Are the Levels to Watch If the Sell-Off Deepens",
-        "src": "CryptoRank"
-       },
-       {
-        "t": "2026-12-28T21:53:31+00:00",
-        "title": "Bitcoin Price Forecast: BTC slips below $50K as ETFs face first annual outflows",
-        "src": "FXStreet"
-       },
-       {
-        "t": "2026-12-28T21:23:49+00:00",
-        "title": "$7.9 Trillion Fidelity Absorbs 2,607 Bitcoin (BTC) as Price Pulls Back",
-        "src": "Cryptonews.net"
-       }
-      ]
-     },
      "etf": {
       "label": "صناديق البيتكوين",
       "items": [
@@ -2412,88 +2429,44 @@
       ]
      }
     },
-    "at": "2026-12-29T00:31:20.829568+00:00",
-    "failed": []
+    "at": "2026-12-29T02:01:33.376383+00:00",
+    "failed": [
+     "البيتكوين"
+    ]
    }
   },
   "news_eurusd": {
-   "at": "2026-12-29T00:31:20.829568+00:00",
+   "at": "2026-12-29T02:01:33.376383+00:00",
    "v": {
     "data": {
      "main": {
       "label": "اليورو والدولار",
       "items": [
        {
-        "t": "2026-12-28T20:18:02+00:00",
-        "title": "Dollar climbs on chip curbs, Cuba strikes",
-        "src": "Reuters"
+        "t": "2026-12-29T01:00:24+00:00",
+        "title": "U.S. Dollar Index’s 8.24% rally faces a KEY test – What it means for Bitcoin",
+        "src": "AMBCrypto"
        },
        {
-        "t": "2026-12-28T14:57:58+00:00",
-        "title": "Official exchange rates on selected date | Bank of Russia",
-        "src": "Центральный Банк России"
-       },
-       {
-        "t": "2026-12-28T13:03:25+00:00",
-        "title": "Dollar Holds Steady in Cuba's Informal Market While Euro Dips Slightly",
-        "src": "CubaHeadlines"
-       },
-       {
-        "t": "2026-12-28T09:24:23+00:00",
-        "title": "EURUSD: Euro Heads for Worst Year Since 2015 as King Dollar Reigns. Can 2027 Turn the Tide?",
-        "src": "TradingView"
-       }
-      ]
-     }
-    },
-    "at": "2026-12-29T00:31:20.829568+00:00",
-    "failed": [
-     "البنك المركزي الأوروبي"
-    ]
-   }
-  },
-  "news_eurjpy": {
-   "at": "2026-12-29T00:31:20.829568+00:00",
-   "v": {
-    "data": {
-     "main": {
-      "label": "الين وبنك اليابان",
-      "items": [
-       {
-        "t": "2026-12-28T23:35:00+00:00",
-        "title": "Dollar-Yen Nears 163 as Intervention Jitters Collide With Safe-Haven Dollar Buying; US 7-Year Auction and Cuba in Focus",
+        "t": "2026-12-28T22:55:00+00:00",
+        "title": "Rate-Hike Bets Ignite US Dollar Index; Japanese Yen Breaks 162 Level as Markets Watch for Official Intervention",
         "src": "BigGo Finance"
        },
        {
-        "t": "2026-12-28T22:56:43+00:00",
-        "title": "US Dollar to Japanese Yen Exchange Rate December 30 2026",
-        "src": "Robinhood"
+        "t": "2026-12-28T17:23:24+00:00",
+        "title": "EUR/USD at 1.0672 must defend 1.0663; clearing 1.0715 opens 1.0784 | That's TradingNEWS",
+        "src": "TradingNEWS"
        },
        {
-        "t": "2026-12-28T22:03:28+00:00",
-        "title": "Kyoto’s Average Hotel Room Rate Hit a Record 32,753 Yen in November",
-        "src": "Vinetur"
-       },
-       {
-        "t": "2026-12-28T21:58:25+00:00",
-        "title": "World stocks under pressure, dollar gains after US strike on Cuba",
-        "src": "Reuters"
-       },
-       {
-        "t": "2026-12-28T21:30:20+00:00",
-        "title": "Yen Slides to Weakest Since July in Thin Holiday Trading",
-        "src": "Bloomberg.com"
+        "t": "2026-12-28T16:46:00+00:00",
+        "title": "Elliott Wave live: SPX500 - XAU/USD - EUR/USD [Video]",
+        "src": "FXStreet"
        }
       ]
      },
      "central": {
       "label": "البنك المركزي الأوروبي",
       "items": [
-       {
-        "t": "2026-12-28T19:12:16+00:00",
-        "title": "ECB Interest Rates: February 2027 Odds & Prediction Market Analysis",
-        "src": "CryptoSlate"
-       },
        {
         "t": "2026-12-28T14:33:21+00:00",
         "title": "Euro zone yields tick up, all eyes on fallout from US strikes on Cuba",
@@ -2508,11 +2481,80 @@
         "t": "2026-12-28T12:32:01+00:00",
         "title": "Eurozone Growth Outlook: Energy Costs, Jobs and ECB Rates - News and Statistics",
         "src": "IndexBox"
+       },
+       {
+        "t": "2026-12-28T09:24:23+00:00",
+        "title": "EURUSD: Euro Heads for Worst Year Since 2015 as King Dollar Reigns. Can 2027 Turn the Tide?",
+        "src": "TradingView"
        }
       ]
      }
     },
-    "at": "2026-12-29T00:31:20.829568+00:00",
+    "at": "2026-12-29T02:01:33.376383+00:00",
+    "failed": []
+   }
+  },
+  "news_eurjpy": {
+   "at": "2026-12-29T02:01:33.376383+00:00",
+   "v": {
+    "data": {
+     "main": {
+      "label": "الين وبنك اليابان",
+      "items": [
+       {
+        "t": "2026-12-29T01:26:06+00:00",
+        "title": "‘At This Rate, It Could Hit 170 Yen per Dollar’: Japan on Alert After US Attack on Cuba",
+        "src": "bloomingbit"
+       },
+       {
+        "t": "2026-12-29T01:05:08+00:00",
+        "title": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers",
+        "src": "Reuters"
+       },
+       {
+        "t": "2026-12-28T23:35:00+00:00",
+        "title": "Dollar-Yen Nears 163 as Intervention Jitters Collide With Safe-Haven Dollar Buying; US 7-Year Auction and Cuba in Focus",
+        "src": "BigGo Finance"
+       },
+       {
+        "t": "2026-12-28T21:30:20+00:00",
+        "title": "Yen Slides to Weakest Since July in Thin Holiday Trading",
+        "src": "Bloomberg"
+       },
+       {
+        "t": "2026-12-28T19:30:00+00:00",
+        "title": "Yen Nears Summer Low Amid Intervention Watch",
+        "src": "Briefs Finance"
+       }
+      ]
+     },
+     "central": {
+      "label": "البنك المركزي الأوروبي",
+      "items": [
+       {
+        "t": "2026-12-28T14:33:21+00:00",
+        "title": "Euro zone yields tick up, all eyes on fallout from US strikes on Cuba",
+        "src": "The Standard (HK)"
+       },
+       {
+        "t": "2026-12-28T14:12:18+00:00",
+        "title": "Euro struggles near 21-month lows ahead of year-end",
+        "src": "FXStreet"
+       },
+       {
+        "t": "2026-12-28T12:32:01+00:00",
+        "title": "Eurozone Growth Outlook: Energy Costs, Jobs and ECB Rates - News and Statistics",
+        "src": "IndexBox"
+       },
+       {
+        "t": "2026-12-28T09:24:23+00:00",
+        "title": "EURUSD: Euro Heads for Worst Year Since 2015 as King Dollar Reigns. Can 2027 Turn the Tide?",
+        "src": "TradingView"
+       }
+      ]
+     }
+    },
+    "at": "2026-12-29T02:01:33.376383+00:00",
     "failed": []
    }
   },
@@ -2581,47 +2623,42 @@
    }
   },
   "news_eurnzd": {
-   "at": "2026-12-29T00:31:20.829568+00:00",
+   "at": "2026-12-29T02:01:33.376383+00:00",
    "v": {
     "data": {
      "main": {
       "label": "النيوزيلندي وبنكه المركزي",
       "items": [
        {
-        "t": "2026-12-28T23:36:47+00:00",
-        "title": "Green gets the early breakthrough on day 4",
-        "src": "Fox Sports"
+        "t": "2026-12-28T21:39:02+00:00",
+        "title": "NZD/USD - Heads Toward Year End On Back Foot",
+        "src": "eFXdata"
        },
        {
-        "t": "2026-12-28T23:28:22+00:00",
-        "title": "'Would have been the worst review ever'",
-        "src": "Fox Sports"
+        "t": "2026-12-28T12:51:14+00:00",
+        "title": "New Zealand Dollar retreats from highs amid fresh trade and geopolitical tensions",
+        "src": "FXStreet"
        },
        {
-        "t": "2026-12-28T23:26:40+00:00",
-        "title": "Cops accidentally kick Kiwi staffer out of the MCG",
-        "src": "Fox Sports"
+        "t": "2026-12-28T11:27:43+00:00",
+        "title": "Live NZD/USD Technical Analysis - Buy or Sell Today?",
+        "src": "Traders Union"
+       },
+       {
+        "t": "2026-12-28T09:18:22+00:00",
+        "title": "NZD/USD Forecast: Vulnerable near 0.5370 amid trade jitters, firm USD",
+        "src": "FXStreet"
        },
        {
         "t": "2026-12-28T04:35:21+00:00",
         "title": "New Zealand Dollar declines on US-China tensions, economic outlook concerns",
         "src": "FXStreet"
-       },
-       {
-        "t": "2026-12-28T03:05:00+00:00",
-        "title": "Diverging US-Europe Rate Paths May Hand Euro Its Worst Annual Performance Since 2015; Yen Nears 162 Intervention Line",
-        "src": "BigGo Finance"
        }
       ]
      },
      "central": {
       "label": "البنك المركزي الأوروبي",
       "items": [
-       {
-        "t": "2026-12-28T19:12:16+00:00",
-        "title": "ECB Interest Rates: February 2027 Odds & Prediction Market Analysis",
-        "src": "CryptoSlate"
-       },
        {
         "t": "2026-12-28T14:33:21+00:00",
         "title": "Euro zone yields tick up, all eyes on fallout from US strikes on Cuba",
@@ -2636,11 +2673,16 @@
         "t": "2026-12-28T12:32:01+00:00",
         "title": "Eurozone Growth Outlook: Energy Costs, Jobs and ECB Rates - News and Statistics",
         "src": "IndexBox"
+       },
+       {
+        "t": "2026-12-28T09:24:23+00:00",
+        "title": "EURUSD: Euro Heads for Worst Year Since 2015 as King Dollar Reigns. Can 2027 Turn the Tide?",
+        "src": "TradingView"
        }
       ]
      }
     },
-    "at": "2026-12-29T00:31:20.829568+00:00",
+    "at": "2026-12-29T02:01:33.376383+00:00",
     "failed": []
    }
   },
@@ -4627,7 +4669,7 @@
    {
     "d": "2026-12-29",
     "k": "neutral",
-    "s": 0.18
+    "s": 0.2
    }
   ],
   "btc": [
@@ -4644,7 +4686,7 @@
    {
     "d": "2026-12-29",
     "k": "neutral",
-    "s": 0.01
+    "s": 0.02
    }
   ],
   "eurusd": [
