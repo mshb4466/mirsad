@@ -76,6 +76,25 @@ def test_context_inside_value():
     assert "expected" not in ctx
 
 
+def test_live_position():
+    bars = synthetic(PRIOR, TODAY, on_drift=+30.0)
+    p = a.context(bars, NOW)["position"]
+    assert p["key"] == "up" and p["price"] > 5920
+    t = datetime(TODAY.year, TODAY.month, TODAY.day, 11, 0, tzinfo=ET).astimezone(timezone.utc)        # أثناء الجلسة: السعر هبط
+    c = a.context(bars + [mk(TODAY, 10, 55, 5860, 5861, 5859, 5860)], t)
+    assert c["position"]["key"] == "down" and c["location"] == "above_value"                         # الافتتاح ثابت والموضع حي
+    import runner as r
+    st, rep = {}, {}
+    r.add_position(rep, NOW, {"es5m": lambda n: bars}, st)
+    assert rep["position"]["key"] == "up"
+    bad = {"es5m": lambda n: (_ for _ in ()).throw(RuntimeError("حجب"))}
+    rep2 = {}
+    r.add_position(rep2, NOW + timedelta(minutes=30), bad, st)
+    assert rep2["position"] == rep["position"] and rep2["problems"]
+    r.add_position(rep2, NOW + timedelta(minutes=90), bad, st)
+    assert rep2["position"] is None
+
+
 def test_not_enough_data():
     assert a.context([], NOW) is None
     assert a.context(synthetic(PRIOR, TODAY)[:10], NOW) is None

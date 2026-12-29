@@ -505,7 +505,7 @@ def build_view(report, events, now, news_labels=None, alerts=None, pulse=None, e
         "regime": report.get("regime"), "liquidity": report.get("liquidity"), "bias": report.get("bias"),
         "safety": _safety(report.get("safety")),
         "pressures": {"bullish": bullish, "bearish": bearish, "calm": calm},
-        "auction": au, "macro": _macro(report),
+        "auction": au, "position": report.get("position"), "macro": _macro(report),
         "events": upcoming, "events_next": later[:3], "events_past": past_,
         "top3": _top3(report, pulse, past_),
         "changes": _changes(_top3(report, pulse, past_), prev_titles),

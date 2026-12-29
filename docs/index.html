@@ -3106,8 +3106,8 @@ function glanceBase_(d) {
     '<div class="g1"><b>المخاطرة</b>' + gaugeSvg_((Number(rs) || 0) / 10, false, 'المخاطرة: ' + ((d.risk && d.risk.label) || 'غير متاح'), rs == null) + '</div>';
   const cot = d.cot && d.cot.verdict, CW = { up: '▲ صعودي', down: '▼ هبوطي', flat: '● محايد' };
   $('gCot').className = 'gcell ' + (cot || 'na'); $('gCotV').textContent = cot ? CW[cot] : 'غير متاح';
-  const lk = v.lean && v.lean.key, PW = { up: '▲ فوق قيمة الأمس', down: '▼ تحت قيمة الأمس', mixed: '● داخل قيمة الأمس' };
-  $('gPos').className = 'gcell ' + (LCLS[lk] === 'support' ? 'up' : LCLS[lk] === 'pressure' ? 'down' : lk ? 'flat' : 'na'); $('gPosV').textContent = PW[lk] || 'غير متاح';
+  const pk = d.position && d.position.key, PW = { up: '▲ فوق قيمة الأمس', down: '▼ تحت قيمة الأمس', in: '● داخل قيمة الأمس' };   /* مكان السعر الفعلي، لا الميل المركّب */
+  $('gPos').className = 'gcell ' + (pk === 'up' ? 'up' : pk === 'down' ? 'down' : pk ? 'flat' : 'na'); $('gPosV').textContent = PW[pk] || 'غير متاح';
   const dl = $('gDrv'); dl.innerHTML = '';
   const mx = Math.max.apply(null, top.slice(0, 4).map(c => Math.abs(c.contribution || 0)).concat([0.001]));
   top.slice(0, 4).forEach((c, i) => {

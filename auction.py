@@ -107,6 +107,10 @@ def context(bars, now, vix=None):
     else:
         loc = "inside_value"
     out["location"] = loc
+    # موضع السعر الآن (أثناء الجلسة أيضاً؛ location أعلاه = لحظة الافتتاح)
+    b = max((b for b in bars if b["t"] <= now), key=lambda b: b["t"], default=None)
+    if b and now - b["t"] <= timedelta(hours=96):
+        out["position"] = {"key": "up" if b["c"] > prof["vah"] else "down" if b["c"] < prof["val"] else "in", "price": b["c"], "at": b["t"].isoformat()}
     out["outside_prior_range"] = last > ph or last < pl
     if vix:
         sigma = last * (vix / 100.0) / math.sqrt(252.0)

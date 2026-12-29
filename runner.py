@@ -1212,6 +1212,24 @@ def update_history(report, prices, now, path=HISTORY_FILE):
         w.writerows(rows[-400:])
 
 
+def add_position(report, now, deps, state):
+    """موضع السعر من قيمة الأمس لكل تحديث (لا للتقرير الصباحي وحده). بلا ميل: الميل التجريبي يبقى للتقرير الصباحي.
+    عند فشل الجلب تُستعمل آخر قراءة ناجحة حتى 60 دقيقة، ثم «غير متاح»."""
+    pos = None
+    if deps.get("es5m"):
+        try:
+            pos = (auction.context(deps["es5m"](now), now) or {}).get("position")
+        except Exception as e:  # noqa: BLE001
+            report.setdefault("problems", []).append(f"تعذّر موضع السعر: {e}")
+    if pos:
+        state["es_pos"] = {"run": now.isoformat(), **pos}
+    else:
+        old = state.get("es_pos") or {}
+        if old.get("run") and now - datetime.fromisoformat(old["run"]) <= timedelta(minutes=60):
+            pos = {k: old[k] for k in ("key", "price", "at")}
+    report["position"] = pos
+
+
 def add_auction(report, prices, now, deps):
     """سياق المزاد والميل اليومي (فشل ناعم)."""
     ctx = None
@@ -1225,6 +1243,7 @@ def add_auction(report, prices, now, deps):
             report.setdefault("problems", []).append(f"تعذّر سياق المزاد: {e}")
     t = auction.tilt(auction.tilt_features(prices, ctx))
     report["auction"] = ctx
+    report["position"] = (ctx or {}).get("position")
     report["tilt"] = ({"score": round(t[0], 2), "parts": t[1]} if t[0] is not None else None)
 
 
@@ -1454,6 +1473,7 @@ def run_preopen(now, state, send, deps, prefix=""):
 def _snapshot(now, events, deps, state, send, fresh, vols, intr):
     """لقطة الواجهة: تقرير كامل، نبض، صحة، نشر. يرفع استثناءً عند الفشل (لا يُحسب نجاحاً)."""
     snap = full_report(now, events, deps, series=_series(intr), state=state)
+    add_position(snap, now, deps, state)
     try:
         pulse = market_pulse(fresh, vols) if fresh else []
     except Exception:  # noqa: BLE001

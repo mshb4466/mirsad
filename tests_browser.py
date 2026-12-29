@@ -457,7 +457,7 @@ def main(shots):
             check(q_g.locator("#gWord").inner_text() in ("ضاغط", "داعم", "مختلط") and q_g.locator("#gLead").inner_text().strip() not in ("", "—"), f"الشاشة الأولى ({tag}): اتجاه واحد بكلمة وعامل رئيسي")
             check(q_g.locator("#gGauges svg").count() == 3 and q_g.locator("#gGauges svg line").count() == 3, f"الشاشة الأولى ({tag}): ثلاثة عدّادات بعقرب")
             check(q_g.evaluate("[...document.querySelectorAll('#gGauges .g1')].every(g => g.children.length === 2)"), f"الشاشة الأولى ({tag}): لا كلمات تحت العدّادات (اسم فوقها فقط)")
-            check("تقرير COT" in q_g.locator("#gCot").inner_text() and "موضع السعر" in q_g.locator("#gPos").inner_text() and "الميل" not in q_g.locator("#gStrip").inner_text(), f"الشاشة الأولى ({tag}): تقرير COT وموضع السعر بالاسم الصريح، بلا كلمة الميل")
+            check("تقرير COT" in q_g.locator("#gCot").inner_text() and "موضع السعر" in q_g.locator("#gPos").inner_text() and "فوق قيمة الأمس" in q_g.locator("#gPos").inner_text() and "الميل" not in q_g.locator("#gStrip").inner_text(), f"الشاشة الأولى ({tag}): تقرير COT وموضع السعر بالاسم الصريح، بلا كلمة الميل")
             check(q_g.locator("#gDrv li").count() in (3, 4) and q_g.locator("#gDrv li .gch").count() == q_g.locator("#gDrv li").count(), f"الشاشة الأولى ({tag}): العوامل مرتبة بشارات")
             check(q_g.locator("#gEv .gr").count() >= 4 and q_g.locator("#gEv .gr.nx #gCd").count() == 1, f"الشاشة الأولى ({tag}): أحداث اليوم مع عدّاد للأقرب")
             check(q_g.locator("#gEv .gr.out .gch.bd").count() >= 1, f"الشاشة الأولى ({tag}): شارة ضغط للإصدار الضاغط")
