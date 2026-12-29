@@ -46,7 +46,7 @@ jobs:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
           BLS_API_KEY: ${{ secrets.BLS_API_KEY }}
           EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
-          MIRSAD_URL: ${{ vars.MIRSAD_URL }}
+          MIRSAD_URL: ${{ vars.MIRSAD_URL || 'https://mirsad.mshb4466.workers.dev' }}
           EVENT_NAME: ${{ github.event_name }}
           SCHEDULE: ${{ github.event.schedule }}
           INPUT_MODE: ${{ github.event.inputs.mode }}
@@ -91,6 +91,7 @@ jobs:
           if [ -d icons ]; then mkdir -p docs/icons && cp -f icons/* docs/icons/; fi
           if [ -f manifest.webmanifest ]; then cp -f manifest.webmanifest docs/manifest.webmanifest; fi
           if [ -f gamma/latest.json ]; then cp -f gamma/latest.json docs/gamma.json; fi
+          if [ -f gamma/day.json ]; then cp -f gamma/day.json docs/gamma_day.json; fi
           if [ -f docs/data.json ] && [ -f docs/index.html ]; then echo "ready=true" >> "$GITHUB_OUTPUT"; fi
 
       - uses: actions/configure-pages@v5
@@ -101,9 +102,9 @@ jobs:
         if: always() && steps.site.outputs.ready == 'true'
         continue-on-error: true
         with:
-          path: docs
+          path: old_site     # العنوان القديم المفتوح: صفحة تحويل فقط، بلا أي بيانات
 
-      - name: نشر الواجهة
+      - name: نشر صفحة التحويل على العنوان القديم
         id: deploy
         if: always() && steps.site.outputs.ready == 'true'
         continue-on-error: true
@@ -113,19 +114,11 @@ jobs:
       - name: نشر النسخة المقفولة
         id: locked
         if: always() && steps.site.outputs.ready == 'true'
-        continue-on-error: true
         timeout-minutes: 4
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          MIRSAD_URL: ${{ vars.MIRSAD_URL }}
+          MIRSAD_URL: ${{ vars.MIRSAD_URL || 'https://mirsad.mshb4466.workers.dev' }}
         run: |
-          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then echo "القفل غير مفعّل بعد"; exit 0; fi
-          npx --yes wrangler@4 deploy
-          python verify.py locked "${MIRSAD_URL:-https://mirsad.mshb4466.workers.dev}"
-
-      - name: التحقق من أن الصفحة المنشورة ليست نسخة قديمة
-        if: always() && steps.deploy.outcome == 'success'
-        continue-on-error: true
-        env:
-          PAGE_URL: ${{ steps.deploy.outputs.page_url }}
-        run: python verify.py published docs/data.json "$PAGE_URL"
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then echo "مفتاح النشر غير موجود"; exit 1; fi
+          npx --yes wrangler@4 deploy || { sleep 10; npx --yes wrangler@4 deploy; }
+          python verify.py locked "$MIRSAD_URL"

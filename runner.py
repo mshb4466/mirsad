@@ -72,7 +72,7 @@ MOVE_COOLDOWN_H = 2
 MOVE_ESCALATE = 1.5                 # يسمح بتنبيه جديد في فترة التهدئة إذا كبرت الحركة بهذا المضاعف
 RELEASE_WINDOW_H = 3
 
-FED_QUERY = '(Fed OR Powell OR FOMC OR "Federal Reserve") (says OR said OR minutes OR remarks OR speech OR signals) when:12h'
+FED_QUERY = '(Fed OR "Jerome Powell" OR "Fed chair" OR FOMC OR "Federal Reserve") (says OR said OR minutes OR remarks OR speech OR signals) when:12h'
 MARKET_QUERY = '(oil OR crude OR Brent OR OPEC OR stocks OR "Wall Street" OR Fed OR Treasury OR tariff) when:3h'
 NEWS_QUERY = ('(strike OR attack OR escalation OR sanctions OR missile OR invasion) '
               '(Iran OR Israel OR Russia OR Ukraine OR China OR Taiwan OR Hormuz OR "North Korea" OR Gulf) when:3h')
@@ -543,7 +543,7 @@ DEPS = {
 # كل أصل له قائمة محاور خاصة به (انظر ROADMAP.md: ملف تعريف لكل أصل). العناوين فقط، مرتبة بالأحدث، بلا تقييم أهمية.
 ASSET_NEWS = {
     "es": [
-        ("fed", "الفدرالي والفائدة", '(Fed OR Powell OR FOMC OR "Federal Reserve" OR "rate cut" OR "rate hike") when:7d', 5),
+        ("fed", "الفدرالي والفائدة", '(Fed OR "Jerome Powell" OR "Fed chair" OR FOMC OR "Federal Reserve" OR "rate cut" OR "rate hike") when:7d', 5),
         ("stocks", "الأسهم الأمريكية و S&P 500", '("S&P 500" OR "Wall Street" OR "stock futures" OR "E-mini") when:7d', 5),
         ("companies", "الشركات الكبرى والأرباح", '(Apple OR Microsoft OR Nvidia OR Amazon OR Alphabet OR Meta OR Tesla) (earnings OR guidance OR antitrust OR probe) when:7d', 5),
         ("macro", "الاقتصاد والبيانات", '(inflation OR CPI OR "jobs report" OR payrolls OR GDP OR "consumer sentiment") when:7d', 5),

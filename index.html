@@ -2716,7 +2716,7 @@ function renderGTime_() {
 }
 /* ملف جاما: من الصفحة نفسها (gamma.json) ومن المستودع مباشرة (الأحدث)، ويُعتمد الأحدث وقتاً. يعمل حتى لو لم يُعاد نشر الصفحة بعد. */
 function ghRawUrl_(loc) {
-  try { const h = String(loc.hostname || ''); if (!/\.github\.io$/.test(h)) return null; const o = h.split('.')[0], r = String(loc.pathname || '').split('/')[1]; return o && r ? 'https://raw.githubusercontent.com/' + o + '/' + r + '/main/gamma/latest.json' : null; } catch (e) { return null; }
+  try { const h = String(loc.hostname || ''); if (h === 'mirsad.mshb4466.workers.dev') return 'https://raw.githubusercontent.com/mshb4466/mirsad/main/gamma/latest.json'; if (!/\.github\.io$/.test(h)) return null; const o = h.split('.')[0], r = String(loc.pathname || '').split('/')[1]; return o && r ? 'https://raw.githubusercontent.com/' + o + '/' + r + '/main/gamma/latest.json' : null; } catch (e) { return null; }
 }
 function loadGamma_() {
   const get = u => fetch(u + (u.indexOf('?') < 0 ? '?' : '&') + 't=' + Date.now(), { cache: 'no-store' }).then(r => { if (!r.ok) throw 0; return r.json(); }).then(j => (j && typeof j === 'object' ? j : null)).catch(() => null);

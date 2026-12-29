@@ -558,8 +558,8 @@ def main(shots):
         gt = q4.locator("#tab-gamma").inner_text()
         check(q4.get_attribute("#gFresh", "data-s") == "none" and "لا توجد بيانات جاما اليوم" in gt and not q4.locator("#gLevels").is_visible() and not q4.locator("#gChart").is_visible(), "جاما بلا ملف: «لا توجد بيانات» ولا أرقام")
         check("SPY Gamma Data Unavailable" in gt and not q4.locator("#gCtl").is_visible(), "SPY: «SPY Gamma Data Unavailable» وبلا أزرار أصل عند غياب البيانات")
-        _u = q4.evaluate("[ghRawUrl_({hostname:'mshb4466.github.io',pathname:'/mirsad/index.html'}), ghRawUrl_({hostname:'localhost',pathname:'/'}), ghRawUrl_({hostname:'x.github.io',pathname:'/'})]")
-        check(_u[0] == "https://raw.githubusercontent.com/mshb4466/mirsad/main/gamma/latest.json" and _u[1] is None and _u[2] is None, "رابط جاما المباشر من المستودع يُشتق من عنوان الصفحة (ولا يُستعمل محلياً)")
+        _u = q4.evaluate("[ghRawUrl_({hostname:'mshb4466.github.io',pathname:'/mirsad/index.html'}), ghRawUrl_({hostname:'localhost',pathname:'/'}), ghRawUrl_({hostname:'x.github.io',pathname:'/'}), ghRawUrl_({hostname:'mirsad.mshb4466.workers.dev',pathname:'/'})]")
+        check(_u[0] == "https://raw.githubusercontent.com/mshb4466/mirsad/main/gamma/latest.json" and _u[1] is None and _u[2] is None and _u[3] == _u[0], "رابط جاما المباشر من المستودع يُشتق من عنوان الصفحة (ولا يُستعمل محلياً)")
         q4.screenshot(path=os.path.join(shots, "gamma_none_390.png"), full_page=True)
         def gload(g):
             mode["gamma"] = g; q4.evaluate("loadGamma_()"); q4.wait_for_timeout(500)
