@@ -410,59 +410,59 @@
       "name": "ES",
       "short": "ES",
       "w": 15,
-      "v": 0.02,
+      "v": -0.02,
       "th": 0.3,
       "ratio": 0.08,
-      "val": "+0.02%",
+      "val": "-0.02%",
       "thr": "±0.3%",
-      "c15": "+0.02%",
-      "c60": "+0.01%",
-      "c180": "+0.00%",
+      "c15": "-0.02%",
+      "c60": "-0.03%",
+      "c180": "+0.03%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.06,
-      "z": 0.1,
-      "volx": 2.7
+      "eff": 0.15,
+      "z": 0.3,
+      "volx": 2.1
     },
     {
       "key": "nq",
       "name": "ناسداك",
       "short": "NQ",
       "w": 180,
-      "v": -0.25,
+      "v": -0.2,
       "th": 1.0,
-      "ratio": 0.25,
-      "val": "-0.25%",
+      "ratio": 0.2,
+      "val": "-0.20%",
       "thr": "±1%",
-      "c15": "+0.07%",
-      "c60": "+0.02%",
-      "c180": "-0.25%",
+      "c15": "-0.03%",
+      "c60": "-0.04%",
+      "c180": "-0.20%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "bear",
-      "eff": 0.04,
-      "z": 0.1,
-      "volx": 1.7
+      "eff": 0.1,
+      "z": 0.2,
+      "volx": 1.2
     },
     {
       "key": "vix",
       "name": "VIX",
       "short": "VIX",
-      "w": 60,
-      "v": -0.77,
-      "th": 8.0,
-      "ratio": 0.1,
-      "val": "-0.77%",
-      "thr": "±8%",
-      "c15": "-0.26%",
-      "c60": "-0.77%",
-      "c180": "-1.34%",
+      "w": 180,
+      "v": -1.52,
+      "th": 14.0,
+      "ratio": 0.11,
+      "val": "-1.52%",
+      "thr": "±14%",
+      "c15": "+0.26%",
+      "c60": "-0.26%",
+      "c180": "-1.52%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.37,
-      "z": 0.6,
+      "eff": 0.12,
+      "z": 0.2,
       "volx": null
     },
     {
@@ -470,58 +470,58 @@
       "name": "النفط",
       "short": "نفط",
       "w": 180,
-      "v": -0.61,
+      "v": -0.51,
       "th": 2.4,
-      "ratio": 0.25,
-      "val": "-0.61%",
+      "ratio": 0.21,
+      "val": "-0.51%",
       "thr": "±2.4%",
-      "c15": "-0.03%",
-      "c60": "-0.09%",
-      "c180": "-0.61%",
+      "c15": "-0.01%",
+      "c60": "-0.13%",
+      "c180": "-0.51%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.21,
-      "z": 0.2,
-      "volx": 0.2
+      "eff": 0.36,
+      "z": 0.3,
+      "volx": 0.1
     },
     {
       "key": "gold",
       "name": "الذهب",
       "short": "ذهب",
       "w": 180,
-      "v": -0.31,
+      "v": -0.3,
       "th": 1.2,
-      "ratio": 0.26,
-      "val": "-0.31%",
+      "ratio": 0.25,
+      "val": "-0.30%",
       "thr": "±1.2%",
-      "c15": "-0.07%",
-      "c60": "-0.03%",
-      "c180": "-0.31%",
+      "c15": "-0.01%",
+      "c60": "-0.08%",
+      "c180": "-0.30%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.06,
-      "z": 0.1,
-      "volx": 0.6
+      "eff": 0.23,
+      "z": 0.4,
+      "volx": 0.4
     },
     {
       "key": "dxy",
       "name": "الدولار DXY",
       "short": "دولار",
       "w": 60,
-      "v": -0.02,
+      "v": -0.03,
       "th": 0.28,
-      "ratio": 0.08,
-      "val": "-0.02%",
+      "ratio": 0.1,
+      "val": "-0.03%",
       "thr": "±0.28%",
-      "c15": "-0.01%",
-      "c60": "-0.02%",
+      "c15": "+0.01%",
+      "c60": "-0.03%",
       "c180": "+0.01%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.42,
+      "eff": 0.47,
       "z": 0.4,
       "volx": null
     },
@@ -529,20 +529,20 @@
       "key": "jpy",
       "name": "الدولار/الين",
       "short": "ين",
-      "w": 60,
-      "v": -0.03,
-      "th": 0.4,
-      "ratio": 0.07,
-      "val": "-0.03%",
-      "thr": "±0.4%",
-      "c15": "-0.00%",
-      "c60": "-0.03%",
-      "c180": "-0.00%",
+      "w": 15,
+      "v": 0.01,
+      "th": 0.25,
+      "ratio": 0.03,
+      "val": "+0.01%",
+      "thr": "±0.25%",
+      "c15": "+0.01%",
+      "c60": "-0.00%",
+      "c180": "+0.01%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.55,
-      "z": 0.5,
+      "eff": 0.04,
+      "z": 0.0,
       "volx": null
     },
     {
@@ -589,41 +589,41 @@
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-29T21:15:45.187046+00:00",
-        "ok_at": "2026-12-29T21:15:45.187046+00:00"
+        "last_try": "2026-12-29T21:30:57.719121+00:00",
+        "ok_at": "2026-12-29T21:30:57.719121+00:00"
       },
       "fred": {
-        "last_try": "2026-12-29T21:15:45.187046+00:00",
-        "ok_at": "2026-12-29T21:15:45.187046+00:00"
+        "last_try": "2026-12-29T21:30:57.719121+00:00",
+        "ok_at": "2026-12-29T21:30:57.719121+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-29T21:15:45.187046+00:00",
-        "ok_at": "2026-12-29T21:15:45.187046+00:00"
+        "last_try": "2026-12-29T21:30:57.719121+00:00",
+        "ok_at": "2026-12-29T21:30:57.719121+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-29T21:15:45.187046+00:00",
-        "ok_at": "2026-12-29T21:15:45.187046+00:00"
+        "last_try": "2026-12-29T21:30:57.719121+00:00",
+        "ok_at": "2026-12-29T21:30:57.719121+00:00"
       },
       "oil": {
-        "last_try": "2026-12-29T21:15:45.187046+00:00",
-        "ok_at": "2026-12-29T21:15:45.187046+00:00"
+        "last_try": "2026-12-29T21:30:57.719121+00:00",
+        "ok_at": "2026-12-29T21:30:57.719121+00:00"
       },
       "news": {
-        "last_try": "2026-12-29T21:15:45.187046+00:00",
-        "ok_at": "2026-12-29T21:15:45.187046+00:00"
+        "last_try": "2026-12-29T21:30:57.719121+00:00",
+        "ok_at": "2026-12-29T21:30:57.719121+00:00"
       },
       "cot": {
-        "last_try": "2026-12-29T21:15:45.187046+00:00",
-        "ok_at": "2026-12-29T21:15:45.187046+00:00"
+        "last_try": "2026-12-29T21:30:57.719121+00:00",
+        "ok_at": "2026-12-29T21:30:57.719121+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-29T21:15:45.187046+00:00",
-        "ok_at": "2026-12-29T21:15:45.187046+00:00"
+        "last_try": "2026-12-29T21:30:57.719121+00:00",
+        "ok_at": "2026-12-29T21:30:57.719121+00:00"
       }
     },
     "last": {
       "state": "ok",
-      "at": "2026-12-29T21:15:45.187046+00:00"
+      "at": "2026-12-29T21:30:57.719121+00:00"
     },
     "notified": {
       "sig": "dax: آخر بيان قبل 6 أيام (قديم). استُبعد المدخل.",
@@ -631,12 +631,17 @@
     }
   },
   "week_news": {
-    "at": "2026-12-29T20:18:42.223136+00:00",
+    "at": "2026-12-29T21:30:57.719121+00:00",
     "asset": "es",
     "data": {
       "fed": {
         "label": "الفدرالي والفائدة",
         "items": [
+          {
+            "t": "2026-12-29T19:42:48+00:00",
+            "title": "Gold falls as dollar firms, traders eye Fed minutes",
+            "src": "Reuters"
+          },
           {
             "t": "2026-12-29T19:34:00+00:00",
             "title": "Fed Minutes Will Offer Clues on Possible January Rate Hike",
@@ -653,11 +658,6 @@
             "src": "CBS News"
           },
           {
-            "t": "2026-12-29T17:24:16+00:00",
-            "title": "Gold falls as dollar firms, traders eye Fed minutes",
-            "src": "Reuters"
-          },
-          {
             "t": "2026-12-29T16:38:46+00:00",
             "title": "FOMC Minutes Preview: How Many Fed Members Back a January Hike?",
             "src": "Forex.com"
@@ -668,29 +668,29 @@
         "label": "الأسهم الأمريكية و S&P 500",
         "items": [
           {
-            "t": "2026-12-29T20:00:02+00:00",
-            "title": "3 Reasons Why You Should Not Buy the S&P 500 in 2027",
-            "src": "The Motley Fool"
+            "t": "2026-12-29T21:13:00+00:00",
+            "title": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution",
+            "src": "The Detroit News"
           },
           {
-            "t": "2026-12-29T19:55:25+00:00",
+            "t": "2026-12-29T21:12:00+00:00",
+            "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+            "src": "MarketWatch"
+          },
+          {
+            "t": "2026-12-29T21:02:26+00:00",
             "title": "US Stock Futures Dip Amid AI Chip Tension, US Strikes on Cuba",
             "src": "Bloomberg.com"
           },
           {
-            "t": "2026-12-29T19:41:00+00:00",
-            "title": "Dow and S&P 500 are on track for their first ‘death crosses’ since April 2025",
-            "src": "MarketWatch"
+            "t": "2026-12-29T20:20:00+00:00",
+            "title": "3 Reasons Why You Should Not Buy the S&P 500 in 2027",
+            "src": "Nasdaq"
           },
           {
             "t": "2026-12-29T19:21:00+00:00",
             "title": "U.S. Stocks Slip as Treasury Yields Climb",
             "src": "WSJ"
-          },
-          {
-            "t": "2026-12-29T16:46:00+00:00",
-            "title": "AI Data-Center Firm Will Join S&P 500; Quantum Stock Finally Gets Into Another Index",
-            "src": "Investor's Business Daily"
           }
         ]
       },
@@ -698,35 +698,40 @@
         "label": "الشركات الكبرى والأرباح",
         "items": [
           {
-            "t": "2026-12-29T19:41:11+00:00",
-            "title": "US expands Tesla door handle safety probe to 3.7 million vehicles",
-            "src": "Anadolu Ajansı"
+            "t": "2026-12-29T20:55:00+00:00",
+            "title": "Tesla's Electric Door Handles Face US Probe Covering 3.7 Million Vehicles After 34 Entrapment Complaints",
+            "src": "BigGo Finance"
           },
           {
-            "t": "2026-12-29T17:19:05+00:00",
-            "title": "Tesla stock steadies even as NHTSA expands probe",
-            "src": "Invezz"
+            "t": "2026-12-29T20:15:00+00:00",
+            "title": "NHTSA's Door Handle Probe Now Covers Nearly Every Tesla",
+            "src": "Not a Tesla App"
+          },
+          {
+            "t": "2026-12-29T19:55:00+00:00",
+            "title": "'NVIDIA Is Rigorous About Consistent Pricing,' Says Elon Musk, Pushing Back on Talk of a SpaceX Discount. NVDA Stock Has Lost 25% This Year",
+            "src": "24/7 Wall St."
+          },
+          {
+            "t": "2026-12-29T19:18:10+00:00",
+            "title": "US expands Tesla door handle probe to almost all vehicles in the country",
+            "src": "Al Jazeera"
           },
           {
             "t": "2026-12-29T17:13:00+00:00",
             "title": "Apple Wants CXMT Chips, and The Pentagon Just Took It Off the China Military List",
             "src": "24/7 Wall St."
-          },
-          {
-            "t": "2026-12-29T15:53:41+00:00",
-            "title": "The Last Time Nvidia Stock Was the Magnificent Seven’s Worst, It Gained 76% the Next Year",
-            "src": "Yahoo Finance"
-          },
-          {
-            "t": "2026-12-29T15:19:00+00:00",
-            "title": "Tesla Stock Can Deal With the NHTSA’s Expanded Door-Handle Probe",
-            "src": "Barron's"
           }
         ]
       },
       "macro": {
         "label": "الاقتصاد والبيانات",
         "items": [
+          {
+            "t": "2026-12-29T20:33:36+00:00",
+            "title": "More than projects: The full spectrum of CPI services",
+            "src": "Defense Logistics Agency (DLA) (.mil)"
+          },
           {
             "t": "2026-12-29T19:41:15+00:00",
             "title": "State GDP Expands Across the Country",
@@ -746,11 +751,6 @@
             "t": "2026-12-29T16:25:29+00:00",
             "title": "Rates Slow Home-Price Growth; Elevated Inflation Lingers",
             "src": "RISMedia"
-          },
-          {
-            "t": "2026-12-29T15:06:00+00:00",
-            "title": "The Inflation Index Built Around Americans 62 and Older Rose 3.6% Over the Latest Year, Nearly Identical to the One That Sets Social Security Raises",
-            "src": "24/7 Wall St."
           }
         ]
       },
@@ -758,57 +758,34 @@
         "label": "السياسة التجارية والمالية",
         "items": [
           {
+            "t": "2026-12-29T20:27:03+00:00",
+            "title": "Silver (XAG) Forecast: Bearish Outlook Holds as Treasury Yields Rise",
+            "src": "FXEmpire"
+          },
+          {
+            "t": "2026-12-29T20:08:00+00:00",
+            "title": "US automakers have paid $103 billion in Trump tariffs. Car buyers footed the bill",
+            "src": "The Independent"
+          },
+          {
             "t": "2026-12-29T19:12:18+00:00",
             "title": "Nasdaq 100: Tech Selling, Rising Treasury Yields Pressure Stocks",
             "src": "FXEmpire"
           },
           {
-            "t": "2026-12-29T18:38:00+00:00",
-            "title": "US Treasury Yields Climb As Investors Weigh Rate Outlook",
-            "src": "Finimize"
-          },
-          {
-            "t": "2026-12-29T16:30:00+00:00",
-            "title": "Treasury Yields Tick Higher Ahead of $44 Billion 7-year Auction and Fed Minutes",
-            "src": "Briefs Finance"
-          },
-          {
-            "t": "2026-12-29T16:24:03+00:00",
-            "title": "Trump’s threatened auto tariffs could be delayed, industry analyst says",
-            "src": "AM 800 CKLW"
-          }
-        ]
-      },
-      "geo": {
-        "label": "الجيوسياسة والنفط",
-        "items": [
-          {
-            "t": "2026-12-29T19:10:35+00:00",
-            "title": "US sanctions failed to stop Singapore businessman from aiding Iran’s oil trade - WSJ",
-            "src": "Iran International"
-          },
-          {
-            "t": "2026-12-29T18:59:31+00:00",
-            "title": "Oil Dips On Iran War Fatigue, But Alarm Sounds On Potential New Cuba/U.S. Waterway Choke Point",
-            "src": "Ship & Bunker"
-          },
-          {
-            "t": "2026-12-29T17:31:00+00:00",
-            "title": "Years of U.S. Sanctions Didn’t Stop This Man From Helping Iran",
-            "src": "WSJ"
-          },
-          {
-            "t": "2026-12-29T16:10:00+00:00",
-            "title": "Gallego says Cuba strikes give China justification to attack Taiwan",
-            "src": "The Hill"
+            "t": "2026-12-29T16:52:31+00:00",
+            "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+            "src": "TradingView"
           }
         ]
       }
     },
-    "failed": []
+    "failed": [
+      "الجيوسياسة والنفط"
+    ]
   },
   "cal_cache": {
-    "at": "2026-12-29T21:15:45.187046+00:00",
+    "at": "2026-12-29T21:30:57.719121+00:00",
     "events": [
       {
         "title": "Goods Trade Balance",
@@ -10174,10 +10151,10 @@
       "note": "لم يصل الرقم من FRED بعد"
     }
   ],
-  "last_publish_ok": "2026-12-29T21:15:45.187046+00:00",
+  "last_publish_ok": "2026-12-29T21:30:57.719121+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-29T21:16:16.778065+00:00"
+    "at": "2026-12-29T21:31:37.000936+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -10390,12 +10367,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-29T21:15:45.187046+00:00",
-    "ok_at": "2026-12-29T21:15:45.187046+00:00",
+    "at": "2026-12-29T21:30:57.719121+00:00",
+    "ok_at": "2026-12-29T21:30:57.719121+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-29T21:15:45.187046+00:00",
+    "at": "2026-12-29T21:30:57.719121+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
@@ -10584,10 +10561,10 @@
     "net_pct": -13.14121244410659
   },
   "es_pos": {
-    "run": "2026-12-29T21:15:45.187046+00:00",
+    "run": "2026-12-29T21:30:57.719121+00:00",
     "key": "in",
-    "price": 7454.5,
-    "at": "2026-12-29T21:05:00+00:00"
+    "price": 7452.75,
+    "at": "2026-12-29T21:20:00+00:00"
   },
   "daylog": {}
 }
