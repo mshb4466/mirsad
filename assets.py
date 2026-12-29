@@ -101,10 +101,10 @@ NEWS = {
     "gold": [("main", "الذهب", '("gold prices" OR bullion OR "spot gold") when:7d', 5), ("cb", "مشتريات البنوك المركزية", '"central bank" gold (reserves OR buying) when:7d', 3)],
     "oil": [("main", "النفط", '("oil prices" OR crude OR Brent OR WTI) when:7d', 5), ("opec", "أوبك والإمدادات", '(OPEC OR "crude inventories" OR Hormuz) when:7d', 4)],
     "btc": [("main", "البيتكوين", '(Bitcoin OR BTC) (price OR ETF OR regulation) when:7d', 5), ("etf", "صناديق البيتكوين", '"bitcoin ETF" (inflows OR outflows) when:7d', 3)],
-    "eurusd": [("main", "اليورو والدولار", '("euro" "dollar") (forex OR currency) when:7d', 4), _E],
+    "eurusd": [("main", "اليورو والدولار", '("EUR/USD" OR "euro dollar" OR "dollar index" OR "euro falls" OR "euro rises") when:7d', 4), _E],
     "eurjpy": [("main", "الين وبنك اليابان", '(yen OR "Bank of Japan" OR BOJ) (rate OR intervention OR currency) when:7d', 5), _E],
-    "eurgbp": [("main", "الباوند وبنك إنكلترا", '("Bank of England" OR sterling OR pound) (rate OR inflation OR currency) when:7d', 5), _E],
-    "eurnzd": [("main", "النيوزيلندي وبنكه المركزي", '(RBNZ OR "New Zealand dollar" OR kiwi) (rate OR currency OR dairy) when:7d', 5), _E],
+    "eurgbp": [("main", "الباوند وبنك إنكلترا", '("Bank of England" OR "pound sterling" OR "British pound" OR "GBP/USD" OR "EUR/GBP" OR "UK inflation") when:7d', 5), _E],
+    "eurnzd": [("main", "النيوزيلندي وبنكه المركزي", '(RBNZ OR "New Zealand dollar" OR "NZD/USD" OR "kiwi dollar" OR "New Zealand economy" OR "dairy auction") when:7d', 5), _E],
 }
 
 
@@ -1008,6 +1008,7 @@ def run(now=None, docs="docs"):
             raise ValueError("لا أخبار")
         return {"data": data, "at": now.isoformat(), "failed": failed}
     news = {k: cached(st, "news_" + k, 90, now, lambda k=k: get_news(k), 48) for k in ASSETS}
+    news = {k: ({**v, "asset": k} if v else v) for k, v in news.items()}      # ليطبّق العرض فلتر الأصل على المحفوظ أيضاً
     old = ((st.get("cache") or {}).get("earnings") or {}).get("v")
     earn = cached(st, "earnings", earnings.ttl(old, now), now, lambda: earnings.fetch(now))
     hourly = {}

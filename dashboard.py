@@ -4,6 +4,7 @@
 مِرصاد — تحويل التقرير الحقيقي إلى بيانات الواجهة (docs/data.json) لتعرضها صفحة GitHub Pages.
 لا حسابات جديدة هنا: فقط إعادة تشكيل ما حسبه collector وmacro وauction وgeo.
 """
+import news_filter
 import json
 import actuals
 import cot as cot_mod
@@ -236,7 +237,8 @@ def _week_news(wn, now):
         return None
     topics = []
     today = (now + timedelta(hours=3)).date()
-    for key, g in (wn.get("data") or {}).items():
+    data = news_filter.clean(wn.get("data"), wn["asset"]) if wn.get("asset") else (wn.get("data") or {})
+    for key, g in data.items():
         items = []
         for it in g.get("items", []):
             try:

@@ -31,6 +31,7 @@ import quality
 import values
 import bls
 import dashboard
+import news_filter
 import events_ctx
 import extras
 import health
@@ -461,7 +462,7 @@ def fetch_intraday(now):
     return out
 
 
-def fetch_headlines(now, query=NEWS_QUERY, hours=3, limit=4):
+def fetch_headlines(now, query=NEWS_QUERY, hours=3, limit=4, topic=None):
     url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
         {"q": query, "hl": "en-US", "gl": "US", "ceid": "US:en"})
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (mirsad)"})
@@ -474,7 +475,9 @@ def fetch_headlines(now, query=NEWS_QUERY, hours=3, limit=4):
             when = parsedate_to_datetime(it.findtext("pubDate")).astimezone(timezone.utc)
         except Exception:  # noqa: BLE001
             continue
-        if title and now - when <= timedelta(hours=hours):
+        src = (it.findtext("source") or "").strip()
+        bare = title[: -len(src) - 3].strip() if src and title.endswith(" - " + src) else title
+        if title and now - when <= timedelta(hours=hours) and (news_filter.ok("es", topic, bare, src) if topic else news_filter.general_ok(bare, src)):
             items.append((when, title))
     items.sort(reverse=True)
     return [t for _, t in items[:limit]]
@@ -501,6 +504,8 @@ def fetch_geo(now):
             continue
         for it in root.iter("item"):
             title = (it.findtext("title") or "").strip()
+            if not news_filter.general_ok(title, (it.findtext("source") or "")):
+                continue
             try:
                 when = parsedate_to_datetime(it.findtext("pubDate")).astimezone(timezone.utc)
             except Exception:  # noqa: BLE001
@@ -530,11 +535,11 @@ DEPS = {
     "intraday": fetch_intraday,
     "headlines": fetch_headlines,
     "headlines_market": lambda now: fetch_headlines(now, query=MARKET_QUERY, hours=3, limit=4),
-    "headlines_fed": lambda now: fetch_headlines(now, query=FED_QUERY, hours=12, limit=6),
+    "headlines_fed": lambda now: fetch_headlines(now, query=FED_QUERY, hours=12, limit=6, topic="fed"),
     "fred": c.fetch_fred,
     "cot": lambda now: c.fetch_cot(),
     "earnings": c.fetch_earnings,
-    "news": lambda topic, now: fetch_headlines(now, *NEWS_TOPICS[topic]),
+    "news": lambda topic, now: fetch_headlines(now, *NEWS_TOPICS[topic], topic=topic),
     "week_news": lambda now, asset="es": fetch_week_news(now, asset),
 }
 
@@ -543,8 +548,8 @@ DEPS = {
 # كل أصل له قائمة محاور خاصة به (انظر ROADMAP.md: ملف تعريف لكل أصل). العناوين فقط، مرتبة بالأحدث، بلا تقييم أهمية.
 ASSET_NEWS = {
     "es": [
-        ("fed", "الفدرالي والفائدة", '(Fed OR "Jerome Powell" OR "Fed chair" OR FOMC OR "Federal Reserve" OR "rate cut" OR "rate hike") when:7d', 5),
-        ("stocks", "الأسهم الأمريكية و S&P 500", '("S&P 500" OR "Wall Street" OR "stock futures" OR "E-mini") when:7d', 5),
+        ("fed", "الفدرالي والفائدة", '(Fed OR "Jerome Powell" OR "Fed chair" OR FOMC OR "Federal Reserve" OR "Fed rate") when:7d', 5),
+        ("stocks", "الأسهم الأمريكية و S&P 500", '("S&P 500" OR "Wall Street stocks" OR "US stocks" OR "stock futures" OR "E-mini") when:7d', 5),
         ("companies", "الشركات الكبرى والأرباح", '(Apple OR Microsoft OR Nvidia OR Amazon OR Alphabet OR Meta OR Tesla) (earnings OR guidance OR antitrust OR probe) when:7d', 5),
         ("macro", "الاقتصاد والبيانات", '(inflation OR CPI OR "jobs report" OR payrolls OR GDP OR "consumer sentiment") when:7d', 5),
         ("policy", "السياسة التجارية والمالية", '(tariffs OR "government shutdown" OR "debt ceiling" OR "Treasury yields") when:7d', 4),
@@ -588,7 +593,7 @@ def fetch_week_news(now, asset="es", fetch=None):
         items = []
         for when, title, src in sorted(rows, key=lambda r: r[0], reverse=True):
             norm = re.sub(r"[^a-z0-9]+", "", title.lower())[:60]
-            if not norm or norm in seen:
+            if not norm or norm in seen or not news_filter.ok(asset, key, title, src) or any(news_filter.similar(title, i["title"]) for i in items):
                 continue
             seen.add(norm)
             items.append({"t": when.isoformat(), "title": title, "src": src})
