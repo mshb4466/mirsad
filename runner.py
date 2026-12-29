@@ -585,9 +585,14 @@ def fetch_week_news(now, asset="es", fetch=None):
     fetch = fetch or fetch_rss_items
     res, failed, seen = {}, [], set()
     for key, label, query, limit in ASSET_NEWS.get(asset, []):
-        try:
-            rows = fetch(now, query)
-        except Exception:  # noqa: BLE001
+        rows = None
+        for _ in range(2):                       # محاولة ثانية: فشل عابر واحد كان يُخفي المحور ساعة ونصفاً
+            try:
+                rows = fetch(now, query)
+                break
+            except Exception:  # noqa: BLE001
+                continue
+        if rows is None:
             failed.append(label)
             continue
         items = []

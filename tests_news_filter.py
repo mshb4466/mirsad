@@ -5,7 +5,9 @@ from datetime import datetime, timedelta, timezone
 import news_filter as nf
 import runner
 
-BAD = [("es", "fed", "BYU football hires former Michigan, Utah assistant Lewis Powell to defensive staff", "KSL Sports"),
+BAD = [("es", "macro", "The cosmic microwave background and inflation", "ESA"), ("es", "policy", "Zero tariffs boost African exports", "China Daily"),
+       ("es", "policy", "How Chinese Carmakers Are Avoiding Europe’s Tariffs: Building EVs in Spain", "WSJ"),
+       ("es", "fed", "BYU football hires former Michigan, Utah assistant Lewis Powell to defensive staff", "KSL Sports"),
        ("es", "fed", "Homer Electric proposes 3% rate hike", "Homer News"), ("es", "fed", "Unitized Group Rations keep warfighters fed", "X"),
        ("es", "fed", "Glen Powell Spends Christmas with Girlfriend", "People.com"), ("es", "stocks", "North Korea’s Hackers Used American AI to Steal Faces", "WSJ"),
        ("es", "policy", "Chicago City Council again fails to pass budget with government shutdown a day away", "CBS News"),
@@ -29,14 +31,22 @@ assert not e, e
 assert nf.similar("Trump calls Fed ‘most dangerous enemy’ of the U.S.", "Trump calls Federal Reserve America’s ‘Most Dangerous Enemy’")
 assert not nf.similar("Oil Rises After U.S. Strike on Cuba", "Gold drops 1% as Fed rate-hike bets, firm dollar weigh")
 now = datetime(2026, 12, 29, tzinfo=timezone.utc)
-rows = [(now - timedelta(hours=i), t, s) for i, (_, _, t, s) in enumerate(BAD[:4] + GOOD[:2])]
+rows = [(now - timedelta(hours=i), t, s) for i, (_, _, t, s) in enumerate(BAD[3:7] + GOOD[:2])]
 d, f = runner.fetch_week_news(now, "es", lambda n, q: rows if "FOMC" in q else [])
 assert [i["title"] for i in d["fed"]["items"]] == [GOOD[0][2], GOOD[1][2]] and not f
+n_ = []
+def flaky(n, q):
+    n_.append(q)
+    if n_.count(q) == 1:
+        raise OSError
+    return rows if "FOMC" in q else []
+assert runner.fetch_week_news(now, "es", flaky) == (d, [])
+assert nf.ok("es", "policy", "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1", "CNBC")
 import assets  # noqa: E402
 allt = {**runner.ASSET_NEWS, **assets.NEWS}
 miss = [f"{a}/{t[0]}" for a, ts in allt.items() for t in ts if not nf.rule(a, t[0])]
 assert not miss, miss
-c = nf.clean({"main": {"label": "x", "items": [{"title": BAD[11][2], "src": "Fox Sports"}, {"title": GOOD[15][2], "src": "X"}]}}, "eurnzd")
+c = nf.clean({"main": {"label": "x", "items": [{"title": BAD[14][2], "src": "Fox Sports"}, {"title": GOOD[15][2], "src": "X"}]}}, "eurnzd")
 assert [i["title"] for i in c["main"]["items"]] == [GOOD[15][2]]
 print("نجح فلتر الأخبار:", len(BAD), "مستبعدة ·", len(GOOD), "مقبولة")
 sys.exit(0)

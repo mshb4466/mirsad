@@ -6,16 +6,16 @@ I = re.I
 BAD_SRC = re.compile(r"sport|espn|\bnfl\b|\bnba\b|athletic|hoops|people\.com|legacy|obituar|funeral|robinhood|bybit|facebook|howl\.link|dvids|eurekalert", I)
 BAD = re.compile(
     r"\b(football|basketball|baseball|soccer|cricket|rugby|hockey|golf|nfl|nba|mlb|nhl|quarterback|touchdown|coach(es|ing)?|playoffs?|super bowl|world cup|premier league|"
-    r"obituary|funeral|girlfriend|boyfriend|wedding|celebrity|recipe|tamales?|steakhouse|restaurant|playstation|archbishop|bible|polymarket|river stories|lake powell|glen powell)\b"
+    r"obituary|funeral|girlfriend|boyfriend|wedding|celebrity|recipe|tamales?|cosmic|telescope|banknotes?|into hiding|steakhouse|restaurant|playstation|archbishop|bible|polymarket|river stories|lake powell|glen powell)\b"
     r"|^(essay|opinion|letters?( of \d+)?|review|sponsored)\s*[|:]|\| opinion"
     r"|^convert \d|^form (d|4|8-k|s-1)\b|prediction market|price (range )?(at|on) (dec|jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|\d{1,2} ?(am|pm))|price on \w+ \d{1,2}, 20\d\d|exchange rate \w+ \d{1,2} 20\d\d|on selected date|live chart|settlements?$|\bFX(_IDC)?:"
     r"|should you (buy|sell)|time to (buy|sell)\?|\ba (buy|sell) (right )?now|stocks? (to (buy|watch)|for tariffs|benefiting)|^prediction:|\$[\d,]+ investment|investment opportunity|greg abel know|wife.s inheritance|piling into"
-    r"|(here.s (the price|how you should|where i)|i.d (start|love)|i would buy|how much \w+ stock you need|buying opportunity|still buying|sell ratings|coiled spring|next 10 years|worth this much)|^(us stocks? to watch|\d+ (us )?stocks)|_TITLE_|press releases?$", I)
+    r"|(here.s (the price|how you should|where i)|i.d (start|love)|i would buy|how much \w+ stock you need|buying opportunity|still buying|sell ratings|coiled spring|buy or sell|buffett buy|^roundup:|next 10 years|worth this much)|^(us stocks? to watch|\d+ (us )?stocks)|_TITLE_|press releases?$", I)
 
 _FED = r"\bFed\b|\bFed[’']s\b|Federal Reserve|\bFOMC\b|Jerome Powell|\bPowell\b.*\b(rates?|inflation|policy|patience|economy|cuts?)\b|\bWarsh\b"      # حساس لحالة الأحرف: fed = «أُطعم»
 _ECB = r"\bECB\b|Lagarde|Schnabel|\bEuro ?zone\b|\beuro ?zone\b|\bEUR/?USD\b|\b[Ee]uro\b"
-_US = re.compile(r"\bU\.?S\.?\b|\bAmerica|\bFed\b|Federal Reserve|\bPCE\b")
-_FOREIGN = re.compile(r"\b(Brazil|China|Chinese|Iran|Canad|Japan|Tokyo|India|Pakistan|Turk|Egypt|Nigeria|Ghana|Kenya|Argentin|Mexic|Russia|Ukrain|Britain|U\.?K\.?\b|German|French|France|Euro|Austral|New Zealand|Korea|Philippine|Vietnam|Sri Lanka|Bangladesh)", I)
+_US = re.compile(r"\bU\.?S\.?\b|\bTrump|White House|\bAmerica|\bFed\b|Federal Reserve|\bPCE\b")
+_FOREIGN = re.compile(r"\b(Africa|Spain|Brazil|China|Chinese|Iran|Canad|Japan|Tokyo|India|Pakistan|Turk|Egypt|Nigeria|Ghana|Kenya|Argentin|Mexic|Russia|Ukrain|Britain|U\.?K\.?\b|German|French|France|Euro|Austral|New Zealand|Korea|Philippine|Vietnam|Sri Lanka|Bangladesh)", I)
 _LOCAL = re.compile(r"\b(chicago|city council|mayor|county|school|utility|electricity tariffs?|power companies|lamb|sheep|farm|furniture|bakin|state budget)\b", I)
 _FXOTHER = re.compile(r"\b(cuba[’']?s? (informal|currency)|informal (currency )?market|in cuba|pakistan|riyal|dirham|rubel|rouble|ruble|bcse|hryvnia|egp|egyptian|naira|rupee|inr|peso|taka|cedi|shilling)\b|\bN\d,\d{3}", I)
 _CO = r"\b(Apple|Microsoft|Nvidia|NVIDIA|Amazon|Alphabet|Google|Meta|Tesla)\b"
@@ -27,7 +27,7 @@ def _r(p, f=0):
 
 
 # (الأصل، المحور) → (يجب أن يطابق، يجب ألا يطابق)
-_FEDR = (_r(_FED + r"|[Mm]anufacturing activity"), _r(r"\$1 coin|debit card|en banc", I))
+_FEDR = (_r(_FED + r"|[Mm]anufacturing activity"), _r(r"\$1 coin|debit card|en banc|check processing", I))
 _ECBR = (_r(_ECB), _r(r"no cash|digital euro|coins? (and|while)|\d+ years of the euro|S\$", I))
 RULES = {
     "fed": _FEDR,
@@ -68,7 +68,7 @@ def ok(asset, topic, title, src=""):
     r = rule(asset, topic)
     if r and (not r[0].search(title) or (r[1] and r[1].search(title))):
         return False
-    if asset == "es" and topic == "macro" and _FOREIGN.search(title) and not _US.search(title):
+    if asset == "es" and topic in ("macro", "policy") and _FOREIGN.search(title) and not _US.search(title):
         return False
     if asset == "es" and topic == "companies" and not _COT.search(title):
         return False
