@@ -2,7 +2,7 @@
  "sources": {
   "prices": {
    "ok": true,
-   "at": "2026-12-29T02:01:33.376383+00:00",
+   "at": "2026-12-29T02:03:20.196129+00:00",
    "why": ""
   },
   "ez2": {
@@ -63,7 +63,7 @@
   },
   "gamma_eurusd": {
    "ok": false,
-   "at": "2026-12-29T02:01:33.376383+00:00",
+   "at": "2026-12-29T02:03:20.196129+00:00",
    "why": "بيانات قديمة منذ 2026-11-23"
   },
   "news_nq": {
@@ -91,9 +91,8 @@
    "at": "2026-12-29T02:01:33.376383+00:00"
   },
   "news_eurgbp": {
-   "ok": false,
-   "at": "2026-12-29T02:01:33.376383+00:00",
-   "why": "ValueError: لا أخبار"
+   "ok": true,
+   "at": "2026-12-29T02:03:20.196129+00:00"
   },
   "news_eurnzd": {
    "ok": true,
@@ -105,7 +104,7 @@
   },
   "hourly": {
    "ok": true,
-   "at": "2026-12-29T02:01:33.376383+00:00"
+   "at": "2026-12-29T02:03:20.196129+00:00"
   }
  },
  "cache": {
@@ -2559,21 +2558,26 @@
    }
   },
   "news_eurgbp": {
-   "at": "2026-12-29T00:31:20.829568+00:00",
+   "at": "2026-12-29T02:03:20.196129+00:00",
    "v": {
     "data": {
      "main": {
       "label": "الباوند وبنك إنكلترا",
       "items": [
        {
-        "t": "2026-12-28T22:42:38+00:00",
-        "title": "Pound Sterling to US Dollar Exchange Rate December 30 2026",
-        "src": "Robinhood"
+        "t": "2026-12-29T01:39:45+00:00",
+        "title": "Pound Sterling Price News & Forecast: GBP/USD ticks higher, though it remains confined in a range",
+        "src": "FXStreet"
        },
        {
-        "t": "2026-12-28T21:17:45+00:00",
-        "title": "Pound Sterling to US Dollar Exchange Rate December 29 2026",
-        "src": "Robinhood"
+        "t": "2026-12-29T01:13:20+00:00",
+        "title": "British Pound extends the range play around 1.2800 vs USD amid hawkish Fed, BoE bets",
+        "src": "FXStreet"
+       },
+       {
+        "t": "2026-12-28T23:03:03+00:00",
+        "title": "GBP/USD, DAX Forecast: Two trades to watch",
+        "src": "Forex.com"
        },
        {
         "t": "2026-12-28T18:28:25+00:00",
@@ -2581,14 +2585,9 @@
         "src": "TradingNEWS"
        },
        {
-        "t": "2026-12-28T14:57:58+00:00",
-        "title": "Official exchange rates on selected date | Bank of Russia",
-        "src": "Центральный Банк России"
-       },
-       {
-        "t": "2026-12-28T11:27:47+00:00",
-        "title": "GBP/INR Exchange Rate & Chart | Pound Sterling/Indian Rupee",
-        "src": "Traders Union"
+        "t": "2026-12-28T16:25:46+00:00",
+        "title": "Pound Sterling Price News and Forecast: GBP/USD slides as US strikes on Cuba fuel USD demand",
+        "src": "FXStreet"
        }
       ]
      },
@@ -2596,9 +2595,9 @@
       "label": "البنك المركزي الأوروبي",
       "items": [
        {
-        "t": "2026-12-28T19:12:16+00:00",
-        "title": "ECB Interest Rates: February 2027 Odds & Prediction Market Analysis",
-        "src": "CryptoSlate"
+        "t": "2026-12-28T15:19:00+00:00",
+        "title": "Euro banknotes set for a makeover from 2030 – What will happen to existing notes?",
+        "src": "ProtoThema English"
        },
        {
         "t": "2026-12-28T14:33:21+00:00",
@@ -2618,7 +2617,7 @@
       ]
      }
     },
-    "at": "2026-12-29T00:31:20.829568+00:00",
+    "at": "2026-12-29T02:03:20.196129+00:00",
     "failed": []
    }
   },
@@ -4669,7 +4668,7 @@
    {
     "d": "2026-12-29",
     "k": "neutral",
-    "s": 0.2
+    "s": 0.19
    }
   ],
   "btc": [
