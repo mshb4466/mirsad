@@ -1,0 +1,45 @@
+src=open('/home/claude/work/ov.py').read().split("JS=r'''")[0]; exec(src)
+from PIL import Image
+CSS='''
+.an{border-radius:22px;background:#13233a;color:#eef4fc;box-shadow:0 18px 40px -22px #000;padding:22px 26px 0;overflow:hidden;--k:#f2bf3c;font-family:var(--font-body)}
+.an.up{--k:#4fdca0}.an.dn{--k:#ff7d8e}
+.bfh{display:flex;align-items:center;gap:10px;color:#a9bbd3;font-size:14.5px;font-weight:700}.bfh img{width:32px;height:32px;border-radius:50%}
+.qtop{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:36px;align-items:start;padding:14px 0 22px}
+.res{font-size:38px;font-weight:900;line-height:1.3;color:var(--k);margin:0}
+.qsc{position:relative;height:10px;border-radius:9px;background:linear-gradient(90deg,#4fdca0,#2f4a66 38%,#2f4a66 62%,#ff7d8e);margin:14px 0 6px;max-width:460px}.qsc i{position:absolute;top:-6px;width:22px;height:22px;border-radius:50%;background:#fff;border:5px solid var(--k);transform:translateX(-50%)}
+.qscl{display:flex;justify-content:space-between;max-width:460px;color:#a9bbd3;font-size:13.5px;font-weight:700}
+.id{margin:18px 0 0}.id span{display:block;color:#a9bbd3;font-size:14.5px;font-weight:700}.id b{display:block;font-size:22px;line-height:1.6;font-weight:800;text-wrap:balance}
+.wy{margin:8px 0 0;font-size:16.5px;line-height:1.8;color:#c9d6e8}
+.flip h4{margin:0 0 4px;color:#a9bbd3;font-size:14.5px}.qfl{display:grid;grid-template-columns:30px 1fr;gap:10px;padding:12px 0;border-top:1px solid #294060;align-items:start}.qfl:first-of-type{border-top:0}.qfl em{font-style:normal;font-size:19px;line-height:1.5;text-align:center}.qfl b{display:block;font-size:16.5px}.qfl span{font-size:15.5px;line-height:1.7;color:#c9d6e8}
+.more{display:flex;align-items:center;gap:10px;margin:0 -26px;padding:13px 26px;background:#0f1d31;font-size:15px;font-weight:700;flex-wrap:wrap}.more svg{width:14px;height:14px;stroke:#a9bbd3;fill:none;stroke-width:2.4;margin-inline-start:auto}
+.dt{display:inline-flex;gap:6px;align-items:center;color:#c9d6e8;font-size:14px;font-weight:600}.dt i{width:9px;height:9px;border-radius:50%;background:var(--c)}
+@media(max-width:700px){.an{padding:18px 18px 0}.qtop{grid-template-columns:1fr;gap:20px}.res{font-size:31px}.id b{font-size:20px}.more{margin:0 -18px;padding:13px 18px}.dt{display:none}}
+'''
+V='<svg viewBox="0 0 14 14"><path d="M2 5l5 5 5-5"/></svg>'
+def card(cls,res,pos,idea,why,fl,tm='17:00',dots='rrrgg'):
+    D=''.join(f'<span class="dt"><i style="--c:{"#ff7d8e" if c=="r" else "#4fdca0"}"></i>{n}</span>' for c,n in zip(dots,('الأخبار','المؤشرات','كبار المتداولين','الجاما','موضع السعر')))
+    F=''.join(f'<div class="qfl"><em style="color:{c}">{i}</em><div><b>{t}</b><span>{x}</span></div></div>' for i,c,t,x in fl)
+    return f'<section class="an {cls}" id="AN"><div class="bfh"><img src="icons/icon-192.png"><span>المستشار الاقتصادي · {tm}</span></div><div class="qtop"><div><p class="res">{res}</p><div class="qsc"><i style="left:{pos}%"></i></div><div class="qscl"><span>هابط</span><span>محايد</span><span>صاعد</span></div><div class="id"><span>فكرة اليوم</span><b>{idea}</b></div><p class="wy">{why}</p></div><div class="flip"><h4>متى تتغير الفكرة؟</h4>{F}</div></div><div class="more"><span>كيف وصل إلى النتيجة؟</span>{D}{V}</div></section>'
+G,R,Y='#4fdca0','#ff7d8e','#f2bf3c'
+NOW=card('','محايد، يميل إلى الهبوط',68,'لا اتجاه واضح. الصعود ضعيف السند، والهبوط لم يتأكد.','عوائد السندات والدولار يصعدان بعد ضربة كوبا، لكن الجاما الموجبة تهدّئ الحركة.',[('▼',R,'تصبح هابطة','إذا نزل SPX تحت 7399 واستقر تحته.'),('▲',G,'تصبح صاعدة','إذا تراجعت عوائد السندات والدولار معاً.'),('⏰',Y,'انتبه','محضر الفدرالي، الأربعاء 22:00، قد يغيّر الفكرة كلها.')])
+UP=card('up','صاعد',14,'الاتجاه مع المشترين، والتراجع الهادئ طبيعي.','التضخم جاء أقل من المتوقع، فنزلت العوائد والدولار.',[('◆',Y,'تصبح محايدة','إذا عاد السعر تحت قيمة الأمس.'),('⏰',Y,'انتبه','كلمة رئيس الفدرالي، 21:00.')],'مثال','ggrgg')
+DN=card('dn','هابط',88,'الاتجاه مع البائعين، والارتداد ضعيف حتى يثبت العكس.','الوظائف جاءت أقوى من المتوقع، فصعدت العوائد، والجاما سالبة توسّع الحركة.',[('◆',Y,'تصبح محايدة','إذا رجع السعر فوق مستوى الجاما الفاصل.'),('⏰',Y,'انتبه','مزاد سندات 10 سنوات، 21:00.')],'مثال','rrrrr')
+FIX='''()=>{const q=(s,t)=>{const e=document.querySelector(s);if(e)e.textContent=t};
+const h=document.querySelector('#gHero');h.dataset.key='mixed';q('#gArrow','◆');q('#gWord','مختلط');q('#gUpd','آخر تحديث 2026-12-29 17:00 بغداد');q('#gLead','الائتمان (فروق السندات عالية المخاطر)');q('#gLeadS','فروق الائتمان 3.53% (أعلى من 91% من تاريخها المتاح)');
+const F=[['الائتمان (فروق السندات عالية المخاطر)','فروق الائتمان 3.53% (أعلى من 91% من تاريخها المتاح)','pressure',100],['تسعير السوق للفائدة مقابل البيانات','فجوة التسعير -0.64 (كبيرة)','support',94],['ميل الفدرالي من البيانات','ميل الفدرالي متشدد (+0.36)','pressure',72],['الدولار (20 يوماً)','الدولار +2.0% خلال 20 يوماً','pressure',54]];
+document.querySelector('#gDrv').innerHTML=F.map((f,i)=>`<li class="gdi ${f[2]}"><span class="n">${i+1}</span><div class="t"><b>${f[0]}</b><span>${f[1]}</span></div><span class="c gch ${f[2]=='pressure'?'dn':'up'}" style="border:1.5px solid;border-radius:99px;padding:1px 11px;font-size:13px;font-weight:800;color:var(--${f[2]=='pressure'?'crit':'ok'})">${f[2]=='pressure'?'ضغط ▼':'داعم ▲'}</span><div class="bar"><i style="width:${f[3]}%"></i></div></li>`).join('');
+document.body.className=document.body.className.replace(/tint-\\w+/g,'')+' tint-mixed';q('#gCotV','▼ هبوطي');document.querySelector('#gCot').className='gcell down';q('#gPosV','▲ فوق قيمة الأمس');document.querySelector('#gPos').className='gcell up';
+document.querySelector('#gHol2').hidden=true;document.querySelector('#gEv').innerHTML='<div class="gr" style="display:flex;gap:12px;align-items:center;padding:10px 12px;border:1px solid var(--brand);border-radius:12px"><i style="width:9px;height:9px;border-radius:50%;background:var(--crit)"></i><span style="color:var(--muted)">الأربعاء 22:00</span><b>محضر اجتماع الفدرالي</b></div>';document.querySelector('#gTT').innerHTML=['الذهب ينزلق أكثر من 1% مع قوة الدولار ورهانات رفع الفائدة','الأسهم الأمريكية تتراجع بعد ضربات كوبا','عوائد سندات الخزانة الأمريكية ترتفع بعد ضعف الطلب في المزاد'].map(t=>'<span style="margin-inline-end:44px"><i style="display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ok);margin-inline-end:9px"></i>'+t+'</span>').join('')}'''
+with sync_playwright() as pw:
+    b=pw.chromium.launch()
+    for n,w,h in (('d',1440,900),('m',390,1000)):
+        c=b.new_context(viewport=dict(width=w,height=h),color_scheme='dark',device_scale_factor=2); pg=c.new_page(); pg.goto('http://127.0.0.1:8766/index.html'); pg.wait_for_timeout(1500)
+        pg.add_style_tag(content=CSS); pg.evaluate(FIX)
+        pg.evaluate("([h,m])=>{const t=document.createElement('div');t.innerHTML=h;const e=t.firstElementChild,g=document.querySelector('#tab-glance .gl');g.before(e)}",[NOW,n=='m']); pg.wait_for_timeout(300)
+        pg.screenshot(path=f'{sc}/an/v5_{n}.png'); print(n,pg.evaluate("[document.documentElement.scrollWidth,innerWidth]"))
+        if n=='m':
+            for k,x in (('up',UP),('dn',DN)):
+                pg.evaluate("h=>{document.querySelector('#AN').outerHTML=h}",x); pg.wait_for_timeout(200); pg.locator('#AN').screenshot(path=f'{sc}/an/v5_{k}.png')
+P=lambda k:Image.open(f'{sc}/an/{k}.png').convert('RGB')
+P('v5_d').save(sc+'/mirsad_analyst_desktop.png')
+a,u,d=P('v5_m'),P('v5_up'),P('v5_dn'); H=max(a.height,u.height+d.height+40); o=Image.new('RGB',(780+60+u.width+40,H),'#c9d3e4'); o.paste(a,(60+u.width+40,0)); o.paste(u,(40,0)); o.paste(d,(40,u.height+40)); o.save(sc+'/mirsad_analyst_mobile.png')
