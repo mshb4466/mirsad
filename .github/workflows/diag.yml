@@ -4,14 +4,24 @@ on:
     branches: [diag-translate]
 jobs:
   t:
+    strategy:
+      fail-fast: false
+      matrix: {n: [1,2,3,4,5,6,7,8]}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - uses: actions/checkout@v4
       - run: |
-          T='Gold%20prices%20slide'
-          t() { echo "== $1"; curl -sm12 -A 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/140' -w '\nHTTP %{http_code}\n' "$2" | head -c 400; echo; }
-          t gtx "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ar&dt=t&q=$T"
-          t gtx-com "https://translate.google.com/translate_a/single?client=gtx&sl=en&tl=ar&dt=t&q=$T"
-          t clients5 "https://clients5.google.com/translate_a/t?client=dict-chrome-ex&sl=en&tl=ar&q=$T"
-          t mobile "https://translate.google.com/m?sl=en&tl=ar&q=$T"
-          t mymemory "https://api.mymemory.translated.net/get?langpair=en|ar&q=$T"
+          python3 - <<'P'
+          import json, translate as t
+          T=json.load(open('t.json'))
+          for w in [('list',t._via_list),('l0',t._via_lines(t._LINES[0])),('l1',t._via_lines(t._LINES[1]))]:
+              try:
+                  g=w[1](T[:20],12,None); print('R',w[0],len(g),'ok' if len(g)==20 else 'MISMATCH')
+              except Exception as e: print('R',w[0],str(e)[:80])
+          try: 
+              r=t.translate_ar('Oil prices rise today'); print('R single',r)
+          except Exception as e: print('R',e)
+          L=[]; o=t.translate_many(T,log=L); print('R many',len(o),'/',len(set(T)),L)
+          for a,b in list(o.items())[:14]: print('R  ',a[:60],'=>',b[:90])
+          P
