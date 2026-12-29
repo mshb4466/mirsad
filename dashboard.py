@@ -616,6 +616,8 @@ def patch_health(hv, docs_dir=None):
 
 
 def page_url():
+    if os.environ.get("MIRSAD_URL", "").startswith("https://"):       # العنوان المقفول بعد الانتقال إليه
+        return os.environ["MIRSAD_URL"].rstrip("/") + "/"
     repo = os.environ.get("GITHUB_REPOSITORY", "")
     if "/" not in repo:
         return ""

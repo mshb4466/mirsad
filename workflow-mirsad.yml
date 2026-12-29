@@ -46,6 +46,7 @@ jobs:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
           BLS_API_KEY: ${{ secrets.BLS_API_KEY }}
           EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
+          MIRSAD_URL: ${{ vars.MIRSAD_URL }}
           EVENT_NAME: ${{ github.event_name }}
           SCHEDULE: ${{ github.event.schedule }}
           INPUT_MODE: ${{ github.event.inputs.mode }}
@@ -107,6 +108,21 @@ jobs:
         if: always() && steps.site.outputs.ready == 'true'
         continue-on-error: true
         uses: actions/deploy-pages@v4
+
+      # النسخة المقفولة (Cloudflare Workers خلف Access). لا تعمل قبل إضافة السرّين CLOUDFLARE_API_TOKEN وCLOUDFLARE_ACCOUNT_ID في إعدادات المستودع
+      - name: نشر النسخة المقفولة
+        id: locked
+        if: always() && steps.site.outputs.ready == 'true'
+        continue-on-error: true
+        timeout-minutes: 4
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          MIRSAD_URL: ${{ vars.MIRSAD_URL }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then echo "القفل غير مفعّل بعد"; exit 0; fi
+          npx --yes wrangler@4 deploy
+          if [ -n "$MIRSAD_URL" ]; then python verify.py locked "$MIRSAD_URL"; fi
 
       - name: التحقق من أن الصفحة المنشورة ليست نسخة قديمة
         if: always() && steps.deploy.outcome == 'success'

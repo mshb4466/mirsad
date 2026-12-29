@@ -265,7 +265,36 @@ def run_check(now, state, docs_json_path="docs/data.json", send=None, summary_pa
     return recs, status
 
 
+def check_locked(url, opener=None):
+    """يطلب الصفحة وملفات البيانات بلا تسجيل دخول. يُعيد الملفات المكشوفة: القفل سليم إن كانت القائمة فارغة."""
+    import urllib.error
+    import urllib.request
+
+    class Stop(urllib.request.HTTPRedirectHandler):
+        def redirect_request(self, *a, **k):
+            return None
+    opener = opener or urllib.request.build_opener(Stop).open
+    bad = []
+    for f in ("", "data.json", "assets.json", "gamma.json", "en.json"):
+        try:
+            code = opener(urllib.request.Request(url.rstrip("/") + "/" + f, headers={"User-Agent": "mirsad-lock-check"}), timeout=20).status
+        except urllib.error.HTTPError as e:
+            code = e.code
+            if code not in (301, 302, 303, 307, 308, 401, 403):
+                bad.append(f"{f or 'الصفحة'}: رد غير متوقع {code}")
+            elif code < 400 and "cloudflareaccess.com" not in (e.headers.get("Location") or ""):
+                bad.append(f"{f or 'الصفحة'}: تحويل إلى غير صفحة الدخول")
+            continue
+        bad.append(f"{f or 'الصفحة'}: مكشوف ({code})")
+    return bad
+
+
 if __name__ == "__main__":
+    # python verify.py locked <url>  → رمز خروج 1 إن انفتح أي ملف بلا تسجيل دخول
+    if len(sys.argv) >= 3 and sys.argv[1] == "locked":
+        bad = check_locked(sys.argv[2])
+        print("🔒 القفل سليم: لا يفتح شيء بلا تسجيل دخول" if not bad else "🔓 القفل غير مكتمل: " + " · ".join(bad))
+        sys.exit(1 if bad else 0)
     # python verify.py published <local data.json> <page url>  → رمز خروج 1 إن كانت الصفحة قديمة
     if len(sys.argv) >= 4 and sys.argv[1] == "published":
         rec = check_published(sys.argv[2], sys.argv[3])

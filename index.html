@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif}[hidden]{display:none!important}</style><link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png?v=30"><link rel="icon" type="image/svg+xml" href="icons/icon.svg?v=30"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=30"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0A2F86"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="مِرصاد"></head><body>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif}[hidden]{display:none!important}</style><link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png?v=30"><link rel="icon" type="image/svg+xml" href="icons/icon.svg?v=30"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=30"><link rel="manifest" crossorigin="use-credentials" href="manifest.webmanifest"><meta name="theme-color" content="#0A2F86"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="مِرصاد"></head><body>
 <title>مِرصاد</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
@@ -3438,6 +3438,12 @@ const boot = () => { setLang(LANG); showTab(['today', 'gamma', 'macro', 'details
 let booted = false, loadedAt = 0, lastTry = 0, FAIL = null, btnTimer = null;
 /* ثلاثة أزمنة منفصلة: وقت البيانات المعروضة (LIVE.updated)، آخر جلب ناجح (loadedAt)، آخر محاولة (lastTry). فشل المحاولة لا يحدّث الثانية ولا يمحو اللقطة. */
 function ago_(ms) { const m = Math.max(0, Math.round(ms / 60000)); return m < 1 ? 'الآن' : m < 60 ? 'قبل ' + m + ' دقيقة' : 'قبل ' + Math.floor(m / 60) + ' ساعة'; }
+/* خلف تسجيل الدخول: عند انتهاء الجلسة يُحوَّل طلب البيانات إلى صفحة الدخول، فتُعاد الصفحة كي تظهر بدل رسالة «لا اتصال». مرة كل دقيقتين على الأكثر */
+let LOCK_AT = 0; try { LOCK_AT = Number(sessionStorage.getItem('mirsad-lock')) || 0; } catch (e) {}
+function lockCheck_() {
+  if (Date.now() - LOCK_AT < 120000) return;
+  fetch(location.pathname, { redirect: 'manual', cache: 'no-store' }).then(r => { if (r.type !== 'opaqueredirect') return; LOCK_AT = Date.now(); try { sessionStorage.setItem('mirsad-lock', String(LOCK_AT)); } catch (e) {} location.reload(); }).catch(() => {});
+}
 const FAILMSG = { http: 'الخادم رفض الطلب', network: 'لا اتصال بالشبكة', json: 'ملف البيانات تالف', source: 'المصدر أبلغ عن خطأ', render: 'تعذّر عرض البيانات' };
 const UI_VERSION = '0.24.6';
 function versionCheck_(d) {
@@ -3494,6 +3500,7 @@ function loadData(manual) {
       clearTimeout(btnTimer); if (manual && !changed) btnTimer = setTimeout(() => { if (!FAIL) btn.textContent = '↻ ' + tr_('تحديث'); }, 2500);
     })
     .catch(e => {
+      if (e instanceof TypeError) lockCheck_();
       FAIL = e && e.kind ? { kind: e.kind, msg: e.msg } : (e instanceof TypeError ? { kind: 'network', msg: '' } : { kind: 'render', msg: String(e && e.message || e).slice(0, 120) });
       if (!booted) { booted = true; boot(); }
       stamp_(); btn.textContent = '⚠ ' + tr_('تعذّر التحديث'); bellOutage_(FAIL.kind);
