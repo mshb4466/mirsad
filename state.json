@@ -409,39 +409,39 @@
       "key": "es",
       "name": "ES",
       "short": "ES",
-      "w": 15,
-      "v": 0.04,
-      "th": 0.3,
-      "ratio": 0.15,
-      "val": "+0.04%",
-      "thr": "±0.3%",
-      "c15": "+0.04%",
-      "c60": "+0.01%",
-      "c180": "-0.03%",
+      "w": 180,
+      "v": -0.06,
+      "th": 0.8,
+      "ratio": 0.07,
+      "val": "-0.06%",
+      "thr": "±0.8%",
+      "c15": "-0.01%",
+      "c60": "-0.02%",
+      "c180": "-0.06%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": null,
-      "z": 0.1,
+      "eff": 0.12,
+      "z": 0.3,
       "volx": 0.1
     },
     {
       "key": "nq",
       "name": "ناسداك",
       "short": "NQ",
-      "w": 15,
-      "v": 0.09,
-      "th": 0.4,
-      "ratio": 0.24,
-      "val": "+0.09%",
-      "thr": "±0.4%",
-      "c15": "+0.09%",
-      "c60": "+0.02%",
-      "c180": "+0.01%",
+      "w": 180,
+      "v": -0.06,
+      "th": 1.0,
+      "ratio": 0.06,
+      "val": "-0.06%",
+      "thr": "±1%",
+      "c15": "-0.01%",
+      "c60": "-0.02%",
+      "c180": "-0.06%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": null,
+      "eff": 0.06,
       "z": 0.1,
       "volx": 0.2
     },
@@ -449,20 +449,20 @@
       "key": "oil",
       "name": "النفط",
       "short": "نفط",
-      "w": 15,
-      "v": -0.09,
-      "th": 0.9,
-      "ratio": 0.1,
-      "val": "-0.09%",
-      "thr": "±0.9%",
+      "w": 60,
+      "v": -0.15,
+      "th": 1.3,
+      "ratio": 0.12,
+      "val": "-0.15%",
+      "thr": "±1.3%",
       "c15": "-0.09%",
-      "c60": "-0.08%",
-      "c180": "-0.18%",
+      "c60": "-0.15%",
+      "c180": "-0.10%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": null,
-      "z": 0.3,
+      "eff": 0.67,
+      "z": 0.4,
       "volx": 0.1
     },
     {
@@ -470,100 +470,80 @@
       "name": "الذهب",
       "short": "ذهب",
       "w": 15,
-      "v": -0.01,
+      "v": -0.06,
       "th": 0.45,
-      "ratio": 0.02,
-      "val": "-0.01%",
+      "ratio": 0.12,
+      "val": "-0.06%",
       "thr": "±0.45%",
-      "c15": "-0.01%",
-      "c60": "+0.00%",
-      "c180": "+0.01%",
+      "c15": "-0.06%",
+      "c60": "-0.04%",
+      "c180": "-0.04%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": null,
-      "z": 0.0,
+      "eff": 0.1,
+      "z": 0.2,
       "volx": 0.4
-    },
-    {
-      "key": "dxy",
-      "name": "الدولار DXY",
-      "short": "دولار",
-      "w": 60,
-      "v": -0.02,
-      "th": 0.28,
-      "ratio": 0.07,
-      "val": "-0.02%",
-      "thr": "±0.28%",
-      "c15": "-0.01%",
-      "c60": "-0.02%",
-      "c180": "-0.03%",
-      "confirmed": false,
-      "why": "لم يتجاوز الحد",
-      "tone": "flat",
-      "eff": 0.36,
-      "z": 0.3,
-      "volx": null
     },
     {
       "key": "jpy",
       "name": "الدولار/الين",
       "short": "ين",
-      "w": 60,
-      "v": 0.05,
-      "th": 0.4,
-      "ratio": 0.14,
-      "val": "+0.05%",
-      "thr": "±0.4%",
+      "w": 180,
+      "v": -0.02,
+      "th": 0.7,
+      "ratio": 0.03,
+      "val": "-0.02%",
+      "thr": "±0.7%",
       "c15": "-0.00%",
-      "c60": "+0.05%",
-      "c180": "+0.00%",
+      "c60": "+0.00%",
+      "c180": "-0.02%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.55,
-      "z": 0.9,
+      "eff": 0.03,
+      "z": 0.0,
       "volx": null
     }
   ],
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-29T23:30:52.702498+00:00",
-        "ok_at": "2026-12-29T23:30:52.702498+00:00"
+        "last_try": "2026-12-29T23:45:49.164817+00:00",
+        "ok_at": "2026-12-29T23:45:49.164817+00:00"
       },
       "fred": {
-        "last_try": "2026-12-29T23:30:52.702498+00:00",
-        "ok_at": "2026-12-29T23:30:52.702498+00:00"
+        "last_try": "2026-12-29T23:45:49.164817+00:00",
+        "ok_at": "2026-12-29T23:45:49.164817+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-29T23:30:52.702498+00:00",
-        "ok_at": "2026-12-29T23:30:52.702498+00:00"
+        "last_try": "2026-12-29T23:45:49.164817+00:00",
+        "ok_at": "2026-12-29T23:45:49.164817+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-29T23:30:52.702498+00:00",
-        "ok_at": "2026-12-29T23:30:52.702498+00:00"
+        "last_try": "2026-12-29T23:45:49.164817+00:00",
+        "ok_at": "2026-12-29T23:45:49.164817+00:00"
       },
       "oil": {
-        "last_try": "2026-12-29T23:30:52.702498+00:00",
-        "ok_at": "2026-12-29T23:30:52.702498+00:00"
+        "last_try": "2026-12-29T23:45:49.164817+00:00",
+        "ok_at": "2026-12-29T23:45:49.164817+00:00"
       },
       "news": {
-        "last_try": "2026-12-29T23:30:52.702498+00:00",
-        "ok_at": "2026-12-29T23:30:52.702498+00:00"
+        "last_try": "2026-12-29T23:45:49.164817+00:00",
+        "ok_at": "2026-12-29T23:45:49.164817+00:00"
       },
       "cot": {
-        "last_try": "2026-12-29T23:30:52.702498+00:00",
-        "ok_at": "2026-12-29T23:30:52.702498+00:00"
+        "last_try": "2026-12-29T23:45:49.164817+00:00",
+        "ok_at": "2026-12-29T23:45:49.164817+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-29T23:30:52.702498+00:00",
-        "ok_at": "2026-12-29T23:30:52.702498+00:00"
+        "last_try": "2026-12-29T23:45:49.164817+00:00",
+        "ok_at": "2026-12-29T23:45:49.164817+00:00"
       }
     },
     "last": {
       "state": "ok",
-      "at": "2026-12-29T23:30:52.702498+00:00"
+      "at": "2026-12-29T23:45:49.164817+00:00"
     },
     "notified": {
       "sig": "dax: آخر بيان قبل 6 أيام (قديم). استُبعد المدخل.",
@@ -571,12 +551,22 @@
     }
   },
   "week_news": {
-    "at": "2026-12-29T22:30:57.739192+00:00",
+    "at": "2026-12-29T23:45:49.164817+00:00",
     "asset": "es",
     "data": {
       "fed": {
         "label": "الفدرالي والفائدة",
         "items": [
+          {
+            "t": "2026-12-29T22:21:43+00:00",
+            "title": "Former Dallas Fed Pres. Fisher: Higher 10-year bond yields will put damage to the consumer",
+            "src": "CNBC"
+          },
+          {
+            "t": "2026-12-29T22:04:05+00:00",
+            "title": "Crude gives back gains as FOMC minutes loom.",
+            "src": "CME Group"
+          },
           {
             "t": "2026-12-29T19:42:48+00:00",
             "title": "Gold falls as dollar firms, traders eye Fed minutes",
@@ -591,16 +581,6 @@
             "t": "2026-12-29T19:31:43+00:00",
             "title": "Dollar reaches 22-month high as Fed minutes loom",
             "src": "Reuters"
-          },
-          {
-            "t": "2026-12-29T19:29:14+00:00",
-            "title": "Key questions facing the Federal Reserve in 2027, from inflation to interest rates",
-            "src": "CBS News"
-          },
-          {
-            "t": "2026-12-29T16:38:46+00:00",
-            "title": "FOMC Minutes Preview: How Many Fed Members Back a January Hike?",
-            "src": "Forex.com"
           }
         ]
       },
@@ -608,7 +588,7 @@
         "label": "الأسهم الأمريكية و S&P 500",
         "items": [
           {
-            "t": "2026-12-29T21:30:00+00:00",
+            "t": "2026-12-29T21:35:00+00:00",
             "title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
             "src": "WSJ"
           },
@@ -625,7 +605,7 @@
           {
             "t": "2026-12-29T21:02:26+00:00",
             "title": "US Stock Futures Dip Amid AI Chip Tension, US Strikes on Cuba",
-            "src": "Bloomberg.com"
+            "src": "Bloomberg"
           },
           {
             "t": "2026-12-29T20:20:02+00:00",
@@ -668,29 +648,29 @@
         "label": "الاقتصاد والبيانات",
         "items": [
           {
+            "t": "2026-12-29T22:33:00+00:00",
+            "title": "Despite inflation, Lexington nonprofits report year-end donations",
+            "src": "WKYT"
+          },
+          {
+            "t": "2026-12-29T20:33:36+00:00",
+            "title": "More than projects: The full spectrum of CPI services",
+            "src": "Defense Logistics Agency (DLA) (.mil)"
+          },
+          {
             "t": "2026-12-29T19:41:15+00:00",
             "title": "State GDP Expands Across the Country",
             "src": "LBM Journal"
           },
           {
+            "t": "2026-12-29T19:29:14+00:00",
+            "title": "Key questions facing the Federal Reserve in 2027, from inflation to interest rates",
+            "src": "CBS News"
+          },
+          {
             "t": "2026-12-29T19:10:42+00:00",
             "title": "Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears",
-            "src": "Bloomberg.com"
-          },
-          {
-            "t": "2026-12-29T18:43:00+00:00",
-            "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
-            "src": "MarketWatch"
-          },
-          {
-            "t": "2026-12-29T17:35:05+00:00",
-            "title": "Rates Slow Home-Price Growth; Elevated Inflation Lingers",
-            "src": "RISMedia"
-          },
-          {
-            "t": "2026-12-29T15:06:00+00:00",
-            "title": "The Inflation Index Built Around Americans 62 and Older Rose 3.6% Over the Latest Year, Nearly Identical to the One That Sets Social Security Raises",
-            "src": "24/7 Wall St."
+            "src": "Bloomberg"
           }
         ]
       },
@@ -698,24 +678,24 @@
         "label": "السياسة التجارية والمالية",
         "items": [
           {
+            "t": "2026-12-29T23:32:32+00:00",
+            "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
+            "src": "Bloomberg"
+          },
+          {
+            "t": "2026-12-29T23:24:41+00:00",
+            "title": "Car Tariffs and New-Car Prices in 2027: Rates by Country",
+            "src": "The Weekly Driver"
+          },
+          {
+            "t": "2026-12-29T22:37:55+00:00",
+            "title": "Gold falls toward $3,540, silver surrenders gains as U.S. dollar strengthens, Treasury yields climb – Kitco PM Report",
+            "src": "Kitco"
+          },
+          {
             "t": "2026-12-29T21:55:10+00:00",
             "title": "MSU study: Montana manufacturing stays strong as tariffs slow 2025 growth",
             "src": "NBC Montana"
-          },
-          {
-            "t": "2026-12-29T21:10:26+00:00",
-            "title": "Stocks Drop as Treasury Yields Rise: Stock Market Today",
-            "src": "Kiplinger"
-          },
-          {
-            "t": "2026-12-29T20:27:03+00:00",
-            "title": "Silver (XAG) Forecast: Bearish Outlook Holds as Treasury Yields Rise",
-            "src": "FXEmpire"
-          },
-          {
-            "t": "2026-12-29T20:08:00+00:00",
-            "title": "US automakers have paid $103 billion in Trump tariffs. Car buyers footed the bill",
-            "src": "The Independent"
           }
         ]
       },
@@ -723,17 +703,17 @@
         "label": "الجيوسياسة والنفط",
         "items": [
           {
+            "t": "2026-12-29T22:33:19+00:00",
+            "title": "Oil prices dip despite Gulf tanker attacks",
+            "src": "Reuters"
+          },
+          {
             "t": "2026-12-29T21:31:47+00:00",
             "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
             "src": "CNBC"
           },
           {
-            "t": "2026-12-29T19:54:37+00:00",
-            "title": "Oil prices dip despite Gulf tanker attacks",
-            "src": "Reuters"
-          },
-          {
-            "t": "2026-12-29T19:53:33+00:00",
+            "t": "2026-12-29T20:40:58+00:00",
             "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
             "src": "BBC"
           },
@@ -748,7 +728,7 @@
     "failed": []
   },
   "cal_cache": {
-    "at": "2026-12-29T23:30:52.702498+00:00",
+    "at": "2026-12-29T23:45:49.164817+00:00",
     "events": [
       {
         "title": "Goods Trade Balance",
@@ -10068,10 +10048,10 @@
       "note": "لم يصل الرقم من FRED بعد"
     }
   ],
-  "last_publish_ok": "2026-12-29T23:30:52.702498+00:00",
+  "last_publish_ok": "2026-12-29T23:45:49.164817+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-29T23:31:28.440289+00:00"
+    "at": "2026-12-29T23:46:16.925213+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -10284,12 +10264,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-29T23:30:52.702498+00:00",
-    "ok_at": "2026-12-29T23:30:52.702498+00:00",
+    "at": "2026-12-29T23:45:49.164817+00:00",
+    "ok_at": "2026-12-29T23:45:49.164817+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-29T23:30:52.702498+00:00",
+    "at": "2026-12-29T23:45:49.164817+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
@@ -10478,10 +10458,10 @@
     "net_pct": -13.14121244410659
   },
   "es_pos": {
-    "run": "2026-12-29T23:30:52.702498+00:00",
+    "run": "2026-12-29T23:45:49.164817+00:00",
     "key": "in",
-    "price": 7451.75,
-    "at": "2026-12-29T23:20:00+00:00"
+    "price": 7450.0,
+    "at": "2026-12-29T23:35:00+00:00"
   },
   "daylog": {}
 }
