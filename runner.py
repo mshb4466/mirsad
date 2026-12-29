@@ -32,6 +32,7 @@ import values
 import bls
 import dashboard
 import news_filter
+import daylog
 import events_ctx
 import extras
 import health
@@ -1215,10 +1216,11 @@ def update_history(report, prices, now, path=HISTORY_FILE):
 def add_position(report, now, deps, state):
     """موضع السعر من قيمة الأمس لكل تحديث (لا للتقرير الصباحي وحده). بلا ميل: الميل التجريبي يبقى للتقرير الصباحي.
     عند فشل الجلب تُستعمل آخر قراءة ناجحة حتى 60 دقيقة، ثم «غير متاح»."""
-    pos = None
+    pos, bars = None, []
     if deps.get("es5m"):
         try:
-            pos = (auction.context(deps["es5m"](now), now) or {}).get("position")
+            bars = deps["es5m"](now)
+            pos = (auction.context(bars, now) or {}).get("position")
         except Exception as e:  # noqa: BLE001
             report.setdefault("problems", []).append(f"تعذّر موضع السعر: {e}")
     if pos:
@@ -1228,6 +1230,7 @@ def add_position(report, now, deps, state):
         if old.get("run") and now - datetime.fromisoformat(old["run"]) <= timedelta(minutes=60):
             pos = {k: old[k] for k in ("key", "price", "at")}
     report["position"] = pos
+    return bars
 
 
 def add_auction(report, prices, now, deps):
@@ -1431,6 +1434,10 @@ def _publish(report, events, now, state, deps, **kw):
     vd = view.get("verdict") or {}
     if vd.get("available") and vd.get("signature"):
         state["verdict_sig"] = vd["signature"]
+    try:
+        daylog.note(state, now, vd)
+    except Exception as e:  # noqa: BLE001
+        print("تعذّر سجل الاتجاه:", e)
     return view
 
 
@@ -1473,7 +1480,12 @@ def run_preopen(now, state, send, deps, prefix=""):
 def _snapshot(now, events, deps, state, send, fresh, vols, intr):
     """لقطة الواجهة: تقرير كامل، نبض، صحة، نشر. يرفع استثناءً عند الفشل (لا يُحسب نجاحاً)."""
     snap = full_report(now, events, deps, series=_series(intr), state=state)
-    add_position(snap, now, deps, state)
+    bars = add_position(snap, now, deps, state)
+    try:                                     # حصاد اليوم بعد الإغلاق: رسالة واحدة
+        for m in daylog.settle(state, now, bars, deps.get("daylog_path", daylog.FILE)):
+            send(m)
+    except Exception as e:  # noqa: BLE001
+        print("تعذّر حصاد اليوم:", e)
     try:
         pulse = market_pulse(fresh, vols) if fresh else []
     except Exception:  # noqa: BLE001
