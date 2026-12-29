@@ -4,24 +4,24 @@ on:
     branches: [diag-translate]
 jobs:
   t:
-    strategy:
-      fail-fast: false
-      matrix: {n: [1,2,3,4,5,6,7,8]}
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
       - run: |
-          python3 - <<'P'
-          import json, translate as t
+          python - <<'P'
+          import json, time, urllib.request, urllib.parse, urllib.error, translate as t
+          from concurrent.futures import ThreadPoolExecutor
           T=json.load(open('t.json'))
-          for w in [('list',t._via_list),('l0',t._via_lines(t._LINES[0])),('l1',t._via_lines(t._LINES[1]))]:
+          def one(s):
+              t0=time.time()
               try:
-                  g=w[1](T[:20],12,None); print('R',w[0],len(g),'ok' if len(g)==20 else 'MISMATCH')
-              except Exception as e: print('R',w[0],str(e)[:80])
-          try: 
-              r=t.translate_ar('Oil prices rise today'); print('R single',r)
-          except Exception as e: print('R',e)
-          L=[]; o=t.translate_many(T,log=L); print('R many',len(o),'/',len(set(T)),L)
-          for a,b in list(o.items())[:14]: print('R  ',a[:60],'=>',b[:90])
+                  urllib.request.urlopen(urllib.request.Request(t.URL+urllib.parse.quote(s),headers={"User-Agent":"Mozilla/5.0"}),timeout=6).read(); return 'ok'
+              except Exception as e: return type(e).__name__+' '+str(e)[:50]+f' {time.time()-t0:.1f}s'
+          for th in (1,5):
+              with ThreadPoolExecutor(th) as ex: r=list(ex.map(one,T))
+              print('R threads',th,{k:r.count(k) for k in set(r)}, 'first bad', next((i for i,x in enumerate(r) if x!='ok'),None))
+          L=[]; print('R many', len(t.translate_many(T,log=L)),L)
           P
