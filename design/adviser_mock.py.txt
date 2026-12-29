@@ -30,6 +30,12 @@ const F=[['الائتمان (فروق السندات عالية المخاطر)'
 document.querySelector('#gDrv').innerHTML=F.map((f,i)=>`<li class="gdi ${f[2]}"><span class="n">${i+1}</span><div class="t"><b>${f[0]}</b><span>${f[1]}</span></div><span class="c gch ${f[2]=='pressure'?'dn':'up'}" style="border:1.5px solid;border-radius:99px;padding:1px 11px;font-size:13px;font-weight:800;color:var(--${f[2]=='pressure'?'crit':'ok'})">${f[2]=='pressure'?'ضغط ▼':'داعم ▲'}</span><div class="bar"><i style="width:${f[3]}%"></i></div></li>`).join('');
 document.body.className=document.body.className.replace(/tint-\\w+/g,'')+' tint-mixed';q('#gCotV','▼ هبوطي');document.querySelector('#gCot').className='gcell down';q('#gPosV','▲ فوق قيمة الأمس');document.querySelector('#gPos').className='gcell up';
 document.querySelector('#gHol2').hidden=true;document.querySelector('#gEv').innerHTML='<div class="gr" style="display:flex;gap:12px;align-items:center;padding:10px 12px;border:1px solid var(--brand);border-radius:12px"><i style="width:9px;height:9px;border-radius:50%;background:var(--crit)"></i><span style="color:var(--muted)">الأربعاء 22:00</span><b>محضر اجتماع الفدرالي</b></div>';document.querySelector('#gTT').innerHTML=['الذهب ينزلق أكثر من 1% مع قوة الدولار ورهانات رفع الفائدة','الأسهم الأمريكية تتراجع بعد ضربات كوبا','عوائد سندات الخزانة الأمريكية ترتفع بعد ضعف الطلب في المزاد'].map(t=>'<span style="margin-inline-end:44px"><i style="display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ok);margin-inline-end:9px"></i>'+t+'</span>').join('')}'''
+exec(open('/home/claude/work/av.py').read())
+CSS+='.bfh .av{width:60px;height:60px;flex:none}.bfh .av svg{display:block;width:100%;height:100%}.bfh b{display:block;color:#fff;font-size:17px;line-height:1.35}.bfh{gap:13px}'
+def sw(x):
+    import re
+    return re.sub(r'<img src="icons/icon-192.png"><span>المستشار الاقتصادي · (.*?)</span>',lambda m:f'<div class="av">{OPT["F"]}</div><div><b>المستشار الاقتصادي</b>{"قراءة الساعة "+m[1] if ":" in m[1] else m[1]}</div>',x)
+NOW,UP,DN=sw(NOW),sw(UP),sw(DN)
 with sync_playwright() as pw:
     b=pw.chromium.launch()
     for n,w,h in (('d',1440,900),('m',390,1000)):
