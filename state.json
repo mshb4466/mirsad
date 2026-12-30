@@ -311,41 +311,41 @@
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-30T18:31:06.827698+00:00",
-        "ok_at": "2026-12-30T18:31:06.827698+00:00"
+        "last_try": "2026-12-30T18:38:59.944685+00:00",
+        "ok_at": "2026-12-30T18:38:59.944685+00:00"
       },
       "fred": {
-        "last_try": "2026-12-30T18:31:06.827698+00:00",
-        "ok_at": "2026-12-30T18:31:06.827698+00:00"
+        "last_try": "2026-12-30T18:38:59.944685+00:00",
+        "ok_at": "2026-12-30T18:38:59.944685+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-30T18:31:06.827698+00:00",
-        "ok_at": "2026-12-30T18:31:06.827698+00:00"
+        "last_try": "2026-12-30T18:38:59.944685+00:00",
+        "ok_at": "2026-12-30T18:38:59.944685+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-30T18:31:06.827698+00:00",
-        "ok_at": "2026-12-30T18:31:06.827698+00:00"
+        "last_try": "2026-12-30T18:38:59.944685+00:00",
+        "ok_at": "2026-12-30T18:38:59.944685+00:00"
       },
       "oil": {
-        "last_try": "2026-12-30T18:31:06.827698+00:00",
+        "last_try": "2026-12-30T18:38:59.944685+00:00",
         "ok_at": "2026-12-30T15:15:49.488495+00:00"
       },
       "news": {
-        "last_try": "2026-12-30T18:31:06.827698+00:00",
-        "ok_at": "2026-12-30T18:31:06.827698+00:00"
+        "last_try": "2026-12-30T18:38:59.944685+00:00",
+        "ok_at": "2026-12-30T18:38:59.944685+00:00"
       },
       "cot": {
-        "last_try": "2026-12-30T18:31:06.827698+00:00",
-        "ok_at": "2026-12-30T18:31:06.827698+00:00"
+        "last_try": "2026-12-30T18:38:59.944685+00:00",
+        "ok_at": "2026-12-30T18:38:59.944685+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-30T18:31:06.827698+00:00",
-        "ok_at": "2026-12-30T18:31:06.827698+00:00"
+        "last_try": "2026-12-30T18:38:59.944685+00:00",
+        "ok_at": "2026-12-30T18:38:59.944685+00:00"
       }
     },
     "last": {
       "state": "warn",
-      "at": "2026-12-30T18:31:06.827698+00:00"
+      "at": "2026-12-30T18:38:59.944685+00:00"
     },
     "notified": {
       "sig": "dax: آخر بيان قبل 6 أيام (قديم). استُبعد المدخل.",
@@ -353,12 +353,22 @@
     }
   },
   "week_news": {
-    "at": "2026-12-30T17:31:15.752676+00:00",
+    "at": "2026-12-30T18:38:59.944685+00:00",
     "asset": "es",
     "data": {
       "fed": {
         "label": "الفدرالي والفائدة",
         "items": [
+          {
+            "t": "2026-12-30T18:00:00+00:00",
+            "title": "FOMC minutes set to reinforce hawkish Fed expectations",
+            "src": "FXStreet"
+          },
+          {
+            "t": "2026-12-30T17:23:42+00:00",
+            "title": "Wall St wobbles as AI recovery fizzles out ahead of Fed minutes",
+            "src": "Reuters"
+          },
           {
             "t": "2026-12-30T17:20:51+00:00",
             "title": "Fed and FDIC Announce 2027 Community Reinvestment Act Thresholds",
@@ -370,18 +380,8 @@
             "src": "Reuters"
           },
           {
-            "t": "2026-12-30T16:41:00+00:00",
-            "title": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one.",
-            "src": "MarketWatch"
-          },
-          {
             "t": "2026-12-30T16:13:43+00:00",
             "title": "Global, Wall Street shares slip ahead of Federal Reserve minutes",
-            "src": "Reuters"
-          },
-          {
-            "t": "2026-12-30T15:54:07+00:00",
-            "title": "Wall St muted as megacaps, chips seesaw ahead of Fed minutes",
             "src": "Reuters"
           }
         ]
@@ -390,9 +390,9 @@
         "label": "الأسهم الأمريكية و S&P 500",
         "items": [
           {
-            "t": "2026-12-30T16:04:00+00:00",
-            "title": "The S&P 500 just flashed a dreaded ‘death cross’ signal. Here’s what that means.",
-            "src": "Business Insider"
+            "t": "2026-12-30T16:52:48+00:00",
+            "title": "US stocks slide for third straight day ahead of the release of Fed minutes",
+            "src": "Boston Herald"
           },
           {
             "t": "2026-12-30T15:36:00+00:00",
@@ -420,29 +420,29 @@
         "label": "الشركات الكبرى والأرباح",
         "items": [
           {
-            "t": "2026-12-30T16:03:00+00:00",
-            "title": "Amazon Stock Looks Set to Soar in 2027. How Anthropic’s Earnings Could Be an Issue.",
-            "src": "Barron's"
+            "t": "2026-12-30T17:41:53+00:00",
+            "title": "NHTSA Widens Tesla Door Handle Probe To Include 3.7 Million Model S, 3, X, Y, and Cybertruck EVs",
+            "src": "autoevolution"
           },
           {
-            "t": "2026-12-30T13:46:38+00:00",
-            "title": "U.S. Expands Tesla Door-Handle Probe to 3.7 Million Vehicles",
-            "src": "StockInvest.us"
+            "t": "2026-12-30T17:40:42+00:00",
+            "title": "Tesla Stock at $384.24: FSD 1.74M, 178x 2027 Earnings",
+            "src": "shattered.io"
           },
           {
-            "t": "2026-12-30T12:48:57+00:00",
+            "t": "2026-12-30T17:37:30+00:00",
+            "title": "Tesla Door Handle Probe Hits 3.7M Vehicles",
+            "src": "shattered.io"
+          },
+          {
+            "t": "2026-12-30T16:49:33+00:00",
             "title": "Is The Megaspeed Probe Nvidia’s Biggest Risk Heading Into 2027?",
             "src": "Coinpedia"
           },
           {
-            "t": "2026-12-30T11:28:59+00:00",
-            "title": "Jim Cramer Calls Amazon Stock Cheap at 21 Times Earnings. Is It?",
-            "src": "TradingView"
-          },
-          {
-            "t": "2026-12-30T09:10:17+00:00",
-            "title": "NHTSA Expands Tesla Handle Probe | The Wall Street Journal - newspaper",
-            "src": "Magzter"
+            "t": "2026-12-30T16:03:00+00:00",
+            "title": "Amazon Stock Looks Set to Soar in 2027. How Anthropic’s Earnings Could Be an Issue.",
+            "src": "Barron's"
           }
         ]
       },
@@ -450,29 +450,29 @@
         "label": "الاقتصاد والبيانات",
         "items": [
           {
+            "t": "2026-12-30T17:50:47+00:00",
+            "title": "Core PCE Inflation Accelerates to Three-Year High",
+            "src": "LBM Journal"
+          },
+          {
+            "t": "2026-12-30T16:41:00+00:00",
+            "title": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one.",
+            "src": "MarketWatch"
+          },
+          {
+            "t": "2026-12-30T16:35:46+00:00",
+            "title": "Inflation Adjusted House Prices 4.6% Below 2022 Peak",
+            "src": "Substack"
+          },
+          {
             "t": "2026-12-30T16:27:38+00:00",
             "title": "Intercontinental Exchange plans to offer futures on jobs, inflation data (ICE)",
             "src": "Seeking Alpha"
           },
           {
-            "t": "2026-12-30T16:04:10+00:00",
-            "title": "IT jobs report: AI and ML skills still calling the shots",
-            "src": "CIO"
-          },
-          {
-            "t": "2026-12-30T14:16:54+00:00",
-            "title": "ICE Futures May Soon Be Used to Bet on Jobs, Inflation Data",
+            "t": "2026-12-30T16:13:49+00:00",
+            "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
             "src": "Bloomberg.com"
-          },
-          {
-            "t": "2026-12-30T12:50:02+00:00",
-            "title": "The CPI Earnings Call: 3 Points Worth Remembering",
-            "src": "The Motley Fool"
-          },
-          {
-            "t": "2026-12-30T12:38:00+00:00",
-            "title": "Spanish Inflation Cools to Nine-Month Low on Lower Fuel Prices",
-            "src": "WSJ"
           }
         ]
       },
@@ -500,12 +500,37 @@
             "src": "Cato Institute"
           }
         ]
+      },
+      "geo": {
+        "label": "الجيوسياسة والنفط",
+        "items": [
+          {
+            "t": "2026-12-30T17:46:28+00:00",
+            "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+            "src": "BBC"
+          },
+          {
+            "t": "2026-12-30T17:20:10+00:00",
+            "title": "Ukrainian drone attack kills 15 in Russia's border Kursk region, governor says",
+            "src": "Reuters"
+          },
+          {
+            "t": "2026-12-30T16:25:26+00:00",
+            "title": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
+            "src": "The Guardian"
+          },
+          {
+            "t": "2026-12-30T15:48:17+00:00",
+            "title": "Kyiv, Moscow swap POWs as Russia pounds Ukraine ahead of New Year truce",
+            "src": "Reuters"
+          }
+        ]
       }
     },
     "failed": []
   },
   "cal_cache": {
-    "at": "2026-12-30T18:31:06.827698+00:00",
+    "at": "2026-12-30T18:38:59.944685+00:00",
     "events": [
       {
         "title": "Goods Trade Balance",
@@ -8641,10 +8666,10 @@
       "note": "لم يصل الرقم من FRED بعد"
     }
   ],
-  "last_publish_ok": "2026-12-30T18:31:06.827698+00:00",
+  "last_publish_ok": "2026-12-30T18:38:59.944685+00:00",
   "last_run_ok": {
-    "mode": "auto",
-    "at": "2026-12-30T18:31:30.534917+00:00"
+    "mode": "preopen",
+    "at": "2026-12-30T18:39:32.022531+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -8856,9 +8881,9 @@
   "verdict_sig": {
     "bias": "neutral",
     "bias_label": "مختلط",
-    "lean": "na",
-    "at": "2026-12-30T18:31:06.827698+00:00",
-    "ok_at": "2026-12-30T18:31:06.827698+00:00",
+    "lean": "down",
+    "at": "2026-12-30T18:38:59.944685+00:00",
+    "ok_at": "2026-12-30T18:38:59.944685+00:00",
     "change": null
   },
   "last_watch": {
