@@ -410,99 +410,99 @@
       "name": "ES",
       "short": "ES",
       "w": 60,
-      "v": 0.09,
+      "v": 0.15,
       "th": 0.45,
-      "ratio": 0.19,
-      "val": "+0.09%",
+      "ratio": 0.33,
+      "val": "+0.15%",
       "thr": "±0.45%",
-      "c15": "+0.01%",
-      "c60": "+0.09%",
-      "c180": "+0.03%",
+      "c15": "+0.06%",
+      "c60": "+0.15%",
+      "c180": "+0.10%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
-      "tone": "flat",
-      "eff": null,
+      "tone": "bull",
+      "eff": 0.59,
       "z": 1.6,
-      "volx": 0.9
+      "volx": 1.5
     },
     {
       "key": "nq",
       "name": "ناسداك",
       "short": "NQ",
       "w": 60,
-      "v": 0.23,
+      "v": 0.38,
       "th": 0.6,
-      "ratio": 0.38,
-      "val": "+0.23%",
+      "ratio": 0.63,
+      "val": "+0.38%",
       "thr": "±0.6%",
-      "c15": "+0.07%",
-      "c60": "+0.23%",
-      "c180": "+0.13%",
+      "c15": "+0.10%",
+      "c60": "+0.38%",
+      "c180": "+0.28%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "bull",
-      "eff": null,
+      "eff": 0.73,
       "z": 2.3,
-      "volx": 0.9
+      "volx": 1.5
     },
     {
       "key": "oil",
       "name": "النفط",
       "short": "نفط",
       "w": 15,
-      "v": 0.42,
+      "v": -0.22,
       "th": 0.9,
-      "ratio": 0.47,
-      "val": "+0.42%",
+      "ratio": 0.24,
+      "val": "-0.22%",
       "thr": "±0.9%",
-      "c15": "+0.42%",
-      "c60": "+0.08%",
-      "c180": "+0.17%",
+      "c15": "-0.22%",
+      "c60": "+0.23%",
+      "c180": "-0.12%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": null,
-      "z": 0.3,
-      "volx": 1.2
+      "eff": 0.22,
+      "z": 0.6,
+      "volx": 0.9
     },
     {
       "key": "gold",
       "name": "الذهب",
       "short": "ذهب",
       "w": 60,
-      "v": 0.36,
+      "v": 0.49,
       "th": 0.65,
-      "ratio": 0.55,
-      "val": "+0.36%",
+      "ratio": 0.76,
+      "val": "+0.49%",
       "thr": "±0.65%",
-      "c15": "+0.08%",
-      "c60": "+0.36%",
-      "c180": "+0.37%",
+      "c15": "+0.16%",
+      "c60": "+0.49%",
+      "c180": "+0.38%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": null,
-      "z": 2.2,
-      "volx": 1.2
+      "eff": 0.71,
+      "z": 2.0,
+      "volx": 1.4
     },
     {
       "key": "dxy",
       "name": "الدولار DXY",
       "short": "دولار",
       "w": 60,
-      "v": -0.01,
+      "v": -0.03,
       "th": 0.28,
-      "ratio": 0.03,
-      "val": "-0.01%",
+      "ratio": 0.12,
+      "val": "-0.03%",
       "thr": "±0.28%",
-      "c15": "-0.00%",
-      "c60": "-0.01%",
-      "c180": "-0.01%",
+      "c15": "-0.01%",
+      "c60": "-0.03%",
+      "c180": "-0.02%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": null,
-      "z": 0.2,
+      "eff": 0.24,
+      "z": 0.5,
       "volx": null
     },
     {
@@ -510,60 +510,60 @@
       "name": "الدولار/الين",
       "short": "ين",
       "w": 60,
-      "v": -0.11,
+      "v": 0.2,
       "th": 0.4,
-      "ratio": 0.28,
-      "val": "-0.11%",
+      "ratio": 0.49,
+      "val": "+0.20%",
       "thr": "±0.4%",
-      "c15": "+0.00%",
-      "c60": "-0.11%",
-      "c180": "-0.16%",
+      "c15": "+0.03%",
+      "c60": "+0.20%",
+      "c180": "-0.14%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.22,
-      "z": 2.6,
+      "eff": 0.77,
+      "z": 3.4,
       "volx": null
     }
   ],
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-30T05:30:54.069083+00:00",
-        "ok_at": "2026-12-30T05:30:54.069083+00:00"
+        "last_try": "2026-12-30T05:45:58.107055+00:00",
+        "ok_at": "2026-12-30T05:45:58.107055+00:00"
       },
       "fred": {
-        "last_try": "2026-12-30T05:30:54.069083+00:00",
-        "ok_at": "2026-12-30T05:30:54.069083+00:00"
+        "last_try": "2026-12-30T05:45:58.107055+00:00",
+        "ok_at": "2026-12-30T05:45:58.107055+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-30T05:30:54.069083+00:00",
-        "ok_at": "2026-12-30T05:30:54.069083+00:00"
+        "last_try": "2026-12-30T05:45:58.107055+00:00",
+        "ok_at": "2026-12-30T05:45:58.107055+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-30T05:30:54.069083+00:00",
-        "ok_at": "2026-12-30T05:30:54.069083+00:00"
+        "last_try": "2026-12-30T05:45:58.107055+00:00",
+        "ok_at": "2026-12-30T05:45:58.107055+00:00"
       },
       "oil": {
-        "last_try": "2026-12-30T05:30:54.069083+00:00",
-        "ok_at": "2026-12-30T05:30:54.069083+00:00"
+        "last_try": "2026-12-30T05:45:58.107055+00:00",
+        "ok_at": "2026-12-30T05:45:58.107055+00:00"
       },
       "news": {
-        "last_try": "2026-12-30T05:30:54.069083+00:00",
-        "ok_at": "2026-12-30T05:30:54.069083+00:00"
+        "last_try": "2026-12-30T05:45:58.107055+00:00",
+        "ok_at": "2026-12-30T05:45:58.107055+00:00"
       },
       "cot": {
-        "last_try": "2026-12-30T05:30:54.069083+00:00",
-        "ok_at": "2026-12-30T05:30:54.069083+00:00"
+        "last_try": "2026-12-30T05:45:58.107055+00:00",
+        "ok_at": "2026-12-30T05:45:58.107055+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-30T05:30:54.069083+00:00",
-        "ok_at": "2026-12-30T05:30:54.069083+00:00"
+        "last_try": "2026-12-30T05:45:58.107055+00:00",
+        "ok_at": "2026-12-30T05:45:58.107055+00:00"
       }
     },
     "last": {
       "state": "ok",
-      "at": "2026-12-30T05:30:54.069083+00:00"
+      "at": "2026-12-30T05:45:58.107055+00:00"
     },
     "notified": {
       "sig": "dax: آخر بيان قبل 6 أيام (قديم). استُبعد المدخل.",
@@ -571,20 +571,20 @@
     }
   },
   "week_news": {
-    "at": "2026-12-30T04:30:54.231514+00:00",
+    "at": "2026-12-30T05:45:58.107055+00:00",
     "asset": "es",
     "data": {
       "fed": {
         "label": "الفدرالي والفائدة",
         "items": [
           {
-            "t": "2026-12-30T02:36:18+00:00",
-            "title": "Asia shares stumble, dollar steady ahead of Fed minutes",
+            "t": "2026-12-30T04:13:05+00:00",
+            "title": "Gold hovers near more than one-month low ahead of Fed minutes",
             "src": "Reuters"
           },
           {
-            "t": "2026-12-30T02:15:50+00:00",
-            "title": "Gold hovers near more than one-month low ahead of Fed minutes",
+            "t": "2026-12-30T02:36:18+00:00",
+            "title": "Asia shares stumble, dollar steady ahead of Fed minutes",
             "src": "Reuters"
           },
           {
@@ -593,14 +593,14 @@
             "src": "WSJ"
           },
           {
+            "t": "2026-12-30T02:06:12+00:00",
+            "title": "Dollar perched near 22-month high ahead of Fed minutes",
+            "src": "Reuters"
+          },
+          {
             "t": "2026-12-30T01:49:00+00:00",
             "title": "Even as policy challenges mount, the Fed is retreating from transparency",
             "src": "The Japan Times"
-          },
-          {
-            "t": "2026-12-30T01:00:00+00:00",
-            "title": "Wednesday’s Fed Minutes Could Set the Tone for the Stock Market Heading Into 2027",
-            "src": "The Motley Fool"
           }
         ]
       },
@@ -638,19 +638,19 @@
         "label": "الشركات الكبرى والأرباح",
         "items": [
           {
+            "t": "2026-12-30T04:50:54+00:00",
+            "title": "Tesla Door Handle Probe Expands to 3.7 Million Cars",
+            "src": "remio"
+          },
+          {
+            "t": "2026-12-30T00:45:49+00:00",
+            "title": "Tesla Stock Forecast 2027: What Would It Take for TSLA to Reach $500?",
+            "src": "Coinpaper"
+          },
+          {
             "t": "2026-12-29T22:48:18+00:00",
             "title": "Nvidia Is “a True Show Me Story.” Its Low Multiple Won’t Lift Until Next Year’s Estimates Show Up in Earnings",
             "src": "TIKR.com"
-          },
-          {
-            "t": "2026-12-29T20:55:00+00:00",
-            "title": "Tesla's Electric Door Handles Face US Probe Covering 3.7 Million Vehicles After 34 Entrapment Complaints",
-            "src": "BigGo Finance"
-          },
-          {
-            "t": "2026-12-29T20:37:33+00:00",
-            "title": "Tesla Stock Dips as NHTSA Expands Door Handle Probe to 3.7 Million Vehicles",
-            "src": "GuruFocus"
           },
           {
             "t": "2026-12-29T20:25:38+00:00",
@@ -667,6 +667,11 @@
       "macro": {
         "label": "الاقتصاد والبيانات",
         "items": [
+          {
+            "t": "2026-12-30T04:40:00+00:00",
+            "title": "Two Measures Of Inflation: November 2026",
+            "src": "Seeking Alpha"
+          },
           {
             "t": "2026-12-30T03:49:00+00:00",
             "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
@@ -686,11 +691,6 @@
             "t": "2026-12-29T22:33:00+00:00",
             "title": "Despite inflation, Lexington nonprofits report year-end donations",
             "src": "WKYT"
-          },
-          {
-            "t": "2026-12-29T20:33:36+00:00",
-            "title": "More than projects: The full spectrum of CPI services",
-            "src": "Defense Logistics Agency (DLA) (.mil)"
           }
         ]
       },
@@ -698,7 +698,7 @@
         "label": "السياسة التجارية والمالية",
         "items": [
           {
-            "t": "2026-12-30T02:27:03+00:00",
+            "t": "2026-12-30T04:26:00+00:00",
             "title": "Silver (XAG) Forecast: Bearish Outlook Holds as Treasury Yields Rise",
             "src": "FXEmpire"
           },
@@ -713,15 +713,20 @@
             "src": "The Weekly Driver"
           },
           {
-            "t": "2026-12-29T22:46:29+00:00",
-            "title": "S&P 500 and Nasdaq fall on AI worries and rising Treasury yields",
-            "src": "China Labour Bulletin"
+            "t": "2026-12-29T23:20:08+00:00",
+            "title": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise",
+            "src": "The Motley Fool"
           }
         ]
       },
       "geo": {
         "label": "الجيوسياسة والنفط",
         "items": [
+          {
+            "t": "2026-12-30T03:57:23+00:00",
+            "title": "Lavrov: Russia will not accept lasting ceasefire in Ukraine",
+            "src": "EU Perspectives"
+          },
           {
             "t": "2026-12-30T02:38:11+00:00",
             "title": "Update | Ukraine capital comes under missile attack hours before New Year truce",
@@ -731,11 +736,6 @@
             "t": "2026-12-30T02:00:00+00:00",
             "title": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire",
             "src": "The Washington Post"
-          },
-          {
-            "t": "2026-12-30T01:21:28+00:00",
-            "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-            "src": "BBC"
           },
           {
             "t": "2026-12-29T23:33:49+00:00",
@@ -748,7 +748,7 @@
     "failed": []
   },
   "cal_cache": {
-    "at": "2026-12-30T05:30:54.069083+00:00",
+    "at": "2026-12-30T05:45:58.107055+00:00",
     "events": [
       {
         "title": "Goods Trade Balance",
@@ -9976,10 +9976,10 @@
       "note": "لم يصل الرقم من FRED بعد"
     }
   ],
-  "last_publish_ok": "2026-12-30T05:30:54.069083+00:00",
+  "last_publish_ok": "2026-12-30T05:45:58.107055+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-30T05:31:17.739471+00:00"
+    "at": "2026-12-30T05:46:24.562545+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -10192,12 +10192,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-30T05:30:54.069083+00:00",
-    "ok_at": "2026-12-30T05:30:54.069083+00:00",
+    "at": "2026-12-30T05:45:58.107055+00:00",
+    "ok_at": "2026-12-30T05:45:58.107055+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-30T05:30:54.069083+00:00",
+    "at": "2026-12-30T05:45:58.107055+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
@@ -10386,10 +10386,10 @@
     "net_pct": -13.14121244410659
   },
   "es_pos": {
-    "run": "2026-12-30T05:30:54.069083+00:00",
+    "run": "2026-12-30T05:45:58.107055+00:00",
     "key": "up",
-    "price": 7465.5,
-    "at": "2026-12-30T05:20:00+00:00"
+    "price": 7468.0,
+    "at": "2026-12-30T05:35:00+00:00"
   },
   "daylog": {}
 }
