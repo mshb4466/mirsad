@@ -798,7 +798,7 @@ svg.hov .pk-l, svg.hov .pk-c { opacity: .15; }
 #tab-glance .gtv .gti > span:last-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
 @media (max-width: 599px) { #tab-glance .gtv .gti > span:last-child { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 6; line-height: 1.45; overflow-wrap: anywhere; } }
 @media (max-width: 599px) and (prefers-reduced-motion: reduce) { #tab-glance .gti.on { transition: none; } }
-#tab-glance .gtl { flex: none; } #tab-glance .gticker { cursor: pointer; -webkit-tap-highlight-color: transparent; user-select: none; } #tab-glance .gticker:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; } #tab-glance .gti time { white-space: nowrap; unicode-bidi: plaintext; }
+#tab-glance .gtl { flex: none; } #tab-glance .gticker { cursor: pointer; -webkit-tap-highlight-color: transparent; } #tab-glance .gticker, #tab-glance .gticker * { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; } #tab-glance .gticker:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; } #tab-glance .gti time { white-space: nowrap; unicode-bidi: plaintext; }
 #tab-glance .gmore { max-width: 100%; white-space: normal; }
 @media (max-width: 599px) { #tab-glance .gtt { max-width: 100%; } #tab-glance .gti { min-width: 0; max-width: 100%; } }
 @media (max-width: 420px) { #tab-glance .gword { font-size: 38px; } #tab-glance .garrow { font-size: 32px; } }
@@ -3418,7 +3418,7 @@ setInterval(tickGlance_, 30000); setInterval(() => { try { renderEarn_(); } catc
 let NEWS_LONG = false;                                       // الضغط المطوّل يوقف الخبر، والرفع يكمل، واللمسة القصيرة للتالي
 $('gTicker').addEventListener('pointerdown', () => { NEWS_LONG = false; NEWS_HOLD = Date.now(); clearTimeout(NEWS_T); });
 ['pointerup', 'pointercancel'].forEach(n => window.addEventListener(n, () => { if (!NEWS_HOLD) return; NEWS_LONG = Date.now() - NEWS_HOLD > 450; NEWS_HOLD = 0; NEWS_ARM(); }));
-$('gTicker').addEventListener('contextmenu', e => e.preventDefault());
+$('gTicker').addEventListener('contextmenu', e => e.preventDefault()); $('gTicker').addEventListener('selectstart', e => e.preventDefault());
 $('gTicker').addEventListener('click', () => { if (NEWS_LONG) { NEWS_LONG = false; return; } newsNext_(); });
 $('gTicker').addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); newsNext_(); } });
 $('gMore').addEventListener('click', () => { showTab('details'); window.scrollTo({ top: 0, behavior: 'smooth' }); });
