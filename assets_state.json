@@ -2,7 +2,7 @@
  "sources": {
   "prices": {
    "ok": true,
-   "at": "2026-12-30T21:01:47.174000+00:00",
+   "at": "2026-12-30T21:16:15.592649+00:00",
    "why": ""
   },
   "ez2": {
@@ -47,17 +47,17 @@
   },
   "gamma_nq": {
    "ok": false,
-   "at": "2026-12-30T21:01:47.174000+00:00",
+   "at": "2026-12-30T21:16:15.592649+00:00",
    "why": "ValueError: لا سعر متزامن للتحويل"
   },
   "gamma_gold": {
    "ok": false,
-   "at": "2026-12-30T21:01:47.174000+00:00",
+   "at": "2026-12-30T21:16:15.592649+00:00",
    "why": "ValueError: لا سعر متزامن للتحويل"
   },
   "gamma_oil": {
    "ok": false,
-   "at": "2026-12-30T21:01:47.174000+00:00",
+   "at": "2026-12-30T21:16:15.592649+00:00",
    "why": "ValueError: لا سعر متزامن للتحويل"
   },
   "gamma_btc": {
@@ -66,40 +66,40 @@
   },
   "gamma_eurusd": {
    "ok": false,
-   "at": "2026-12-30T21:01:47.174000+00:00",
+   "at": "2026-12-30T21:16:15.592649+00:00",
    "why": "بيانات قديمة منذ 2026-11-23"
   },
   "news_nq": {
    "ok": true,
-   "at": "2026-12-30T19:46:14.025122+00:00"
+   "at": "2026-12-30T21:16:15.592649+00:00"
   },
   "news_gold": {
    "ok": true,
-   "at": "2026-12-30T19:46:14.025122+00:00"
+   "at": "2026-12-30T21:16:15.592649+00:00"
   },
   "news_oil": {
    "ok": true,
-   "at": "2026-12-30T19:46:14.025122+00:00"
+   "at": "2026-12-30T21:16:15.592649+00:00"
   },
   "news_btc": {
    "ok": true,
-   "at": "2026-12-30T19:46:14.025122+00:00"
+   "at": "2026-12-30T21:16:15.592649+00:00"
   },
   "news_eurusd": {
    "ok": true,
-   "at": "2026-12-30T19:46:14.025122+00:00"
+   "at": "2026-12-30T21:16:15.592649+00:00"
   },
   "news_eurjpy": {
    "ok": true,
-   "at": "2026-12-30T19:46:14.025122+00:00"
+   "at": "2026-12-30T21:16:15.592649+00:00"
   },
   "news_eurgbp": {
    "ok": true,
-   "at": "2026-12-30T19:46:14.025122+00:00"
+   "at": "2026-12-30T21:16:15.592649+00:00"
   },
   "news_eurnzd": {
    "ok": true,
-   "at": "2026-12-30T19:46:14.025122+00:00"
+   "at": "2026-12-30T21:16:15.592649+00:00"
   },
   "earnings": {
    "ok": true,
@@ -107,7 +107,7 @@
   },
   "hourly": {
    "ok": true,
-   "at": "2026-12-30T21:01:47.174000+00:00"
+   "at": "2026-12-30T21:16:15.592649+00:00"
   }
  },
  "cache": {
@@ -2220,36 +2220,36 @@
    ]
   },
   "news_nq": {
-   "at": "2026-12-30T19:46:14.025122+00:00",
+   "at": "2026-12-30T21:16:15.592649+00:00",
    "v": {
     "data": {
      "main": {
       "label": "ناسداك والتقنية",
       "items": [
        {
+        "t": "2026-12-30T20:37:19+00:00",
+        "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+        "src": "The New York Times"
+       },
+       {
+        "t": "2026-12-30T20:34:00+00:00",
+        "title": "Should You Forget Anthropic and Buy Nvidia Instead?",
+        "src": "Nasdaq"
+       },
+       {
+        "t": "2026-12-30T19:42:39+00:00",
+        "title": "Smugglers \"paid off\" Nvidia inspector in scheme to allow $2.5 billion worth of chips to reach China, lawsuit claims",
+        "src": "CBS News"
+       },
+       {
+        "t": "2026-12-30T19:42:00+00:00",
+        "title": "AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027?",
+        "src": "Nasdaq"
+       },
+       {
         "t": "2026-12-30T14:20:02+00:00",
         "title": "Nvidia Stock Could Double Next Year. Here's Why I Still Wouldn't Buy It.",
         "src": "Yahoo Finance"
-       },
-       {
-        "t": "2026-12-30T13:37:34+00:00",
-        "title": "Nvidia Stock Is Still Down 25% in 2026, and Now Its Distributors Are Seeing Cancellations",
-        "src": "Yahoo Finance"
-       },
-       {
-        "t": "2026-12-30T13:00:00+00:00",
-        "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-        "src": "The Verge"
-       },
-       {
-        "t": "2026-12-30T12:59:58+00:00",
-        "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
-        "src": "Yahoo Finance"
-       },
-       {
-        "t": "2026-12-30T11:13:37+00:00",
-        "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
-        "src": "Reuters"
        }
       ]
      },
@@ -2257,39 +2257,49 @@
       "label": "الفدرالي",
       "items": [
        {
-        "t": "2026-12-30T19:42:00+00:00",
-        "title": "Fed officials backed December rate hike, signaled support for future increases after inflation ‘stalled,’ minutes show",
-        "src": "MarketWatch"
+        "t": "2026-12-30T20:58:55+00:00",
+        "title": "'Almost all' US Fed officials see more interest rate increases needed, minutes show",
+        "src": "www.thenationalnews.com"
        },
        {
-        "t": "2026-12-30T19:26:02+00:00",
-        "title": "FOMC minutes show 'almost all' —but not all — officials see inflation risks tilted to upside",
-        "src": "Seeking Alpha"
+        "t": "2026-12-30T20:28:56+00:00",
+        "title": "Gold price tests $3,500 as Fed minutes fuel more rate hike bets",
+        "src": "FXStreet"
        },
        {
-        "t": "2026-12-30T19:24:00+00:00",
+        "t": "2026-12-30T20:20:00+00:00",
         "title": "Fed Minutes Signal Potential for Larger Rate Hikes in 2027",
         "src": "Barron's"
        },
        {
-        "t": "2026-12-30T19:13:00+00:00",
-        "title": "Fed Minutes Reveal \"Almost All\" Participants Favor Further Rate Hikes",
-        "src": "Nasdaq"
+        "t": "2026-12-30T20:19:59+00:00",
+        "title": "Hawkish Fed minutes reinforce case for more rate hikes (US10Y)",
+        "src": "Seeking Alpha"
        }
       ]
      }
     },
-    "at": "2026-12-30T19:46:14.025122+00:00",
+    "at": "2026-12-30T21:16:15.592649+00:00",
     "failed": []
    }
   },
   "news_gold": {
-   "at": "2026-12-30T19:46:14.025122+00:00",
+   "at": "2026-12-30T21:16:15.592649+00:00",
    "v": {
     "data": {
      "main": {
       "label": "الذهب",
       "items": [
+       {
+        "t": "2026-12-30T20:15:00+00:00",
+        "title": "How the Fed's Interest Rate Decisions Shaped Gold in 2026, and What Retirement Investors Should Know for 2027",
+        "src": "Fortune"
+       },
+       {
+        "t": "2026-12-30T19:19:39+00:00",
+        "title": "Wall Street Expects Gold, Silver To Recover After Crashing To Multi-Year Lows — Why Fed Rate Hike Breather Could Be The Key",
+        "src": "TradingView"
+       },
        {
         "t": "2026-12-30T17:33:26+00:00",
         "title": "Gold Prices Stabilize",
@@ -2304,16 +2314,6 @@
         "t": "2026-12-30T15:28:04+00:00",
         "title": "Gold nears one-month low as dollar firms ahead of Fed minutes",
         "src": "Reuters"
-       },
-       {
-        "t": "2026-12-30T14:40:26+00:00",
-        "title": "Gold price today, Wednesday, December 30, 2026: Gold prices dip below $3,600 on strong dollar, Fed expectations",
-        "src": "Yahoo Finance"
-       },
-       {
-        "t": "2026-12-30T13:57:41+00:00",
-        "title": "Gold price prediction: Bullion rate falls ahead of key US Fed interest rate document, what to expect on Ch",
-        "src": "The Economic Times"
        }
       ]
      },
@@ -2338,40 +2338,40 @@
       ]
      }
     },
-    "at": "2026-12-30T19:46:14.025122+00:00",
+    "at": "2026-12-30T21:16:15.592649+00:00",
     "failed": []
    }
   },
   "news_oil": {
-   "at": "2026-12-30T19:46:14.025122+00:00",
+   "at": "2026-12-30T21:16:15.592649+00:00",
    "v": {
     "data": {
      "main": {
       "label": "النفط",
       "items": [
        {
-        "t": "2026-12-30T18:33:00+00:00",
-        "title": "Oil Prices Fall as U.S. Inventory Build Outweighs Middle East Risks",
+        "t": "2026-12-30T20:56:00+00:00",
+        "title": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East",
         "src": "WSJ"
        },
        {
-        "t": "2026-12-30T18:14:00+00:00",
-        "title": "Crude Prices Slump as Weekly EIA Inventories Build",
-        "src": "Nasdaq"
+        "t": "2026-12-30T20:41:00+00:00",
+        "title": "Oil Slides as US Crude Stockpiles Surge",
+        "src": "Rigzone"
        },
        {
-        "t": "2026-12-30T16:57:34+00:00",
-        "title": "Oil down more than 2% as US inventories rise, prices still up sharply for year",
+        "t": "2026-12-30T19:49:48+00:00",
+        "title": "Oil down 3% as US inventories rise, prices still up sharply for year",
         "src": "Reuters"
        },
        {
-        "t": "2026-12-30T16:11:00+00:00",
-        "title": "U.S. Crude Oil Stockpiles Post Large Weekly Increase",
-        "src": "WSJ"
+        "t": "2026-12-30T19:15:37+00:00",
+        "title": "Oil prices fall more than 2% as rising U.S. inventories pressure markets",
+        "src": "Oil & Gas 360"
        },
        {
-        "t": "2026-12-30T15:35:00+00:00",
-        "title": "U.S. Crude Oil Inventories Unexpectedly Jump By 5.0 Million Barrels",
+        "t": "2026-12-30T18:19:00+00:00",
+        "title": "Crude Prices Slump as Weekly EIA Inventories Build",
         "src": "Nasdaq"
        }
       ]
@@ -2379,6 +2379,16 @@
      "opec": {
       "label": "أوبك والإمدادات",
       "items": [
+       {
+        "t": "2026-12-30T20:39:41+00:00",
+        "title": "Another ‘non-compliant’ oil tanker catches fire in Strait of Hormuz: Iranian navy",
+        "src": "Anadolu Ajansı"
+       },
+       {
+        "t": "2026-12-30T19:17:00+00:00",
+        "title": "Oil prices rise as trouble returns to the Strait of Hormuz",
+        "src": "TheStreet"
+       },
        {
         "t": "2026-12-30T17:26:04+00:00",
         "title": "Cuba rejects US drone claims; Iran reports Hormuz tanker attacks",
@@ -2388,31 +2398,26 @@
         "t": "2026-12-30T17:01:12+00:00",
         "title": "Year in Review: How the Strait of Hormuz Became Shipping’s Defining Crisis of 2026",
         "src": "WWD"
-       },
-       {
-        "t": "2026-12-30T16:48:00+00:00",
-        "title": "Strike near Strait of Hormuz leaves vessel on fire",
-        "src": "The Hill"
-       },
-       {
-        "t": "2026-12-30T15:59:46+00:00",
-        "title": "US-Iran war, Hormuz turmoil, OPEC fractures: 2026 in review",
-        "src": "Al-Monitor"
        }
       ]
      }
     },
-    "at": "2026-12-30T19:46:14.025122+00:00",
+    "at": "2026-12-30T21:16:15.592649+00:00",
     "failed": []
    }
   },
   "news_btc": {
-   "at": "2026-12-30T19:46:14.025122+00:00",
+   "at": "2026-12-30T21:16:15.592649+00:00",
    "v": {
     "data": {
      "main": {
       "label": "البيتكوين",
       "items": [
+       {
+        "t": "2026-12-30T19:14:39+00:00",
+        "title": "Bitcoin Price Prediction 2027: Wall Street Analysts Reveal Their Latest Price Targets",
+        "src": "Coinpedia"
+       },
        {
         "t": "2026-12-30T18:37:45+00:00",
         "title": "Bitcoin price struggles below $50K as analyst spots a late 2022 pattern",
@@ -2432,11 +2437,6 @@
         "t": "2026-12-30T16:01:00+00:00",
         "title": "Bitcoin Struggles to Hold Recovery as Crypto ETFs Record $1.7B December Outflows",
         "src": "Yahoo Finance"
-       },
-       {
-        "t": "2026-12-30T15:38:19+00:00",
-        "title": "Cryptocurrencies: Bitcoin Still Stuck Below $50K",
-        "src": "Advisor Perspectives"
        }
       ]
      },
@@ -2461,17 +2461,22 @@
       ]
      }
     },
-    "at": "2026-12-30T19:46:14.025122+00:00",
+    "at": "2026-12-30T21:16:15.592649+00:00",
     "failed": []
    }
   },
   "news_eurusd": {
-   "at": "2026-12-30T19:46:14.025122+00:00",
+   "at": "2026-12-30T21:16:15.592649+00:00",
    "v": {
     "data": {
      "main": {
       "label": "اليورو والدولار",
       "items": [
+       {
+        "t": "2026-12-30T20:48:00+00:00",
+        "title": "Chart EUR/USD Update: Fresh year lows - studies under pressu",
+        "src": "Continuum Economics"
+       },
        {
         "t": "2026-12-30T15:54:07+00:00",
         "title": "Dollar Index Approaches 22-Month High Ahead of FED Minutes! Analyst Warns of Correction",
@@ -2481,11 +2486,6 @@
         "t": "2026-12-30T15:35:00+00:00",
         "title": "Dollar Index Climbs to 22-Month Peak Near 107 as Fed Minutes Loom, Analyst Flags Overbought Risk",
         "src": "BigGo Finance"
-       },
-       {
-        "t": "2026-12-30T14:48:57+00:00",
-        "title": "Chart EUR/USD Update: Fresh year lows - studies under pressu",
-        "src": "Continuum Economics"
        },
        {
         "t": "2026-12-30T14:47:51+00:00",
@@ -2503,11 +2503,6 @@
         "src": "www.tmgm.com"
        },
        {
-        "t": "2026-12-30T13:48:32+00:00",
-        "title": "Eurozone business lending accelerates in November",
-        "src": "Yahoo Finance"
-       },
-       {
         "t": "2026-12-30T12:44:08+00:00",
         "title": "Lagarde's final Davos puts EUR/USD and Euro stablecoins to the test",
         "src": "FXStreet"
@@ -2516,30 +2511,35 @@
         "t": "2026-12-30T12:40:00+00:00",
         "title": "Euro Slides Amid Rising ECB Tightening, French Fiscal Worries Loom",
         "src": "RTTNews"
+       },
+       {
+        "t": "2026-12-30T12:23:23+00:00",
+        "title": "Euro zone yields trade around one-month highs, set for yearly rise",
+        "src": "marketscreener.com"
        }
       ]
      }
     },
-    "at": "2026-12-30T19:46:14.025122+00:00",
+    "at": "2026-12-30T21:16:15.592649+00:00",
     "failed": []
    }
   },
   "news_eurjpy": {
-   "at": "2026-12-30T19:46:14.025122+00:00",
+   "at": "2026-12-30T21:16:15.592649+00:00",
    "v": {
     "data": {
      "main": {
       "label": "الين وبنك اليابان",
       "items": [
        {
+        "t": "2026-12-30T20:12:35+00:00",
+        "title": "New Zealand Dollar - Japanese Yen (NZD - JPY) Exchange Rate",
+        "src": "Business Insider"
+       },
+       {
         "t": "2026-12-30T16:00:00+00:00",
         "title": "Yen Spike Fuels Intervention Risk",
         "src": "Briefs Finance"
-       },
-       {
-        "t": "2026-12-30T13:04:08+00:00",
-        "title": "Japanese Yen trims gains with Fed meeting minutes in focus",
-        "src": "FXStreet"
        },
        {
         "t": "2026-12-30T09:55:00+00:00",
@@ -2567,11 +2567,6 @@
         "src": "www.tmgm.com"
        },
        {
-        "t": "2026-12-30T13:48:32+00:00",
-        "title": "Eurozone business lending accelerates in November",
-        "src": "Yahoo Finance"
-       },
-       {
         "t": "2026-12-30T12:44:08+00:00",
         "title": "Lagarde's final Davos puts EUR/USD and Euro stablecoins to the test",
         "src": "FXStreet"
@@ -2580,30 +2575,40 @@
         "t": "2026-12-30T12:40:00+00:00",
         "title": "Euro Slides Amid Rising ECB Tightening, French Fiscal Worries Loom",
         "src": "RTTNews"
+       },
+       {
+        "t": "2026-12-30T12:23:23+00:00",
+        "title": "Euro zone yields trade around one-month highs, set for yearly rise",
+        "src": "marketscreener.com"
        }
       ]
      }
     },
-    "at": "2026-12-30T19:46:14.025122+00:00",
+    "at": "2026-12-30T21:16:15.592649+00:00",
     "failed": []
    }
   },
   "news_eurgbp": {
-   "at": "2026-12-30T19:46:14.025122+00:00",
+   "at": "2026-12-30T21:16:15.592649+00:00",
    "v": {
     "data": {
      "main": {
       "label": "الباوند وبنك إنكلترا",
       "items": [
        {
-        "t": "2026-12-30T17:47:48+00:00",
-        "title": "Pound Sterling Price News and Forecast: GBP/USD tests 2026 lows as US Dollar hits fresh highs",
+        "t": "2026-12-30T20:37:00+00:00",
+        "title": "Chart GBP/USD Update: Fresh year lows - studies under pressu",
+        "src": "Continuum Economics"
+       },
+       {
+        "t": "2026-12-30T19:49:05+00:00",
+        "title": "British Pound tests 1.2700 as bears gain momentum after Fed minutes",
         "src": "FXStreet"
        },
        {
-        "t": "2026-12-30T14:37:46+00:00",
-        "title": "Chart GBP/USD Update: Fresh year lows - studies under pressu",
-        "src": "Continuum Economics"
+        "t": "2026-12-30T17:47:48+00:00",
+        "title": "Pound Sterling Price News and Forecast: GBP/USD tests 2026 lows as US Dollar hits fresh highs",
+        "src": "FXStreet"
        },
        {
         "t": "2026-12-30T12:20:02+00:00",
@@ -2614,11 +2619,6 @@
         "t": "2026-12-30T10:11:15+00:00",
         "title": "USD/JPY Eyes Resistance, GBP/USD Eyes Support",
         "src": "Forex.com"
-       },
-       {
-        "t": "2026-12-30T09:53:00+00:00",
-        "title": "Chart EUR/GBP Update: Choppy trade - daily studies under pre",
-        "src": "Continuum Economics"
        }
       ]
      },
@@ -2631,11 +2631,6 @@
         "src": "www.tmgm.com"
        },
        {
-        "t": "2026-12-30T13:48:32+00:00",
-        "title": "Eurozone business lending accelerates in November",
-        "src": "Yahoo Finance"
-       },
-       {
         "t": "2026-12-30T12:44:08+00:00",
         "title": "Lagarde's final Davos puts EUR/USD and Euro stablecoins to the test",
         "src": "FXStreet"
@@ -2644,21 +2639,36 @@
         "t": "2026-12-30T12:40:00+00:00",
         "title": "Euro Slides Amid Rising ECB Tightening, French Fiscal Worries Loom",
         "src": "RTTNews"
+       },
+       {
+        "t": "2026-12-30T12:23:23+00:00",
+        "title": "Euro zone yields trade around one-month highs, set for yearly rise",
+        "src": "marketscreener.com"
        }
       ]
      }
     },
-    "at": "2026-12-30T19:46:14.025122+00:00",
+    "at": "2026-12-30T21:16:15.592649+00:00",
     "failed": []
    }
   },
   "news_eurnzd": {
-   "at": "2026-12-30T19:46:14.025122+00:00",
+   "at": "2026-12-30T21:16:15.592649+00:00",
    "v": {
     "data": {
      "main": {
       "label": "النيوزيلندي وبنكه المركزي",
       "items": [
+       {
+        "t": "2026-12-30T20:55:43+00:00",
+        "title": "New Zealand dollar to US dollar prediction: Consolidation likely with downside risks prevailing",
+        "src": "Traders Union"
+       },
+       {
+        "t": "2026-12-30T19:47:53+00:00",
+        "title": "Japanese Yen - New Zealand Dollar (JPY - NZD) Exchange Rate",
+        "src": "Business Insider"
+       },
        {
         "t": "2026-12-30T10:48:11+00:00",
         "title": "New Zealand Dollar to 'Sweeten' in Early 2027, says HSBC",
@@ -2673,16 +2683,6 @@
         "t": "2026-12-30T01:55:24+00:00",
         "title": "New Zealand Dollar bounces off one-week low as bullish USD caps ahead of FOMC Minutes",
         "src": "FXStreet"
-       },
-       {
-        "t": "2026-12-29T21:19:02+00:00",
-        "title": "NZD/USD - Buckles Underneath Weight Of Geopolitical Degradation",
-        "src": "eFXdata"
-       },
-       {
-        "t": "2026-12-29T11:46:55+00:00",
-        "title": "Antipodeans under fire as the RBNZ cut by 50bp",
-        "src": "Forex.com"
        }
       ]
      },
@@ -2695,11 +2695,6 @@
         "src": "www.tmgm.com"
        },
        {
-        "t": "2026-12-30T13:48:32+00:00",
-        "title": "Eurozone business lending accelerates in November",
-        "src": "Yahoo Finance"
-       },
-       {
         "t": "2026-12-30T12:44:08+00:00",
         "title": "Lagarde's final Davos puts EUR/USD and Euro stablecoins to the test",
         "src": "FXStreet"
@@ -2708,11 +2703,16 @@
         "t": "2026-12-30T12:40:00+00:00",
         "title": "Euro Slides Amid Rising ECB Tightening, French Fiscal Worries Loom",
         "src": "RTTNews"
+       },
+       {
+        "t": "2026-12-30T12:23:23+00:00",
+        "title": "Euro zone yields trade around one-month highs, set for yearly rise",
+        "src": "marketscreener.com"
        }
       ]
      }
     },
-    "at": "2026-12-30T19:46:14.025122+00:00",
+    "at": "2026-12-30T21:16:15.592649+00:00",
     "failed": []
    }
   },
@@ -4695,11 +4695,11 @@
  "leads": {
   "gold": {
    "k": "geo",
-   "at": "2026-12-30T21:01:47.174000+00:00"
+   "at": "2026-12-30T21:16:15.592649+00:00"
   },
   "oil": {
    "k": "geo",
-   "at": "2026-12-30T21:01:47.174000+00:00"
+   "at": "2026-12-30T21:16:15.592649+00:00"
   }
  },
  "cot_hist": {
@@ -4800,7 +4800,7 @@
    {
     "d": "2026-12-30",
     "k": "neutral",
-    "s": 0.09
+    "s": -0.0
    }
   ],
   "oil": [
@@ -4822,7 +4822,7 @@
    {
     "d": "2026-12-30",
     "k": "support",
-    "s": 0.41
+    "s": 0.42
    }
   ],
   "btc": [
@@ -4844,7 +4844,7 @@
    {
     "d": "2026-12-30",
     "k": "neutral",
-    "s": -0.1
+    "s": -0.08
    }
   ],
   "eurusd": [
@@ -4866,7 +4866,7 @@
    {
     "d": "2026-12-30",
     "k": "neutral",
-    "s": -0.01
+    "s": -0.0
    }
   ],
   "eurjpy": [
@@ -4888,7 +4888,7 @@
    {
     "d": "2026-12-30",
     "k": "neutral",
-    "s": -0.11
+    "s": -0.1
    }
   ],
   "eurgbp": [
@@ -4917,7 +4917,7 @@
    {
     "d": "2026-12-30",
     "k": "neutral",
-    "s": 0.01
+    "s": -0.01
    }
   ]
  },
