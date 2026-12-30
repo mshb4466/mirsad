@@ -2,7 +2,7 @@
  "sources": {
   "prices": {
    "ok": true,
-   "at": "2026-12-30T22:41:32.874171+00:00",
+   "at": "2026-12-30T22:46:17.827220+00:00",
    "why": ""
   },
   "ez2": {
@@ -47,17 +47,17 @@
   },
   "gamma_nq": {
    "ok": false,
-   "at": "2026-12-30T22:41:32.874171+00:00",
+   "at": "2026-12-30T22:46:17.827220+00:00",
    "why": "ValueError: لا سعر متزامن للتحويل"
   },
   "gamma_gold": {
    "ok": false,
-   "at": "2026-12-30T22:41:32.874171+00:00",
+   "at": "2026-12-30T22:46:17.827220+00:00",
    "why": "ValueError: لا سعر متزامن للتحويل"
   },
   "gamma_oil": {
    "ok": false,
-   "at": "2026-12-30T22:41:32.874171+00:00",
+   "at": "2026-12-30T22:46:17.827220+00:00",
    "why": "ValueError: لا سعر متزامن للتحويل"
   },
   "gamma_btc": {
@@ -66,40 +66,40 @@
   },
   "gamma_eurusd": {
    "ok": false,
-   "at": "2026-12-30T22:41:32.874171+00:00",
+   "at": "2026-12-30T22:46:17.827220+00:00",
    "why": "بيانات قديمة منذ 2026-11-23"
   },
   "news_nq": {
    "ok": true,
-   "at": "2026-12-30T21:16:15.592649+00:00"
+   "at": "2026-12-30T22:46:17.827220+00:00"
   },
   "news_gold": {
    "ok": true,
-   "at": "2026-12-30T21:16:15.592649+00:00"
+   "at": "2026-12-30T22:46:17.827220+00:00"
   },
   "news_oil": {
    "ok": true,
-   "at": "2026-12-30T21:16:15.592649+00:00"
+   "at": "2026-12-30T22:46:17.827220+00:00"
   },
   "news_btc": {
    "ok": true,
-   "at": "2026-12-30T21:16:15.592649+00:00"
+   "at": "2026-12-30T22:46:17.827220+00:00"
   },
   "news_eurusd": {
    "ok": true,
-   "at": "2026-12-30T21:16:15.592649+00:00"
+   "at": "2026-12-30T22:46:17.827220+00:00"
   },
   "news_eurjpy": {
    "ok": true,
-   "at": "2026-12-30T21:16:15.592649+00:00"
+   "at": "2026-12-30T22:46:17.827220+00:00"
   },
   "news_eurgbp": {
    "ok": true,
-   "at": "2026-12-30T21:16:15.592649+00:00"
+   "at": "2026-12-30T22:46:17.827220+00:00"
   },
   "news_eurnzd": {
    "ok": true,
-   "at": "2026-12-30T21:16:15.592649+00:00"
+   "at": "2026-12-30T22:46:17.827220+00:00"
   },
   "earnings": {
    "ok": true,
@@ -107,7 +107,7 @@
   },
   "hourly": {
    "ok": true,
-   "at": "2026-12-30T22:41:32.874171+00:00"
+   "at": "2026-12-30T22:46:17.827220+00:00"
   }
  },
  "cache": {
@@ -2220,16 +2220,21 @@
    ]
   },
   "news_nq": {
-   "at": "2026-12-30T21:16:15.592649+00:00",
+   "at": "2026-12-30T22:46:17.827220+00:00",
    "v": {
     "data": {
      "main": {
       "label": "ناسداك والتقنية",
       "items": [
        {
-        "t": "2026-12-30T20:37:19+00:00",
-        "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-        "src": "The New York Times"
+        "t": "2026-12-30T21:18:00+00:00",
+        "title": "Stocks Turn Lower Amid Chipmaker Weakness",
+        "src": "Nasdaq"
+       },
+       {
+        "t": "2026-12-30T20:50:00+00:00",
+        "title": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027.",
+        "src": "Nasdaq"
        },
        {
         "t": "2026-12-30T20:34:00+00:00",
@@ -2237,7 +2242,7 @@
         "src": "Nasdaq"
        },
        {
-        "t": "2026-12-30T19:42:39+00:00",
+        "t": "2026-12-30T19:42:00+00:00",
         "title": "Smugglers \"paid off\" Nvidia inspector in scheme to allow $2.5 billion worth of chips to reach China, lawsuit claims",
         "src": "CBS News"
        },
@@ -2245,11 +2250,6 @@
         "t": "2026-12-30T19:42:00+00:00",
         "title": "AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027?",
         "src": "Nasdaq"
-       },
-       {
-        "t": "2026-12-30T14:20:02+00:00",
-        "title": "Nvidia Stock Could Double Next Year. Here's Why I Still Wouldn't Buy It.",
-        "src": "Yahoo Finance"
        }
       ]
      },
@@ -2257,43 +2257,53 @@
       "label": "الفدرالي",
       "items": [
        {
-        "t": "2026-12-30T20:58:55+00:00",
-        "title": "'Almost all' US Fed officials see more interest rate increases needed, minutes show",
-        "src": "www.thenationalnews.com"
+        "t": "2026-12-30T22:40:40+00:00",
+        "title": "Wall Street stocks fall as Fed signals rate hikes",
+        "src": "The Business Journal"
        },
        {
-        "t": "2026-12-30T20:28:56+00:00",
-        "title": "Gold price tests $3,500 as Fed minutes fuel more rate hike bets",
-        "src": "FXStreet"
+        "t": "2026-12-30T22:18:00+00:00",
+        "title": "Dollar Climbs on Expectations of a Hawkish Fed",
+        "src": "Nasdaq"
        },
        {
-        "t": "2026-12-30T20:20:00+00:00",
-        "title": "Fed Minutes Signal Potential for Larger Rate Hikes in 2027",
-        "src": "Barron's"
+        "t": "2026-12-30T22:05:16+00:00",
+        "title": "Data center buildout fuels Fed’s inflation worries, minutes show",
+        "src": "WBFF"
        },
        {
-        "t": "2026-12-30T20:19:59+00:00",
-        "title": "Hawkish Fed minutes reinforce case for more rate hikes (US10Y)",
-        "src": "Seeking Alpha"
+        "t": "2026-12-30T21:56:15+00:00",
+        "title": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation",
+        "src": "fox56.com"
        }
       ]
      }
     },
-    "at": "2026-12-30T21:16:15.592649+00:00",
+    "at": "2026-12-30T22:46:17.827220+00:00",
     "failed": []
    }
   },
   "news_gold": {
-   "at": "2026-12-30T21:16:15.592649+00:00",
+   "at": "2026-12-30T22:46:17.827220+00:00",
    "v": {
     "data": {
      "main": {
       "label": "الذهب",
       "items": [
        {
+        "t": "2026-12-30T21:45:00+00:00",
+        "title": "World Gold Council Expects Gold Prices to Hold Steady in 2027. Here's How Investors Can Own Gold in an IRA",
+        "src": "Fortune"
+       },
+       {
         "t": "2026-12-30T20:15:00+00:00",
         "title": "How the Fed's Interest Rate Decisions Shaped Gold in 2026, and What Retirement Investors Should Know for 2027",
         "src": "Fortune"
+       },
+       {
+        "t": "2026-12-30T20:03:46+00:00",
+        "title": "Gold wallows at five-week low on Fed's hawkish tilt, dollar strength",
+        "src": "Reuters"
        },
        {
         "t": "2026-12-30T19:19:39+00:00",
@@ -2304,16 +2314,6 @@
         "t": "2026-12-30T17:33:26+00:00",
         "title": "Gold Prices Stabilize",
         "src": "Fana News -"
-       },
-       {
-        "t": "2026-12-30T17:24:58+00:00",
-        "title": "How Much Would Gold Need to Rise to Beat a One-Year Treasury Bill?",
-        "src": "GoldSilver"
-       },
-       {
-        "t": "2026-12-30T15:28:04+00:00",
-        "title": "Gold nears one-month low as dollar firms ahead of Fed minutes",
-        "src": "Reuters"
        }
       ]
      },
@@ -2321,7 +2321,12 @@
       "label": "مشتريات البنوك المركزية",
       "items": [
        {
-        "t": "2026-12-30T15:51:20+00:00",
+        "t": "2026-12-30T21:40:23+00:00",
+        "title": "The world’s central banks are buying Gold. Shouldn’t americans?",
+        "src": "FXStreet"
+       },
+       {
+        "t": "2026-12-30T16:05:15+00:00",
         "title": "East vs. West as China Buys Gold, Australia Sells",
         "src": "BullionVault"
        },
@@ -2329,26 +2334,31 @@
         "t": "2026-12-30T12:18:37+00:00",
         "title": "Central bank gold purchases and copper deficit forecasts shape 2027 metals outlook",
         "src": "Traders Union"
-       },
-       {
-        "t": "2026-12-30T11:31:51+00:00",
-        "title": "Gold struggles near monthly lows ahead of Fed meeting minutes",
-        "src": "Gold Eagle"
        }
       ]
      }
     },
-    "at": "2026-12-30T21:16:15.592649+00:00",
+    "at": "2026-12-30T22:46:17.827220+00:00",
     "failed": []
    }
   },
   "news_oil": {
-   "at": "2026-12-30T21:16:15.592649+00:00",
+   "at": "2026-12-30T22:46:17.827220+00:00",
    "v": {
     "data": {
      "main": {
       "label": "النفط",
       "items": [
+       {
+        "t": "2026-12-30T21:54:00+00:00",
+        "title": "Crude Prices Crushed as the Dollar Rallies and Supply Concerns Ease",
+        "src": "Nasdaq"
+       },
+       {
+        "t": "2026-12-30T21:18:00+00:00",
+        "title": "Sugar Prices Fall on Weakness in the Brazilian Real and Crude Oil",
+        "src": "Nasdaq"
+       },
        {
         "t": "2026-12-30T20:56:00+00:00",
         "title": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East",
@@ -2363,16 +2373,6 @@
         "t": "2026-12-30T19:49:48+00:00",
         "title": "Oil down 3% as US inventories rise, prices still up sharply for year",
         "src": "Reuters"
-       },
-       {
-        "t": "2026-12-30T19:15:37+00:00",
-        "title": "Oil prices fall more than 2% as rising U.S. inventories pressure markets",
-        "src": "Oil & Gas 360"
-       },
-       {
-        "t": "2026-12-30T18:19:00+00:00",
-        "title": "Crude Prices Slump as Weekly EIA Inventories Build",
-        "src": "Nasdaq"
        }
       ]
      },
@@ -2402,21 +2402,26 @@
       ]
      }
     },
-    "at": "2026-12-30T21:16:15.592649+00:00",
+    "at": "2026-12-30T22:46:17.827220+00:00",
     "failed": []
    }
   },
   "news_btc": {
-   "at": "2026-12-30T21:16:15.592649+00:00",
+   "at": "2026-12-30T22:46:17.827220+00:00",
    "v": {
     "data": {
      "main": {
       "label": "البيتكوين",
       "items": [
        {
-        "t": "2026-12-30T19:14:39+00:00",
-        "title": "Bitcoin Price Prediction 2027: Wall Street Analysts Reveal Their Latest Price Targets",
-        "src": "Coinpedia"
+        "t": "2026-12-30T22:36:25+00:00",
+        "title": "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally",
+        "src": "Bitcoin Magazine"
+       },
+       {
+        "t": "2026-12-30T22:31:02+00:00",
+        "title": "Crypto's 2027 outlook: Bitcoin's recovery, quantum security and a $600 billion stablecoin market",
+        "src": "The Block"
        },
        {
         "t": "2026-12-30T18:37:45+00:00",
@@ -2432,17 +2437,17 @@
         "t": "2026-12-30T17:00:06+00:00",
         "title": "Which Major Bitcoin Price Predictions for 2026 Came Closest to Reality?",
         "src": "Yahoo Finance"
-       },
-       {
-        "t": "2026-12-30T16:01:00+00:00",
-        "title": "Bitcoin Struggles to Hold Recovery as Crypto ETFs Record $1.7B December Outflows",
-        "src": "Yahoo Finance"
        }
       ]
      },
      "etf": {
       "label": "صناديق البيتكوين",
       "items": [
+       {
+        "t": "2026-12-30T16:15:00+00:00",
+        "title": "U.S. Spot Bitcoin ETFs Hit Record Outflows After 68,000 BTC Unwind",
+        "src": "Briefs Finance"
+       },
        {
         "t": "2026-12-30T15:28:18+00:00",
         "title": "Bitcoin nears $49,000, Ether approaches $1,600; analysts flag volatility amid ETF outflows",
@@ -2452,21 +2457,16 @@
         "t": "2026-12-30T15:10:50+00:00",
         "title": "Bitcoin heads for a 44% annual drop as US spot ETFs log $7.3B of outflows",
         "src": "MLQ.ai"
-       },
-       {
-        "t": "2026-12-30T14:19:06+00:00",
-        "title": "Bitcoin ETFs Lose $12.7 Million as Institutional Demand Falters Before 2027",
-        "src": "CryptoRank"
        }
       ]
      }
     },
-    "at": "2026-12-30T21:16:15.592649+00:00",
+    "at": "2026-12-30T22:46:17.827220+00:00",
     "failed": []
    }
   },
   "news_eurusd": {
-   "at": "2026-12-30T21:16:15.592649+00:00",
+   "at": "2026-12-30T22:46:17.827220+00:00",
    "v": {
     "data": {
      "main": {
@@ -2478,6 +2478,11 @@
         "src": "Continuum Economics"
        },
        {
+        "t": "2026-12-30T19:48:46+00:00",
+        "title": "EUR/USD forecast: Oversold bounce but Fed tightening bets keep dollar underpinned",
+        "src": "www.stonex.com"
+       },
+       {
         "t": "2026-12-30T15:54:07+00:00",
         "title": "Dollar Index Approaches 22-Month High Ahead of FED Minutes! Analyst Warns of Correction",
         "src": "Cryptonews.net"
@@ -2486,11 +2491,6 @@
         "t": "2026-12-30T15:35:00+00:00",
         "title": "Dollar Index Climbs to 22-Month Peak Near 107 as Fed Minutes Loom, Analyst Flags Overbought Risk",
         "src": "BigGo Finance"
-       },
-       {
-        "t": "2026-12-30T14:47:51+00:00",
-        "title": "What I Am Watching Today: USD/JPY, EUR/USD, USD/CAD, and GBP/CHF",
-        "src": "FXEmpire"
        }
       ]
      },
@@ -2520,31 +2520,26 @@
       ]
      }
     },
-    "at": "2026-12-30T21:16:15.592649+00:00",
+    "at": "2026-12-30T22:46:17.827220+00:00",
     "failed": []
    }
   },
   "news_eurjpy": {
-   "at": "2026-12-30T21:16:15.592649+00:00",
+   "at": "2026-12-30T22:46:17.827220+00:00",
    "v": {
     "data": {
      "main": {
       "label": "الين وبنك اليابان",
       "items": [
        {
-        "t": "2026-12-30T20:12:35+00:00",
-        "title": "New Zealand Dollar - Japanese Yen (NZD - JPY) Exchange Rate",
+        "t": "2026-12-30T20:26:42+00:00",
+        "title": "Brazilian Real - Japanese Yen (BRL - JPY) Exchange Rate",
         "src": "Business Insider"
        },
        {
         "t": "2026-12-30T16:00:00+00:00",
         "title": "Yen Spike Fuels Intervention Risk",
         "src": "Briefs Finance"
-       },
-       {
-        "t": "2026-12-30T09:55:00+00:00",
-        "title": "Tokyo Yen Falls Briefly to Upper 162 Range as Fed Rate Hike Bets Clash With Intervention Jitters",
-        "src": "BigGo Finance"
        },
        {
         "t": "2026-12-30T09:51:22+00:00",
@@ -2555,6 +2550,11 @@
         "t": "2026-12-30T09:03:19+00:00",
         "title": "Yen nears intervention levels as dollar heads for its strongest year in over a decade",
         "src": "PrimeXBT"
+       },
+       {
+        "t": "2026-12-30T06:55:57+00:00",
+        "title": "Japanese Yen gains ground as intervention risks grow, traders await Fed Minutes",
+        "src": "FXStreet"
        }
       ]
      },
@@ -2584,17 +2584,27 @@
       ]
      }
     },
-    "at": "2026-12-30T21:16:15.592649+00:00",
+    "at": "2026-12-30T22:46:17.827220+00:00",
     "failed": []
    }
   },
   "news_eurgbp": {
-   "at": "2026-12-30T21:16:15.592649+00:00",
+   "at": "2026-12-30T22:46:17.827220+00:00",
    "v": {
     "data": {
      "main": {
       "label": "الباوند وبنك إنكلترا",
       "items": [
+       {
+        "t": "2026-12-30T21:57:53+00:00",
+        "title": "Pound Sterling Price News & Forecast: GBP/USD falls, extending its losing streak to four days",
+        "src": "FXStreet"
+       },
+       {
+        "t": "2026-12-30T21:18:02+00:00",
+        "title": "South Korean Won - Pound Sterling (KRW - GBP) Exchange Rate",
+        "src": "Business Insider"
+       },
        {
         "t": "2026-12-30T20:37:00+00:00",
         "title": "Chart GBP/USD Update: Fresh year lows - studies under pressu",
@@ -2609,16 +2619,6 @@
         "t": "2026-12-30T17:47:48+00:00",
         "title": "Pound Sterling Price News and Forecast: GBP/USD tests 2026 lows as US Dollar hits fresh highs",
         "src": "FXStreet"
-       },
-       {
-        "t": "2026-12-30T12:20:02+00:00",
-        "title": "Kazakhstani Tenge - Pound Sterling (KZT - GBP) Exchange Rate",
-        "src": "Business Insider"
-       },
-       {
-        "t": "2026-12-30T10:11:15+00:00",
-        "title": "USD/JPY Eyes Resistance, GBP/USD Eyes Support",
-        "src": "Forex.com"
        }
       ]
      },
@@ -2648,12 +2648,12 @@
       ]
      }
     },
-    "at": "2026-12-30T21:16:15.592649+00:00",
+    "at": "2026-12-30T22:46:17.827220+00:00",
     "failed": []
    }
   },
   "news_eurnzd": {
-   "at": "2026-12-30T21:16:15.592649+00:00",
+   "at": "2026-12-30T22:46:17.827220+00:00",
    "v": {
     "data": {
      "main": {
@@ -2712,7 +2712,7 @@
       ]
      }
     },
-    "at": "2026-12-30T21:16:15.592649+00:00",
+    "at": "2026-12-30T22:46:17.827220+00:00",
     "failed": []
    }
   },
@@ -4695,7 +4695,7 @@
  "leads": {
   "gold": {
    "k": "geo",
-   "at": "2026-12-30T22:41:32.874171+00:00"
+   "at": "2026-12-30T22:46:17.827220+00:00"
   },
   "oil": {
    "k": "geo",
