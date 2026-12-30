@@ -834,17 +834,36 @@ svg.hov .pk-l, svg.hov .pk-c { opacity: .15; }
           <div class="ghead"><span>الاتجاه العام</span><span id="gUpd"></span></div>
           <div class="gdir"><span class="garrow" id="gArrow">◆</span><span class="gword" id="gWord">—</span></div>
           <div class="gon">على العقد الآجل ES</div>
+          <div class="mchange" id="mChange" hidden></div>
           <div class="gmain"><div class="gk">العامل الرئيسي الآن</div><div class="gv" id="gLead">—</div><div class="gs" id="gLeadS"></div></div>
           <div class="gg" id="gGauges"></div>
+          <details class="gf" id="gWhy"><summary>لماذا هذا الاتجاه؟ ومتى يبطل؟</summary><div class="gfb"><p class="madv" id="mAdvice">…</p><p class="mrel" id="mRel" hidden></p><div class="ci">
+        <div class="cy"><h3>يؤكّد السيناريو</h3><ul id="mConfirms"></ul></div>
+        <div class="cn"><h3>يُبطله</h3><ul id="mInvalid"></ul></div>
+      </div><div class="mnews" id="mNews"></div><div class="mtags" id="mTags"></div><small class="csub" id="mConfSub"></small><p class="mstamp" id="mStamp"></p><details class="how" id="mHow"><summary>كيف حُسب هذا التقييم؟</summary><div id="mHowBody"></div></details><button type="button" class="info" id="defBtn" aria-label="معنى المصطلحات">ⓘ ما معنى هذه المصطلحات؟</button></div></details>
         </section>
         <section class="card gstrip" id="gStrip">
           <div class="gcell na" id="gCot"><div class="gk">تقرير COT (أسبوعي)</div><div class="gvv" id="gCotV">—</div></div>
           <div class="gcell na" id="gPos"><div class="gk">موضع السعر</div><div class="gvv" id="gPosV">—</div></div>
+          <details class="gf" id="gCotF"><summary>تفاصيل تقرير COT</summary><div class="gfb"><section class="card cotc" id="cotCard" hidden aria-labelledby="cotH">
+      <h2 id="cotH">ميل المؤسسات الأسبوعي</h2>
+      <div class="cverd" id="cotVerd"><span class="ci2" id="cotVI" aria-hidden="true"></span><div><b id="cotVT">—</b><small id="cotVS"></small></div></div>
+      <div class="crow" id="cotLev"><span class="ci2" aria-hidden="true"></span><div><b>الصناديق ذات الرافعة</b><small></small></div></div>
+      <div class="crow" id="cotAm"><span class="ci2" aria-hidden="true"></span><div><b>مديرو الأصول</b><small></small></div></div>
+      <p class="src" id="cotNote"></p>
+    </section></div></details>
         </section>
       </div>
       <div class="gcol">
         <section class="card gdrv"><h2>أهم ما يحرّك السوق</h2><ol id="gDrv"></ol></section>
-        <section class="card gev"><h2>أحداث اليوم</h2><div class="gl2" id="gEv"></div><p class="gnote">الشارة = أثر الإصدار على ES، من مقارنة الفعلي بالمتوقع بسياق الفدرالي. قراءة بقواعد صريحة وليست حكماً نهائياً. الخطابات والمحاضر تظهر بالحدث فقط.</p><button type="button" class="btn-ghost gmore" id="gMore">كل التفاصيل ←</button></section>
+        <section class="card gev"><h2>أحداث اليوم</h2><div class="gl2" id="gEv"></div><p class="gnote">الشارة = أثر الإصدار على ES، من مقارنة الفعلي بالمتوقع بسياق الفدرالي. قراءة بقواعد صريحة وليست حكماً نهائياً. الخطابات والمحاضر تظهر بالحدث فقط.</p><details class="gf" id="gEvF"><summary>القادم بعد اليوم، وما زال أثره مستمراً</summary><div class="gfb"><section class="card" id="evCard">
+      <h2>الأحداث القادمة وسيناريوهاتها (توقيت بغداد)</h2>
+      <div id="evList"></div>
+    </section><section class="card" id="recentCard">
+      <h2>آخر الأحداث المهمة التي ما زال أثرها مستمراً</h2>
+      <p class="src" id="recentNote"></p>
+      <div id="recentList"></div>
+    </section></div></details><button type="button" class="btn-ghost gmore" id="gMore">كل التفاصيل ←</button></section>
       </div>
     </div>
     <section class="card ew" id="gEarn" hidden></section>
@@ -866,28 +885,25 @@ svg.hov .pk-l, svg.hov .pk-c { opacity: .15; }
     </section>
 
     <section class="card main" id="mainCard" data-key="na" aria-labelledby="mAdvice">
-      <div class="mchange" id="mChange" hidden></div>
-      <p class="madv" id="mAdvice">…</p>
+      
+      
       <div class="duo">
         <div class="cell" id="mLean"><span class="k">الميل (موضع السعر)</span><b class="v"><span class="ar" id="mLeanAr">◆</span><span id="mLeanW">غير متاح</span></b><small id="mLeanBasis"></small></div>
         <div class="cell" id="mBias"><span class="k">الانحياز الماكروي</span><b class="v"><span class="ar" id="mBiasAr">◆</span><span id="mBiasW">غير متاح</span></b><small id="mBiasSub"></small></div>
       </div>
-      <p class="mrel" id="mRel" hidden></p>
+      
       <div class="gs">
-        <div class="g" id="mConf"><span class="k">الثقة</span><b id="mConfW">—</b><span class="seg3" id="mConfBar"><i></i><i></i><i></i></span><small class="csub" id="mConfSub"></small></div>
+        <div class="g" id="mConf"><span class="k">الثقة</span><b id="mConfW">—</b><span class="seg3" id="mConfBar"><i></i><i></i><i></i></span></div>
         <div class="g" id="mInt"><span class="k">الشدة</span><b id="mIntW">—</b><span class="bar" id="mIntBar"><u></u></span><small class="csub" id="mIntSub"></small></div>
       </div>
       <ul class="mdrv" id="mDrivers"></ul>
       <button type="button" class="chip lang deskonly inl" id="drvMore">كل المكوّنات والأوزان ← التفاصيل</button>
-      <div class="ci">
-        <div class="cy"><h3>يؤكّد السيناريو</h3><ul id="mConfirms"></ul></div>
-        <div class="cn"><h3>يُبطله</h3><ul id="mInvalid"></ul></div>
-      </div>
-      <div class="mnews" id="mNews"></div>
-      <div class="mtags" id="mTags"></div>
-      <p class="mstamp" id="mStamp"></p>
-      <button type="button" class="info" id="defBtn" aria-label="معنى المصطلحات">ⓘ ما معنى هذه المصطلحات؟</button>
-      <details class="how" id="mHow"><summary>كيف حُسب هذا التقييم؟</summary><div id="mHowBody"></div></details>
+      
+      
+      
+      
+      
+      
     </section>
 
     <section class="card nextc" id="nextCard">
@@ -909,13 +925,7 @@ svg.hov .pk-l, svg.hov .pk-c { opacity: .15; }
       <p class="src" id="pcNote"></p>
     </section>
 
-    <section class="card cotc" id="cotCard" hidden aria-labelledby="cotH">
-      <h2 id="cotH">ميل المؤسسات الأسبوعي</h2>
-      <div class="cverd" id="cotVerd"><span class="ci2" id="cotVI" aria-hidden="true"></span><div><b id="cotVT">—</b><small id="cotVS"></small></div></div>
-      <div class="crow" id="cotLev"><span class="ci2" aria-hidden="true"></span><div><b>الصناديق ذات الرافعة</b><small></small></div></div>
-      <div class="crow" id="cotAm"><span class="ci2" aria-hidden="true"></span><div><b>مديرو الأصول</b><small></small></div></div>
-      <p class="src" id="cotNote"></p>
-    </section>
+    
 
     <section class="card" id="geoCard" hidden>
       <h2>الأخبار السياسية المؤثرة</h2>
@@ -928,16 +938,9 @@ svg.hov .pk-l, svg.hov .pk-c { opacity: .15; }
       <div class="tw"><table class="ntab" id="ntab"><thead><tr><th>الوقت</th><th>الحدث</th><th>Actual</th><th>Forecast</th><th>Previous</th><th>Revision</th><th>Surprise</th><th>المصدر</th></tr></thead><tbody id="ntbody"></tbody></table></div>
     </section>
 
-    <section class="card" id="recentCard">
-      <h2>آخر الأحداث المهمة التي ما زال أثرها مستمراً</h2>
-      <p class="src" id="recentNote"></p>
-      <div id="recentList"></div>
-    </section>
+    
 
-    <section class="card" id="evCard">
-      <h2>الأحداث القادمة وسيناريوهاتها (توقيت بغداد)</h2>
-      <div id="evList"></div>
-    </section>
+    
    </div>
 
    <div class="tab" id="tab-xgamma" hidden></div>
@@ -1093,7 +1096,7 @@ svg.hov .pk-l, svg.hov .pk-c { opacity: .15; }
     </section>
 
     <details class="card"><summary>شكل الإشعار على الهاتف</summary>
-      <div class="phone"><div class="notif"><div class="nh"><span class="logo">م</span><span>مِرصاد · الآن</span></div><div class="nt" id="notifText"></div></div></div>
+      <div class="phone"><div class="notif"><img class="nic" id="notifIc" alt=""><div class="nbx"><div class="nh"><b>مِرصاد</b><span>الآن</span></div><div class="nt" id="notifText"></div></div></div></div>
       <button class="btn-ghost" id="copyNotif" type="button">نسخ النص</button>
     </details>
 
@@ -1781,7 +1784,7 @@ function render(data) {
   if (data.data_age) infoArr.push('🕓 ' + data.data_age);
   fillUl('infoList', 'infoCard', infoArr);
   fillUl('probList', 'probCard', data.problems || []);
-  $('notifText').textContent = tr_('انحياز: ') + st.word + ' | ' + tr_('المخاطرة: ') + score + '/10 ' + lvl.emoji + ' | ' + tr_('السبب: ') + reason;
+  notif_(data, lvl);
   $('detailSummary').textContent = data.detailed_summary || '';
   try { renderExtras(data); } catch (e) { console.error(e); }
   output.hidden = false;
@@ -2022,7 +2025,7 @@ function renderMain_(d, score, lvl) {
   card.dataset.key = key;
   $('mAdvice').textContent = cleanAdvice_(v.advice);
   const ch = $('mChange');
-  if (inv) { ch.hidden = false; ch.className = 'mchange inv'; ch.textContent = 'التقييم غير صالح الآن: ' + inv; }
+  if (inv) ch.hidden = true;      // السبب مكتوب في بطاقة الاتجاه نفسها
   else if (v.change && v.change.text) { ch.hidden = false; ch.className = 'mchange'; ch.textContent = v.change.text + ' · ' + HM(v.change.at); }
   else ch.hidden = true;
   const lk = v.lean.key; $('mLean').className = 'cell ' + (LCLS[lk] || 'na'); $('mLeanAr').textContent = LAR[lk] || '◆'; $('mLeanW').textContent = v.lean.label; $('mLeanBasis').textContent = v.lean.basis || '';
@@ -3015,7 +3018,7 @@ function renderWeek_(data) {
   g.forEach(x => { const b = el('div', 'wkit'); b.appendChild(el('div', 't', x.title_ar || x.title)); b.appendChild(el('div', 'n', (x.regions || []).join('، ') + (x.sources ? ' — ' + x.sources + ' مصادر' : '') + (x.deesc ? ' — مؤشرات تهدئة' : ''))); gl.appendChild(b); });
 }
 const SECS = [['الجيوسياسة والطاقة', 'details', 'weekGeoCard'], ['الأسواق المتقاطعة', 'details', 'infoCard'], ['نبض الأسواق', 'details', 'pulseSec'], ['الأخبار الاقتصادية', 'details', 'weekNewsCard'], ['الشركات الثقيلة والأرباح', 'details', 'weekEarnCard'],
-  ['الأحداث القادمة وسيناريوهاتها', 'details', 'evCard'], ['مقياس المخاطر', 'details', 'riskCard'], ['خريطة الغاما', 'gamma', 'gammaHead'], ['سجل الأحداث والتغيرات', 'details', 'relCard'], ['صحة البيانات والمحرك', 'settings', 'healthCard']];
+  ['الأحداث القادمة وسيناريوهاتها', 'today', 'gEv'], ['مقياس المخاطر', 'today', 'gGauges'], ['خريطة الغاما', 'gamma', 'gammaHead'], ['سجل الأحداث والتغيرات', 'details', 'relCard'], ['صحة البيانات والمحرك', 'settings', 'healthCard']];
 function goSec(tab, id) {
   showTab(tab);
   const t = $(id); if (!t) return;
@@ -3046,8 +3049,35 @@ function gaugeSvg_(val, rev, label, off) {
   return s + '<circle cx="60" cy="60" r="6" style="fill:var(--fg)"/></svg>';
 }
 const G_SPEECH = /محضر|كلمة|مؤتمر|خطاب|speak|minutes|press conf|powell|testif/i;
+/* الضغط على حدث اليوم يفتح سيناريوهاته في مكانه. الخطابات والمحاضر بلا سيناريو (الحدث فقط) */
+let EV_OPEN = '';
+function evOpen_(r, e, sp) {
+  const sc = sp ? [] : (e.scenarios || []).filter(s => s && s.label); if (!sc.length) return;
+  const k = (e.time || '') + '|' + (e.name || e.title || ''), hit = e.actual && e.verdict ? e.verdict.k : '', box = el('div', 'gsc');
+  const W = { bull: ['▲ دعم', 'gd'], bear: ['▼ ضغط', 'bd'], neu: ['◆ أثر محدود', 'md'] };
+  if (!e.actual && (e.forecast || e.previous)) box.appendChild(el('p', 'gsn', [e.forecast && 'المتوقع ' + e.forecast, e.previous && 'السابق ' + e.previous].filter(Boolean).join(' — ')));
+  sc.forEach(s => { const w = W[s.es] || W.neu, x = el('div', 'gsr' + (s.k === hit ? ' hit' : '')), h = el('div', 'gsh'); h.appendChild(el('b', '', s.label + (s.k === hit ? ' ← هذا ما حدث' : !hit && e.worst === s.k ? ' (الأخطر)' : !hit && e.likely === s.k ? ' (الأرجح)' : ''))); h.appendChild(el('span', 'gch ' + w[1], w[0])); x.appendChild(h); if (s.text) x.appendChild(el('p', '', s.text)); box.appendChild(x); });
+  const xs = [...new Set([e.what, e.expect, e.likely_note, e.system_effect].concat(e.system || [], [e.note]).filter(Boolean))];
+  if (xs.length) { const m = el('details', 'gsm'), u = el('ul'); m.appendChild(el('summary', '', 'الشرح التفصيلي')); xs.forEach(t => u.appendChild(el('li', '', t))); m.appendChild(u); m.onclick = v => v.stopPropagation(); m.onkeydown = v => v.stopPropagation(); box.appendChild(m); }
+  r.classList.add('op'); r.appendChild(box); r.tabIndex = 0; r.setAttribute('role', 'button');
+  const gn = r.querySelector('.gn'); gn.insertBefore(el('i', 'gar'), gn.querySelector('small'));
+  const set = o => { box.hidden = !o; r.classList.toggle('on', o); r.setAttribute('aria-expanded', String(o)); }; set(EV_OPEN === k);
+  const tg = () => { const o = box.hidden; EV_OPEN = o ? k : ''; document.querySelectorAll('#gEv .gr.op.on').forEach(n => { if (n !== r) { n.classList.remove('on'); n.setAttribute('aria-expanded', 'false'); n.querySelector('.gsc').hidden = true; } }); set(o); };
+  r.onclick = tg; r.onkeydown = v => { if (v.key === 'Enter' || v.key === ' ') { v.preventDefault(); tg(); } };
+}
+/* نص الإشعار من نفس مصدر تبويب اليوم: الاتجاه العام، ثم العامل رقم 1، ثم المخاطرة */
+function notif_(d, lvl) {
+  const v = d.verdict || {}, b = v.bias || {}, box = $('notifText'), ok = !invalidReason_(d) && b.label;
+  const W = { support: ['▲', 'داعم'], pressure: ['▼', 'ضاغط'], neutral: ['◆', 'مختلط'] }[b.key];
+  const c = ((d.bias && d.bias.components) || []).filter(x => x && x.name).sort((x, y) => Math.abs(y.contribution || 0) - Math.abs(x.contribution || 0))[0];
+  const L = [ok && W ? tr_('الاتجاه العام: ') + W[0] + ' ' + tr_(W[1]) : tr_('الاتجاه العام: ') + tr_('غير متاح')];
+  if (ok && c) L.push(tr_('الأهم الآن: ') + tr_(c.name) + ' ' + (c.tone === 'pressure' ? '▼ ' + tr_('ضغط') : c.tone === 'support' ? '▲ ' + tr_('دعم') : '◆ ' + tr_('مشروط')));
+  L.push(tr_('المخاطرة: ') + tr_(lvl.name || (d.risk && d.risk.label) || '').replace(/^مخاطرة\s+/, '').replace(/\s+risk$/i, ''));
+  box.innerHTML = ''; L.forEach((t, i) => { if (i) box.appendChild(document.createTextNode('\n')); box.appendChild(el('span', i ? '' : 'nl1' + (ok ? ' ' + b.key : ''), t)); });
+  const lg = document.querySelector('.logoimg'); if (lg) $('notifIc').src = lg.src;
+}
 function glanceEvents_(d) {
-  const flat = e => (e.items && e.items.length) ? e.items.map(i => Object.assign({ day: e.day }, i)) : [e];
+  const flat = e => (e.items && e.items.length) ? e.items.map(i => Object.assign({ day: e.day, scenarios: e.scenarios, what: e.what, expect: e.expect, likely: e.likely, likely_note: e.likely_note, worst: e.worst, system: e.system, system_effect: e.system_effect, note: e.note }, i)) : [e];
   const today = e => !e.day || e.day === 'اليوم';
   const ne = d.next_event, out = (d.events_past || []).flatMap(flat).filter(today).map(e => Object.assign({}, e, { st: 'out' }));
   const up = [].concat(d.events || []).flatMap(flat).filter(today).map(e => Object.assign({}, e, { st: 'up' }));
@@ -3087,7 +3117,14 @@ function newsNext_() {
   const it = [...tt.children], n = it.length / 2, r0 = it[0].getBoundingClientRect(), rtl = getComputedStyle(tt).direction === 'rtl', half = tt.offsetWidth / 2, dur = a.effect.getComputedTiming().duration, pos = (Number(a.currentTime) || 0) % dur / dur * half;
   const off = it.slice(0, n + 1).map(e => { const r = e.getBoundingClientRect(); return rtl ? r0.right - r.right : r.left - r0.left; }), nx = off.find(o => o > pos + 4); a.currentTime = (nx == null || nx >= half ? 0 : nx / half) * dur;
 }
-function renderGlance_(d) { try { renderHol_(); } catch (e) { console.error(e); } if (axOf_()) axGlance_(); else glanceBase_(d); }
+/* الأقسام المطوية في «اليوم» خاصة بـ S&P 500؛ وأحداث اليوم لا تُعاد داخل قسم «القادم» */
+function glanceFolds_() {
+  const ax = !!axOf_(); $('gWhy').hidden = ax; $('mChange').style.display = ax ? 'none' : ''; $('gCotF').hidden = ax || $('cotCard').hidden;
+  let td = false; [...$('evList').children].forEach(n => { if (n.classList.contains('dayh')) td = n.textContent === 'اليوم'; n.hidden = td; });
+  $('evCard').hidden = ![...$('evList').children].some(n => !n.hidden && n.matches('details')); $('recentCard').hidden = !$('recentList').children.length;
+  $('gEvF').hidden = ax || ($('evCard').hidden && $('recentCard').hidden);
+}
+function renderGlance_(d) { try { renderHol_(); } catch (e) { console.error(e); } if (axOf_()) axGlance_(); else glanceBase_(d); setTimeout(() => { try { glanceFolds_(); } catch (e) { console.error(e); } }); }
 function glanceBase_(d) {
   const v = d.verdict || {}, b = d.bias || {}, hero = $('gHero');
   const inv = invalidReason_(d), key = inv ? 'na' : (BCLS[(v.bias || {}).key] || 'mixed');
@@ -3131,6 +3168,7 @@ function glanceBase_(d) {
     if (e.st === 'out' && e.actual && !sp) n.appendChild(el('small', '', 'الفعلي ' + e.actual + (e.forecast ? ' — المتوقع ' + e.forecast : '')));
     r.appendChild(n);
     const c = el('span', ch[0], ch[1]); if (ch[2] === 'cd') { c.id = 'gCd'; c.textContent = '…'; } r.appendChild(c);
+    evOpen_(r, e, sp);
     ev.appendChild(r);
   });
   if (!rows.length) { const ne = d.next_event; ev.appendChild(el('div', 'gempty', 'لا أحداث مهمة اليوم' + (ne && ne.name ? ' — القادم: ' + ne.name + (ne.day ? ' ' + ne.day : '') + ' ' + (ne.time || '') : '') + '.')); }
@@ -3523,4 +3561,22 @@ loadData(false);
 void (['today', 'gamma', 'macro', 'details', 'settings'].includes(tab0) ? tab0 : 'today');
 </script>
 
+<style>
+#tab-glance .gf { border-top: 1px solid var(--line); margin-top: 12px; } #tab-glance .gf[hidden] { display: none; } #tab-glance .gstrip .gf { grid-column: 1 / -1; margin-top: 0; }
+#tab-glance .gf > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; justify-content: space-between; gap: 10px; font-weight: 700; font-size: 14.5px; list-style: none; color: var(--fg); } #tab-glance .gf > summary::-webkit-details-marker { display: none; }
+#tab-glance .gf > summary::after { content: ''; flex: none; width: 8px; height: 8px; border: solid var(--muted); border-width: 0 2px 2px 0; transform: rotate(45deg); margin-inline: 6px; transition: transform .2s; } #tab-glance .gf[open] > summary::after { transform: rotate(-135deg); }
+#tab-glance .gfb { display: grid; gap: 10px; padding-bottom: 6px; text-align: start; min-width: 0; } #tab-glance .gfb > * { margin: 0; min-width: 0; } #tab-glance .gfb [hidden] { display: none; }
+#tab-glance .ghero .mchange { margin: 10px 0 0; } #tab-glance .gfb .madv { font-size: 17.5px; line-height: 1.7; } #tab-glance .gfb .mtags > .qb:nth-child(-n+2), #tab-glance .gfb .cverd, #tab-glance .gfb #cotH { display: none; } #tab-glance .gfb .qb { margin-top: 0; } #tab-glance .gfb .csub { color: var(--muted); font-size: 13px; }
+#tab-glance .gfb > .card { border: 0; padding: 0; background: none; box-shadow: none; } #tab-glance .gfb .cotc .crow:first-of-type { border-top: 0; }
+#tab-glance .gsm summary { cursor: pointer; color: var(--brand); font-weight: 700; font-size: 13.5px; min-height: 36px; display: flex; align-items: center; } #tab-glance .gsm ul { margin: 4px 0; padding-inline-start: 18px; font-size: 13.5px; line-height: 1.7; }
+#tab-glance #evList { display: block; } #tab-glance .gl:has(#gWhy[open]) #gDrv { align-content: start; justify-content: flex-start; flex: none; }
+.notif { display: flex; gap: 12px; align-items: flex-start; } .notif .nic { width: 42px; height: 42px; border-radius: 11px; flex: none; } .notif .nbx { flex: 1; min-width: 0; } .notif .nh { justify-content: space-between; font-size: 12.5px; } .notif .nh b { color: #f2f6fb; }
+.notif .nt { white-space: pre-line; font-size: 14px; line-height: 1.65; } .notif .nl1 { font-weight: 800; font-size: 16px; } .notif .nl1.support { color: #4ade9b; } .notif .nl1.pressure { color: #ff7a8a; } .notif .nl1.neutral { color: #f5c04a; }
+#tab-glance .gr:not(.op) { cursor: default; } #tab-glance .gr.op.on { border-color: var(--brand); }
+#tab-glance .gar { display: inline-block; width: 7px; height: 7px; border: solid var(--muted); border-width: 0 2px 2px 0; transform: rotate(45deg); margin-inline-start: 9px; vertical-align: 3px; transition: transform .2s; } #tab-glance .on .gar { transform: rotate(-135deg); vertical-align: -1px; }
+#tab-glance .gsc { grid-column: 1 / -1; display: grid; gap: 8px; padding-top: 8px; border-top: 1px solid var(--line); } #tab-glance .gsc[hidden] { display: none; }
+#tab-glance .gsn { margin: 0; color: var(--muted); font-size: 13px; }
+#tab-glance .gsr { border-radius: 10px; padding: 8px 10px; background: var(--card); border: 1px solid transparent; } #tab-glance .gsr.hit { border-color: var(--warn); }
+#tab-glance .gsh { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 14px; } #tab-glance .gsr p { margin: 4px 0 0; font-size: 13.5px; color: var(--muted); font-weight: 500; line-height: 1.6; }
+#tab-today > :is(#mainCard,#nextCard,#riskCard) { display: none !important; }</style>
 </body></html>
