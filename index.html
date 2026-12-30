@@ -3073,10 +3073,12 @@ function glanceNews_(d) {
   return items.concat(wk.sort((x, y) => y.o.localeCompare(x.o))).filter(i => i.text).slice(0, 8);
 }
 /* شريط الموبايل: مدة كل خبر حسب طول نصه، من 5 إلى 12 ثانية؛ وتحديث البيانات لا يعيده إلى أول خبر */
-let NEWS_T = null, NEWS_K = '', NEWS_NEXT = null;
+let NEWS_T = null, NEWS_K = '', NEWS_NEXT = null, NEWS_ARM = () => {}, NEWS_HOLD = 0;
+const newsMs_ = t => Math.min(24000, Math.max(9000, 4000 + t.length * 140));   // وقت قراءة مريح حسب طول الخبر
 function newsRot_(n) {
   clearTimeout(NEWS_T); const it = [...$('gTT').children].slice(0, n), key = e => e.dataset.k; let k = Math.max(0, it.findIndex(e => key(e) === NEWS_K));
-  const show = () => { it.forEach((e, j) => e.classList.toggle('on', j === k)); NEWS_K = key(it[k]); if (n > 1) NEWS_T = setTimeout(() => { k = (k + 1) % n; show(); }, Math.min(12000, Math.max(5000, 2500 + NEWS_K.length * 75))); };
+  const show = () => { it.forEach((e, j) => e.classList.toggle('on', j === k)); NEWS_K = key(it[k]); NEWS_ARM(); };
+  NEWS_ARM = () => { clearTimeout(NEWS_T); if (n > 1 && !NEWS_HOLD) NEWS_T = setTimeout(() => { k = (k + 1) % n; show(); }, newsMs_(NEWS_K)); };
   NEWS_NEXT = n > 1 ? () => { clearTimeout(NEWS_T); k = (k + 1) % n; show(); } : null; show();
 }
 /* الضغط على الشريط نفسه = الخبر التالي فوراً. في الشاشات الأعرض يقفز الشريط المتحرك إلى بداية الخبر التالي */
@@ -3413,7 +3415,11 @@ function tickGlance_() {
   c.textContent = m <= 0 ? 'الآن' : (m >= 60 ? String(Math.floor(m / 60)).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0') + ' س' : m + ' د');
 }
 setInterval(tickGlance_, 30000); setInterval(() => { try { renderEarn_(); } catch (e) {} }, 60000);
-$('gTicker').addEventListener('click', newsNext_);
+let NEWS_LONG = false;                                       // الضغط المطوّل يوقف الخبر، والرفع يكمل، واللمسة القصيرة للتالي
+$('gTicker').addEventListener('pointerdown', () => { NEWS_LONG = false; NEWS_HOLD = Date.now(); clearTimeout(NEWS_T); });
+['pointerup', 'pointercancel'].forEach(n => window.addEventListener(n, () => { if (!NEWS_HOLD) return; NEWS_LONG = Date.now() - NEWS_HOLD > 450; NEWS_HOLD = 0; NEWS_ARM(); }));
+$('gTicker').addEventListener('contextmenu', e => e.preventDefault());
+$('gTicker').addEventListener('click', () => { if (NEWS_LONG) { NEWS_LONG = false; return; } newsNext_(); });
 $('gTicker').addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); newsNext_(); } });
 $('gMore').addEventListener('click', () => { showTab('details'); window.scrollTo({ top: 0, behavior: 'smooth' }); });
 const AXMAP_ = { gamma: ['tab-xgamma'], details: ['tab-xdetails'] };
