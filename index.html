@@ -554,7 +554,7 @@
   .gr .n { width: 62px; flex: none; text-align: start; font: 700 13px var(--font-mono); direction: ltr; unicode-bidi: isolate; } .gr .n.g { color: var(--ok); } .gr .n.r { color: var(--crit); } .gr .n.s3 { font-weight: 900; font-size: 15px; opacity: 1; } .gr .n.s2 { font-weight: 700; opacity: .75; } .gr .n.s1 { font-weight: 400; opacity: .4; }
   #gLine2 svg { width: 100%; height: auto; display: block; direction: ltr; touch-action: pan-y; } #gLine2 .pk-l { font: 800 12px var(--font-mono); fill: var(--fg); } #gLine2 .hv-l { font: 800 13px var(--font-mono); fill: #6c93ff; } #gLine2 text { unicode-bidi: isolate; }
   #gLine .hv-bg, #gLine2 .hv-bg { fill: var(--card); stroke: var(--line); } #gLine .hv-t, #gLine2 .hv-t { font: 800 10px var(--font-mono); fill: var(--fg); } #gLine .hv-t2, #gLine2 .hv-t2 { font: 700 10px var(--font-body); fill: var(--muted); }
-  #gCtl h3 { margin: 0 0 6px; font-size: 15px; } #gCtl h3 ~ h3 { margin-top: 12px; } .gseg { display: flex; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; } .gseg .gb { flex: 1; min-height: 44px; border: 0; background: transparent; color: var(--fg); font: 600 15px var(--font-body); cursor: pointer; } .gseg .gb.on { background: color-mix(in srgb, var(--brand) 25%, transparent); font-weight: 800; } .gseg .gb:disabled { color: var(--muted); cursor: not-allowed; } .gseg .gb + .gb { border-inline-start: 1px solid var(--line); }
+  #gCtl h3 { margin: 0 0 6px; font-size: 15px; } #gCtl h3 ~ h3 { margin-top: 12px; } :is(#gLevels, #gCmp) .gseg { margin: 4px 0 12px; } .gseg { display: flex; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; } .gseg .gb { flex: 1; min-height: 44px; border: 0; background: transparent; color: var(--fg); font: 600 15px var(--font-body); cursor: pointer; } .gseg .gb.on { background: color-mix(in srgb, var(--brand) 25%, transparent); font-weight: 800; } .gseg .gb:disabled { color: var(--muted); cursor: not-allowed; } .gseg .gb + .gb { border-inline-start: 1px solid var(--line); }
   :is(#gChg, #xChg) { border-inline-start: 4px solid #ffb02e; } :is(#gChg, #xChg) h2 { margin: 0 0 6px; font-size: 16px; } :is(#gChg, #xChg) .gcb { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; } :is(#gChg, #xChg) .gcb button { min-height: 44px; padding: 4px 14px; border-radius: 12px; border: 1px solid var(--line); background: transparent; color: var(--fg); font: 700 14px var(--font-body); cursor: pointer; } :is(#gChg, #xChg) .gcb button.pri { background: color-mix(in srgb, var(--brand) 25%, transparent); border-color: var(--brand); }
   :is(#gChg, #xChg) table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 14px; } :is(#gChg, #xChg) th, :is(#gChg, #xChg) td { padding: 6px 4px; text-align: center; border-bottom: 1px solid var(--line); } :is(#gChg, #xChg) td.lv { text-align: start; font-weight: 700; } :is(#gChg, #xChg) small.rl { color: var(--muted); font-weight: 600; font-size: 11.5px; } :is(#gChg, #xChg) .gdr { margin-top: 8px; } :is(#gChg, #xChg) td.up, :is(#gChg, #xChg) td.dn { direction: ltr; unicode-bidi: isolate; } :is(#gChg, #xChg) .up { color: #2fe0a0; font-weight: 800; } :is(#gChg, #xChg) .dn { color: #ff5c7a; font-weight: 800; } :is(#gChg, #xChg) .cpy { min-height: 36px; padding: 2px 10px; border-radius: 8px; border: 1px solid var(--line); background: transparent; color: var(--fg); cursor: pointer; font: 600 13px var(--font-body); }
   #xExp { margin: 6px 0 14px; } #xExp h3 { font-size: 15px; margin: 10px 0 8px; } #xExp .gchip:disabled { opacity: .4; cursor: default; }
@@ -638,7 +638,7 @@
     #gChg .gcb { margin-top: 10px; }
     #gLine svg, #gLine2 svg { max-height: 520px; } #gTime svg { max-height: 460px; } #xFresh dl { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     #gChart .gr { padding: 1px 4px; font-size: 12.5px; gap: 5px; } #gChart .gr .k { font-size: 13px; } #gChart .gr .es { width: 62px; font-size: 12.5px; } #gChart .gr .n { width: 52px; font-size: 12px; } #gChart .gbar { height: 8px; } #gChart .src { font-size: 12px; }
-    #gCtl:not([hidden]) { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 36px; align-items: start; } #gCtl > :nth-child(1) { grid-area: 1 / 1; } #gCtl > :nth-child(2) { grid-area: 2 / 1; } #gCtl > :nth-child(3) { grid-area: 1 / 2; margin-top: 0 !important; } #gCtl > :nth-child(4) { grid-area: 2 / 2; } #gCtl > :nth-child(5) { grid-area: 3 / 1 / auto / -1; }
+:is(#gLevels, #gCmp) .gseg { max-width: 460px; }
     #gMap:not([hidden]) { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 28px; align-items: start; padding: 14px 18px; }
     #gMap > h2 { grid-column: 1 / -1; margin-inline: 0; } #gMap > .mpwrap { grid-column: 2; grid-row: 3 / span 3; align-self: start; } #gMap > .mpseg { grid-column: 1 / -1; grid-row: 2; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0 0 8px; } #gMap > .mplv, #gMap > .mpleg, #gMap > .src { grid-column: 1; margin-inline: 0; padding-inline: 0; }
     #gMap .mpsvg svg { height: clamp(520px, 78vh, 720px); width: auto; aspect-ratio: 390 / 790; max-width: none; }
@@ -2373,8 +2373,8 @@ function renderGamma_() {
   /* المستويات الرئيسية (SPX أو SPY محوَّلاً) */
   lv.innerHTML = ''; show('gLevels', !cmp && !!d);
   if (!cmp && d) {
-    lv.appendChild(el('h2', '', 'المستويات الرئيسية' + (main === 'SPY' ? ' — SPY (مكافئ SPX)' : '') + stamp));
-    if (st !== 'fresh') lv.appendChild(el('p', 'gold ' + st, st === 'late' && /خارج ساعات الجلسة/.test(g.reason || '') ? '⚠ خارج الجلسة: الأرقام من آخر إغلاق وليست حية' : TT[st] + (isFinite(t) ? ' · عمرها ' + gAge_(Date.now() - t) : '')));
+    lv.appendChild(el('h2', '', 'المستويات الرئيسية' + (main === 'SPY' ? ' — SPY (مكافئ SPX)' : '') + stamp)); lv.appendChild(gSeg_(g));
+    if (st !== 'fresh') lv.appendChild(el('p', 'gold ' + st, g.open_wait && st !== 'stale' ? '⚠ السعر من إغلاق أمس، ننتظر أول تحديث' : st === 'late' && /خارج ساعات الجلسة/.test(g.reason || '') ? '⚠ خارج الجلسة: الأرقام من آخر إغلاق وليست حية' : TT[st] + (isFinite(t) ? ' · عمرها ' + gAge_(Date.now() - t) : '')));
     lv.appendChild(el('span', 'greg ' + (d.net < 0 ? 'neg' : 'pos'), d.net < 0 ? 'غاما سلبية' : 'غاما إيجابية'));
     lv.appendChild(el('p', 'src', 'الصافي الإجمالي: ' + gB_(d.net) + ' $ (بنموذج تقدير مراكز صناع السوق).'));
     const gr = el('div', 'glv');
@@ -2383,9 +2383,10 @@ function renderGamma_() {
       const v = Number(x[1]); b.appendChild(el('b', '', x[1] == null || !isFinite(v) ? '—' : fk(v)));
       const e2 = el('div', 'es'); if (x[1] != null && isFinite(v)) { e2.appendChild(document.createTextNode(esOk ? 'ES≈' + conv(v) : 'ES: —')); if (esOk) e2.appendChild(el('span', 'tg', 'تقريبي')); } b.appendChild(e2); gr.appendChild(b);
     });
-    lv.appendChild(gr); const kd = st === 'stale' ? null : gKind_(d.net, spot, d.flip, v => v.toFixed(1)); if (kd) lv.appendChild(kd);
+    lv.appendChild(gr); const kd = st === 'stale' || g.open_wait ? null : gKind_(d.net, spot, d.flip, v => v.toFixed(1)); if (kd) lv.appendChild(kd);
     if (d.flip == null) lv.appendChild(el('p', 'src', d.all ? 'Gamma Flip غير محدد في هذه اللقطة.' : (d.prof ? 'Gamma Flip غير محدد: منحنى الاستحقاقات المختارة لا يقطع الصفر ضمن ±6% حول السعر.' : 'Gamma Flip للاستحقاقات المختارة يحتاج ملفاً أحدث (منحنى الجاما محفوظ من v0.22 فصاعداً).')));
   }
+  if ($('gLevels').hidden && !(cmp && dX && dY)) { $('gCtl').prepend(gSeg_(g)); show('gCtl', true); }      /* لا بطاقة مستويات: تبقى الأزرار متاحة */
   /* المخطط الخطي: الأول SPX أو SPY، وفي المقارنة SPX فوق وSPY تحته بنفس المحور */
   const rng = () => { const a = (dX ? dX.rows : []).map(r => r.k).concat(dY ? dY.rows.map(r => r.k) : []).filter(k => !isFinite(spot) || Math.abs(k - spot) <= 120); return a.length ? [Math.min(...a), Math.max(...a)] : null; };
   const kr = cmp ? rng() : null, DESC = 'الأفقي: Strike (SPX). العمودي: صافي GEX، والخط الأبيض الأفقي = الصفر، فوقه إيجابي (أخضر) وتحته سلبي (أحمر). من كل قمة خط إلى المحور وعليه رقم Strike. حرّك المؤشر أو المس أي نقطة لرؤية Strike الخاص بها.';
@@ -2398,7 +2399,7 @@ function renderGamma_() {
   /* جدول المقارنة */
   cm.innerHTML = ''; show('gCmp', cmp && !!dX && !!dY);
   if (cmp && dX && dY) {
-    cm.appendChild(el('h2', '', 'SPX مقابل SPY' + stamp)); if (st !== 'fresh') cm.appendChild(el('p', 'gold ' + st, st === 'late' && /خارج ساعات الجلسة/.test(g.reason || '') ? '⚠ خارج الجلسة: الأرقام من آخر إغلاق وليست حية' : TT[st] + (isFinite(t) ? ' · عمرها ' + gAge_(Date.now() - t) : ''))); cm.appendChild(el('p', 'src', 'SPY محوَّل إلى مكافئ SPX: Strike × (SPX/SPY) = × ' + g.spy.ratio + ' (سعران متزامنان). التوافق = فرق 5 نقاط أو أقل، وهو حدّ دقة Strike السباي (خطوة 1 دولار ≈ 10 نقاط SPX).'));
+    cm.appendChild(el('h2', '', 'SPX مقابل SPY' + stamp)); cm.appendChild(gSeg_(g)); if (st !== 'fresh') cm.appendChild(el('p', 'gold ' + st, g.open_wait && st !== 'stale' ? '⚠ السعر من إغلاق أمس، ننتظر أول تحديث' : st === 'late' && /خارج ساعات الجلسة/.test(g.reason || '') ? '⚠ خارج الجلسة: الأرقام من آخر إغلاق وليست حية' : TT[st] + (isFinite(t) ? ' · عمرها ' + gAge_(Date.now() - t) : ''))); cm.appendChild(el('p', 'src', 'SPY محوَّل إلى مكافئ SPX: Strike × (SPX/SPY) = × ' + g.spy.ratio + ' (سعران متزامنان). التوافق = فرق 5 نقاط أو أقل، وهو حدّ دقة Strike السباي (خطوة 1 دولار ≈ 10 نقاط SPX).'));
     const tb = el('table', 'gcmpt'), hr = el('tr'); ['المستوى', 'SPX', 'SPY→SPX', 'الفرق', ''].forEach(x => hr.appendChild(el('th', '', x))); tb.appendChild(hr);
     [['Call Wall', dX.cw, dY.cw, 'lv-cw'], ['Put Wall', dX.pw, dY.pw, 'lv-pw'], ['Gamma Flip', dX.flip, dY.flip, 'lv-fl']].forEach(x => {
       const a = Number(x[1]), b = Number(x[2]), has = x[1] != null && x[2] != null && isFinite(a) && isFinite(b), df = has ? b - a : null, r = el('tr');
@@ -2615,14 +2616,16 @@ function gMap_(o) {
   box.appendChild(lg);
   box.appendChild(el('p', 'src', 'ES ≈ Strike + ' + bs.toFixed(2) + ' (للاسترشاد). لا شموع ولا تواريخ: مستويات أفقية فقط. المستويات المتقاربة بين SPX وSPY تُقرأ بالعين؛ قرّب بإصبعين لفصلها. سياق لا إشارة دخول.' + (o.esOld ? ' ⚠ الفرق محسوب قبل ' + Math.round(o.esGap) + ' دقيقة.' : '')));
 }
-function gCtl_(g, on) {
-  const c = $('gCtl'); c.innerHTML = ''; c.hidden = !on; if (!on) return;
+function gSeg_(g) {
   const spyOk = !!(g && g.spy && g.spy.ok), seg = el('div', 'gseg'); seg.setAttribute('role', 'group'); seg.setAttribute('aria-label', 'الأصل');
   [['SPX', 'SPX', true], ['SPY', 'SPY', spyOk], ['CMP', 'مقارنة', spyOk]].forEach(x => {
     const b = el('button', 'gb' + (GASSET === x[0] ? ' on' : ''), x[2] ? x[1] : x[1] + ' · غير متاح'); b.type = 'button'; b.dataset.a = x[0]; b.disabled = !x[2]; b.setAttribute('aria-pressed', GASSET === x[0] ? 'true' : 'false');
-    b.onclick = () => { GASSET = x[0]; GSEL = null; renderGamma_(); }; seg.appendChild(b);
+    b.onclick = () => { GASSET = x[0]; GSEL = null; renderGamma_(); const f = document.querySelector('#tab-gamma .gb.on'); if (f) f.focus({ preventScroll: true }); }; seg.appendChild(b);
   });
-  c.appendChild(el('h3', '', 'الأصل')); c.appendChild(seg);
+  return seg;
+}
+function gCtl_(g, on) {
+  const c = $('gCtl'); c.innerHTML = ''; c.hidden = !on || !g.buckets; if (!on) return;
   if (g.buckets) {
     const asset = GASSET === 'SPY' ? 'SPY' : 'SPX'; c.appendChild(el('h3', '', 'الاستحقاق: اختر واحداً أو أكثر'));
     const ch = el('div', 'gchips'); ch.setAttribute('role', 'group'); ch.setAttribute('aria-label', 'الاستحقاق');

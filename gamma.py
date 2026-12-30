@@ -760,8 +760,30 @@ def preopen_baseline(snap, root=OUT_DIR):
         return None
 
 
+OPEN_WAIT = "السعر من إغلاق أمس: ننتظر أول تحديث بعد الافتتاح (المصدر متأخر نحو 15 دقيقة)."
+
+
+def mark_open_wait(snap, root=OUT_DIR):
+    """أول الجلسة يبقى سعر SPX في ملف CBOE على إغلاق أمس حتى نحو 09:50 نيويورك، فلا توصف اللقطة بأنها طازجة.
+    الدليل: سعر الجلسة يطابق سعر لقطة ما قبل الافتتاح لليوم نفسه. وإن غابت تلك اللقطة نكتفي بالوقت (قبل 09:47)."""
+    try:
+        et = to_ny(datetime.fromisoformat(snap["snapshot_utc"]))
+        if not snap.get("ok") or not in_session(et):
+            return snap
+        b = _rjson(os.path.join(root, "preopen", et.strftime("%Y-%m-%d") + ".json"))
+        old = b.get("spot") if b and b.get("ok") and not in_session(to_ny(datetime.fromisoformat(b["snapshot_utc"]))) else None
+        if abs(float(snap["spot"]) - float(old)) < 0.005 if old is not None else et.hour * 60 + et.minute < 9 * 60 + 47:
+            snap["open_wait"], snap["reason"] = True, OPEN_WAIT
+            if snap.get("status") == "fresh":
+                snap["status"] = "late"
+    except Exception as e:  # noqa: BLE001
+        print("تعذّر فحص سعر الافتتاح (الخريطة سليمة):", e)
+    return snap
+
+
 def attach_changes(snap, root=OUT_DIR):
     """يضيف إلى اللقطة baseline (مستويات ما قبل الافتتاح) وchanges (ما تغيّر 5 نقاط فأكثر). فشل ناعم: لا يمس بيانات SPX."""
+    mark_open_wait(snap, root)
     try:
         b = preopen_baseline(snap, root)
         snap["baseline"] = b

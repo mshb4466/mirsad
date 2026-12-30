@@ -316,6 +316,18 @@ try:
         ok(not gamma.write_levels_es(dict(_n, es=None), _r5 + "x"), "بلا فرق ES: لا ملف")
     finally:
         shutil.rmtree(_r5, ignore_errors=True)
+    # --- أول الجلسة: السعر ما زال إغلاق أمس ---
+    _r6 = tempfile.mkdtemp()
+    try:
+        os.makedirs(os.path.join(_r6, "preopen"))
+        _w = lambda t, sp: gamma.mark_open_wait({"ok": True, "snapshot_utc": t, "spot": sp, "status": "fresh", "reason": None}, _r6)
+        ok(_w("2026-12-29T14:40:00+00:00", 7400.0).get("open_wait") and not _w("2026-12-29T14:50:00+00:00", 7400.0).get("open_wait"), "بلا لقطة سابقة: الوقت وحده (قبل 09:47)")
+        gamma._wjson(os.path.join(_r6, "preopen", "2026-12-29.json"), {"ok": True, "snapshot_utc": "2026-12-29T12:00:00+00:00", "spot": 7418.97})
+        _a = _w("2026-12-29T14:40:00+00:00", 7418.97); ok(_a["open_wait"] and _a["status"] == "late" and "إغلاق أمس" in _a["reason"], "سعر مطابق لإغلاق أمس: تنبيه وليست طازجة")
+        _c = _w("2026-12-29T14:50:00+00:00", 7414.39); ok(not _c.get("open_wait") and _c["status"] == "fresh", "أول سعر جديد يزيل التنبيه")
+        ok(not _w("2026-12-29T14:20:00+00:00", 7418.97).get("open_wait"), "قبل الافتتاح: تنبيه خارج الجلسة وحده")
+    finally:
+        shutil.rmtree(_r6, ignore_errors=True)
 finally:
     shutil.rmtree(t, ignore_errors=True)
 print("tests_gamma: %d فحصاً نجحت" % N)

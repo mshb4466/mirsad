@@ -612,6 +612,8 @@ def main(shots):
         q4.mouse.click(_bx["x"] + _bx["width"] * 0.5, _bx["y"] + _bx["height"] * 0.4); check(q4.locator("#gChart .gr.sel").count() == 1, "النقر على المخطط الخطي يظلل صف Strike في الجدول")
         q4.locator("#gLine").screenshot(path=os.path.join(shots, "gamma_line_390.png"))
         gload(gfix(10, status="stale")); check(q4.get_attribute("#gFresh", "data-s") == "stale", "حالة الملف stale تغلب العمر")
+        _ow = gfix(10); _ow.update(open_wait=True, status="late", reason="السعر من إغلاق أمس"); gload(_ow)
+        check("السعر من إغلاق أمس، ننتظر أول تحديث" in q4.locator("#gLevels").inner_text() and q4.locator("#gLevels .gkind").count() == 0 and q4.locator("#gLevels .gseg .gb").count() == 3, "أول الجلسة: تنبيه السعر القديم وبلا سطر نوع الحركة، والأزرار في أول بطاقة")
         gload(gfix(10, es=False)); gt = q4.locator("#gChart").inner_text() + q4.locator("#gLevels").inner_text()
         check("ES≈" not in gt and q4.locator("#gChart .gr .es").count() == 0 and q4.locator("#gChart .gcp").count() == 0 and "التحويل معطّل" in q4.locator("#gEsNote").inner_text(), "بلا أسعار مرجعية: لا تحويل ES ولا أزرار نسخ")
         gload(gfix(10, gap=9)); check(q4.locator("#gChart .gr .es").count() > 0 and "التحويل معطّل" not in q4.locator("#gEsNote").inner_text() and "⚠" not in q4.locator("#gEsNote").inner_text(), "بعد الافتتاح بفرق توقيت 9 دقائق: أرقام ES تظهر (كانت تختفي عند > 5)")
@@ -619,7 +621,7 @@ def main(shots):
         gload(gfix(10, flip=None)); check("غير محدد" in q4.locator("#gLevels").inner_text(), "Gamma Flip غير محدد يُقال صراحة")
         # ===== v0.21: الأصل والاستحقاق وES والنسخ والمقارنة والمؤشر المتزامن =====
         gload(gfix(10)); q4.evaluate("showTab('gamma')"); q4.wait_for_timeout(200)
-        check(q4.locator("#gCtl .gb").count() == 3 and q4.locator("#gCtl .gchip").count() == 4 and q4.locator("#gCtl .gchip[data-b='all']").count() == 0 and q4.locator("#gCtl .gb.on").inner_text() == "SPX" and q4.locator("#gCtl .gchip.on").count() == 4, "أزرار الأصل (SPX/SPY/مقارنة) وأربعة استحقاقات متعددة الاختيار بلا «الكل» وكلها مفعّلة افتراضياً")
+        check(q4.locator("#tab-gamma .gb").count() == 3 and q4.locator("#gCtl .gchip").count() == 4 and q4.locator("#gCtl .gchip[data-b='all']").count() == 0 and q4.locator("#tab-gamma .gb.on").inner_text() == "SPX" and q4.locator("#gCtl .gchip.on").count() == 4, "أزرار الأصل (SPX/SPY/مقارنة) وأربعة استحقاقات متعددة الاختيار بلا «الكل» وكلها مفعّلة افتراضياً")
         _tot = lambda: q4.evaluate("[...document.querySelectorAll('#gChart .gr .n')].length")
         _vals = lambda: q4.evaluate("Object.fromEntries([...document.querySelectorAll('#gChart .gr')].map(r => [r.dataset.k, parseFloat(r.querySelector('.n').textContent.replace('−','-').replace('B',''))]))")
         _all_n = q4.evaluate("[...document.querySelectorAll('#gChart .gr')].map(r => r.dataset.k).join(',')"); _al = _vals()
@@ -690,12 +692,12 @@ def main(shots):
         _wd = q4.evaluate("[...document.querySelectorAll('#gChart .gbar i')].map(i => parseFloat(i.style.width))")
         check(max(_wd) >= 45 and min(_wd) < 15, "أطوال الأشرطة نسبية: الكبيرة تقارب نصف الشريط والصغيرة قصيرة")
         # SPY
-        q4.click("#gCtl .gb[data-a='SPY']"); q4.wait_for_timeout(150)
+        q4.click("#tab-gamma .gb[data-a='SPY']"); q4.wait_for_timeout(150)
         _sr = q4.evaluate("[...document.querySelectorAll('#gChart .gr')].map(r => [r.dataset.k, r.querySelector('.k small') ? r.querySelector('.k small').textContent : ''])")
         check(len(_sr) >= 5 and all(x[1].startswith("SPY ") for x in _sr) and "SPY (مكافئ SPX)" in q4.locator("#gChart").inner_text() and "10.03" in q4.locator("#gFresh").inner_text(), "وضع SPY: Strikes بمكافئ SPX مع Strike السباي والنسبة")
         check(q4.evaluate("document.getElementById('gSpy').hidden") is True, "SPY صالح: بطاقة «غير متاح» مخفية")
         # المقارنة والمؤشر المتزامن
-        q4.click("#gCtl .gb[data-a='CMP']"); q4.wait_for_timeout(200)
+        q4.click("#tab-gamma .gb[data-a='CMP']"); q4.wait_for_timeout(200)
         check(q4.locator("#gLine svg").count() == 1 and q4.locator("#gLine2 svg").count() == 1 and not q4.locator("#gChart").is_visible() and q4.locator("#gCmp").is_visible(), "المقارنة: مخطط SPX ومخطط SPY وجدول المقارنة")
         _cm = q4.locator("#gCmp").inner_text()
         check("Call Wall" in _cm and "Put Wall" in _cm and "Gamma Flip" in _cm and ("توافق" in _cm or "اختلاف" in _cm) and "× 10.03" in _cm, "جدول SPX مقابل SPY: المستويات والفرق والتوافق والنسبة")
@@ -715,11 +717,11 @@ def main(shots):
         for o_ in ("wk", "mo", "later"): q4.click(f"#gCtl .gchip[data-b='{o_}']"); q4.wait_for_timeout(60)
         check(q4.locator("#gLine2 svg").count() == 1 and "اليوم 0DTE" in q4.locator("#gCmp").inner_text() and "محسوب من مجموع منحنيات" in q4.locator("#gCmp").inner_text(), "المقارنة تعمل مع استحقاق مختار (اليوم فقط)")
         for o_ in ("wk", "mo", "later"): q4.click(f"#gCtl .gchip[data-b='{o_}']"); q4.wait_for_timeout(60)
-        q4.click("#gCtl .gb[data-a='SPX']"); q4.wait_for_timeout(150)
+        q4.click("#tab-gamma .gb[data-a='SPX']"); q4.wait_for_timeout(150)
         check(q4.locator("#gLine2").is_hidden() and q4.locator("#gChart").is_visible(), "العودة إلى SPX تخفي مخطط SPY وتعيد الجدول")
         # SPY معطّل
         gload(gfix(10, spy=False)); q4.evaluate("showTab('gamma')")
-        check(q4.locator("#gCtl .gb[data-a='SPY']").is_disabled() and q4.locator("#gCtl .gb[data-a='CMP']").is_disabled() and "SPY Gamma Data Unavailable" in q4.locator("#gSpy").inner_text() and "متزامن" in q4.locator("#gSpy").inner_text(), "SPY بلا سعر متزامن: الأزرار معطّلة وسبب واضح")
+        check(q4.locator("#tab-gamma .gb[data-a='SPY']").is_disabled() and q4.locator("#tab-gamma .gb[data-a='CMP']").is_disabled() and "SPY Gamma Data Unavailable" in q4.locator("#gSpy").inner_text() and "متزامن" in q4.locator("#gSpy").inner_text(), "SPY بلا سعر متزامن: الأزرار معطّلة وسبب واضح")
         q4.screenshot(path=os.path.join(shots, "gamma_nospy_390.png"), full_page=True)
         gload(gfix(10)); q4.evaluate("showTab('gamma')"); q4.screenshot(path=os.path.join(shots, "gamma_v21_390.png"), full_page=True)
         # ---- خريطة المستويات ----
