@@ -36,5 +36,10 @@ s2 = {}; L.note(s2, T(25, 9), V("support")); assert not s2.get("daylog")        
 L.note(s2, T(26, 9), V("support")); assert not s2.get("daylog")                         # سبت
 L.note(s2, T(24, 9), V("support")); assert len(L.settle(s2, T(24, 13, 15), day(24, 7400, 7450, 13), p)) == 1    # إغلاق مبكر
 L.note(s2, T(28, 9), {"available": False}); assert not s2["daylog"]
+B = {"components": [{"name": "الدولار", "tone": "support", "contribution": .05}, {"name": "الائتمان", "tone": "pressure", "contribution": -.12}]}
+s3 = {}; L.note(s3, T(22, 9), V("neutral"), B); m3 = L.settle(s3, T(22, 16, 20), day(22, 7400, 7350), p)
+assert "العامل رقم 1: الائتمان ▼ ضاغط للهبوط — ✅ مع السوق" in m3[0] and "1 صح من 1 (أيام الهبوط منها 1)" in m3[0]
+L.note(s3, T(23, 9), V("neutral"), B); m3 = L.settle(s3, T(23, 16, 20), day(23, 7400, 7410), p)
+assert "➖ لا حكم" in m3[0] and L.rows(p)[-1]["top_result"] == "flat" and L.rows(p)[0]["top_result"] == ""
 print("نجح سجل الاتجاه")
 print(m[0])

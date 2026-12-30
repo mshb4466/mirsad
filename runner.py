@@ -1435,7 +1435,7 @@ def _publish(report, events, now, state, deps, **kw):
     if vd.get("available") and vd.get("signature"):
         state["verdict_sig"] = vd["signature"]
     try:
-        daylog.note(state, now, vd)
+        daylog.note(state, now, vd, view.get("bias"))
     except Exception as e:  # noqa: BLE001
         print("تعذّر سجل الاتجاه:", e)
     return view
