@@ -919,7 +919,7 @@ svg.hov .pk-l, svg.hov .pk-c { opacity: .15; }
     </section>
 
     <section class="card" id="pulseSec">
-      <h2>نبض الأسواق</h2>
+      <h2>ما يؤثر على S&amp;P 500: نبض الأسواق</h2>
       <div class="pcards" id="pcards"></div>
       <p class="src" id="pcNote"></p>
     </section>
@@ -3007,10 +3007,7 @@ function renderWeek_(data) {
     $('weekNewsNote').textContent = 'لم تُجلب عناوين الأسبوع بعد' + (wn && wn.failed && wn.failed.length ? ' (تعذّر: ' + wn.failed.join('، ') + ')' : '') + '. تُحدَّث كل ساعة تقريباً، ولا تُعرض أخبار قديمة على أنها جديدة.';
   } else {
     $('weekNewsNote').textContent = 'عناوين فقط مرتبة بالأحدث ضمن كل محور، بلا تقييم لأهميتها ولا تفسير. مصدرها أخبار Google وقد تتكرر الأخبار بصياغات مختلفة.' + (wn.failed && wn.failed.length ? ' تعذّر: ' + wn.failed.join('، ') + '.' : '');
-    wn.topics.forEach(tp => {
-      nb.appendChild(el('div', 'wkday', tp.label));
-      tp.items.forEach(i => { const b = el('div', 'wkit'); b.appendChild(el('div', 't', i.title_ar || i.title)); b.appendChild(el('div', 'n', i.when + (i.src ? ' — ' + i.src : ''))); nb.appendChild(b); });
-    });
+    newsBox_(nb, wn.topics);
   }
 
   const wk = data.week || [];
@@ -3033,10 +3030,10 @@ function renderWeek_(data) {
 }
 const SECS = [['الجيوسياسة والطاقة', 'details', 'weekGeoCard'], ['الأسواق المتقاطعة', 'details', 'infoCard'], ['نبض الأسواق', 'details', 'pulseSec'], ['الأخبار الاقتصادية', 'details', 'weekNewsCard'], ['الشركات الثقيلة والأرباح', 'details', 'weekEarnCard'],
   ['الأحداث القادمة وسيناريوهاتها', 'today', 'gEv'], ['مقياس المخاطر', 'today', 'gGauges'], ['خريطة الغاما', 'gamma', 'gammaHead'], ['سجل الأحداث والتغيرات', 'details', 'relCard'], ['صحة البيانات والمحرك', 'settings', 'healthCard']];
-function goSec(tab, id) {
+function goSec(tab, id) { /* الأقسام الجديدة details.dzs */
   showTab(tab);
   const t = $(id); if (!t) return;
-  let d = t.closest('details.fd'); if (d) d.open = true;
+  let d = t.closest('details.dzs, details.fd'); if (d) d.open = true;
   setTimeout(() => t.scrollIntoView({ behavior: 'smooth', block: 'start' }), 60);
 }
 (function () { const sl = $('secList'); SECS.forEach(x => { const b = el('button', 'sec'); b.type = 'button'; b.appendChild(el('span', '', x[0])); b.appendChild(el('span', 'mut', '←')); b.onclick = () => goSec(x[1], x[2]); sl.appendChild(b); }); })();
@@ -3138,7 +3135,7 @@ function glanceFolds_() {
   $('evCard').hidden = ![...$('evList').children].some(n => !n.hidden && n.matches('details')); $('recentCard').hidden = !$('recentList').children.length;
   $('gEvF').hidden = ax || ($('evCard').hidden && $('recentCard').hidden);
 }
-function renderGlance_(d) { try { renderHol_(); } catch (e) { console.error(e); } if (axOf_()) axGlance_(); else glanceBase_(d); setTimeout(() => { try { glanceFolds_(); } catch (e) { console.error(e); } }); }
+function renderGlance_(d) { try { renderHol_(); } catch (e) { console.error(e); } if (axOf_()) axGlance_(); else glanceBase_(d); setTimeout(() => { try { glanceFolds_(); if (LIVE) dzEsSum_(LIVE); } catch (e) { console.error(e); } }); }
 function glanceBase_(d) {
   const v = d.verdict || {}, b = d.bias || {}, hero = $('gHero');
   const inv = invalidReason_(d), key = inv ? 'na' : (BCLS[(v.bias || {}).key] || 'mixed');
@@ -3413,27 +3410,75 @@ function axGamma_(a) {
   t.appendChild(axTime_(a, f)); if (X.node) card('xCtl').appendChild(X.node); t.appendChild(fr);
   c = card('xHead', 'خريطة الغاما — ' + a.name); if (g.note) c.appendChild(el('p', 'src', g.note)); c.appendChild(el('p', 'src', 'تقدير لمراكز صناع السوق، سياق وليس إشارة دخول.'));
 }
+/* ===== تبويب التفاصيل: ستة أقسام بالترتيب نفسه لكل أصل ===== */
+const DZI = { read: 'M12 3v3M12 18v3M3 12h3M18 12h3M12 8a4 4 0 100 8 4 4 0 000-8z', risk: 'M12 4l9 16H3zM12 10v4M12 17v.5', ev: 'M4 6h16v14H4zM4 10h16M8 3v4M16 3v4', news: 'M4 5h13v14H6a2 2 0 01-2-2zM17 9h3v8a2 2 0 01-2 2M8 9h5M8 13h5', px: 'M4 19V5M4 19h16M8 15l4-5 3 3 5-7', q: 'M12 3l8 3v6c0 5-3.5 8-8 9-4.500-1-8-4-8-9V6zM9 12l2 2 4-4' };
+const DZN = [['read', 'القراءة والسيناريوهات'], ['risk', 'المخاطرة'], ['ev', 'الأحداث والبيانات'], ['news', 'الأخبار والأرباح'], ['px', 'السعر وسياق الجلسة'], ['q', 'جودة البيانات والتقارير']];
+const DZO = {};                                             // القسم المفتوح يبقى مفتوحاً عند تبديل الأصل أو تحديث البيانات
+function dzBuild_(box) {
+  const o = {}; DZN.forEach(([k, n]) => {
+    const d = el('details', 'dzs'), u = el('summary'), ic = el('span', 'dzi'), t = el('span', 'dzt'), g = el('span'), b = el('div', 'dzb'); d.dataset.k = k; d.open = !!DZO[k];
+    ic.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + DZI[k] + '"/></svg>'; t.appendChild(el('b', '', n)); t.appendChild(g); u.appendChild(ic); u.appendChild(t); d.appendChild(u); d.appendChild(b); box.appendChild(d);
+    d.addEventListener('toggle', () => { if (d.isConnected) DZO[k] = d.open; }); o[k] = { d, b, sum: x => { g.textContent = x || ''; } };
+  }); return o;
+}
+/* الأخبار: أحدث ثلاثة عناوين من مواضيع مختلفة ظاهرة، والباقي مطوي حسب الموضوع. الاختيار بالحداثة لا بالأهمية */
+const NTO = {};
+function newsBox_(box, topics) {
+  const T = topics.filter(t => (t.items || []).length), take = new Set(), top = []; for (let r = 0; r < 5 && top.length < 3; r++) T.forEach(t => { const i = t.items[r]; if (i && top.length < 3) { top.push([t, i]); take.add(i); } });
+  const it = (i, tag) => { const b = el('div', 'wkit'); if (tag) b.appendChild(el('span', 'ntg', tag)); b.appendChild(el('div', 't', i.title_ar || i.title)); b.appendChild(el('div', 'n', i.when + (i.src ? ' — ' + i.src : ''))); return b; };
+  if (top.length) { box.appendChild(el('div', 'wkday', 'الأحدث')); top.forEach(([t, i]) => box.appendChild(it(i, t.label))); }
+  T.forEach(t => { const L = t.items.filter(i => !take.has(i)); if (!L.length) return; const d = el('details', 'ntp'), u = el('summary'); u.appendChild(el('b', '', t.label)); u.appendChild(el('span', 'ntc', String(L.length))); d.appendChild(u); L.forEach(i => d.appendChild(it(i))); d.open = !!NTO[t.label]; d.addEventListener('toggle', () => { if (d.isConnected) NTO[t.label] = d.open; }); box.appendChild(d); });
+}
+let DZ_ES = null;
+function dzEs_() {                                          // S&P 500: البطاقات نفسها تنتقل إلى الأقسام
+  const T = $('tab-details'), box = el('div', 'dz'), old = el('div'); old.hidden = true; old.id = 'dzOld'; const o = DZ_ES = dzBuild_(box), put = (k, ...n) => n.forEach(x => x && o[k].b.appendChild(x)), P = id => $(id).closest('.card');
+  put('read', document.querySelector('#tab-details .tiles'), P('scnCard'));
+  put('risk', $('hero'), P('comps')); put('ev', $('relCard'), $('newsTable'), P('weekList'), $('logCard'));
+  put('news', $('geoCard'), $('weekNewsCard'), $('earnCard'), $('weekEarnCard'), $('weekGeoCard'));
+  put('px', $('aucCard'), $('infoCard'), $('alertCard'), $('pulseCard')); put('q', $('probCard'), P('notifText'), P('detailSummary'));
+  old.appendChild($('idxCard')); old.appendChild(document.querySelector('#tab-details .folds')); T.innerHTML = ''; T.appendChild(box); T.appendChild(old);
+}
+function dzEsSum_(d) {
+  if (!DZ_ES) return; const tx = id => ($(id) && $(id).textContent || '').trim(), n = (q) => document.querySelectorAll(q).length, v = d.verdict || {}, inv = invalidReason_(d);
+  DZ_ES.read.sum(inv ? 'غير متاحة الآن' : [(v.bias || {}).label, (v.confidence || {}).label && 'الثقة ' + tr_((v.confidence || {}).label)].filter(Boolean).join(' · ') || tx('biasText'));
+  DZ_ES.risk.sum(d.risk && d.risk.incomplete ? 'غير مكتملة' : tx('riskNum') + ' من 10 · ' + tx('lvlName').replace(/^مخاطرة\s*/, ''));
+  const L = alertsOf(d)[0]; DZ_ES.ev.sum(L ? 'آخرها ' + HM(L.t) + ': ' + (L.what || L.title) : 'لا أحداث مسجّلة');
+  const nn = ((d.week_news || {}).topics || []).reduce((a, g) => a + g.items.length, 0); DZ_ES.news.sum(nn ? 'أخبار هذا الأسبوع: ' + nn : 'لا أخبار الآن');
+  DZ_ES.px.sum((d.position || {}).text || tx('tiltWord') || 'سلّم الأسعار ومستويات أمس'); $('weekGeoCard').hidden = $('weekGeoCard').hidden || !$('geoCard').hidden;
+  DZ_ES.q.sum($('probCard').hidden ? 'لا تنبيهات على البيانات' : 'توجد تنبيهات على البيانات');
+}
+dzEs_();
 function axDetails_(a) {
   const t = $('tab-xdetails'), b = a.bias || {}; t.innerHTML = '';
-  const card = h => { const c = el('section', 'card'); c.appendChild(el('h2', '', h)); t.appendChild(c); return c; };
-  const list = (c, rows) => { const u = el('ul', 'axl'); rows.forEach(([k, v, tone]) => { const l = el('li'), r = el('div', 'r'); r.appendChild(el('b', '', k)); if (tone) r.appendChild(el('span', 'gch', tone)); l.appendChild(r); if (v) l.appendChild(el('span', '', v)); u.appendChild(l); }); c.appendChild(u); };
-  if (a.error) { card(a.name).appendChild(el('p', 'gempty', a.error)); return; }
-  let c = card('القراءة — ' + a.name); const x = el('div', 'axg');
-  x.appendChild(axPair_('الاتجاه', b.label)); x.appendChild(axPair_('الثقة', b.confidence)); x.appendChild(axPair_('حركة السعر', a.market_agree)); x.appendChild(axPair_('مقارنة بأمس', a.change || 'أول يوم'));
+  if (a.error) { const c = el('section', 'card'); c.appendChild(el('h2', '', a.name)); c.appendChild(el('p', 'gempty', a.error)); t.appendChild(c); return; }
+  const TN = { support: '▲ داعم', pressure: '▼ ضاغط' }, C = b.components || [], top = el('section', 'card'); top.appendChild(el('h2', '', 'ما يؤثر على ' + a.name)); const g = el('div', 'axt');
+  C.forEach(k => { const m = k.tone in TN ? k.tone : 'mixed', c = el('div', 'pc ' + m + (Math.abs(k.contribution || 0) >= .08 ? ' i3' : ' i1')), p = el('div', 'pcb'); p.appendChild(el('span', 'n', k.name)); p.appendChild(el('span', 'v', k.note)); const e = el('span', 'e', TN[k.tone] || '◆ مشروط'); e.appendChild(el('small', '', ' · الوزن \u2066' + Math.round(k.weight * 100) + '%\u2069')); p.appendChild(e); c.appendChild(p); g.appendChild(c); });
+  top.appendChild(C.length ? g : el('p', 'gempty', 'لا عوامل محسوبة الآن')); top.appendChild(el('p', 'src', 'لون الإطار = أثر العامل على ' + a.name + ': أخضر داعم، أحمر ضاغط، كهرماني مشروط. قراءة تجريبية بأوزان تقديرية لم تُختبر بعد، ولا تعطي أمر شراء أو بيع.')); t.appendChild(top);
+  const box = el('div', 'dz'), o = dzBuild_(box); t.appendChild(box);
+  const card = (k, h) => { const c = el('section', 'card'); if (h) c.appendChild(el('h2', '', h)); o[k].b.appendChild(c); return c; };
+  const list = (c, rows) => { const u = el('ul', 'axl'); rows.forEach(([k, v, tone]) => { const l = el('li'), r = el('div', 'r'); r.appendChild(el('b', '', k)); if (tone) r.appendChild(el('span', 'gch', tone)); l.appendChild(r); if (v) l.appendChild(el('span', '', v)); u.appendChild(l); }); c.appendChild(u); }, none = (c, x) => c.appendChild(el('p', 'gempty', x));
+  /* القراءة والسيناريوهات */
+  let c = card('read', 'القراءة'), x = el('div', 'axg'); x.appendChild(axPair_('الاتجاه', b.label)); x.appendChild(axPair_('الثقة', b.confidence)); x.appendChild(axPair_('حركة السعر', a.market_agree)); x.appendChild(axPair_('مقارنة بأمس', a.change || 'أول يوم'));
   x.appendChild(axPair_('المحرّك الآن', b.lead ? b.lead.name + (b.lead.standing ? ' (مستمر)' : '') : 'بلا محرّك واضح')); if (b.cause) x.appendChild(axPair_('سبب الحركة', b.cause)); c.appendChild(x);
   if (b.why) c.appendChild(el('p', 'src', b.why)); if (b.cot_note) c.appendChild(el('p', 'src', b.cot_note));
-  if (b.scenarios) list(card('السيناريوهات'), [['الأساسي', b.scenarios.base], ['البديل', b.scenarios.alternative], ['ما يؤكده', b.scenarios.confirm], ['ما يبطله', b.scenarios.invalidate]]);
-  if ((b.components || []).length) list(card('كل العوامل'), b.components.map(k => [k.name, k.note + ' · الوزن \u2066' + Math.round(k.weight * 100) + '%\u2069', k.tone === 'support' ? 'داعم ▲' : k.tone === 'pressure' ? 'ضغط ▼' : 'مشروط ◆']));
-  c = card('تقرير COT'); const ct = a.cot, W = { up: 'نحو الشراء', down: 'نحو البيع', flat: 'بلا تغيّر يُذكر' };
-  if (!ct) c.appendChild(el('p', 'gempty', 'غير متاح'));
-  else { const y = el('div', 'axg'); y.appendChild(axPair_(a.cot_basis + ' (أسبوع)', ct.fast ? W[ct.fast] : 'يتجمّع')); y.appendChild(axPair_('الخلفية (4 أسابيع)', ct.slow ? W[ct.slow] : 'تتجمّع')); c.appendChild(y);
+  if (b.scenarios) list(card('read', 'السيناريوهات'), [['الأساسي', b.scenarios.base], ['البديل', b.scenarios.alternative], ['ما يؤكده', b.scenarios.confirm], ['ما يبطله', b.scenarios.invalidate]]);
+  c = card('read', 'تقرير COT'); const ct = a.cot, W = { up: 'نحو الشراء', down: 'نحو البيع', flat: 'بلا تغيّر يُذكر' };
+  if (!ct) none(c, 'غير متاح'); else { const y = el('div', 'axg'); y.appendChild(axPair_(a.cot_basis + ' (أسبوع)', ct.fast ? W[ct.fast] : 'يتجمّع')); y.appendChild(axPair_('الخلفية (4 أسابيع)', ct.slow ? W[ct.slow] : 'تتجمّع')); c.appendChild(y);
     c.appendChild(el('p', 'src', 'المراكز ليوم ' + ct.date + (ct.roll_week ? ' · أسبوع تدوير العقود: الأرقام قد تقفز' : '') + ' · مرشّح للثقة فقط، لا إشارة دخول.')); }
-  if ((a.events_next || []).length) list(card('أحداث قادمة'), a.events_next.map(e => [e.name, e.day + ' ' + e.time + (e.forecast ? ' · المتوقع \u2066' + e.forecast + '\u2069' : '')]));
-  if (a.week_news && (a.week_news.topics || []).length) a.week_news.topics.forEach(g => list(card('أخبار الأسبوع: ' + g.label), g.items.map(i => [i.title_ar || i.title, i.when + (i.src ? ' · ' + i.src : '')])));
-  const miss = (b.missing || []).map(m => [m, 'مصدره لم يصل في هذا التحديث']).concat((b.known_gaps || []).map(m => [m, 'لا مصدر بيانات مناسب الآن']));
-  if (miss.length) list(card('عوامل غير محسوبة'), miss);
-  if (ASSET === 'nq' && earnRows_().length) t.insertBefore($('earnCard').cloneNode(true), t.children[1] || null);
-  t.appendChild(el('p', 'src', 'قراءة تجريبية بأوزان تقديرية لم تُختبر بعد. تصف البيئة ولا تعطي أمر شراء أو بيع.'));
+  o.read.sum([b.label, b.confidence && 'الثقة ' + tr_(b.confidence)].filter(Boolean).join(' · ') || 'غير متاحة الآن');
+  /* المخاطرة */
+  const rk = a.risk || {}, okr = rk.score != null, rl = String([].concat(rk.label || '').filter(z => typeof z === 'string')[0] || '').replace(/^مخاطرة\s*/, ''); c = card('risk', 'مستوى المخاطرة'); x = el('div', 'axg'); x.appendChild(axPair_('الدرجة', okr ? '\u2066' + rk.score + '\u2069 من 10' : null)); x.appendChild(axPair_('المستوى', rl)); c.appendChild(x);
+  c.appendChild(el('p', 'src', 'تُحسب من أربعة أشياء: تذبذب السعر مقارنةً بسنته 40%، وقرب حدث كبير 30%، وتعارض العوامل 15%، والجيوسياسة 15%.')); o.risk.sum(okr ? rk.score + ' من 10 · ' + tr_(rl) : 'غير متاحة');
+  /* الأحداث */
+  const ER = { bull: '▲ دعم', bear: '▼ ضغط', neu: '◆ محدود' }, ev = e => [e.name, [e.day + ' ' + e.time, e.actual && 'الفعلي \u2066' + e.actual + '\u2069', e.forecast && 'المتوقع \u2066' + e.forecast + '\u2069', e.previous && 'السابق \u2066' + e.previous + '\u2069'].filter(Boolean).join(' · '), e.verdict && ER[e.verdict.es]], E1 = a.events_past || [], E2 = (a.events || []).concat(a.events_next || []);
+  c = card('ev', 'ما صدر'); if (E1.length) list(c, E1.map(ev)); else none(c, 'لا إصدارات حديثة'); c = card('ev', 'أحداث قادمة'); if (E2.length) list(c, E2.map(ev)); else none(c, 'لا أحداث قريبة'); o.ev.sum(E2.length ? 'القادم: ' + E2[0].name + '، ' + E2[0].day + ' ' + E2[0].time : E1.length ? 'صدر: ' + E1[E1.length - 1].name : 'لا أحداث قريبة');
+  /* الأخبار والأرباح */
+  const TP = (a.week_news && a.week_news.topics) || [], nn = TP.reduce((q, z) => q + z.items.length, 0); c = card('news', 'أخبار الأسبوع المهمة لـ ' + a.name); if (nn) newsBox_(c, TP); else none(c, 'لا أخبار الآن');
+  if (ASSET === 'nq' && earnRows_().length) { const e = $('earnCard').cloneNode(true); e.removeAttribute('id'); e.hidden = false; o.news.b.appendChild(e); } o.news.sum(nn ? 'أخبار هذا الأسبوع: ' + nn : 'لا أخبار الآن');
+  /* السعر */
+  const pf = v => v == null ? null : a.asset.startsWith('eur') ? Number(v).toFixed(4) : Number(v).toLocaleString('en-US', { maximumFractionDigits: 2 }); c = card('px', 'السعر'); x = el('div', 'axg'); x.appendChild(axPair_('آخر سعر', pf(a.price), 'n')); x.appendChild(axPair_('التغيّر عن أمس', a.chg1 == null ? null : '\u2066' + (a.chg1 > 0 ? '+' : '') + a.chg1 + '%\u2069', a.chg1 > 0 ? 'up' : a.chg1 < 0 ? 'down' : '')); x.appendChild(axPair_('موضع السعر', a.pos_text)); x.appendChild(axPair_('آخر شمعة يومية', a.bar_date)); c.appendChild(x); o.px.sum(a.pos_text || pf(a.price) || 'غير متاح');
+  /* الجودة */
+  const miss = (b.missing || []).map(m => [m, 'مصدره لم يصل في هذا التحديث']).concat((b.known_gaps || []).map(m => [m, 'لا مصدر بيانات مناسب الآن'])); c = card('q', 'عوامل غير محسوبة'); if (miss.length) list(c, miss); else none(c, 'كل العوامل محسوبة'); o.q.sum(miss.length ? 'عوامل غير محسوبة: ' + miss.length : 'كل العوامل محسوبة');
 }
 function axMacro_() {
   const h = $('axMacro'), a = axOf_(); h.hidden = !a || !!a.error; if (h.hidden) return; h.innerHTML = '';
@@ -3586,4 +3631,20 @@ void (['today', 'gamma', 'macro', 'details', 'settings'].includes(tab0) ? tab0 :
 #tab-glance .gsr { border-radius: 10px; padding: 8px 10px; background: var(--card); border: 1px solid transparent; } #tab-glance .gsr.hit { border-color: var(--warn); }
 #tab-glance .gsh { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 14px; } #tab-glance .gsr p { margin: 4px 0 0; font-size: 13.5px; color: var(--muted); font-weight: 500; line-height: 1.6; }
 #tab-today > :is(#mainCard,#nextCard,#riskCard) { display: none !important; }</style>
+<style>
+/* ===== تبويب التفاصيل: قالب واحد لكل الأصول ===== */
+.dz { display: grid; gap: 10px; } .dz[hidden] { display: none; }
+.dzs { border: 1px solid var(--line); border-radius: 16px; background: var(--card); min-width: 0; overflow: hidden; } .dzs[open] { border-color: color-mix(in srgb, var(--brand) 55%, var(--line)); }
+.dzs > summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 40px minmax(0, 1fr) 20px; gap: 12px; align-items: center; padding: 12px 14px; min-height: 64px; } .dzs > summary::-webkit-details-marker { display: none; }
+.dzi { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: color-mix(in srgb, var(--brand) 14%, var(--card-2)); color: var(--brand); } .dzi svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.dzt b { display: block; font-size: 16.5px; font-weight: 800; } .dzt span { display: block; color: var(--muted); font-size: 13.5px; line-height: 1.5; margin-top: 1px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dzs > summary::after { content: ''; width: 9px; height: 9px; border: solid var(--muted); border-width: 0 2px 2px 0; transform: rotate(45deg); justify-self: center; transition: transform .2s; } .dzs[open] > summary::after { transform: rotate(-135deg); }
+.dzb { padding: 2px 16px 14px; border-top: 1px solid var(--line); } .dzb > .card, .dzb > details.card { border: 0; border-radius: 0; background: none; box-shadow: none; padding: 14px 0; margin: 0; } .dzb > :not([hidden]) ~ .card { border-top: 1px solid var(--line); }
+.dzb h2 { font-size: 15px; margin: 0 0 8px; } .dzb .tiles { margin: 12px 0; } .dzb > .card:last-child { padding-bottom: 0; } .dzb details.card > summary { min-height: 40px; }
+.axt { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; } .axt .pcb { cursor: default; } .axt .pcb .v { font-size: 13.5px; font-weight: 600; line-height: 1.5; } .axt .pc.support .e { color: var(--ok); } .axt .pc.pressure .e { color: var(--crit); } .axt .pc.mixed .e { color: var(--warn); } .axt .pcb .e small { color: var(--muted); font-weight: 600; }
+@media (min-width: 900px) { .axt { grid-template-columns: repeat(4, minmax(0, 1fr)); } .dz { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; } .dzs[open] { grid-column: 1 / -1; } }
+.ntp { border: 1px solid var(--line); border-radius: 12px; margin-top: 8px; padding: 0 12px; background: var(--card-2); } .ntp > summary { cursor: pointer; min-height: 46px; display: flex; align-items: center; gap: 10px; list-style: none; font-size: 14.5px; } .ntp > summary::-webkit-details-marker { display: none; } .ntp > summary::after { content: ''; width: 8px; height: 8px; border: solid var(--muted); border-width: 0 2px 2px 0; transform: rotate(45deg); margin-inline-start: auto; } .ntp[open] > summary::after { transform: rotate(-135deg); } .ntp[open] { padding-bottom: 10px; }
+.ntc { min-width: 24px; padding: 1px 8px; border-radius: 99px; background: color-mix(in srgb, var(--brand) 18%, transparent); color: var(--brand); font-weight: 800; font-size: 13px; text-align: center; } .ntg { display: inline-block; font-size: 12px; font-weight: 700; color: var(--brand); margin-bottom: 2px; }
+#tab-xdetails { display: grid; gap: 10px; } #tab-xdetails[hidden] { display: none; }
+</style>
 </body></html>
