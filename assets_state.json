@@ -2,7 +2,7 @@
  "sources": {
   "prices": {
    "ok": true,
-   "at": "2026-12-30T12:46:11.081613+00:00",
+   "at": "2026-12-30T13:01:55.301027+00:00",
    "why": ""
   },
   "ez2": {
@@ -46,13 +46,12 @@
    "at": "2026-12-30T09:31:18.615189+00:00"
   },
   "gamma_nq": {
-   "ok": false,
-   "at": "2026-12-30T12:46:11.081613+00:00",
-   "why": "ValueError: لا سعر متزامن للتحويل"
+   "ok": true,
+   "at": "2026-12-30T13:01:55.301027+00:00"
   },
   "gamma_gold": {
    "ok": true,
-   "at": "2026-12-30T12:31:16.514831+00:00"
+   "at": "2026-12-30T13:01:55.301027+00:00"
   },
   "gamma_oil": {
    "ok": true,
@@ -60,44 +59,44 @@
   },
   "gamma_btc": {
    "ok": true,
-   "at": "2026-12-30T12:31:16.514831+00:00"
+   "at": "2026-12-30T13:01:55.301027+00:00"
   },
   "gamma_eurusd": {
    "ok": false,
-   "at": "2026-12-30T12:46:11.081613+00:00",
+   "at": "2026-12-30T13:01:55.301027+00:00",
    "why": "بيانات قديمة منذ 2026-11-23"
   },
   "news_nq": {
    "ok": true,
-   "at": "2026-12-30T11:31:13.189298+00:00"
+   "at": "2026-12-30T13:01:55.301027+00:00"
   },
   "news_gold": {
    "ok": true,
-   "at": "2026-12-30T11:31:13.189298+00:00"
+   "at": "2026-12-30T13:01:55.301027+00:00"
   },
   "news_oil": {
    "ok": true,
-   "at": "2026-12-30T11:31:13.189298+00:00"
+   "at": "2026-12-30T13:01:55.301027+00:00"
   },
   "news_btc": {
    "ok": true,
-   "at": "2026-12-30T11:31:13.189298+00:00"
+   "at": "2026-12-30T13:01:55.301027+00:00"
   },
   "news_eurusd": {
    "ok": true,
-   "at": "2026-12-30T11:31:13.189298+00:00"
+   "at": "2026-12-30T13:01:55.301027+00:00"
   },
   "news_eurjpy": {
    "ok": true,
-   "at": "2026-12-30T11:31:13.189298+00:00"
+   "at": "2026-12-30T13:01:55.301027+00:00"
   },
   "news_eurgbp": {
    "ok": true,
-   "at": "2026-12-30T11:31:13.189298+00:00"
+   "at": "2026-12-30T13:01:55.301027+00:00"
   },
   "news_eurnzd": {
    "ok": true,
-   "at": "2026-12-30T11:31:13.189298+00:00"
+   "at": "2026-12-30T13:01:55.301027+00:00"
   },
   "earnings": {
    "ok": true,
@@ -105,7 +104,7 @@
   },
   "hourly": {
    "ok": true,
-   "at": "2026-12-30T12:46:11.081613+00:00"
+   "at": "2026-12-30T13:01:55.301027+00:00"
   }
  },
  "cache": {
@@ -2218,26 +2217,26 @@
    ]
   },
   "news_nq": {
-   "at": "2026-12-30T11:31:13.189298+00:00",
+   "at": "2026-12-30T13:01:55.301027+00:00",
    "v": {
     "data": {
      "main": {
       "label": "ناسداك والتقنية",
       "items": [
        {
-        "t": "2026-12-30T10:44:41+00:00",
+        "t": "2026-12-30T12:09:12+00:00",
         "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
         "src": "The New York Times"
+       },
+       {
+        "t": "2026-12-30T11:13:37+00:00",
+        "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+        "src": "Reuters"
        },
        {
         "t": "2026-12-30T07:20:00+00:00",
         "title": "5 AI Infrastructure Stocks With Massive Upside in 2027",
         "src": "Nasdaq"
-       },
-       {
-        "t": "2026-12-30T01:41:15+00:00",
-        "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
-        "src": "Reuters"
        },
        {
         "t": "2026-12-29T23:40:00+00:00",
@@ -2250,16 +2249,39 @@
         "src": "Nasdaq"
        }
       ]
+     },
+     "fed": {
+      "label": "الفدرالي",
+      "items": [
+       {
+        "t": "2026-12-30T12:43:47+00:00",
+        "title": "The Fed Is Quietly Giving Up On Cheap Money",
+        "src": "Forbes"
+       },
+       {
+        "t": "2026-12-30T12:42:43+00:00",
+        "title": "The Fed Expects to Miss Its Target Until 2029. Why Wait to Raise Rates?",
+        "src": "The Daily Economy"
+       },
+       {
+        "t": "2026-12-30T12:17:00+00:00",
+        "title": "Stock Futures Steady as Investors Look to Fed Minutes",
+        "src": "WSJ"
+       },
+       {
+        "t": "2026-12-30T12:10:50+00:00",
+        "title": "Claris’s Lee Baker on geopolitical risks and potential Fed rate hikes in 2027",
+        "src": "CNBC"
+       }
+      ]
      }
     },
-    "at": "2026-12-30T11:31:13.189298+00:00",
-    "failed": [
-     "الفدرالي"
-    ]
+    "at": "2026-12-30T13:01:55.301027+00:00",
+    "failed": []
    }
   },
   "news_gold": {
-   "at": "2026-12-30T11:31:13.189298+00:00",
+   "at": "2026-12-30T13:01:55.301027+00:00",
    "v": {
     "data": {
      "main": {
@@ -2296,6 +2318,11 @@
       "label": "مشتريات البنوك المركزية",
       "items": [
        {
+        "t": "2026-12-30T12:18:37+00:00",
+        "title": "Central bank gold purchases and copper deficit forecasts shape 2027 metals outlook",
+        "src": "Traders Union"
+       },
+       {
         "t": "2026-12-30T08:18:28+00:00",
         "title": "Gold in 2027: Can Asia's buying power challenge the US Fed's grip on global gold prices?",
         "src": "Business Today"
@@ -2304,56 +2331,31 @@
         "t": "2026-12-30T04:28:00+00:00",
         "title": "Gold Rate Today: Why Governments Are Turning to Gold to Protect Their Economies as Global Financial Risks Grow",
         "src": "theopenpress.in"
-       },
-       {
-        "t": "2026-12-30T04:07:46+00:00",
-        "title": "Gold reserves by country: Top 20 countries with the most gold in 2026",
-        "src": "Equiti Global"
        }
       ]
      }
     },
-    "at": "2026-12-30T11:31:13.189298+00:00",
+    "at": "2026-12-30T13:01:55.301027+00:00",
     "failed": []
    }
   },
   "news_oil": {
-   "at": "2026-12-30T11:31:13.189298+00:00",
+   "at": "2026-12-30T13:01:55.301027+00:00",
    "v": {
     "data": {
-     "main": {
-      "label": "النفط",
-      "items": [
-       {
-        "t": "2026-12-30T10:20:57+00:00",
-        "title": "Financials drag Indian shares down as cybersecurity concerns outweigh easing oil",
-        "src": "Reuters"
-       },
-       {
-        "t": "2026-12-30T08:18:00+00:00",
-        "title": "Oil Prices Fall Despite Fresh Houthi Strikes",
-        "src": "WSJ"
-       },
-       {
-        "t": "2026-12-30T07:23:16+00:00",
-        "title": "Oil falls more than 1% as investors shrug off recent attacks",
-        "src": "Reuters"
-       },
-       {
-        "t": "2026-12-30T06:00:00+00:00",
-        "title": "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks",
-        "src": "Crude Oil Prices Today | OilPrice.com"
-       },
-       {
-        "t": "2026-12-29T22:19:00+00:00",
-        "title": "API Sees US Crude Inventories Surging",
-        "src": "Crude Oil Prices Today | OilPrice.com"
-       }
-      ]
-     },
      "opec": {
       "label": "أوبك والإمدادات",
       "items": [
+       {
+        "t": "2026-12-30T11:58:13+00:00",
+        "title": "5 oil tankers catch fire in Strait of Hormuz: Iranian media",
+        "src": "Anadolu Ajansı"
+       },
+       {
+        "t": "2026-12-30T11:27:00+00:00",
+        "title": "Oil Prices Fall More Than 2% as Surging U.S. Crude Inventories Outweigh Middle Eastern Supply Risks",
+        "src": "EnergyNow.com"
+       },
        {
         "t": "2026-12-30T10:52:28+00:00",
         "title": "Why Iran has warned South Korea over naval operations near Hormuz",
@@ -2363,35 +2365,37 @@
         "t": "2026-12-30T10:42:00+00:00",
         "title": "Iran rules out US talks until seven conditions on Strait of Hormuz met",
         "src": "Middle East Eye"
-       },
-       {
-        "t": "2026-12-30T10:31:22+00:00",
-        "title": "Iran’s Navy Says Four Tankers Hit Mines in Hormuz Overnight, Guards Claim Two More",
-        "src": "The Defense Post"
-       },
-       {
-        "t": "2026-12-30T09:30:00+00:00",
-        "title": "Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz",
-        "src": "Crude Oil Prices Today | OilPrice.com"
        }
       ]
      }
     },
-    "at": "2026-12-30T11:31:13.189298+00:00",
-    "failed": []
+    "at": "2026-12-30T13:01:55.301027+00:00",
+    "failed": [
+     "النفط"
+    ]
    }
   },
   "news_btc": {
-   "at": "2026-12-30T11:31:13.189298+00:00",
+   "at": "2026-12-30T13:01:55.301027+00:00",
    "v": {
     "data": {
      "main": {
       "label": "البيتكوين",
       "items": [
        {
+        "t": "2026-12-30T10:40:33+00:00",
+        "title": "BTC price: Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
+        "src": "CoinDesk"
+       },
+       {
         "t": "2026-12-30T09:08:19+00:00",
         "title": "Some Analysts See Bitcoin at $100,000. Bettors Are Not Convinced",
         "src": "Yahoo Finance"
+       },
+       {
+        "t": "2026-12-30T08:39:50+00:00",
+        "title": "Bitcoin Falls 45% in 2026 as Quantum Fears Hit Price",
+        "src": "European Business Magazine"
        },
        {
         "t": "2026-12-30T07:49:15+00:00",
@@ -2402,33 +2406,51 @@
         "t": "2026-12-30T07:13:39+00:00",
         "title": "Bitcoin slips as Treasury yields top 5%, ETF outflows return",
         "src": "Yahoo Finance"
+       }
+      ]
+     },
+     "etf": {
+      "label": "صناديق البيتكوين",
+      "items": [
+       {
+        "t": "2026-12-30T11:06:46+00:00",
+        "title": "U.S. Bitcoin ETFs Recorded About $7 Billion in Net Outflows in 2026",
+        "src": "TOKENPOST"
        },
        {
-        "t": "2026-12-30T06:37:56+00:00",
-        "title": "BTC price: Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
-        "src": "CoinDesk"
+        "t": "2026-12-30T09:24:03+00:00",
+        "title": "Bitcoin and Ether ETFs Post $32.7 Million in Combined Outflows",
+        "src": "TOKENPOST"
        },
        {
-        "t": "2026-12-30T06:06:23+00:00",
-        "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
-        "src": "CNBC"
+        "t": "2026-12-30T09:15:55+00:00",
+        "title": "Bitcoin ETFs Lose $12.7 Million as Institutional Demand Falters Before 2027",
+        "src": "Coinpaper"
        }
       ]
      }
     },
-    "at": "2026-12-30T11:31:13.189298+00:00",
-    "failed": [
-     "صناديق البيتكوين"
-    ]
+    "at": "2026-12-30T13:01:55.301027+00:00",
+    "failed": []
    }
   },
   "news_eurusd": {
-   "at": "2026-12-30T11:31:13.189298+00:00",
+   "at": "2026-12-30T13:01:55.301027+00:00",
    "v": {
     "data": {
      "main": {
       "label": "اليورو والدولار",
       "items": [
+       {
+        "t": "2026-12-30T12:44:08+00:00",
+        "title": "Lagarde's final Davos puts EUR/USD and Euro stablecoins to the test",
+        "src": "FXStreet"
+       },
+       {
+        "t": "2026-12-30T12:05:00+00:00",
+        "title": "Dollar Index Hits 106.8, Tops Wall Street's Most Crowded Trade List for the First Time Since 2025",
+        "src": "BigGo Finance"
+       },
        {
         "t": "2026-12-30T10:48:07+00:00",
         "title": "Worst of Euro-Dollar Selloff Is Likely Over, says HSBC",
@@ -2438,16 +2460,6 @@
         "t": "2026-12-30T10:02:31+00:00",
         "title": "EUR/USD breaks 1.0661 as downtrend resumes, with 1.0447 next in view",
         "src": "PrimeXBT"
-       },
-       {
-        "t": "2026-12-30T09:56:42+00:00",
-        "title": "EUR/USD Daily Outlook",
-        "src": "Action Forex"
-       },
-       {
-        "t": "2026-12-30T08:58:02+00:00",
-        "title": "Chart EUR/USD Update: Fresh year lows - studies under pressu",
-        "src": "Continuum Economics"
        }
       ]
      },
@@ -2455,9 +2467,14 @@
       "label": "البنك المركزي الأوروبي",
       "items": [
        {
-        "t": "2026-12-30T09:25:30+00:00",
-        "title": "Euro struggles against Canadian Dollar as ECB tightening peaks, French fiscal risks mount",
-        "src": "FXStreet"
+        "t": "2026-12-30T12:23:23+00:00",
+        "title": "Euro zone yields trade around one-month highs, set for yearly rise",
+        "src": "marketscreener.com"
+       },
+       {
+        "t": "2026-12-30T09:29:54+00:00",
+        "title": "ECB tightening peak and rising French fiscal risks weigh on Euro against Canadian Dollar",
+        "src": "www.tmgm.com"
        },
        {
         "t": "2026-12-30T09:00:47+00:00",
@@ -2468,21 +2485,16 @@
         "t": "2026-12-30T06:07:00+00:00",
         "title": "Euro hits multi-month low: prospects for the European currency",
         "src": "Курс України"
-       },
-       {
-        "t": "2026-12-30T04:03:14+00:00",
-        "title": "EUR/USD weekly outlook: ECB hike in focus after eighth straight weekly loss",
-        "src": "Forex.com"
        }
       ]
      }
     },
-    "at": "2026-12-30T11:31:13.189298+00:00",
+    "at": "2026-12-30T13:01:55.301027+00:00",
     "failed": []
    }
   },
   "news_eurjpy": {
-   "at": "2026-12-30T11:31:13.189298+00:00",
+   "at": "2026-12-30T13:01:55.301027+00:00",
    "v": {
     "data": {
      "main": {
@@ -2492,6 +2504,11 @@
         "t": "2026-12-30T10:07:58+00:00",
         "title": "JPY/USD: Yen’s Sudden Spike Puts Traders on Alert for Intervention",
         "src": "Bloomberg.com"
+       },
+       {
+        "t": "2026-12-30T09:55:00+00:00",
+        "title": "Tokyo Yen Falls Briefly to Upper 162 Range as Fed Rate Hike Bets Clash With Intervention Jitters",
+        "src": "BigGo Finance"
        },
        {
         "t": "2026-12-30T09:51:22+00:00",
@@ -2507,11 +2524,6 @@
         "t": "2026-12-30T08:55:00+00:00",
         "title": "Yen Rebounds for First Time in Three Sessions to Mid-162 Range as Intervention Caution and U.S.-Japan Rate Gap Pull in Opposite Directions",
         "src": "BigGo Finance"
-       },
-       {
-        "t": "2026-12-30T06:55:57+00:00",
-        "title": "Japanese Yen gains ground as intervention risks grow, traders await Fed Minutes",
-        "src": "FXStreet"
        }
       ]
      },
@@ -2519,39 +2531,44 @@
       "label": "البنك المركزي الأوروبي",
       "items": [
        {
-        "t": "2026-12-30T09:25:30+00:00",
-        "title": "Euro struggles against Canadian Dollar as ECB tightening peaks, French fiscal risks mount",
+        "t": "2026-12-30T12:44:08+00:00",
+        "title": "Lagarde's final Davos puts EUR/USD and Euro stablecoins to the test",
         "src": "FXStreet"
+       },
+       {
+        "t": "2026-12-30T12:23:23+00:00",
+        "title": "Euro zone yields trade around one-month highs, set for yearly rise",
+        "src": "marketscreener.com"
+       },
+       {
+        "t": "2026-12-30T09:29:54+00:00",
+        "title": "ECB tightening peak and rising French fiscal risks weigh on Euro against Canadian Dollar",
+        "src": "www.tmgm.com"
        },
        {
         "t": "2026-12-30T09:00:47+00:00",
         "title": "Monetary developments in the euro area: November 2026",
         "src": "European Central Bank"
-       },
-       {
-        "t": "2026-12-30T06:07:00+00:00",
-        "title": "Euro hits multi-month low: prospects for the European currency",
-        "src": "Курс України"
-       },
-       {
-        "t": "2026-12-30T04:03:14+00:00",
-        "title": "EUR/USD weekly outlook: ECB hike in focus after eighth straight weekly loss",
-        "src": "Forex.com"
        }
       ]
      }
     },
-    "at": "2026-12-30T11:31:13.189298+00:00",
+    "at": "2026-12-30T13:01:55.301027+00:00",
     "failed": []
    }
   },
   "news_eurgbp": {
-   "at": "2026-12-30T11:31:13.189298+00:00",
+   "at": "2026-12-30T13:01:55.301027+00:00",
    "v": {
     "data": {
      "main": {
       "label": "الباوند وبنك إنكلترا",
       "items": [
+       {
+        "t": "2026-12-30T10:11:15+00:00",
+        "title": "USD/JPY Eyes Resistance, GBP/USD Eyes Support",
+        "src": "Forex.com"
+       },
        {
         "t": "2026-12-30T09:53:00+00:00",
         "title": "Chart EUR/GBP Update: Choppy trade - daily studies under pre",
@@ -2571,11 +2588,6 @@
         "t": "2026-12-30T04:22:57+00:00",
         "title": "GBP/USD Price Forecast: Bears eye trading range break below 1.2700 as FOMC Minutes loom",
         "src": "FXStreet"
-       },
-       {
-        "t": "2026-12-30T03:05:29+00:00",
-        "title": "Pound Sterling Price News & Forecast: GBP/USD trades with mild losses near 1.2730",
-        "src": "FXStreet"
        }
       ]
      },
@@ -2583,34 +2595,34 @@
       "label": "البنك المركزي الأوروبي",
       "items": [
        {
-        "t": "2026-12-30T09:25:30+00:00",
-        "title": "Euro struggles against Canadian Dollar as ECB tightening peaks, French fiscal risks mount",
+        "t": "2026-12-30T12:44:08+00:00",
+        "title": "Lagarde's final Davos puts EUR/USD and Euro stablecoins to the test",
         "src": "FXStreet"
+       },
+       {
+        "t": "2026-12-30T12:23:23+00:00",
+        "title": "Euro zone yields trade around one-month highs, set for yearly rise",
+        "src": "marketscreener.com"
+       },
+       {
+        "t": "2026-12-30T09:29:54+00:00",
+        "title": "ECB tightening peak and rising French fiscal risks weigh on Euro against Canadian Dollar",
+        "src": "www.tmgm.com"
        },
        {
         "t": "2026-12-30T09:00:47+00:00",
         "title": "Monetary developments in the euro area: November 2026",
         "src": "European Central Bank"
-       },
-       {
-        "t": "2026-12-30T06:07:00+00:00",
-        "title": "Euro hits multi-month low: prospects for the European currency",
-        "src": "Курс України"
-       },
-       {
-        "t": "2026-12-30T04:03:14+00:00",
-        "title": "EUR/USD weekly outlook: ECB hike in focus after eighth straight weekly loss",
-        "src": "Forex.com"
        }
       ]
      }
     },
-    "at": "2026-12-30T11:31:13.189298+00:00",
+    "at": "2026-12-30T13:01:55.301027+00:00",
     "failed": []
    }
   },
   "news_eurnzd": {
-   "at": "2026-12-30T11:31:13.189298+00:00",
+   "at": "2026-12-30T13:01:55.301027+00:00",
    "v": {
     "data": {
      "main": {
@@ -2632,14 +2644,14 @@
         "src": "FXStreet"
        },
        {
+        "t": "2026-12-29T21:19:02+00:00",
+        "title": "NZD/USD - Buckles Underneath Weight Of Geopolitical Degradation",
+        "src": "eFXdata"
+       },
+       {
         "t": "2026-12-29T11:46:55+00:00",
         "title": "Antipodeans under fire as the RBNZ cut by 50bp",
         "src": "Forex.com"
-       },
-       {
-        "t": "2026-12-29T11:03:03+00:00",
-        "title": "What the RBNZ's tightening cycle means for the mortgage market in 2027",
-        "src": "mpamag.com"
        }
       ]
      },
@@ -2647,29 +2659,29 @@
       "label": "البنك المركزي الأوروبي",
       "items": [
        {
-        "t": "2026-12-30T09:25:30+00:00",
-        "title": "Euro struggles against Canadian Dollar as ECB tightening peaks, French fiscal risks mount",
+        "t": "2026-12-30T12:44:08+00:00",
+        "title": "Lagarde's final Davos puts EUR/USD and Euro stablecoins to the test",
         "src": "FXStreet"
+       },
+       {
+        "t": "2026-12-30T12:23:23+00:00",
+        "title": "Euro zone yields trade around one-month highs, set for yearly rise",
+        "src": "marketscreener.com"
+       },
+       {
+        "t": "2026-12-30T09:29:54+00:00",
+        "title": "ECB tightening peak and rising French fiscal risks weigh on Euro against Canadian Dollar",
+        "src": "www.tmgm.com"
        },
        {
         "t": "2026-12-30T09:00:47+00:00",
         "title": "Monetary developments in the euro area: November 2026",
         "src": "European Central Bank"
-       },
-       {
-        "t": "2026-12-30T06:07:00+00:00",
-        "title": "Euro hits multi-month low: prospects for the European currency",
-        "src": "Курс України"
-       },
-       {
-        "t": "2026-12-30T04:03:14+00:00",
-        "title": "EUR/USD weekly outlook: ECB hike in focus after eighth straight weekly loss",
-        "src": "Forex.com"
        }
       ]
      }
     },
-    "at": "2026-12-30T11:31:13.189298+00:00",
+    "at": "2026-12-30T13:01:55.301027+00:00",
     "failed": []
    }
   },
@@ -2763,295 +2775,295 @@
    ]
   },
   "gamma_nq": {
-   "at": "2026-12-30T12:16:14.349287+00:00",
+   "at": "2026-12-30T13:01:55.301027+00:00",
    "v": {
     "ok": true,
     "source": "خيارات صندوق QQQ من CBOE (متأخرة نحو 15 دقيقة)، محوّلة إلى سعر الأصل",
     "note": "",
-    "at": "2026-12-30T12:15:20+00:00",
-    "fetched": "2026-12-30T12:16:14.349287+00:00",
+    "at": "2026-12-30T13:01:22+00:00",
+    "fetched": "2026-12-30T13:01:55.301027+00:00",
     "ratio": 41.5323092255285,
-    "spot": 28137.72418,
+    "spot": 28195.45409,
     "strikes": [
      {
-      "k": 26705.27483,
-      "net": -3910205
-     },
-     {
       "k": 26746.80714,
-      "net": -3477099
+      "net": -2269041
      },
      {
       "k": 26788.33945,
-      "net": -103707197
+      "net": -91349349
      },
      {
       "k": 26829.87176,
-      "net": -5179228
+      "net": -3770213
      },
      {
       "k": 26871.40407,
-      "net": -27312590
+      "net": -21250350
      },
      {
       "k": 26912.93638,
-      "net": -6159269
+      "net": -4086652
      },
      {
       "k": 26954.46869,
-      "net": -5614491
+      "net": -4036186
      },
      {
       "k": 26996.001,
-      "net": -576471239
+      "net": -523760855
      },
      {
       "k": 27037.53331,
-      "net": -7925243
+      "net": -5313555
      },
      {
       "k": 27079.06562,
-      "net": -10125976
+      "net": -6990506
      },
      {
       "k": 27120.59792,
-      "net": -4335002
+      "net": -2064918
      },
      {
       "k": 27162.13023,
-      "net": -12234083
+      "net": -8491678
      },
      {
       "k": 27203.66254,
-      "net": -126742618
+      "net": -105331375
      },
      {
       "k": 27245.19485,
-      "net": -11834530
+      "net": -5319132
      },
      {
       "k": 27286.72716,
-      "net": 7703091
+      "net": 12550723
      },
      {
       "k": 27328.25947,
-      "net": 2033521
+      "net": 9191383
      },
      {
       "k": 27369.79178,
-      "net": 8493476
+      "net": 13194109
      },
      {
       "k": 27411.32409,
-      "net": -527805804
+      "net": -378207454
      },
      {
       "k": 27452.8564,
-      "net": -60323299
+      "net": -28844837
      },
      {
       "k": 27494.38871,
-      "net": -63553736
+      "net": -35071207
      },
      {
       "k": 27535.92102,
-      "net": -37933543
+      "net": -18400142
      },
      {
       "k": 27577.45333,
-      "net": -48229025
+      "net": -29990718
      },
      {
       "k": 27618.98563,
-      "net": -141342487
+      "net": -88639616
      },
      {
       "k": 27660.51794,
-      "net": -56441644
+      "net": -35175365
      },
      {
       "k": 27702.05025,
-      "net": -67185194
+      "net": -34836850
      },
      {
       "k": 27743.58256,
-      "net": -85819518
+      "net": -43531730
      },
      {
       "k": 27785.11487,
-      "net": -66307600
+      "net": -32916878
      },
      {
       "k": 27826.64718,
-      "net": -696478966
+      "net": -595365036
      },
      {
       "k": 27868.17949,
-      "net": -80193598
+      "net": -41516448
      },
      {
       "k": 27909.7118,
-      "net": -53269132
+      "net": -25693122
      },
      {
       "k": 27951.24411,
-      "net": -45928095
+      "net": -26040947
      },
      {
       "k": 27992.77642,
-      "net": 23142779
+      "net": 27304536
      },
      {
       "k": 28034.30873,
-      "net": -32518485
+      "net": -34574426
      },
      {
       "k": 28075.84104,
-      "net": 39833498
+      "net": 47071089
      },
      {
       "k": 28117.37335,
-      "net": 127753550
+      "net": 161461990
      },
      {
       "k": 28158.90565,
-      "net": 164740375
+      "net": 233722922
      },
      {
       "k": 28200.43796,
-      "net": 151022506
+      "net": 262510425
      },
      {
       "k": 28241.97027,
-      "net": 724222274
+      "net": 997273236
      },
      {
       "k": 28283.50258,
-      "net": 89021496
+      "net": 150285466
      },
      {
       "k": 28325.03489,
-      "net": 120460569
+      "net": 202023775
      },
      {
       "k": 28366.5672,
-      "net": 59438774
+      "net": 125050964
      },
      {
       "k": 28408.09951,
-      "net": 61418777
+      "net": 120023476
      },
      {
       "k": 28449.63182,
-      "net": 364517820
+      "net": 494654885
      },
      {
       "k": 28491.16413,
-      "net": 68990734
+      "net": 97300022
      },
      {
       "k": 28532.69644,
-      "net": 86957269
+      "net": 118715135
      },
      {
       "k": 28574.22875,
-      "net": 111928078
+      "net": 175385300
      },
      {
       "k": 28615.76106,
-      "net": 114038022
+      "net": 156114560
      },
      {
       "k": 28657.29337,
-      "net": 385571080
+      "net": 513093464
      },
      {
       "k": 28698.82567,
-      "net": 36818008
+      "net": 58627929
      },
      {
       "k": 28740.35798,
-      "net": 103514375
+      "net": 126540384
      },
      {
       "k": 28781.89029,
-      "net": 55276353
+      "net": 94114248
      },
      {
       "k": 28823.4226,
-      "net": 30913434
+      "net": 47213546
      },
      {
       "k": 28864.95491,
-      "net": 403123604
+      "net": 469978276
      },
      {
       "k": 28906.48722,
-      "net": 17855596
+      "net": 26370843
      },
      {
       "k": 28948.01953,
-      "net": 55463943
+      "net": 77563334
      },
      {
       "k": 28989.55184,
-      "net": 18874239
+      "net": 26442417
      },
      {
       "k": 29031.08415,
-      "net": 18096338
+      "net": 23780201
      },
      {
       "k": 29072.61646,
-      "net": 326749559
+      "net": 431005414
      },
      {
       "k": 29114.14877,
-      "net": 9320352
+      "net": 12318671
      },
      {
       "k": 29155.68108,
-      "net": 8345497
+      "net": 10315880
      },
      {
       "k": 29197.21339,
-      "net": 11297555
+      "net": 14095310
      },
      {
       "k": 29238.74569,
-      "net": 5577174
+      "net": 6999447
      },
      {
       "k": 29280.278,
-      "net": 119537534
+      "net": 152938281
      },
      {
       "k": 29321.81031,
-      "net": 8005842
+      "net": 9979162
      },
      {
       "k": 29363.34262,
-      "net": 12475559
+      "net": 14867373
      },
      {
       "k": 29404.87493,
-      "net": 13504070
+      "net": 16092940
      },
      {
       "k": 29446.40724,
-      "net": 3775077
+      "net": 4765110
      },
      {
       "k": 29487.93955,
-      "net": 164090992
+      "net": 190595474
      },
      {
       "k": 29529.47186,
-      "net": 13396161
+      "net": 17343579
      },
      {
       "k": 29571.00417,
-      "net": 6092440
+      "net": 7404006
+     },
+     {
+      "k": 29612.53648,
+      "net": 4283262
      }
     ],
     "exp": {
@@ -3080,476 +3092,480 @@
      },
      "net": {
       "0": [
-       -112591,
-       -98959,
-       -695649,
-       -425440,
-       -368204,
-       -138386,
-       -148255,
-       -839406,
-       -615188,
-       -789651,
-       -875942,
-       -1194942,
-       -2077034,
-       -2378867,
-       -2113661,
-       -3029444,
-       -2347013,
-       -102804405,
-       -6639329,
-       -19078858,
-       -10294655,
-       -13989180,
-       -35131072,
-       -13002437,
-       -24764033,
-       -54240177,
-       -38087581,
-       -85481102,
-       -60021098,
-       -44754359,
-       -53032843,
-       -23714914,
-       103277397,
-       61845135,
-       100161571,
-       114591154,
-       125143625,
-       173162432,
-       38772766,
-       43882869,
-       28794494,
-       23724782,
-       24386190,
-       8707918,
-       8049355,
-       6046219,
-       4614759,
-       7373075,
-       3654041,
-       3087368,
-       976736,
-       602428,
-       3824740,
-       297840,
-       599123,
-       679630,
-       228395,
-       1704240,
-       436961,
-       251803,
-       63892,
-       41401,
-       729064,
-       486073,
-       101437,
-       20655,
-       39244,
-       208199,
-       15055,
-       16157
+       -45166,
+       -291044,
+       -164303,
+       -158450,
+       -55582,
+       -52540,
+       -327776,
+       -205828,
+       -275789,
+       -270628,
+       -348009,
+       -521391,
+       -568724,
+       -466916,
+       -598404,
+       -414007,
+       -15881028,
+       -969687,
+       -2716323,
+       -1458587,
+       -2078330,
+       -5553995,
+       -2301210,
+       -5110446,
+       -13220564,
+       -11191225,
+       -30242311,
+       -25718609,
+       -23147692,
+       -33052146,
+       -17660248,
+       93185717,
+       67251694,
+       130216209,
+       177623093,
+       227995313,
+       367006412,
+       92613261,
+       114143087,
+       78135053,
+       64220039,
+       63760589,
+       21465119,
+       18083380,
+       12134735,
+       8130857,
+       11604034,
+       5020806,
+       3971939,
+       1155882,
+       677491,
+       4007427,
+       299064,
+       601584,
+       682422,
+       215000,
+       1591781,
+       407416,
+       233389,
+       58808,
+       37792,
+       665508,
+       439263,
+       91669,
+       18435,
+       35027,
+       182922,
+       13227,
+       12167,
+       24887
       ],
       "wk": [
-       -1153862,
-       -1197971,
-       -6548357,
-       -983162,
-       -4872712,
-       -1577283,
-       -175014,
-       -20202334,
-       -2626448,
-       -2278210,
-       -1405482,
-       -2059638,
-       -12198282,
-       -7480020,
-       -6921610,
-       -10498770,
-       -4586393,
-       -34788709,
-       -49902926,
-       -14429537,
-       -16195098,
-       -4346523,
-       -38341818,
-       -21074374,
-       -26067664,
-       6539223,
-       -14971470,
-       -69094879,
-       -13372890,
-       -27246679,
-       -1085977,
-       9215564,
-       -9400905,
-       -47005901,
-       36688021,
-       36882175,
-       40749464,
-       198929089,
-       12840917,
-       13284075,
-       22758235,
-       20738667,
-       82340123,
-       11816216,
-       15455202,
-       15534929,
-       7221149,
-       52059686,
-       17169678,
-       8217117,
-       36489736,
-       10970339,
-       20117512,
-       6144122,
-       5053234,
-       4802900,
-       3098522,
-       35438643,
-       1449683,
-       872086,
-       786209,
-       559053,
-       6931845,
-       277599,
-       346861,
-       665539,
-       352782,
-       4577901,
-       320561,
-       196954
+       -529272,
+       -2922336,
+       -427787,
+       -2075703,
+       -678412,
+       -77151,
+       -9015697,
+       -1137631,
+       -962083,
+       -620158,
+       -923185,
+       -5526711,
+       -3482671,
+       -3299887,
+       -5045693,
+       -2221064,
+       -17047464,
+       -25496880,
+       -7539228,
+       -8735022,
+       -2362000,
+       -21210622,
+       -12438730,
+       -15881351,
+       4468305,
+       -9441363,
+       -45224627,
+       -9345040,
+       -20380995,
+       -400319,
+       9073813,
+       -4348845,
+       -45232646,
+       39341565,
+       42172739,
+       50068317,
+       259377238,
+       17691219,
+       19721709,
+       36577863,
+       35275652,
+       146938017,
+       21795154,
+       29689580,
+       30316328,
+       14289386,
+       102754606,
+       34065202,
+       16264847,
+       70874749,
+       20725594,
+       37641247,
+       11104073,
+       9067177,
+       8359222,
+       5069106,
+       56199286,
+       2218114,
+       1290459,
+       1072924,
+       785889,
+       8948270,
+       371652,
+       443273,
+       801928,
+       432949,
+       5106252,
+       321877,
+       226015,
+       266157
       ],
       "later": [
-       -2643752,
-       -2180169,
-       -96463191,
-       -3770625,
-       -22071674,
-       -4443600,
-       -5291222,
-       -555429499,
-       -4683607,
-       -7058114,
-       -2053579,
-       -8979504,
-       -112467303,
-       -1975642,
-       16738362,
-       15561734,
-       15426882,
-       -390212690,
-       -3781044,
-       -30045341,
-       -11443790,
-       -29893322,
-       -67869598,
-       -22364832,
-       -16353497,
-       -38118563,
-       -13248549,
-       -541902984,
-       -6799610,
-       18731905,
-       8190725,
-       37642129,
-       -126394977,
-       24994264,
-       -9096042,
-       13267046,
-       -14870583,
-       352130754,
-       37407813,
-       63293625,
-       7886045,
-       16955328,
-       257791506,
-       48466600,
-       63452711,
-       90346930,
-       102202114,
-       326138319,
-       15994289,
-       92209889,
-       17809881,
-       19340667,
-       379181351,
-       11413634,
-       49811586,
-       13391709,
-       14769421,
-       289606677,
-       7433708,
-       7221608,
-       10447454,
-       4976720,
-       111876625,
-       7242170,
-       12027261,
-       12817876,
-       3383052,
-       159304891,
-       13060545,
-       5879329
+       -1694603,
+       -88135969,
+       -3178123,
+       -19016197,
+       -3352657,
+       -3906495,
+       -514417382,
+       -3970096,
+       -5752634,
+       -1174133,
+       -7220484,
+       -99283272,
+       -1267737,
+       16317526,
+       14835480,
+       15829179,
+       -345278962,
+       -2378269,
+       -24815656,
+       -8206533,
+       -25550388,
+       -61874999,
+       -20435425,
+       -13845053,
+       -34779471,
+       -12284290,
+       -519898098,
+       -6452800,
+       17835566,
+       7411518,
+       35890971,
+       -123411298,
+       25052041,
+       -8095784,
+       13927090,
+       -15553206,
+       370889586,
+       39980987,
+       68158979,
+       10338048,
+       20527785,
+       283956279,
+       54039749,
+       70942175,
+       132934237,
+       133694317,
+       398734825,
+       19541921,
+       106303597,
+       22083617,
+       25810462,
+       428329602,
+       14967706,
+       67894573,
+       17400774,
+       18496096,
+       373214347,
+       9693141,
+       8792032,
+       12963578,
+       6175766,
+       143324503,
+       9168247,
+       14332432,
+       15272577,
+       4297135,
+       185306299,
+       17008474,
+       7165824,
+       3992218
       ]
      },
      "sets": {
       "0": {
        "regime": "positive",
-       "net": 282427572,
-       "flip": 27962.45783,
+       "net": 1371092071,
+       "flip": 27984.88528,
        "call_wall": 28241.97027,
        "put_wall": 28034.30873
       },
       "wk": {
        "regime": "positive",
-       "net": 183818911,
-       "flip": 27947.5062,
+       "net": 837589729,
+       "flip": 28039.70793,
        "call_wall": 28241.97027,
        "put_wall": 28034.30873
       },
       "later": {
-       "regime": "negative",
-       "net": -494998015,
-       "flip": 28148.10725,
+       "regime": "positive",
+       "net": 525048456,
+       "flip": 28145.19999,
        "call_wall": 28241.97027,
        "put_wall": 27826.64718
       },
       "0+wk": {
        "regime": "positive",
-       "net": 466246483,
-       "flip": 27957.88928,
+       "net": 2208681800,
+       "flip": 28003.1595,
        "call_wall": 28241.97027,
        "put_wall": 28034.30873
       },
       "0+later": {
-       "regime": "negative",
-       "net": -212570443,
-       "flip": 28038.87728,
+       "regime": "positive",
+       "net": 1896140528,
+       "flip": 28050.92165,
        "call_wall": 28241.97027,
        "put_wall": 27826.64718
       },
       "wk+later": {
-       "regime": "negative",
-       "net": -311179104,
-       "flip": 28068.36522,
+       "regime": "positive",
+       "net": 1362638185,
+       "flip": 28100.3451,
        "call_wall": 28241.97027,
        "put_wall": 27826.64718
       }
      }
     },
-    "regime": "negative",
-    "net": -28751532,
-    "flip": 28020.60307,
+    "regime": "positive",
+    "net": 2733730257,
+    "flip": 28048.42971,
     "call_wall": 28241.97027,
     "put_wall": 27826.64718
    }
   },
   "gamma_gold": {
-   "at": "2026-12-30T12:31:16.514831+00:00",
+   "at": "2026-12-30T13:01:55.301027+00:00",
    "v": {
     "ok": true,
     "source": "خيارات صندوق GLD من CBOE (متأخرة نحو 15 دقيقة)، محوّلة إلى سعر الأصل",
     "note": "",
-    "at": "2026-12-30T12:30:20+00:00",
-    "fetched": "2026-12-30T12:31:16.514831+00:00",
+    "at": "2026-12-30T13:01:21+00:00",
+    "fetched": "2026-12-30T13:01:55.301027+00:00",
     "ratio": 10.962529214051658,
-    "spot": 3547.03595,
+    "spot": 3542.75289,
     "strikes": [
      {
+      "k": 3277.79624,
+      "net": -133002
+     },
+     {
       "k": 3288.75876,
-      "net": -28173478
+      "net": -29185749
      },
      {
       "k": 3299.72129,
-      "net": -328720
+      "net": -362286
      },
      {
       "k": 3310.68382,
-      "net": -3468415
+      "net": -3737109
      },
      {
       "k": 3321.64635,
-      "net": -4047074
+      "net": -4338308
      },
      {
       "k": 3332.60888,
-      "net": -1251215
+      "net": -1378368
      },
      {
       "k": 3343.57141,
-      "net": -10898121
+      "net": -11462814
      },
      {
       "k": 3354.53394,
-      "net": -2033436
+      "net": -2273801
      },
      {
       "k": 3365.49647,
-      "net": -1157862
+      "net": -1259444
      },
      {
       "k": 3376.459,
-      "net": -1057673
+      "net": -1168833
      },
      {
       "k": 3387.42153,
-      "net": -1821708
+      "net": -1993551
      },
      {
       "k": 3398.38406,
-      "net": -46715125
+      "net": -48753650
      },
      {
       "k": 3409.34659,
-      "net": -2075197
+      "net": -2250000
      },
      {
       "k": 3420.30911,
-      "net": -11308489
+      "net": -12015878
      },
      {
       "k": 3431.27164,
-      "net": -5914145
+      "net": -6450700
      },
      {
       "k": 3442.23417,
-      "net": -5453306
+      "net": -5903819
      },
      {
       "k": 3453.1967,
-      "net": -25858884
+      "net": -27615663
      },
      {
       "k": 3464.15923,
-      "net": -10223146
+      "net": -11639304
      },
      {
       "k": 3475.12176,
-      "net": -13387832
+      "net": -14737114
      },
      {
       "k": 3486.08429,
-      "net": -5368642
+      "net": -6184111
      },
      {
       "k": 3497.04682,
-      "net": -12538159
+      "net": -14619579
      },
      {
       "k": 3508.00935,
-      "net": -115713892
+      "net": -125825636
      },
      {
       "k": 3518.97188,
-      "net": -10033739
+      "net": -12078489
      },
      {
       "k": 3529.93441,
-      "net": -14286133
+      "net": -17167521
      },
      {
       "k": 3540.89694,
-      "net": -18517401
+      "net": -22754432
      },
      {
       "k": 3551.85947,
-      "net": -11189853
+      "net": -13746861
      },
      {
       "k": 3562.82199,
-      "net": -88559163
+      "net": -93676312
      },
      {
       "k": 3573.78452,
-      "net": -12872218
+      "net": -12647448
      },
      {
       "k": 3584.74705,
-      "net": -4814052
+      "net": -4803728
      },
      {
       "k": 3595.70958,
-      "net": -1085803
+      "net": -1469145
      },
      {
       "k": 3606.67211,
-      "net": 4712930
+      "net": 3654738
      },
      {
       "k": 3617.63464,
-      "net": -185654638
+      "net": -186237901
      },
      {
       "k": 3628.59717,
-      "net": 532878
+      "net": 751225
      },
      {
       "k": 3639.5597,
-      "net": 3072903
+      "net": 2050564
      },
      {
       "k": 3650.52223,
-      "net": 2310364
+      "net": 1571547
      },
      {
       "k": 3661.48476,
-      "net": 2064738
+      "net": 1016311
      },
      {
       "k": 3672.44729,
-      "net": -140005027
+      "net": -134732685
      },
      {
       "k": 3683.40982,
-      "net": 2900351
+      "net": 2514574
      },
      {
       "k": 3694.37235,
-      "net": 3208562
+      "net": 2847523
      },
      {
       "k": 3705.33487,
-      "net": 867680
+      "net": 450756
      },
      {
       "k": 3716.2974,
-      "net": 6903445
+      "net": 5983307
      },
      {
       "k": 3727.25993,
-      "net": -11172684
+      "net": -11922478
      },
      {
       "k": 3738.22246,
-      "net": -535191
+      "net": -620782
      },
      {
       "k": 3749.18499,
-      "net": 1838909
+      "net": 1308477
      },
      {
       "k": 3760.14752,
-      "net": 724274
+      "net": 570181
      },
      {
       "k": 3771.11005,
-      "net": 888408
+      "net": 604792
      },
      {
       "k": 3782.07258,
-      "net": 5761066
+      "net": 5521386
      },
      {
       "k": 3793.03511,
-      "net": 5452761
+      "net": 4972396
      },
      {
       "k": 3803.99764,
-      "net": 1331482
+      "net": 1181146
      }
     ],
     "exp": {
@@ -3578,204 +3594,207 @@
      },
      "net": {
       "0": [
-       -9590,
-       -5025,
-       -6648,
-       -7915,
-       -10385,
-       -21776,
-       -74038,
-       -24121,
-       -33711,
-       -46818,
-       -171924,
-       -66426,
-       -112417,
-       -320899,
-       -279169,
-       -579308,
-       -521121,
-       -938032,
-       -1056710,
-       -1542047,
-       -13694315,
-       -4019090,
-       -3209211,
-       -7108021,
-       -6216430,
-       -2766524,
-       -7066647,
-       -17148,
-       1184726,
-       1267338,
-       5077569,
-       -178310,
-       920967,
-       330593,
-       298401,
-       177797,
-       198997,
-       235722,
-       119159,
-       111391,
-       820171,
-       104953,
-       41112,
-       33606,
-       54774,
-       21095,
-       21483,
-       14447
+       -43279,
+       -38266,
+       -22559,
+       -26527,
+       -30266,
+       -33671,
+       -65170,
+       -193169,
+       -57149,
+       -73984,
+       -91613,
+       -302662,
+       -104553,
+       -165368,
+       -443278,
+       -368730,
+       -754933,
+       -673126,
+       -1206263,
+       -1354023,
+       -1980810,
+       -17781326,
+       -5382233,
+       -4467488,
+       -10017940,
+       -8253923,
+       -3153100,
+       -6566961,
+       18454,
+       743998,
+       671790,
+       2363128,
+       -62663,
+       415853,
+       146068,
+       134496,
+       74203,
+       80647,
+       90444,
+       42454,
+       38099,
+       245232,
+       29316,
+       9765,
+       7436,
+       10245,
+       4856,
+       3572,
+       2882
       ],
       "wk": [
-       -292402,
-       -54460,
-       -139166,
-       -34171,
-       -25566,
-       -945046,
-       -56952,
-       -43216,
-       -15787,
-       -277013,
-       -1628470,
-       -663071,
-       -1842814,
-       -2121711,
-       -336624,
-       -5718310,
-       -6724182,
-       -4308540,
-       -2130128,
-       -7460286,
-       -21415606,
-       -2548097,
-       -7799380,
-       -6158285,
-       -3172768,
-       -37145346,
-       -3340169,
-       -1975583,
-       -1125450,
-       3484046,
-       1510870,
-       -450203,
-       2022359,
-       1979666,
-       1650989,
-       813219,
-       371413,
-       195709,
-       1134045,
-       198651,
-       1832617,
-       207372,
-       780493,
-       446005,
-       887110,
-       1014101,
-       798123,
-       386614
+       null,
+       -252804,
+       -48292,
+       -132219,
+       -34089,
+       -25441,
+       -970494,
+       -61076,
+       -46705,
+       -17107,
+       -300031,
+       -1777437,
+       -725074,
+       -2026523,
+       -2363984,
+       -378610,
+       -6537175,
+       -7772191,
+       -5050119,
+       -2516965,
+       -8860950,
+       -25466342,
+       -3035063,
+       -9229106,
+       -7205080,
+       -3635438,
+       -41367683,
+       -3590905,
+       -2012277,
+       -1089836,
+       3042468,
+       1325574,
+       -297367,
+       1566378,
+       1507380,
+       1227590,
+       870222,
+       319226,
+       139185,
+       807048,
+       142339,
+       1328112,
+       151216,
+       566255,
+       336689,
+       663727,
+       758557,
+       597127,
+       293837
       ],
       "later": [
-       -27871486,
-       -269234,
-       -3322602,
-       -4004988,
-       -1215264,
-       -9931299,
-       -1902446,
-       -1090525,
-       -1008175,
-       -1497878,
-       -44914732,
-       -1345699,
-       -9353258,
-       -3471535,
-       -4837513,
-       -19561265,
-       -2977843,
-       -8141259,
-       -2181804,
-       -3535826,
-       -80603971,
-       -3466552,
-       -3277543,
-       -5251095,
-       -1800655,
-       -48647293,
-       -2465401,
-       -2821320,
-       -1145080,
-       -38453,
-       -192243077,
-       1161390,
-       129576,
-       105,
-       115349,
-       -140996043,
-       2329942,
-       2777130,
-       -385525,
-       6593402,
-       -13825472,
-       -847516,
-       1017304,
-       244663,
-       -53476,
-       4725870,
-       4633156,
-       930421
+       -89723,
+       -28894679,
+       -291435,
+       -3578362,
+       -4273953,
+       -1319255,
+       -10427150,
+       -2019557,
+       -1155590,
+       -1077742,
+       -1601907,
+       -46673551,
+       -1420373,
+       -9823987,
+       -3643438,
+       -5156479,
+       -20323555,
+       -3193987,
+       -8480732,
+       -2313122,
+       -3777819,
+       -82577968,
+       -3661192,
+       -3470927,
+       -5531413,
+       -1857500,
+       -49155529,
+       -2489582,
+       -2809905,
+       -1123308,
+       -59519,
+       -189926603,
+       1111256,
+       68334,
+       -81901,
+       -345775,
+       -135677111,
+       2114700,
+       2617895,
+       -398746,
+       5802869,
+       -13495822,
+       -801314,
+       732458,
+       226057,
+       -69180,
+       4757973,
+       4371697,
+       884426
       ]
      },
      "sets": {
       "0": {
        "regime": "negative",
-       "net": -38837195,
-       "flip": 3586.28181,
+       "net": -58578546,
+       "flip": 3575.75778,
        "call_wall": 3562.82199,
        "put_wall": 3508.00935
       },
       "wk": {
        "regime": "negative",
-       "net": -97292231,
-       "flip": 3614.45551,
+       "net": -119089056,
+       "flip": 3600.20422,
        "call_wall": 3617.63464,
        "put_wall": 3508.00935
       },
       "later": {
        "regime": "negative",
-       "net": -472317443,
-       "flip": 3806.73827,
+       "net": -480737584,
+       "flip": 3850.14989,
        "call_wall": 3617.63464,
        "put_wall": 3508.00935
       },
       "0+wk": {
        "regime": "negative",
-       "net": -136129426,
-       "flip": 3601.19085,
+       "net": -177667603,
+       "flip": 3590.44757,
        "call_wall": 3617.63464,
        "put_wall": 3508.00935
       },
       "0+later": {
        "regime": "negative",
-       "net": -511154638,
-       "flip": 3790.29448,
+       "net": -539316130,
+       "flip": 3834.91197,
        "call_wall": 3617.63464,
        "put_wall": 3508.00935
       },
       "wk+later": {
        "regime": "negative",
-       "net": -569609674,
-       "flip": 3735.70108,
+       "net": -599826640,
+       "flip": 3765.84804,
        "call_wall": 3617.63464,
        "put_wall": 3508.00935
       }
      }
     },
     "regime": "negative",
-    "net": -608446869,
-    "flip": 3717.83216,
+    "net": -658405186,
+    "flip": 3750.06199,
     "call_wall": 3617.63464,
     "put_wall": 3508.00935
    }
@@ -4255,127 +4274,127 @@
    }
   },
   "gamma_btc": {
-   "at": "2026-12-30T12:31:16.514831+00:00",
+   "at": "2026-12-30T13:01:55.301027+00:00",
    "v": {
     "ok": true,
     "source": "خيارات Deribit",
     "note": "افتراض اتجاه مراكز صناع السوق أضعف في البيتكوين منه في المؤشرات.",
-    "at": "2026-12-30T12:31:16.514831+00:00",
-    "fetched": "2026-12-30T12:31:16.514831+00:00",
+    "at": "2026-12-30T13:01:55.301027+00:00",
+    "fetched": "2026-12-30T13:01:55.301027+00:00",
     "ratio": 1.0,
-    "spot": 48610.71,
+    "spot": 48534.32,
     "strikes": [
      {
       "k": 38000.0,
-      "net": -1231733
+      "net": -1236348
      },
      {
       "k": 39000.0,
-      "net": -398798
+      "net": -401548
      },
      {
       "k": 40000.0,
-      "net": -5257635
+      "net": -5285090
      },
      {
       "k": 41000.0,
-      "net": -566761
+      "net": -571599
      },
      {
       "k": 42000.0,
-      "net": -4704784
+      "net": -4747137
      },
      {
       "k": 43000.0,
-      "net": -1197944
+      "net": -1214980
      },
      {
       "k": 44000.0,
-      "net": -3116982
+      "net": -3153495
      },
      {
       "k": 45000.0,
-      "net": -4299842
+      "net": -4324185
      },
      {
       "k": 46000.0,
-      "net": -7277869
+      "net": -7425537
      },
      {
       "k": 46500.0,
-      "net": -504
+      "net": -516
      },
      {
       "k": 47000.0,
-      "net": -2627230
+      "net": -2707953
      },
      {
       "k": 47500.0,
-      "net": -393248
+      "net": -400719
      },
      {
       "k": 48000.0,
-      "net": -2247784
+      "net": -2234641
      },
      {
       "k": 48500.0,
-      "net": 878227
+      "net": 885116
      },
      {
       "k": 49000.0,
-      "net": 1434927
+      "net": 1444542
      },
      {
       "k": 49500.0,
-      "net": 1700253
+      "net": 1815162
      },
      {
       "k": 50000.0,
-      "net": 4734045
+      "net": 4536524
      },
      {
       "k": 50500.0,
-      "net": 91271
+      "net": 87008
      },
      {
       "k": 51000.0,
-      "net": 3162343
+      "net": 3048536
      },
      {
       "k": 51500.0,
-      "net": 11069
+      "net": 10656
      },
      {
       "k": 52000.0,
-      "net": 7099093
+      "net": 6992805
      },
      {
       "k": 53000.0,
-      "net": 1971709
+      "net": 1907379
      },
      {
       "k": 54000.0,
-      "net": 1829640
+      "net": 1797422
      },
      {
       "k": 55000.0,
-      "net": 1921977
+      "net": 1909737
      },
      {
       "k": 56000.0,
-      "net": 2159535
+      "net": 2135820
      },
      {
       "k": 57000.0,
-      "net": 798932
+      "net": 790824
      },
      {
       "k": 58000.0,
-      "net": 681185
+      "net": 679657
      },
      {
       "k": 59000.0,
-      "net": 227824
+      "net": 225676
      }
     ],
     "exp": {
@@ -4409,151 +4428,151 @@
        null,
        null,
        null,
-       -24761,
-       -49946,
-       -57491,
-       -45005,
+       -25413,
+       -51563,
+       -61011,
+       -46584,
        null,
-       -387804,
-       -101899,
-       -279662,
-       257090,
-       803408,
-       1328120,
-       823468,
-       91271,
-       88747,
-       11069,
-       52625,
-       51432,
-       9575,
-       12189,
+       -406128,
+       -105148,
+       -279902,
+       267217,
+       819720,
+       1452352,
+       742863,
+       87008,
+       82388,
+       10656,
+       51874,
+       49533,
+       9453,
+       11672,
        null,
        null,
        null,
        null
       ],
       "wk": [
-       -27662,
-       -17261,
-       -100945,
-       -43814,
-       -269355,
-       -151210,
-       -516118,
-       -663704,
-       -3492901,
+       -28074,
+       -17569,
+       -102462,
+       -45929,
+       -287605,
+       -158114,
+       -533000,
+       -674403,
+       -3618211,
        null,
-       -2542540,
-       -278743,
-       44643,
-       678470,
-       414496,
-       189245,
-       2938692,
+       -2607683,
+       -282840,
+       56824,
+       674738,
+       408514,
+       184199,
+       2845426,
        null,
-       2642780,
+       2540673,
        null,
-       1249493,
-       969269,
-       430725,
-       343708,
+       1196791,
+       919484,
+       411499,
+       353736,
        null,
        null,
        null,
        null
       ],
       "later": [
-       -1204071,
-       -381537,
-       -5156690,
-       -522947,
-       -4435429,
-       -1021973,
-       -2550918,
-       -3578647,
-       -3739964,
-       -504,
-       303113,
-       -12605,
-       -2012765,
-       -57333,
-       217022,
-       182888,
-       971885,
+       -1208274,
+       -383979,
+       -5182627,
+       -525671,
+       -4459531,
+       -1031453,
+       -2568933,
+       -3588771,
+       -3760742,
+       -516,
+       305859,
+       -12732,
+       -2011563,
+       -56839,
+       216307,
+       178611,
+       948235,
        null,
-       430815,
+       425475,
        null,
-       5796975,
-       951008,
-       1389340,
-       1566080,
-       2159535,
-       798932,
-       681185,
-       227824
+       5744139,
+       938361,
+       1376470,
+       1544328,
+       2135820,
+       790824,
+       679657,
+       225676
       ]
      },
      "sets": {
       "0": {
        "regime": "positive",
-       "net": 2582426,
+       "net": 2608987,
        "flip": null,
        "call_wall": 49500.0,
        "put_wall": 47000.0
       },
       "wk": {
        "regime": "positive",
-       "net": 1711287,
+       "net": 1146978,
        "flip": null,
        "call_wall": 50000.0,
        "put_wall": 46000.0
       },
       "later": {
        "regime": "positive",
-       "net": 8764520,
-       "flip": 49837.34,
+       "net": 8271536,
+       "flip": 49840.35,
        "call_wall": 50000.0,
        "put_wall": 45000.0
       },
       "0+wk": {
        "regime": "positive",
-       "net": 4293713,
-       "flip": 48185.36,
+       "net": 3755965,
+       "flip": 48157.83,
        "call_wall": 50000.0,
        "put_wall": 46000.0
       },
       "0+later": {
        "regime": "positive",
-       "net": 11346946,
-       "flip": 49041.67,
+       "net": 10880524,
+       "flip": 49009.86,
        "call_wall": 50000.0,
        "put_wall": 48000.0
       },
       "wk+later": {
        "regime": "positive",
-       "net": 10475807,
-       "flip": 48897.52,
+       "net": 9418514,
+       "flip": 48892.65,
        "call_wall": 50000.0,
        "put_wall": 46000.0
       }
      }
     },
     "regime": "positive",
-    "net": 13058233,
-    "flip": 48677.29,
+    "net": 12027501,
+    "flip": 48660.24,
     "call_wall": 50000.0,
     "put_wall": 46000.0
    }
   },
   "gamma_eurusd": {
-   "at": "2026-12-30T12:31:16.514831+00:00",
+   "at": "2026-12-30T13:01:55.301027+00:00",
    "v": {
     "ok": true,
     "source": "خيارات صندوق FXE من CBOE (متأخرة نحو 15 دقيقة)، محوّلة إلى سعر الأصل",
     "note": "سيولة خيارات هذا الصندوق ضعيفة؛ المستويات استرشادية.",
     "at": "2026-11-23T11:11:18+00:00",
-    "fetched": "2026-12-30T12:31:16.514831+00:00",
+    "fetched": "2026-12-30T13:01:55.301027+00:00",
     "ratio": 0.010835118418548591,
     "spot": 1.09662,
     "strikes": [
@@ -4763,7 +4782,7 @@
    {
     "d": "2026-12-30",
     "k": "neutral",
-    "s": 0.12
+    "s": 0.11
    }
   ],
   "btc": [
@@ -4829,7 +4848,7 @@
    {
     "d": "2026-12-30",
     "k": "neutral",
-    "s": 0.07
+    "s": 0.08
    }
   ],
   "eurgbp": [
@@ -4858,7 +4877,7 @@
    {
     "d": "2026-12-30",
     "k": "neutral",
-    "s": -0.23
+    "s": -0.24
    }
   ]
  },
@@ -5505,6 +5524,13 @@
      "call_wall": 679.9999999191141,
      "put_wall": 669.999999973416,
      "flip": 674.6700001158781
+    },
+    {
+     "t": "2026-12-30T13:01:22+00:00",
+     "s": 678.8800000715879,
+     "call_wall": 679.9999999191141,
+     "put_wall": 669.999999973416,
+     "flip": 675.3399999429741
     }
    ]
   },
@@ -6003,6 +6029,13 @@
      "call_wall": 329.9999999418887,
      "put_wall": 320.0000001371462,
      "flip": 339.1400002140492
+    },
+    {
+     "t": "2026-12-30T13:01:21+00:00",
+     "s": 323.169299787036,
+     "call_wall": 329.9999999418887,
+     "put_wall": 320.0000001371462,
+     "flip": 342.07999967682724
     }
    ]
   },
@@ -7006,6 +7039,13 @@
      "call_wall": 50000.0,
      "put_wall": 46000.0,
      "flip": 48677.29
+    },
+    {
+     "t": "2026-12-30T13:01:55.301027+00:00",
+     "s": 48534.32,
+     "call_wall": 50000.0,
+     "put_wall": 46000.0,
+     "flip": 48660.24
     }
    ]
   }
