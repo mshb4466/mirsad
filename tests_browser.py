@@ -558,6 +558,11 @@ def main(shots):
         q4.wait_for_timeout(100); q4.screenshot(path=os.path.join(shots, "watch_icons_2d.png")); q4.evaluate("document.getElementById('icdemo').remove()")
         # جاما: لا بيانات
         q4.evaluate("showTab('gamma')"); q4.wait_for_timeout(1200)
+        check(q4.evaluate("document.getElementById('gOff').hidden && !document.querySelector('#tab-gamma #gChg, #tab-gamma #gMap, #tab-gamma #gChart')"), "جاما: التنبيه والخريطة وجدول Strike خارج التبويب")
+        check(q4.evaluate("[...document.getElementById('tab-gamma').children].map(e=>e.id).filter(Boolean).join()") == "gLevels,gCmp,gLine,gLine2,gTime,gCtl,gFresh,gEsNote,gSpy,gammaHead", "جاما: المستويات أولاً ثم المنحنى ثم تغيّر اليوم، والعنوان آخراً")
+        kd = q4.evaluate("[[5,7450,7400],[-5,7300,7400],[5,7300,7400],[-5,7401,7400],[5,7450,null]].map(a=>{const x=gKind_(a[0],a[1],a[2],v=>v.toFixed(1)); return x&&x.className.split(' ')[1]})")
+        check(kd == ["calm", "wide", "mx", "mx", None], f"نوع الحركة: القاعدة {kd}")
+        q4.evaluate("document.getElementById('gOff').hidden=false")      # حساب هذه البطاقات يبقى مفحوصاً
         gt = q4.locator("#tab-gamma").inner_text()
         check(q4.get_attribute("#gFresh", "data-s") == "none" and "لا توجد بيانات جاما اليوم" in gt and not q4.locator("#gLevels").is_visible() and not q4.locator("#gChart").is_visible(), "جاما بلا ملف: «لا توجد بيانات» ولا أرقام")
         check("SPY Gamma Data Unavailable" in gt and not q4.locator("#gCtl").is_visible(), "SPY: «SPY Gamma Data Unavailable» وبلا أزرار أصل عند غياب البيانات")
@@ -803,7 +808,7 @@ def main(shots):
         q4.set_viewport_size({"width": 1366, "height": 768}); q4.wait_for_timeout(300)
         _dk = q4.evaluate("(() => { const m = document.getElementById('gMap'), l = m.querySelector('.mplv'); const r = m.querySelector('.mpwrap').getBoundingClientRect(), r2 = l.getBoundingClientRect(); return { two: getComputedStyle(m).display === 'grid', lvVis: r2.width > 100, side: Math.abs(r.top - m.querySelector('.mpseg').getBoundingClientRect().top) < 200, rows: l.querySelectorAll('tr').length, now: !!l.querySelector('tr.now'), top: [document.getElementById('gFresh').getBoundingClientRect().top, document.getElementById('gLevels').getBoundingClientRect().top], sw: document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1 }; })()")
         check(_dk["two"] and _dk["lvVis"] and _dk["rows"] >= 5 and _dk["now"], f"الحاسوب: الخريطة بعمودين مع جدول المستويات ({_dk['rows']} صفوف)")
-        check(abs(_dk["top"][0] - _dk["top"][1]) < 30 and _dk["sw"], f"الحاسوب: بطاقات الحالة صف واحد وبلا تمرير أفقي {_dk['top']}")
+        check(q4.evaluate("document.getElementById('gLevels').getBoundingClientRect().top < document.getElementById('gLine').getBoundingClientRect().top && document.getElementById('gLine').getBoundingClientRect().top < document.getElementById('gFresh').getBoundingClientRect().top && document.documentElement.scrollWidth <= innerWidth + 1"), "الحاسوب: المستويات ثم المنحنى ثم وقت البيانات، بلا تمرير أفقي")
         q4.screenshot(path=os.path.join(shots, "gamma_desktop_1366.png"), full_page=True)
         q4.set_viewport_size({"width": 390, "height": 900}); q4.wait_for_timeout(200)
         check(q4.evaluate("getComputedStyle(document.querySelector('#gMap .mplv')).display") == "none", "الموبايل: جدول المستويات الجانبي مخفي والتخطيط كما كان")

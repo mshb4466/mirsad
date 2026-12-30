@@ -632,14 +632,11 @@
   @media (min-width: 1100px) {
     #tab-gamma { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 14px; align-items: start; } #tab-gamma[hidden] { display: none; }
     #tab-gamma > * { grid-column: 1 / -1; }
-    #gammaHead { order: 0; } #gFresh { order: 1; grid-column: span 6; align-self: stretch; } #gLevels { order: 2; grid-column: span 6; align-self: stretch; } #gCmp { order: 2; grid-column: span 6; align-self: stretch; } #gChg { order: 4; grid-column: 1 / -1; } #gCtl { order: 5; } #gMap { order: 6; } #gLine { order: 7; } #gChart { order: 8; } #gLine2 { order: 9; } #gEsNote { order: 10; } #gSpy { order: 11; }
     #gFresh dl { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; } #gFresh dl > div { padding: 6px 8px; } #gFresh dl dd { font-size: 14px; }
-    #gLevels .glv { grid-template-columns: repeat(4, minmax(0, 1fr)); } #gLevels .glv > div { padding: 12px 8px; }
+    :is(#gLevels, #xLevels) .glv { grid-template-columns: repeat(4, minmax(0, 1fr)); } :is(#gLevels, #xLevels) .glv > div { padding: 12px 8px; }
     :is(#gChg, #xChg) table { table-layout: auto; } :is(#gChg, #xChg) td, :is(#gChg, #xChg) th { white-space: nowrap; padding: 6px 12px; } :is(#gChg, #xChg) td.lv { width: 28%; } :is(#gChg, #xChg) td br { display: none; } :is(#gChg, #xChg) td small.rl { display: inline; margin-inline-start: 8px; }
     #gChg .gcb { margin-top: 10px; }
-    #gLine, #gLine2 { grid-column: 1 / span 8; } #gChart { grid-column: 9 / span 4; grid-row: span 2; }
-    #tab-gamma:has(#gChart[hidden]) #gLine, #tab-gamma:has(#gChart[hidden]) #gLine2 { grid-column: 1 / -1; }
-    #tab-gamma:has(#gChart[hidden]):has(#gLine2:not([hidden])) #gLine, #tab-gamma:has(#gChart[hidden]):has(#gLine2:not([hidden])) #gLine2 { grid-column: span 6; }
+    #gLine svg, #gLine2 svg { max-height: 520px; } #gTime svg { max-height: 460px; } #xFresh dl { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     #gChart .gr { padding: 1px 4px; font-size: 12.5px; gap: 5px; } #gChart .gr .k { font-size: 13px; } #gChart .gr .es { width: 62px; font-size: 12.5px; } #gChart .gr .n { width: 52px; font-size: 12px; } #gChart .gbar { height: 8px; } #gChart .src { font-size: 12px; }
     #gCtl:not([hidden]) { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 36px; align-items: start; } #gCtl > :nth-child(1) { grid-area: 1 / 1; } #gCtl > :nth-child(2) { grid-area: 2 / 1; } #gCtl > :nth-child(3) { grid-area: 1 / 2; margin-top: 0 !important; } #gCtl > :nth-child(4) { grid-area: 2 / 2; } #gCtl > :nth-child(5) { grid-area: 3 / 1 / auto / -1; }
     #gMap:not([hidden]) { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 28px; align-items: start; padding: 14px 18px; }
@@ -647,6 +644,8 @@
     #gMap .mpsvg svg { height: clamp(520px, 78vh, 720px); width: auto; aspect-ratio: 390 / 790; max-width: none; }
     #gMap .mplv { display: block; margin-top: 4px; max-height: clamp(460px, 68vh, 640px); overflow: auto; } #gMap table.mplt { width: 100%; border-collapse: collapse; font-size: 15px; color: #e9eef7; } #gMap .mplt td { padding: 4px 6px; border-bottom: 1px solid #22304a; } #gMap .mplt td.bar i { display: block; width: 26px; height: 4px; border-radius: 2px; } #gMap .mplt td.src b { display: inline-block; color: #0b1220; border-radius: 5px; padding: 1px 8px; font-size: 12px; } #gMap .mplt td.es { font-weight: 800; direction: ltr; text-align: end; font-family: var(--font-mono); } #gMap .mplt tr.now td { background: rgba(233,238,247,.13); font-weight: 800; } #gMap .mplt tr.chg td { background: rgba(255,176,46,.12); } #gMap .mplt tr.gone td { color: #8f9db5; font-style: italic; } #gMap .mplt small { color: #ffb02e; font-weight: 700; margin-inline-start: 6px; } #gMap .mplt button { background: transparent; color: #e9eef7; border: 1px solid #22304a; border-radius: 8px; padding: 2px 10px; font: 600 12px var(--font-body); cursor: pointer; }
   }
+  :is(#gLevels, #xLevels, #gCmp) .gold { margin: 0 0 10px; padding: 8px 12px; border-radius: 10px; font-weight: 700; font-size: 14px; background: var(--warn-bg); color: var(--warn); } :is(#gLevels, #xLevels, #gCmp) .gold.stale { background: var(--crit-bg); color: var(--crit); }
+  .gkind { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-top: 10px; padding: 10px 14px; border-radius: 12px; background: var(--card-2); border-inline-start: 5px solid var(--warn); } .gkind.calm { border-color: var(--ok); } .gkind.wide { border-color: var(--crit); } .gkind b { font-size: 17px; } .gkind span { font-weight: 700; font-size: 14.5px; } .gkind small { flex: 1 1 100%; color: var(--muted); font-size: 12.5px; }
   #gMap { padding: 10px 0 8px; background: #0b1220; border-color: #22304a; color: #e9eef7; } #gMap h2, #gMap .src, #gMap .mpleg, #gMap .mpb { color: #8f9db5; border-color: #22304a; } #gMap .mpb.on { color: #fff; border-color: #4f9bff; } #gMap .mpz { color: #9cc8ff; } @media (max-width: 640px) { #gMap { margin-inline: -16px; border-radius: 0; border-inline: 0; } } #gMap h2 { margin: 0 14px 8px; } #gMap .src { margin: 6px 14px 0; }
   .mpseg { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 14px 8px; align-items: center; } .mpb { font: 600 13.5px var(--font-body); min-height: 40px; padding: 4px 14px; border: 1px solid var(--line); border-radius: 999px; background: transparent; color: var(--muted); cursor: pointer; white-space: nowrap; } .mpb.on { background: #1b3a63; border-color: #4f9bff; color: #fff; font-weight: 800; } .mpb:disabled { opacity: .45; cursor: default; }
   .mpz { border: 1px solid #4f9bff; color: #9cc8ff; border-radius: 999px; padding: 6px 12px; font: 700 13px var(--font-body); margin-inline-start: auto; } .mpzc { display: flex; gap: 6px; } .mpc { min-width: 40px; padding: 4px 10px; font-size: 17px; }
@@ -946,23 +945,26 @@ svg.hov .pk-l, svg.hov .pk-c { opacity: .15; }
    <div class="tab" id="tab-xgamma" hidden></div>
    <div class="tab" id="tab-xdetails" hidden></div>
    <div class="tab" id="tab-gamma" hidden>
+    <section class="card" id="gLevels" hidden></section>
+    <section class="card" id="gCmp" hidden></section>
+    <section class="card" id="gLine" hidden></section>
+    <section class="card" id="gLine2" hidden></section>
+    <section class="card" id="gTime" hidden></section>
+    <section class="card" id="gCtl" hidden></section>
+    <section class="card gfresh" id="gFresh" data-s="none" aria-live="polite"></section>
+    <section class="card" id="gEsNote" hidden></section>
+    <section class="card" id="gSpy"><h2>SPY</h2><p class="gspy">SPY Gamma Data Unavailable</p><p class="src">لا يوجد مصدر موثوق لغاما SPY لكل Strike حالياً، ولا تُعرض أرقام بديلة.</p></section>
+    <section class="card"><p class="src">قبل افتتاح السوق قد لا تُحدَّث قيم الغاما حتى بداية الجلسة؛ لذا يُكتب وقت اللقطة وعمرها دائماً. ما يتجاوز عمره ثلاث ساعات يُوسم «قديمة» ولا يُعتمد للتداول.</p></section>
     <section class="card" id="gammaHead">
       <h2>خريطة الغاما (Gamma Exposure)</h2>
       <p class="src">Gamma Exposure لكل Strike مقدَّرة بنموذج GEX من بيانات CBOE المتأخرة نحو 15 دقيقة. سياق للجلسة وليست إشارة دخول، وهي منفصلة عن الانحياز الماكروي.</p>
     </section>
+   </div>
+   <!-- أُزيلت من العرض بطلب صاحب المشروع (30/12/2026): تنبيه التغيّر وخريطة المستويات وجدول Strike. الحساب باقٍ لمن يريد إعادتها -->
+   <div id="gOff" hidden>
     <section class="card" id="gChg" hidden></section>
-    <section class="card" id="gCtl" hidden></section>
-    <section class="card gfresh" id="gFresh" data-s="none" aria-live="polite"></section>
     <section class="card" id="gMap" hidden></section>
-    <section class="card" id="gLevels" hidden></section>
-    <section class="card" id="gLine" hidden></section>
-    <section class="card" id="gLine2" hidden></section>
-    <section class="card" id="gTime" hidden></section>
-    <section class="card" id="gCmp" hidden></section>
     <section class="card" id="gChart" hidden></section>
-    <section class="card" id="gEsNote" hidden></section>
-    <section class="card" id="gSpy"><h2>SPY</h2><p class="gspy">SPY Gamma Data Unavailable</p><p class="src">لا يوجد مصدر موثوق لغاما SPY لكل Strike حالياً، ولا تُعرض أرقام بديلة.</p></section>
-    <section class="card"><p class="src">قبل افتتاح السوق قد لا تُحدَّث قيم الغاما حتى بداية الجلسة؛ لذا يُكتب وقت اللقطة وعمرها دائماً. ما يتجاوز عمره ثلاث ساعات يُوسم «قديمة» ولا يُعتمد للتداول.</p></section>
    </div>
    <div class="tab" id="tab-macro" hidden>
     <section class="card" id="axMacro" hidden></section>
@@ -2213,6 +2215,14 @@ function renderGeo_(d) {
 let GAMMA = null, GSEL = null, GASSET = 'SPX', GBSEL = null;
 const gAge_ = ms => { const m = Math.max(0, Math.round(ms / 60000)); if (m < 1) return 'أقل من دقيقة'; if (m < 60) return m + ' دقيقة'; const h = Math.floor(m / 60); if (h < 48) return h + ' ساعة' + (h < 6 && m % 60 ? ' و' + (m % 60) + ' دقيقة' : ''); return Math.floor(h / 24) + ' يوماً'; };
 const bgdDT_ = iso => { try { const t = new Date(iso).getTime(); return isFinite(t) ? new Date(t + 3 * 3600000).toISOString().substr(0, 16).replace('T', ' ') : '—'; } catch (e) { return '—'; } };
+/* سطر «نوع الحركة»: يصف سعة الحركة لا اتجاهها. القاعدة: إشارة الصافي مع موضع السعر من نقطة التحول، وإن اختلفا فلا ترجيح. القرب = أقل من 0.25% */
+function gKind_(net, spot, flip, f) {
+  const n = Number(net), sp = Number(spot), fl = flip == null ? NaN : Number(flip); if (!isFinite(n) || !n || !isFinite(sp) || !isFinite(fl)) return null;
+  const up = sp >= fl, near = Math.abs(sp - fl) / sp < .0025, k = near ? 'mx' : n > 0 && up ? 'calm' : n < 0 && !up ? 'wide' : 'mx', box = el('div', 'gkind ' + k);
+  box.appendChild(el('b', '', near ? 'السعر عند نقطة التحول: نوع الحركة غير محسوم' : { calm: 'الأقرب: حركة أهدأ', wide: 'الأقرب: حركة قد تتسع', mx: 'إشارة مختلطة: نوع الحركة غير محسوم' }[k]));
+  box.appendChild(el('span', '', (up ? 'السعر فوق نقطة التحول بـ ' : 'السعر تحت نقطة التحول بـ ') + '\u2066' + f(Math.abs(sp - fl)) + '\u2069' + ' (\u2066' + (Math.abs(sp - fl) / sp * 100).toFixed(2) + '%\u2069)'));
+  box.appendChild(el('small', '', 'تقدير لسعة الحركة، وليس لاتجاهها.')); return box;
+}
 function gammaStatus_(g) {
   if (!g || !g.ok) return 'none';
   const t = new Date(g.snapshot_utc).getTime(); if (!isFinite(t)) return 'stale';
@@ -2294,7 +2304,7 @@ function gLine_(box, o) {
     else if (c.change === 'new' && c.nw != null) add('circle', { cx: f1(X(c.nw)), cy: f1(yNew(c.nw)), r: 6, fill: 'none', stroke: '#fff', 'stroke-width': 1.6, class: 'chg-new' });
     else if (c.change === 'gone' && c.old != null) add('circle', { cx: f1(X(c.old)), cy: f1(yOld(c.old)), r: 6, fill: 'none', stroke: '#b07cff', 'stroke-width': 1.4, 'stroke-dasharray': '2 2', class: 'chg-gone' });
   });
-  (o.marks || []).forEach((x, i) => { const n = Number(x[1]); if (x[1] == null || !isFinite(n) || n < k0 || n > k1) return; add('line', { x1: f1(X(n)), x2: f1(X(n)), y1: Tm, y2: base, stroke: x[2], 'stroke-width': 1.2, 'stroke-dasharray': '1 3' }); add('text', { x: f1(X(n)), y: Tm - 8 - (i === 1 ? 10 : 0), 'text-anchor': 'middle', 'font-size': 9, fill: x[2] }, x[0]); });
+  (o.marks || []).forEach((x, i) => { const n = Number(x[1]); if (x[1] == null || !isFinite(n) || n < k0 || n > k1) return; add('line', { x1: f1(X(n)), x2: f1(X(n)), y1: Tm, y2: base, stroke: x[2], 'stroke-width': 1.2, 'stroke-dasharray': '1 3' }); const near = (o.marks || []).filter((y, j) => j !== i && j !== 1 && i !== 1 && y[1] != null && Math.abs(X(Number(y[1])) - X(n)) < 34)[0], an = near ? (Number(near[1]) > n || (Number(near[1]) === n && i < 3) ? 'end' : 'start') : 'middle'; add('text', { x: f1(X(n) + (an === 'end' ? 2 : an === 'start' ? -2 : 0)), y: Tm - 8 - (i === 1 ? 10 : 0), 'text-anchor': an, 'font-size': 9, fill: x[2] }, x[0]); });
   /* القمم: كل قمة محلية حقيقية (أعلى/أدنى من جارَيها) قيمتها ≥ 30% من أكبر قمة، مرتبة بالحجم، بتباعد ≥ 2 Strike وحد أقصى 5 لكل جهة */
   const pick = (ord, n) => { const c = []; for (const i of ord) { if (c.every(j => Math.abs(i - j) >= 2)) c.push(i); if (c.length === n) break; } return c; };
   const amax = Math.max(...v.map(Math.abs), 1e-9), idx = v.map((_, i) => i);
@@ -2364,6 +2374,7 @@ function renderGamma_() {
   lv.innerHTML = ''; show('gLevels', !cmp && !!d);
   if (!cmp && d) {
     lv.appendChild(el('h2', '', 'المستويات الرئيسية' + (main === 'SPY' ? ' — SPY (مكافئ SPX)' : '') + stamp));
+    if (st !== 'fresh') lv.appendChild(el('p', 'gold ' + st, st === 'late' && /خارج ساعات الجلسة/.test(g.reason || '') ? '⚠ خارج الجلسة: الأرقام من آخر إغلاق وليست حية' : TT[st] + (isFinite(t) ? ' · عمرها ' + gAge_(Date.now() - t) : '')));
     lv.appendChild(el('span', 'greg ' + (d.net < 0 ? 'neg' : 'pos'), d.net < 0 ? 'غاما سلبية' : 'غاما إيجابية'));
     lv.appendChild(el('p', 'src', 'الصافي الإجمالي: ' + gB_(d.net) + ' $ (بنموذج تقدير مراكز صناع السوق).'));
     const gr = el('div', 'glv');
@@ -2372,7 +2383,7 @@ function renderGamma_() {
       const v = Number(x[1]); b.appendChild(el('b', '', x[1] == null || !isFinite(v) ? '—' : fk(v)));
       const e2 = el('div', 'es'); if (x[1] != null && isFinite(v)) { e2.appendChild(document.createTextNode(esOk ? 'ES≈' + conv(v) : 'ES: —')); if (esOk) e2.appendChild(el('span', 'tg', 'تقريبي')); } b.appendChild(e2); gr.appendChild(b);
     });
-    lv.appendChild(gr);
+    lv.appendChild(gr); const kd = st === 'stale' ? null : gKind_(d.net, spot, d.flip, v => v.toFixed(1)); if (kd) lv.appendChild(kd);
     if (d.flip == null) lv.appendChild(el('p', 'src', d.all ? 'Gamma Flip غير محدد في هذه اللقطة.' : (d.prof ? 'Gamma Flip غير محدد: منحنى الاستحقاقات المختارة لا يقطع الصفر ضمن ±6% حول السعر.' : 'Gamma Flip للاستحقاقات المختارة يحتاج ملفاً أحدث (منحنى الجاما محفوظ من v0.22 فصاعداً).')));
   }
   /* المخطط الخطي: الأول SPX أو SPY، وفي المقارنة SPX فوق وSPY تحته بنفس المحور */
@@ -2387,7 +2398,7 @@ function renderGamma_() {
   /* جدول المقارنة */
   cm.innerHTML = ''; show('gCmp', cmp && !!dX && !!dY);
   if (cmp && dX && dY) {
-    cm.appendChild(el('h2', '', 'SPX مقابل SPY' + stamp)); cm.appendChild(el('p', 'src', 'SPY محوَّل إلى مكافئ SPX: Strike × (SPX/SPY) = × ' + g.spy.ratio + ' (سعران متزامنان). التوافق = فرق 5 نقاط أو أقل، وهو حدّ دقة Strike السباي (خطوة 1 دولار ≈ 10 نقاط SPX).'));
+    cm.appendChild(el('h2', '', 'SPX مقابل SPY' + stamp)); if (st !== 'fresh') cm.appendChild(el('p', 'gold ' + st, st === 'late' && /خارج ساعات الجلسة/.test(g.reason || '') ? '⚠ خارج الجلسة: الأرقام من آخر إغلاق وليست حية' : TT[st] + (isFinite(t) ? ' · عمرها ' + gAge_(Date.now() - t) : ''))); cm.appendChild(el('p', 'src', 'SPY محوَّل إلى مكافئ SPX: Strike × (SPX/SPY) = × ' + g.spy.ratio + ' (سعران متزامنان). التوافق = فرق 5 نقاط أو أقل، وهو حدّ دقة Strike السباي (خطوة 1 دولار ≈ 10 نقاط SPX).'));
     const tb = el('table', 'gcmpt'), hr = el('tr'); ['المستوى', 'SPX', 'SPY→SPX', 'الفرق', ''].forEach(x => hr.appendChild(el('th', '', x))); tb.appendChild(hr);
     [['Call Wall', dX.cw, dY.cw, 'lv-cw'], ['Put Wall', dX.pw, dY.pw, 'lv-pw'], ['Gamma Flip', dX.flip, dY.flip, 'lv-fl']].forEach(x => {
       const a = Number(x[1]), b = Number(x[2]), has = x[1] != null && x[2] != null && isFinite(a) && isFinite(b), df = has ? b - a : null, r = el('tr');
@@ -3365,16 +3376,6 @@ function axChanges_(g, b) {
     ns.forEach(y => out.push({ n: nm(y), change: 'new', old: null, nw: y.k, r: rk(y) })); os.forEach(x => out.push({ n: nm(x), change: 'gone', old: x.k, nw: null, r: rk(x) })); });
   return out.sort((p, q) => p.r - q.r);
 }
-let XCHGALL = false;
-function axChg_(a, g, b, ch, f) {
-  const c = el('section', 'card'), n = ch.length; c.id = 'xChg';
-  if (!b) { c.appendChild(el('h2', '', 'تنبيه تغيّر المستويات')); c.appendChild(el('p', 'src', AXB[a.asset] ? 'لا مقارنة لهذه العقود اليوم. اختر كل العقود لترى التغيّر.' : 'هذه أول لقطة في اليوم. تظهر المقارنة مع اللقطة التالية.')); return c; }
-  const at = bgdDT_(a.gamma.day.base.at).slice(11); c.appendChild(el('h2', '', n ? '⚠ تغيّرت المستويات: ' + n + ' منذ أول لقطة اليوم (' + at + ' بغداد)' : '✓ لا تغيّر مهم منذ أول لقطة اليوم (' + at + ' بغداد)')); if (!n) return c;
-  const tb = el('table'), hr = el('tr'), dg = v => (v > 0 ? '+' : v < 0 ? '−' : '') + f(Math.abs(v)); ['المستوى', 'كان', 'صار', 'الفرق'].forEach(x => hr.appendChild(el('th', '', x))); tb.appendChild(hr);
-  (XCHGALL ? ch : ch.slice(0, 6)).forEach(x => { const r = el('tr'), d = x.old != null && x.nw != null ? x.nw - x.old : null; r.appendChild(el('td', 'lv', x.n)); r.appendChild(el('td', '', x.old == null ? '—' : f(x.old))); r.appendChild(el('td', '', x.nw == null ? '—' : f(x.nw))); r.appendChild(el('td', d == null ? '' : d > 0 ? 'up' : 'dn', d == null ? (x.nw == null ? 'اختفى' : 'جديد') : dg(d))); tb.appendChild(r); }); c.appendChild(tb);
-  if (n > 6) { const m = el('button', 'gmore', XCHGALL ? 'إظهار الأهم فقط' : 'عرض الكل (' + n + ')'); m.type = 'button'; m.onclick = () => { XCHGALL = !XCHGALL; axGamma_(a); }; c.appendChild(m); }
-  return c;
-}
 function axTime_(a, f) {
   const pts = ((a.gamma.day || {}).pts) || [], c = el('section', 'card'); c.id = 'xTime'; c.appendChild(el('h2', '', 'تغيّر مستويات جاما خلال اليوم'));
   if (pts.length < 2) { c.appendChild(el('p', 'src', 'بانتظار لقطات اليوم: يظهر المخطط حين تتوفر لقطتان على الأقل.')); return c; }
@@ -3392,19 +3393,22 @@ function axTime_(a, f) {
   const tm = el('div', 'tl-times'); tm.appendChild(el('b', '', 'أوقات تغيّر المستويات (بغداد): ')); if (!mv.length) tm.appendChild(el('span', '', 'لا تغيّر حتى الآن')); mv.forEach(x => tm.appendChild(el('span', 'tl-chip', x))); c.appendChild(tm); c.appendChild(el('p', 'src', 'لكل العقود معاً، بسعر التحويل الحالي.')); return c;
 }
 function axGamma_(a) {
-  const t = $('tab-xgamma'), c = el('section', 'card'), X = (a.gamma || {}).ok ? axExp_(a, a.gamma) : { g: a.gamma || {}, tag: '', node: null }, g = X.g; t.innerHTML = '';
-  c.appendChild(el('h2', '', 'خريطة الغاما — ' + a.name));
-  if (!g.ok) { c.appendChild(el('p', 'gempty', g.reason || 'غير متاحة الآن')); t.appendChild(c); return; }
-  t.appendChild(axFresh_(a, g));
-  if (X.node) c.appendChild(X.node);
-  const x = el('div', 'axg'), f = v => (v == null ? null : a.asset.startsWith('eur') ? v.toFixed(4) : v.toLocaleString('en-US', { maximumFractionDigits: v > 1000 ? 0 : 2 }));
-  x.appendChild(axPair_('السعر عند الحساب', f(g.spot), 'n')); x.appendChild(axPair_('نقطة التحول (Flip)', f(g.flip), 'n')); x.appendChild(axPair_('جدار الشراء', f(g.call_wall), 'n up')); x.appendChild(axPair_('جدار البيع', f(g.put_wall), 'n down'));
-  x.appendChild(axPair_('حالة الغاما' + X.tag, g.regime === 'positive' ? 'موجبة' : 'سالبة', g.regime === 'positive' ? 'up' : 'down')); c.appendChild(x);
-  const b = axBase_(a, g), ch = b ? axChanges_(g, b) : []; t.appendChild(axChg_(a, g, b, ch, f));
-  const cv = axCurve_(g, f, b ? { old: b.strikes, chg: ch } : null); c.appendChild(el('h2', 'xh', 'منحنى الجاما وخط الصفر'));
+  const t = $('tab-xgamma'), X = (a.gamma || {}).ok ? axExp_(a, a.gamma) : { g: a.gamma || {}, tag: '', node: null }, g = X.g; t.innerHTML = '';
+  const card = (id, h) => { const c = el('section', 'card'); c.id = id; if (h) c.appendChild(el('h2', '', h)); t.appendChild(c); return c; };
+  if (!g.ok) { card('xLevels', 'المستويات الرئيسية — ' + a.name).appendChild(el('p', 'gempty', g.reason || 'غير متاحة الآن')); return; }
+  const f = v => (v == null ? null : a.asset.startsWith('eur') ? v.toFixed(4) : v.toLocaleString('en-US', { maximumFractionDigits: v > 1000 ? 0 : 2 }));
+  /* 1) المستويات الرئيسية */
+  let c = card('xLevels', 'المستويات الرئيسية — ' + a.name + ' · لقطة ' + bgdDT_(g.at) + ' بغداد' + X.tag); const fr = axFresh_(a, g), st = fr.dataset.s;
+  if (st !== 'fresh') c.appendChild(el('p', 'gold ' + st, fr.querySelector('h2').textContent + ' · عمرها ' + gAge_(Date.now() - new Date(g.at).getTime())));
+  c.appendChild(el('span', 'greg ' + (g.regime === 'positive' ? 'pos' : 'neg'), g.regime === 'positive' ? 'غاما إيجابية' : 'غاما سلبية'));
+  const gr = el('div', 'glv'); [['نقطة التحول (Flip)', g.flip, 'lv-fl'], ['السعر عند الحساب', g.spot, 'lv-sp'], ['جدار الشراء', g.call_wall, 'lv-cw'], ['جدار البيع', g.put_wall, 'lv-pw']].forEach(x => { const b = el('div', 'lvb ' + x[2]); b.appendChild(el('small', '', x[0])); b.appendChild(el('b', '', f(x[1]) || '—')); gr.appendChild(b); }); c.appendChild(gr); const kd = st === 'stale' ? null : gKind_(g.regime === 'positive' ? 1 : -1, g.spot, g.flip, v => a.asset.startsWith('eur') ? v.toFixed(4) : v.toLocaleString('en-US', { maximumFractionDigits: g.spot > 1000 ? 0 : 2 })); if (kd) c.appendChild(kd);
+  /* 2) المنحنى وخط الصفر */
+  const b = axBase_(a, g), ch = b ? axChanges_(g, b) : [], cv = axCurve_(g, f, b ? { old: b.strikes, chg: ch } : null); c = card('xLine', 'منحنى الجاما وخط الصفر');
   if (cv && b) { const tg = el('button', 'goldt', GOLD ? 'إخفاء المنحنى القديم' : 'إظهار المنحنى القديم'); tg.type = 'button'; tg.setAttribute('aria-pressed', String(GOLD)); tg.onclick = () => { GOLD = !GOLD; axGamma_(a); }; c.appendChild(tg); }
   if (cv) { c.appendChild(cv); if (b && GOLD) { c.appendChild(el('p', 'src', 'المتقطع الرمادي = منحنى أول لقطة اليوم')); if (ch.length) c.appendChild(el('p', 'src', 'السهم البرتقالي = مستوى تحرّك من مكانه القديم إلى الجديد، والدائرة = قمة جديدة أو مختفية (متقطعة).')); } c.appendChild(el('p', 'src', 'فوق خط الصفر جاما موجبة، وتحته سالبة. حرّك المؤشر أو إصبعك على المنحنى ليظهر السعر وقيمة الجاما عنده.')); } else c.appendChild(el('p', 'gempty', 'نقاط قليلة لا تكفي لرسم المنحنى'));
-  if (g.note) c.appendChild(el('p', 'src', g.note)); c.appendChild(el('p', 'src', 'تقدير لمراكز صناع السوق، سياق وليس إشارة دخول.')); t.appendChild(c); t.appendChild(axTime_(a, f));
+  /* 3) تغيّر اليوم، 4) العقود، 5) وقت البيانات، 6) الشرح */
+  t.appendChild(axTime_(a, f)); if (X.node) card('xCtl').appendChild(X.node); t.appendChild(fr);
+  c = card('xHead', 'خريطة الغاما — ' + a.name); if (g.note) c.appendChild(el('p', 'src', g.note)); c.appendChild(el('p', 'src', 'تقدير لمراكز صناع السوق، سياق وليس إشارة دخول.'));
 }
 function axDetails_(a) {
   const t = $('tab-xdetails'), b = a.bias || {}; t.innerHTML = '';
