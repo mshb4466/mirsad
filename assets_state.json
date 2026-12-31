@@ -2,7 +2,7 @@
  "sources": {
   "prices": {
    "ok": true,
-   "at": "2026-12-31T01:46:19.733981+00:00",
+   "at": "2026-12-31T02:01:43.259566+00:00",
    "why": ""
   },
   "ez2": {
@@ -47,59 +47,59 @@
   },
   "gamma_nq": {
    "ok": false,
-   "at": "2026-12-31T01:46:19.733981+00:00",
+   "at": "2026-12-31T02:01:43.259566+00:00",
    "why": "ValueError: لا سعر متزامن للتحويل"
   },
   "gamma_gold": {
    "ok": false,
-   "at": "2026-12-31T01:46:19.733981+00:00",
+   "at": "2026-12-31T02:01:43.259566+00:00",
    "why": "ValueError: لا سعر متزامن للتحويل"
   },
   "gamma_oil": {
    "ok": false,
-   "at": "2026-12-31T01:46:19.733981+00:00",
+   "at": "2026-12-31T02:01:43.259566+00:00",
    "why": "ValueError: لا سعر متزامن للتحويل"
   },
   "gamma_btc": {
    "ok": true,
-   "at": "2026-12-31T01:31:21.180225+00:00"
+   "at": "2026-12-31T02:01:43.259566+00:00"
   },
   "gamma_eurusd": {
    "ok": false,
-   "at": "2026-12-31T01:46:19.733981+00:00",
+   "at": "2026-12-31T02:01:43.259566+00:00",
    "why": "بيانات قديمة منذ 2026-11-23"
   },
   "news_nq": {
    "ok": true,
-   "at": "2026-12-31T00:31:24.979326+00:00"
+   "at": "2026-12-31T02:01:43.259566+00:00"
   },
   "news_gold": {
    "ok": true,
-   "at": "2026-12-31T00:31:24.979326+00:00"
+   "at": "2026-12-31T02:01:43.259566+00:00"
   },
   "news_oil": {
    "ok": true,
-   "at": "2026-12-31T00:31:24.979326+00:00"
+   "at": "2026-12-31T02:01:43.259566+00:00"
   },
   "news_btc": {
    "ok": true,
-   "at": "2026-12-31T00:31:24.979326+00:00"
+   "at": "2026-12-31T02:01:43.259566+00:00"
   },
   "news_eurusd": {
    "ok": true,
-   "at": "2026-12-31T00:31:24.979326+00:00"
+   "at": "2026-12-31T02:01:43.259566+00:00"
   },
   "news_eurjpy": {
    "ok": true,
-   "at": "2026-12-31T00:31:24.979326+00:00"
+   "at": "2026-12-31T02:01:43.259566+00:00"
   },
   "news_eurgbp": {
    "ok": true,
-   "at": "2026-12-31T00:31:24.979326+00:00"
+   "at": "2026-12-31T02:01:43.259566+00:00"
   },
   "news_eurnzd": {
    "ok": true,
-   "at": "2026-12-31T00:31:24.979326+00:00"
+   "at": "2026-12-31T02:01:43.259566+00:00"
   },
   "earnings": {
    "ok": true,
@@ -107,7 +107,7 @@
   },
   "hourly": {
    "ok": true,
-   "at": "2026-12-31T01:46:19.733981+00:00"
+   "at": "2026-12-31T02:01:43.259566+00:00"
   }
  },
  "cache": {
@@ -2212,21 +2212,16 @@
    ]
   },
   "news_nq": {
-   "at": "2026-12-31T00:31:24.979326+00:00",
+   "at": "2026-12-31T02:01:43.259566+00:00",
    "v": {
     "data": {
      "main": {
       "label": "ناسداك والتقنية",
       "items": [
        {
-        "t": "2026-12-30T23:37:19+00:00",
-        "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-        "src": "The New York Times"
-       },
-       {
-        "t": "2026-12-30T22:57:00+00:00",
+        "t": "2026-12-30T22:57:02+00:00",
         "title": "I'm Calling It: Nvidia Will Be a Very Different Stock After Jan. 3, 2027 for 1 Reason",
-        "src": "Nasdaq"
+        "src": "Yahoo Finance"
        },
        {
         "t": "2026-12-30T21:18:00+00:00",
@@ -2242,6 +2237,11 @@
         "t": "2026-12-30T20:34:00+00:00",
         "title": "Should You Forget Anthropic and Buy Nvidia Instead?",
         "src": "Nasdaq"
+       },
+       {
+        "t": "2026-12-30T19:42:00+00:00",
+        "title": "Smugglers \"paid off\" Nvidia inspector in scheme to allow $2.5 billion worth of chips to reach China, lawsuit claims",
+        "src": "CBS News"
        }
       ]
      },
@@ -2249,7 +2249,12 @@
       "label": "الفدرالي",
       "items": [
        {
-        "t": "2026-12-31T00:30:34+00:00",
+        "t": "2026-12-31T00:41:13+00:00",
+        "title": "Fed officials signal more interest rate hikes in 2027",
+        "src": "Finance & Commerce"
+       },
+       {
+        "t": "2026-12-31T00:31:51+00:00",
         "title": "Fed officials said progress on taming inflation had ‘stalled’",
         "src": "The Boston Globe"
        },
@@ -2259,24 +2264,19 @@
         "src": "WSJ"
        },
        {
-        "t": "2026-12-30T23:26:35+00:00",
-        "title": "Inside the Fed's December debate: hawks, job market pain, and AI risks",
-        "src": "InvestmentNews"
-       },
-       {
-        "t": "2026-12-30T23:05:00+00:00",
-        "title": "The Fed Hiked Rates Again, and History Says Stocks Often Wobble. Here's What the Smartest Investors Are Doing Right Now.",
-        "src": "Nasdaq"
+        "t": "2026-12-30T23:33:46+00:00",
+        "title": "Data center buildout fuels Fed’s inflation worries, minutes show",
+        "src": "WPDE"
        }
       ]
      }
     },
-    "at": "2026-12-31T00:31:24.979326+00:00",
+    "at": "2026-12-31T02:01:43.259566+00:00",
     "failed": []
    }
   },
   "news_gold": {
-   "at": "2026-12-31T00:31:24.979326+00:00",
+   "at": "2026-12-31T02:01:43.259566+00:00",
    "v": {
     "data": {
      "main": {
@@ -2298,9 +2298,9 @@
         "src": "Reuters"
        },
        {
-        "t": "2026-12-30T19:30:41+00:00",
-        "title": "SPOT GOLD LITTLE CHANGED AFTER US FED MINUTES, LAST DOWN 0.4% AT $3,527.53/OZ",
-        "src": "Moomoo"
+        "t": "2026-12-30T19:22:19+00:00",
+        "title": "Gold price will reach $4,500/oz, copper will hit $14,500/t as structural demand for bullion and electricity increases in 2027 – Deutsche Bank",
+        "src": "Kitco"
        },
        {
         "t": "2026-12-30T19:19:39+00:00",
@@ -2330,26 +2330,31 @@
       ]
      }
     },
-    "at": "2026-12-31T00:31:24.979326+00:00",
+    "at": "2026-12-31T02:01:43.259566+00:00",
     "failed": []
    }
   },
   "news_oil": {
-   "at": "2026-12-31T00:31:24.979326+00:00",
+   "at": "2026-12-31T02:01:43.259566+00:00",
    "v": {
     "data": {
      "main": {
       "label": "النفط",
       "items": [
        {
-        "t": "2026-12-30T21:54:00+00:00",
-        "title": "Crude Prices Crushed as the Dollar Rallies and Supply Concerns Ease",
-        "src": "Nasdaq"
+        "t": "2026-12-31T01:59:07+00:00",
+        "title": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
+        "src": "San Luis Obispo Tribune"
        },
        {
-        "t": "2026-12-30T21:18:00+00:00",
-        "title": "Sugar Prices Fall on Weakness in the Brazilian Real and Crude Oil",
-        "src": "Nasdaq"
+        "t": "2026-12-31T01:31:00+00:00",
+        "title": "Oil Prices Bounce Back on Worries About Fresh U.S. Strikes",
+        "src": "WSJ"
+       },
+       {
+        "t": "2026-12-30T21:24:00+00:00",
+        "title": "Uganda to begin pumping crude oil exports in January, president says",
+        "src": "ABC News - Breaking News, Latest News and Videos"
        },
        {
         "t": "2026-12-30T20:56:00+00:00",
@@ -2360,11 +2365,6 @@
         "t": "2026-12-30T20:41:00+00:00",
         "title": "Oil Slides as US Crude Stockpiles Surge",
         "src": "Rigzone"
-       },
-       {
-        "t": "2026-12-30T19:49:48+00:00",
-        "title": "Oil down 3% as US inventories rise, prices still up sharply for year",
-        "src": "Reuters"
        }
       ]
      },
@@ -2372,9 +2372,9 @@
       "label": "أوبك والإمدادات",
       "items": [
        {
-        "t": "2026-12-31T00:00:49+00:00",
-        "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
-        "src": "Al Jazeera"
+        "t": "2026-12-30T22:17:00+00:00",
+        "title": "Oil prices rise as trouble returns to the Strait of Hormuz",
+        "src": "Yahoo Finance Singapore"
        },
        {
         "t": "2026-12-30T22:03:02+00:00",
@@ -2382,29 +2382,34 @@
         "src": "The Defense Post"
        },
        {
-        "t": "2026-12-30T20:39:41+00:00",
+        "t": "2026-12-30T20:39:45+00:00",
         "title": "Another ‘non-compliant’ oil tanker catches fire in Strait of Hormuz: Iranian navy",
         "src": "Anadolu Ajansı"
        },
        {
-        "t": "2026-12-30T19:17:00+00:00",
-        "title": "Oil prices rise as trouble returns to the Strait of Hormuz",
-        "src": "TheStreet"
+        "t": "2026-12-30T17:26:04+00:00",
+        "title": "Cuba rejects US drone claims; Iran reports Hormuz tanker attacks",
+        "src": "The New Arab"
        }
       ]
      }
     },
-    "at": "2026-12-31T00:31:24.979326+00:00",
+    "at": "2026-12-31T02:01:43.259566+00:00",
     "failed": []
    }
   },
   "news_btc": {
-   "at": "2026-12-31T00:31:24.979326+00:00",
+   "at": "2026-12-31T02:01:43.259566+00:00",
    "v": {
     "data": {
      "main": {
       "label": "البيتكوين",
       "items": [
+       {
+        "t": "2026-12-31T01:36:07+00:00",
+        "title": "Bitcoin Price Prediction 2027: How High Could BTC Rise From $51,000?",
+        "src": "Coinpaper"
+       },
        {
         "t": "2026-12-30T23:06:00+00:00",
         "title": "How Will the Next Decade of Halvings Affect Bitcoin and Litecoin’s Supply?",
@@ -2416,25 +2421,25 @@
         "src": "Bitcoin Magazine"
        },
        {
-        "t": "2026-12-30T22:31:02+00:00",
-        "title": "Crypto's 2027 outlook: Bitcoin's recovery, quantum security and a $600 billion stablecoin market",
-        "src": "The Block"
-       },
-       {
         "t": "2026-12-30T18:37:45+00:00",
         "title": "Bitcoin price struggles below $50K as analyst spots a late 2022 pattern",
         "src": "Crypto News"
        },
        {
-        "t": "2026-12-30T18:05:50+00:00",
-        "title": "Strategy’s CEO Says It Bought Too Much Bitcoin. Now a $6 Billion Debt Cliff Looms.",
-        "src": "Yahoo Finance"
+        "t": "2026-12-30T17:31:59+00:00",
+        "title": "Bitcoin price prediction 2027: Targets by Maple Finance, StanChart, Nexo, CoinShares",
+        "src": "TradingView"
        }
       ]
      },
      "etf": {
       "label": "صناديق البيتكوين",
       "items": [
+       {
+        "t": "2026-12-31T01:33:30+00:00",
+        "title": "Bitcoin Regains 48000 Dollars as ETF Inflows Return on December 31",
+        "src": "bsinews.id"
+       },
        {
         "t": "2026-12-30T18:19:30+00:00",
         "title": "Ethereum’s Quantum Threat Grows as Bitcoin ETF Outflows Reach $1.15 Billion",
@@ -2444,26 +2449,26 @@
         "t": "2026-12-30T16:15:00+00:00",
         "title": "U.S. Spot Bitcoin ETFs Hit Record Outflows After 68,000 BTC Unwind",
         "src": "Briefs Finance"
-       },
-       {
-        "t": "2026-12-30T15:28:18+00:00",
-        "title": "Bitcoin nears $49,000, Ether approaches $1,600; analysts flag volatility amid ETF outflows",
-        "src": "The Economic Times"
        }
       ]
      }
     },
-    "at": "2026-12-31T00:31:24.979326+00:00",
+    "at": "2026-12-31T02:01:43.259566+00:00",
     "failed": []
    }
   },
   "news_eurusd": {
-   "at": "2026-12-31T00:31:24.979326+00:00",
+   "at": "2026-12-31T02:01:43.259566+00:00",
    "v": {
     "data": {
      "main": {
       "label": "اليورو والدولار",
       "items": [
+       {
+        "t": "2026-12-31T00:05:00+00:00",
+        "title": "Dollar Index Hits 106.95 on Fed's Hawkish Minutes…Won-Dollar Exchange Rate Fluctuates in Upper 1,330s",
+        "src": "BigGo Finance"
+       },
        {
         "t": "2026-12-30T20:48:00+00:00",
         "title": "Chart EUR/USD Update: Fresh year lows - studies under pressu",
@@ -2475,14 +2480,9 @@
         "src": "www.stonex.com"
        },
        {
-        "t": "2026-12-30T19:13:34+00:00",
-        "title": "Euro tests 1.0600 as Fed minutes signal more rate hikes ahead",
-        "src": "FXStreet"
-       },
-       {
-        "t": "2026-12-30T15:54:07+00:00",
-        "title": "Dollar Index Approaches 22-Month High Ahead of FED Minutes! Analyst Warns of Correction",
-        "src": "Cryptonews.net"
+        "t": "2026-12-30T19:25:00+00:00",
+        "title": "EUR/USD Choppy Around 1.0600 in Thin Year-End New York Trading",
+        "src": "BigGo Finance"
        }
       ]
      },
@@ -2490,6 +2490,11 @@
       "label": "البنك المركزي الأوروبي",
       "items": [
        {
+        "t": "2026-12-31T00:42:41+00:00",
+        "title": "Euro steadies near 1.0600 as Fed Minutes boost rate hike expectations",
+        "src": "FXStreet"
+       },
+       {
         "t": "2026-12-30T14:16:29+00:00",
         "title": "Euro falls further as markets expect Fed rate hikes to outnumber ECB increases",
         "src": "www.tmgm.com"
@@ -2503,26 +2508,56 @@
         "t": "2026-12-30T12:40:00+00:00",
         "title": "Euro Slides Amid Rising ECB Tightening, French Fiscal Worries Loom",
         "src": "RTTNews"
-       },
-       {
-        "t": "2026-12-30T12:23:23+00:00",
-        "title": "Euro zone yields trade around one-month highs, set for yearly rise",
-        "src": "marketscreener.com"
        }
       ]
      }
     },
-    "at": "2026-12-31T00:31:24.979326+00:00",
+    "at": "2026-12-31T02:01:43.259566+00:00",
     "failed": []
    }
   },
   "news_eurjpy": {
-   "at": "2026-12-31T00:31:24.979326+00:00",
+   "at": "2026-12-31T02:01:43.259566+00:00",
    "v": {
     "data": {
+     "main": {
+      "label": "الين وبنك اليابان",
+      "items": [
+       {
+        "t": "2026-12-31T01:45:11+00:00",
+        "title": "Why is the Japanese Yen rising despite hawkish Fed Minutes?",
+        "src": "FXStreet"
+       },
+       {
+        "t": "2026-12-30T20:26:42+00:00",
+        "title": "Brazilian Real - Japanese Yen (BRL - JPY) Exchange Rate",
+        "src": "Business Insider"
+       },
+       {
+        "t": "2026-12-30T16:24:57+00:00",
+        "title": "BOJ Policymakers Cite Weak Yen as Inflation Risk Supporting Rate Hikes",
+        "src": "TradingView"
+       },
+       {
+        "t": "2026-12-30T13:04:08+00:00",
+        "title": "Japanese Yen trims gains with Fed meeting minutes in focus",
+        "src": "FXStreet"
+       },
+       {
+        "t": "2026-12-30T10:07:58+00:00",
+        "title": "JPY/USD: Yen’s Sudden Spike Puts Traders on Alert for Intervention",
+        "src": "Bloomberg.com"
+       }
+      ]
+     },
      "central": {
       "label": "البنك المركزي الأوروبي",
       "items": [
+       {
+        "t": "2026-12-31T00:42:41+00:00",
+        "title": "Euro steadies near 1.0600 as Fed Minutes boost rate hike expectations",
+        "src": "FXStreet"
+       },
        {
         "t": "2026-12-30T14:16:29+00:00",
         "title": "Euro falls further as markets expect Fed rate hikes to outnumber ECB increases",
@@ -2537,28 +2572,31 @@
         "t": "2026-12-30T12:40:00+00:00",
         "title": "Euro Slides Amid Rising ECB Tightening, French Fiscal Worries Loom",
         "src": "RTTNews"
-       },
-       {
-        "t": "2026-12-30T12:23:23+00:00",
-        "title": "Euro zone yields trade around one-month highs, set for yearly rise",
-        "src": "marketscreener.com"
        }
       ]
      }
     },
-    "at": "2026-12-31T00:31:24.979326+00:00",
-    "failed": [
-     "الين وبنك اليابان"
-    ]
+    "at": "2026-12-31T02:01:43.259566+00:00",
+    "failed": []
    }
   },
   "news_eurgbp": {
-   "at": "2026-12-31T00:31:24.979326+00:00",
+   "at": "2026-12-31T02:01:43.259566+00:00",
    "v": {
     "data": {
      "main": {
       "label": "الباوند وبنك إنكلترا",
       "items": [
+       {
+        "t": "2026-12-31T01:19:06+00:00",
+        "title": "British Pound languishes near March 2025 lows as bears look to extend fall below 1.2700",
+        "src": "FXStreet"
+       },
+       {
+        "t": "2026-12-30T22:18:11+00:00",
+        "title": "GBP/USD, Oil Forecast: Two trades to watch",
+        "src": "Forex.com"
+       },
        {
         "t": "2026-12-30T21:57:53+00:00",
         "title": "Pound Sterling Price News & Forecast: GBP/USD falls, extending its losing streak to four days",
@@ -2573,22 +2611,17 @@
         "t": "2026-12-30T20:37:00+00:00",
         "title": "Chart GBP/USD Update: Fresh year lows - studies under pressu",
         "src": "Continuum Economics"
-       },
-       {
-        "t": "2026-12-30T19:49:05+00:00",
-        "title": "British Pound tests 1.2700 as bears gain momentum after Fed minutes",
-        "src": "FXStreet"
-       },
-       {
-        "t": "2026-12-30T17:47:48+00:00",
-        "title": "Pound Sterling Price News and Forecast: GBP/USD tests 2026 lows as US Dollar hits fresh highs",
-        "src": "FXStreet"
        }
       ]
      },
      "central": {
       "label": "البنك المركزي الأوروبي",
       "items": [
+       {
+        "t": "2026-12-31T00:42:41+00:00",
+        "title": "Euro steadies near 1.0600 as Fed Minutes boost rate hike expectations",
+        "src": "FXStreet"
+       },
        {
         "t": "2026-12-30T14:16:29+00:00",
         "title": "Euro falls further as markets expect Fed rate hikes to outnumber ECB increases",
@@ -2603,21 +2636,16 @@
         "t": "2026-12-30T12:40:00+00:00",
         "title": "Euro Slides Amid Rising ECB Tightening, French Fiscal Worries Loom",
         "src": "RTTNews"
-       },
-       {
-        "t": "2026-12-30T12:23:23+00:00",
-        "title": "Euro zone yields trade around one-month highs, set for yearly rise",
-        "src": "marketscreener.com"
        }
       ]
      }
     },
-    "at": "2026-12-31T00:31:24.979326+00:00",
+    "at": "2026-12-31T02:01:43.259566+00:00",
     "failed": []
    }
   },
   "news_eurnzd": {
-   "at": "2026-12-31T00:31:24.979326+00:00",
+   "at": "2026-12-31T02:01:43.259566+00:00",
    "v": {
     "data": {
      "main": {
@@ -2634,11 +2662,6 @@
         "src": "Business Insider"
        },
        {
-        "t": "2026-12-30T13:37:26+00:00",
-        "title": "RBNZ Hike Triggers New Zealand Dollar Short Squeeze",
-        "src": "Forex.com"
-       },
-       {
         "t": "2026-12-30T10:48:11+00:00",
         "title": "New Zealand Dollar to 'Sweeten' in Early 2027, says HSBC",
         "src": "Pound Sterling Live"
@@ -2647,12 +2670,22 @@
         "t": "2026-12-30T03:00:52+00:00",
         "title": "NZDUSD Price Receives a Positive Boost – Analysis –30-12-2026",
         "src": "Economies.com"
+       },
+       {
+        "t": "2026-12-30T01:55:24+00:00",
+        "title": "New Zealand Dollar bounces off one-week low as bullish USD caps ahead of FOMC Minutes",
+        "src": "FXStreet"
        }
       ]
      },
      "central": {
       "label": "البنك المركزي الأوروبي",
       "items": [
+       {
+        "t": "2026-12-31T00:42:41+00:00",
+        "title": "Euro steadies near 1.0600 as Fed Minutes boost rate hike expectations",
+        "src": "FXStreet"
+       },
        {
         "t": "2026-12-30T14:16:29+00:00",
         "title": "Euro falls further as markets expect Fed rate hikes to outnumber ECB increases",
@@ -2667,16 +2700,11 @@
         "t": "2026-12-30T12:40:00+00:00",
         "title": "Euro Slides Amid Rising ECB Tightening, French Fiscal Worries Loom",
         "src": "RTTNews"
-       },
-       {
-        "t": "2026-12-30T12:23:23+00:00",
-        "title": "Euro zone yields trade around one-month highs, set for yearly rise",
-        "src": "marketscreener.com"
        }
       ]
      }
     },
-    "at": "2026-12-31T00:31:24.979326+00:00",
+    "at": "2026-12-31T02:01:43.259566+00:00",
     "failed": []
    }
   },
@@ -4269,131 +4297,131 @@
    }
   },
   "gamma_btc": {
-   "at": "2026-12-31T01:31:21.180225+00:00",
+   "at": "2026-12-31T02:01:43.259566+00:00",
    "v": {
     "ok": true,
     "source": "خيارات Deribit",
     "note": "افتراض اتجاه مراكز صناع السوق أضعف في البيتكوين منه في المؤشرات.",
-    "at": "2026-12-31T01:31:21.180225+00:00",
-    "fetched": "2026-12-31T01:31:21.180225+00:00",
+    "at": "2026-12-31T02:01:43.259566+00:00",
+    "fetched": "2026-12-31T02:01:43.259566+00:00",
     "ratio": 1.0,
-    "spot": 51183.59,
+    "spot": 50690.17,
     "strikes": [
      {
       "k": 40000.0,
-      "net": -4365588
+      "net": -4574139
      },
      {
       "k": 41000.0,
-      "net": -462522
+      "net": -483082
      },
      {
       "k": 42000.0,
-      "net": -4060209
+      "net": -4236814
      },
      {
       "k": 43000.0,
-      "net": -1028199
+      "net": -1092368
      },
      {
       "k": 44000.0,
-      "net": -2222478
+      "net": -2324437
      },
      {
       "k": 45000.0,
-      "net": -3428144
+      "net": -3560720
      },
      {
       "k": 46000.0,
-      "net": -4051520
+      "net": -4374589
      },
      {
       "k": 46500.0,
-      "net": -30286
+      "net": -33064
      },
      {
       "k": 47000.0,
-      "net": -492136
+      "net": -625678
      },
      {
       "k": 47500.0,
-      "net": -256429
+      "net": -337489
      },
      {
       "k": 48000.0,
-      "net": -2177341
+      "net": -2275580
      },
      {
       "k": 48500.0,
-      "net": 321969
+      "net": 405366
      },
      {
       "k": 49000.0,
-      "net": 1178282
+      "net": 1838301
      },
      {
       "k": 49500.0,
-      "net": 2694350
+      "net": 3703247
      },
      {
       "k": 50000.0,
-      "net": 6446387
+      "net": 8734773
      },
      {
       "k": 50500.0,
-      "net": 559988
+      "net": 691094
      },
      {
       "k": 51000.0,
-      "net": 4615163
+      "net": 5280051
      },
      {
       "k": 51500.0,
-      "net": 154486
+      "net": 155746
      },
      {
       "k": 52000.0,
-      "net": 9662131
+      "net": 10059955
      },
      {
       "k": 53000.0,
-      "net": 4572776
+      "net": 4297286
      },
      {
       "k": 54000.0,
-      "net": 3473556
+      "net": 3025261
      },
      {
       "k": 55000.0,
-      "net": 3771781
+      "net": 3052084
      },
      {
       "k": 56000.0,
-      "net": 3837984
+      "net": 3714750
      },
      {
       "k": 57000.0,
-      "net": 1034752
+      "net": 1020903
      },
      {
       "k": 58000.0,
-      "net": 821119
+      "net": 781442
      },
      {
       "k": 59000.0,
-      "net": 314093
+      "net": 303579
      },
      {
       "k": 60000.0,
-      "net": 6900920
+      "net": 6531346
      },
      {
       "k": 61000.0,
-      "net": 1527190
+      "net": 1410232
      },
      {
       "k": 62000.0,
-      "net": 2273524
+      "net": 2119415
      }
     ],
     "exp": {
@@ -4425,25 +4453,25 @@
        null,
        null,
        null,
-       -501,
-       -1765,
-       -4682,
-       -13303,
+       -847,
+       -3951,
+       -9210,
+       -25264,
        null,
-       -93278,
-       -46093,
-       -110097,
-       129562,
-       967695,
-       2355193,
-       2479942,
-       514590,
-       524209,
-       154486,
-       241315,
-       263818,
-       54974,
-       113123,
+       -158215,
+       -80522,
+       -174857,
+       169574,
+       1598720,
+       3189439,
+       3264326,
+       637586,
+       579572,
+       155746,
+       217341,
+       195606,
+       40000,
+       81258,
        null,
        null,
        null,
@@ -4453,128 +4481,128 @@
        null
       ],
       "wk": [
-       -10042,
-       -8641,
-       -76053,
-       -52510,
-       -214743,
-       -260596,
-       -1260543,
+       -13684,
+       -11480,
+       -98219,
+       -67333,
+       -231485,
+       -256657,
+       -1386745,
        null,
-       -508496,
-       -96588,
-       16281,
-       278559,
-       43150,
-       148656,
-       2813480,
+       -566338,
+       -124174,
+       18847,
+       338482,
+       53786,
+       281655,
+       3510483,
        null,
-       3550546,
+       4113405,
        null,
-       3088546,
-       3036137,
-       1753132,
-       1584020,
-       null,
-       null,
+       3248828,
+       2778493,
+       1310622,
+       910642,
        null,
        null,
-       64936,
+       null,
+       null,
+       43011,
        null,
        null
       ],
       "later": [
-       -4355546,
-       -453881,
-       -3984156,
-       -975189,
-       -2005970,
-       -3162865,
-       -2777675,
-       -30286,
-       109638,
-       -113748,
-       -2083525,
-       -86152,
-       167436,
-       190501,
-       1152964,
-       45398,
-       540408,
+       -4560456,
+       -471602,
+       -4138595,
+       -1024187,
+       -2089001,
+       -3294854,
+       -2962580,
+       -33064,
+       98875,
+       -132793,
+       -2119569,
+       -102690,
+       185795,
+       232153,
+       1959964,
+       53508,
+       587075,
        null,
-       6332271,
-       1272821,
-       1665450,
-       2074638,
-       3837984,
-       1034752,
-       821119,
-       314093,
-       6835984,
-       1527190,
-       2273524
+       6593786,
+       1323187,
+       1674639,
+       2060184,
+       3714750,
+       1020903,
+       781442,
+       303579,
+       6488335,
+       1410232,
+       2119415
       ]
      },
      "sets": {
       "0": {
        "regime": "positive",
-       "net": 7529189,
+       "net": 9676301,
        "flip": null,
-       "call_wall": 53000.0,
+       "call_wall": 51000.0,
        "put_wall": 48000.0
       },
       "wk": {
        "regime": "positive",
-       "net": 13875612,
+       "net": 13834242,
        "flip": null,
-       "call_wall": 52000.0,
+       "call_wall": 51000.0,
        "put_wall": 46000.0
       },
       "later": {
        "regime": "positive",
-       "net": 24182517,
-       "flip": 48855.71,
+       "net": 22122859,
+       "flip": 48825.4,
        "call_wall": 52000.0,
        "put_wall": 50000.0
       },
       "0+wk": {
        "regime": "positive",
-       "net": 21404801,
-       "flip": 47673.81,
-       "call_wall": 52000.0,
+       "net": 23510542,
+       "flip": 47794.63,
+       "call_wall": 51000.0,
        "put_wall": 46000.0
       },
       "0+later": {
        "regime": "positive",
-       "net": 31711706,
-       "flip": 47873.46,
+       "net": 31799160,
+       "flip": 47887.2,
        "call_wall": 52000.0,
        "put_wall": 50000.0
       },
       "wk+later": {
        "regime": "positive",
-       "net": 38058129,
-       "flip": 48558.21,
+       "net": 35957101,
+       "flip": 48619.51,
        "call_wall": 52000.0,
        "put_wall": 50000.0
       }
      }
     },
     "regime": "positive",
-    "net": 45587319,
-    "flip": 48060.96,
+    "net": 45633402,
+    "flip": 48122.18,
     "call_wall": 52000.0,
     "put_wall": 50000.0
    }
   },
   "gamma_eurusd": {
-   "at": "2026-12-31T01:31:21.180225+00:00",
+   "at": "2026-12-31T02:01:43.259566+00:00",
    "v": {
     "ok": true,
     "source": "خيارات صندوق FXE من CBOE (متأخرة نحو 15 دقيقة)، محوّلة إلى سعر الأصل",
     "note": "سيولة خيارات هذا الصندوق ضعيفة؛ المستويات استرشادية.",
     "at": "2026-11-23T11:11:18+00:00",
-    "fetched": "2026-12-31T01:31:21.180225+00:00",
+    "fetched": "2026-12-31T02:01:43.259566+00:00",
     "ratio": 0.0108372947235727,
     "spot": 1.09684,
     "strikes": [
@@ -4666,11 +4694,11 @@
  "leads": {
   "gold": {
    "k": "geo",
-   "at": "2026-12-31T01:46:19.733981+00:00"
+   "at": "2026-12-31T02:01:43.259566+00:00"
   },
   "oil": {
    "k": "geo",
-   "at": "2026-12-31T01:46:19.733981+00:00"
+   "at": "2026-12-31T02:01:43.259566+00:00"
   }
  },
  "cot_hist": {
@@ -4961,7 +4989,7 @@
    {
     "d": "2026-12-31",
     "k": "neutral",
-    "s": -0.03
+    "s": -0.04
    }
   ]
  },
@@ -7109,6 +7137,13 @@
      "call_wall": 52000.0,
      "put_wall": 50000.0,
      "flip": 48060.96
+    },
+    {
+     "t": "2026-12-31T02:01:43.259566+00:00",
+     "s": 50690.17,
+     "call_wall": 52000.0,
+     "put_wall": 50000.0,
+     "flip": 48122.18
     }
    ]
   }
