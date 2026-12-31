@@ -291,9 +291,9 @@ def validate(res, spot, contracts, prev=None):
 def _pair(a, b):
     """آخر دقيقة مشتركة بين رمزين (yfinance 1m). يعيد (t, قيمة_a, قيمة_b) أو None."""
     import yfinance as yf
-    # 5 أيام لا يوماً واحداً: ES=F يتداول ليلاً فيكون «اليوم» عنده جلسة جديدة بينما ^GSPC ما زال على جلسة الأمس ولا تقاطع بينهما
-    sa = yf.Ticker(a).history(period="5d", interval="1m", auto_adjust=False)["Close"].dropna()
-    sb = yf.Ticker(b).history(period="5d", interval="1m", auto_adjust=False)["Close"].dropna()
+    # 7 أيام: منذ 30/12/2026 يعود طلب 5 أيام فارغاً للعقود الآجلة. وليس يوماً واحداً: ES=F يتداول ليلاً فيكون «اليوم» عنده جلسة جديدة بينما ^GSPC ما زال على جلسة الأمس ولا تقاطع بينهما
+    sa = yf.Ticker(a).history(period="7d", interval="1m", auto_adjust=False)["Close"].dropna()
+    sb = yf.Ticker(b).history(period="7d", interval="1m", auto_adjust=False)["Close"].dropna()
     idx = sa.index.intersection(sb.index)
     if len(idx) == 0:
         return None
@@ -305,7 +305,7 @@ def ref_mode(ref_utc, now=None):
     """live: السعران من الجلسة الجارية وحديثان؛ close: مرجع آخر إغلاق (SPX مغلق) فيُحسب الفرق من سعري الإغلاق المتزامنين."""
     now = now or now_utc()
     gap = (now - ref_utc).total_seconds() / 60.0
-    return "live" if (in_session(to_ny(now)) and gap <= 30) else "close"
+    return "live" if (in_session(to_ny(now)) and gap <= 95) else "close"     # 95: أسعار العقود من Yahoo قد تتأخر أكثر من ساعة؛ الواجهة تعرض فرق التوقيت
 
 
 def es_basis(now=None):

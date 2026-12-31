@@ -963,9 +963,9 @@ svg.hov .pk-l, svg.hov .pk-c { opacity: .15; }
     </div>
 
       </details>
-      <details class="fd"><summary>ما صدر خلال 24 ساعة</summary>
+      <details class="fd"><summary>ما صدر اليوم وأمس</summary>
     <section class="card" id="relCard">
-      <h2>صدر خلال آخر 24 ساعة: اليوم وأمس، النتيجة وأثرها (توقيت بغداد)</h2>
+      <h2>صدر اليوم وأمس: النتيجة وأثرها (توقيت بغداد)</h2>
       <div id="relList"></div>
     </section>
       </details>
@@ -1708,7 +1708,7 @@ function render(data) {
     }
     relBox.appendChild(w);
   });
-  if (!(data.events_past || []).length) relBox.appendChild(el('p', 'evnote', 'لا أحداث مهمة صدرت خلال آخر 24 ساعة.'));
+  if (!(data.events_past || []).length) relBox.appendChild(el('p', 'evnote', 'لا أحداث مهمة صدرت اليوم وأمس.'));
   if ((data.events_next || []).length) {
     evBox.appendChild(el('h3', 'evh', 'الأحداث الكبرى القادمة هذا الأسبوع'));
     data.events_next.forEach(addEv);

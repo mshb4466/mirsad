@@ -26,6 +26,7 @@ from email.utils import parsedate_to_datetime
 
 import calibrate
 import auction
+import futq
 import actuals
 import quality
 import values
@@ -450,9 +451,15 @@ def fetch_intraday(now):
     out, vols = {}, {}
     for key in MOVE:
         try:
-            h = yf.Ticker(c.SYMBOLS[key]).history(period="2d", interval="5m").dropna(subset=["Close"])
+            h = yf.Ticker(c.SYMBOLS[key]).history(period="7d", interval="5m").dropna(subset=["Close"])   # 7 أيام: طلب يومين يعود فارغاً للعقود منذ 30/12/2026
+            h = h[h.index >= h.index[-1] - timedelta(days=2)] if len(h) else h
             sc = 0.1 if key in ("y10", "y5", "y30") and len(h) and float(h["Close"].iloc[-1]) > 20 else 1.0   # بعض الإصدارات تعرض العائد ×10 (كما في الجلب اليومي)
             out[key] = [(ts.to_pydatetime().astimezone(timezone.utc), float(v) * sc) for ts, v in h["Close"].items()]
+            if c.SYMBOLS[key] in futq.PROXY and out[key]:
+                n0 = len(out[key])
+                out[key] = [(b["t"], b["c"]) for b in futq.extend([dict(dict.fromkeys("ohlc", v), t=t, v=0.0) for t, v in out[key]], c.SYMBOLS[key], now)]
+                if len(out[key]) > n0:
+                    print(f"{key}: أسعار العقد متأخرة، أُكمل الذيل من {futq.PROXY[c.SYMBOLS[key]]} ({len(out[key]) - n0} شمعة)")
             if key in VOLUME_KEYS and "Volume" in h:
                 vv = [(ts.to_pydatetime().astimezone(timezone.utc), float(v)) for ts, v in h["Volume"].items()]
                 if sum(v for _, v in vv) > 0:
@@ -523,8 +530,9 @@ def fetch_es5m(now):
     """شموع ES كل 5 دقائق لآخر ~7 أيام (Yahoo) لحساب سياق المزاد."""
     import yfinance as yf
     h = yf.Ticker(c.SYMBOLS["es"]).history(period="7d", interval="5m").dropna(subset=["Close"])
-    return [{"t": ts.to_pydatetime().astimezone(timezone.utc), "o": float(r["Open"]), "h": float(r["High"]),
+    bars = [{"t": ts.to_pydatetime().astimezone(timezone.utc), "o": float(r["Open"]), "h": float(r["High"]),
              "l": float(r["Low"]), "c": float(r["Close"]), "v": float(r["Volume"])} for ts, r in h.iterrows()]
+    return futq.extend(bars, c.SYMBOLS["es"], now)
 
 
 DEPS = {

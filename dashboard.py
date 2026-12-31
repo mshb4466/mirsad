@@ -146,13 +146,19 @@ def _day_label(t, now, past=True):
     return "أمس" if d < n else "غداً"
 
 
+def _past_from(now):
+    """بداية يوم أمس بتوقيت بغداد: القسم عنوانه «اليوم وأمس»، فلا يسقط منه إصدار أمس بعد مرور 24 ساعة على وقته."""
+    b = (now + timedelta(hours=3)).replace(hour=0, minute=0, second=0, microsecond=0) - timedelta(days=1, hours=3)
+    return b
+
+
 def _past_events(events, now, report, series, fed_heads=None):
-    """أحداث صدرت خلال آخر 24 ساعة، مفصولة حسب يوم بغداد (اليوم ثم أمس)، مع نتيجتها وأثرها على ES والعوائد والدولار."""
+    """أحداث صدرت اليوم وأمس، مفصولة حسب يوم بغداد (اليوم ثم أمس)، مع نتيجتها وأثرها على ES والعوائد والدولار."""
     ml = (report.get("macro") or {}).get("label", "")
     ctx = events_ctx.build_ctx(report)
     out = []
     for e in sorted(events or [], key=lambda x: x["time"], reverse=True):
-        if events_ctx.relevant(e) and now - timedelta(hours=24) <= e["time"] < now:
+        if events_ctx.relevant(e) and _past_from(now) <= e["time"] < now:
             d = events_ctx.describe(e, (e["time"] + timedelta(hours=3)).strftime("%H:%M"), ml, ctx)
             d["released"] = True
             d["day"] = _day_label(e["time"], now)
