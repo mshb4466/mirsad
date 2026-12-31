@@ -160,6 +160,11 @@ def _detail(e, det):
     e["actual_stage_ok"] = det.get("stage_ok")
 
 
+def shift_quarter(d):
+    """أول يوم من الربع السابق."""
+    return date(d.year - (d.month <= 3), (d.month - 4) % 12 + 1, 1)
+
+
 def fetch_gdp_vintage(now, collector, sid, ref, rel_date, key=None):
     """نسخة ALFRED لربع GDP يوم الإصدار: {dates, vdate, value, first_seen}. يلزمه FRED_API_KEY (بدونه None: لا دليل فلا رقم).
     الاشتقاق من طلب واحد لمشاهدات الربع عبر كل النسخ (realtime من 1776-07-04): تاريخ كل نسخة = realtime_start لصف المشاهدة،
@@ -195,13 +200,19 @@ def fetch_gdp_vintage(now, collector, sid, ref, rel_date, key=None):
                 value = float(o["value"])
                 break
     if not vdate and rows:
-        # تقدير لم تتغيّر قيمته (مثل الثالث = الثاني): لا يبدأ صف نسخة جديد. الدليل حينها تاريخ آخر تحديث للسلسلة نفسها ضمن نافذة الإصدار.
-        meta = (q("series", series_id=sid).get("seriess") or [{}])[0]
-        up = str(meta.get("last_updated", ""))[:10]
-        if up and 0 <= (date.fromisoformat(up) - rel_date).days <= 3:
-            cur = next((o for o in rows if o["realtime_start"] <= up <= (o.get("realtime_end") or "9999-12-31") and o.get("value") not in (".", "", None)), None)
-            if cur:
-                vdate, value, dates = up, float(cur["value"]), sorted(set(dates) | {up})
+        # تقدير لم تتغيّر نسبته بعد التقريب (مثل الثالث = الثاني): لا يبدأ لها صف نسخة جديد. الدليل حينها نسخة جديدة لمستوى الناتج
+        # الحقيقي GDPC1 للربع نفسه يوم الإصدار، بشرط أن يوافق النمو المحسوب منها النسبة المنشورة (فرق ≤ 0.1).
+        prev = shift_quarter(ref)
+        lv = q("series/observations", series_id="GDPC1", observation_start=prev.isoformat(), observation_end=ref.isoformat(),
+               realtime_start="1776-07-04", realtime_end="9999-12-31").get("observations") or []
+        up = next((d for d in sorted({o["realtime_start"] for o in lv if o["date"] == ref.isoformat()}) if 0 <= (date.fromisoformat(d) - rel_date).days <= 3), None)
+
+        def asof(obs, day, d):
+            return next((float(o["value"]) for o in obs if o["date"] == d.isoformat() and o["realtime_start"] <= day <= o["realtime_end"] and o["value"] not in (".", "")), None)
+        if up:
+            a, b, pub = asof(lv, up, ref), asof(lv, up, prev), asof(rows, up, ref)
+            if a and b and pub is not None and abs(((a / b) ** 4 - 1) * 100 - pub) <= 0.1:
+                vdate, value, dates = up, pub, sorted(set(dates) | {up})
     first_seen = rows[0]["realtime_start"] if rows else None
     return {"dates": dates, "vdate": vdate, "value": value, "first_seen": first_seen}
 
