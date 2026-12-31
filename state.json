@@ -151,60 +151,60 @@
       "key": "es",
       "name": "ES",
       "short": "ES",
-      "w": 60,
-      "v": 0.07,
-      "th": 0.45,
-      "ratio": 0.16,
-      "val": "+0.07%",
-      "thr": "±0.45%",
-      "c15": "-0.01%",
-      "c60": "+0.07%",
-      "c180": "-0.04%",
+      "w": 15,
+      "v": 0.13,
+      "th": 0.3,
+      "ratio": 0.44,
+      "val": "+0.13%",
+      "thr": "±0.3%",
+      "c15": "+0.13%",
+      "c60": "+0.15%",
+      "c180": "+0.08%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
-      "tone": "flat",
-      "eff": 0.14,
-      "z": 0.5,
+      "tone": "bull",
+      "eff": 0.33,
+      "z": 1.0,
       "volx": null
     },
     {
       "key": "nq",
       "name": "ناسداك",
       "short": "NQ",
-      "w": 60,
-      "v": 0.14,
-      "th": 0.6,
-      "ratio": 0.23,
-      "val": "+0.14%",
-      "thr": "±0.6%",
-      "c15": "+0.01%",
-      "c60": "+0.14%",
-      "c180": "+0.07%",
+      "w": 15,
+      "v": 0.18,
+      "th": 0.4,
+      "ratio": 0.44,
+      "val": "+0.18%",
+      "thr": "±0.4%",
+      "c15": "+0.18%",
+      "c60": "+0.22%",
+      "c180": "+0.19%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "bull",
-      "eff": 0.22,
-      "z": 0.7,
+      "eff": 0.39,
+      "z": 1.0,
       "volx": null
     },
     {
       "key": "vix",
       "name": "VIX",
       "short": "VIX",
-      "w": 180,
-      "v": -1.54,
-      "th": 14.0,
-      "ratio": 0.11,
-      "val": "-1.54%",
-      "thr": "±14%",
-      "c15": "+0.22%",
-      "c60": "-0.70%",
-      "c180": "-1.54%",
+      "w": 60,
+      "v": -1.39,
+      "th": 8.0,
+      "ratio": 0.17,
+      "val": "-1.39%",
+      "thr": "±8%",
+      "c15": "-0.16%",
+      "c60": "-1.39%",
+      "c180": "-0.75%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.14,
-      "z": 0.3,
+      "eff": 0.3,
+      "z": 0.6,
       "volx": null
     },
     {
@@ -212,19 +212,19 @@
       "name": "النفط",
       "short": "نفط",
       "w": 60,
-      "v": 0.08,
+      "v": -0.38,
       "th": 1.3,
-      "ratio": 0.06,
-      "val": "+0.08%",
+      "ratio": 0.29,
+      "val": "-0.38%",
       "thr": "±1.3%",
-      "c15": "-0.02%",
-      "c60": "+0.08%",
-      "c180": "+0.04%",
+      "c15": "-0.10%",
+      "c60": "-0.38%",
+      "c180": "-0.34%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.05,
-      "z": 0.2,
+      "eff": 0.36,
+      "z": 0.9,
       "volx": null
     },
     {
@@ -232,14 +232,14 @@
       "name": "الذهب",
       "short": "ذهب",
       "w": 15,
-      "v": -0.06,
+      "v": 0.1,
       "th": 0.45,
-      "ratio": 0.14,
-      "val": "-0.06%",
+      "ratio": 0.23,
+      "val": "+0.10%",
       "thr": "±0.45%",
-      "c15": "-0.06%",
-      "c60": "+0.01%",
-      "c180": "-0.03%",
+      "c15": "+0.10%",
+      "c60": "-0.01%",
+      "c180": "-0.10%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
@@ -252,78 +252,78 @@
       "name": "الدولار DXY",
       "short": "دولار",
       "w": 180,
-      "v": 0.1,
+      "v": 0.09,
       "th": 0.5,
-      "ratio": 0.2,
-      "val": "+0.10%",
+      "ratio": 0.18,
+      "val": "+0.09%",
       "thr": "±0.5%",
-      "c15": "+0.01%",
-      "c60": "+0.03%",
-      "c180": "+0.10%",
+      "c15": "+0.00%",
+      "c60": "+0.01%",
+      "c180": "+0.09%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.33,
-      "z": 0.3,
+      "eff": 0.17,
+      "z": 0.1,
       "volx": null
     },
     {
       "key": "jpy",
       "name": "الدولار/الين",
       "short": "ين",
-      "w": 60,
-      "v": 0.03,
-      "th": 0.4,
-      "ratio": 0.08,
-      "val": "+0.03%",
-      "thr": "±0.4%",
-      "c15": "-0.00%",
-      "c60": "+0.03%",
-      "c180": "+0.03%",
+      "w": 180,
+      "v": 0.04,
+      "th": 0.7,
+      "ratio": 0.06,
+      "val": "+0.04%",
+      "thr": "±0.7%",
+      "c15": "+0.01%",
+      "c60": "+0.02%",
+      "c180": "+0.04%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.6,
-      "z": 0.5,
+      "eff": 0.46,
+      "z": 0.3,
       "volx": null
     },
     {
       "key": "y10",
       "name": "عائد 10 سنوات",
       "short": "10Y",
-      "w": 15,
-      "v": -0.8,
-      "th": 3.0,
-      "ratio": 0.27,
-      "val": "-1bp",
-      "thr": "±3bp",
+      "w": 180,
+      "v": 1.7,
+      "th": 7.5,
+      "ratio": 0.23,
+      "val": "+2bp",
+      "thr": "±7.5bp",
       "c15": "-1bp",
-      "c60": "-0bp",
-      "c180": "+1bp",
+      "c60": "+0bp",
+      "c180": "+2bp",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.12,
-      "z": 0.1,
+      "eff": 0.0,
+      "z": 0.0,
       "volx": null
     },
     {
       "key": "y5",
       "name": "عائد 5 سنوات",
       "short": "5Y",
-      "w": 15,
-      "v": -0.9,
-      "th": 3.0,
-      "ratio": 0.3,
-      "val": "-1bp",
-      "thr": "±3bp",
+      "w": 180,
+      "v": 2.6,
+      "th": 7.5,
+      "ratio": 0.35,
+      "val": "+3bp",
+      "thr": "±7.5bp",
       "c15": "-1bp",
-      "c60": "-0bp",
-      "c180": "+2bp",
+      "c60": "+0bp",
+      "c180": "+3bp",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
-      "tone": "flat",
-      "eff": 0.03,
+      "tone": "bear",
+      "eff": 0.0,
       "z": 0.0,
       "volx": null
     },
@@ -338,13 +338,13 @@
       "val": "-0bp",
       "thr": "±3bp",
       "c15": "-0bp",
-      "c60": "-0bp",
-      "c180": "+0bp",
+      "c60": "+0bp",
+      "c180": "+1bp",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.08,
-      "z": 0.1,
+      "eff": 0.0,
+      "z": 0.0,
       "volx": null
     },
     {
@@ -352,80 +352,80 @@
       "name": "سندات عالية العائد HYG",
       "short": "HYG",
       "w": 180,
-      "v": -0.22,
+      "v": -0.23,
       "th": 0.45,
-      "ratio": 0.48,
-      "val": "-0.22%",
+      "ratio": 0.51,
+      "val": "-0.23%",
       "thr": "±0.45%",
-      "c15": "-0.05%",
-      "c60": "-0.06%",
-      "c180": "-0.22%",
+      "c15": "+0.03%",
+      "c60": "-0.05%",
+      "c180": "-0.23%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "bear",
-      "eff": 0.33,
-      "z": 0.6,
-      "volx": 0.2
+      "eff": 0.22,
+      "z": 0.5,
+      "volx": 0.4
     },
     {
       "key": "kre",
       "name": "البنوك الإقليمية KRE",
       "short": "KRE",
       "w": 60,
-      "v": 0.21,
+      "v": 0.08,
       "th": 1.1,
-      "ratio": 0.19,
-      "val": "+0.21%",
+      "ratio": 0.08,
+      "val": "+0.08%",
       "thr": "±1.1%",
       "c15": "-0.03%",
-      "c60": "+0.21%",
-      "c180": "+0.01%",
+      "c60": "+0.08%",
+      "c180": "+0.14%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.38,
-      "z": 0.6,
-      "volx": 0.4
+      "eff": 0.19,
+      "z": 0.2,
+      "volx": 0.5
     }
   ],
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-31T19:45:43.705197+00:00",
-        "ok_at": "2026-12-31T19:45:43.705197+00:00"
+        "last_try": "2026-12-31T20:00:56.166264+00:00",
+        "ok_at": "2026-12-31T20:00:56.166264+00:00"
       },
       "fred": {
-        "last_try": "2026-12-31T19:45:43.705197+00:00",
-        "ok_at": "2026-12-31T19:45:43.705197+00:00"
+        "last_try": "2026-12-31T20:00:56.166264+00:00",
+        "ok_at": "2026-12-31T20:00:56.166264+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-31T19:45:43.705197+00:00",
-        "ok_at": "2026-12-31T19:45:43.705197+00:00"
+        "last_try": "2026-12-31T20:00:56.166264+00:00",
+        "ok_at": "2026-12-31T20:00:56.166264+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-31T19:45:43.705197+00:00",
-        "ok_at": "2026-12-31T19:45:43.705197+00:00"
+        "last_try": "2026-12-31T20:00:56.166264+00:00",
+        "ok_at": "2026-12-31T20:00:56.166264+00:00"
       },
       "oil": {
-        "last_try": "2026-12-31T19:45:43.705197+00:00",
-        "ok_at": "2026-12-31T19:45:43.705197+00:00"
+        "last_try": "2026-12-31T20:00:56.166264+00:00",
+        "ok_at": "2026-12-31T20:00:56.166264+00:00"
       },
       "news": {
-        "last_try": "2026-12-31T19:45:43.705197+00:00",
-        "ok_at": "2026-12-31T19:45:43.705197+00:00"
+        "last_try": "2026-12-31T20:00:56.166264+00:00",
+        "ok_at": "2026-12-31T20:00:56.166264+00:00"
       },
       "cot": {
-        "last_try": "2026-12-31T19:45:43.705197+00:00",
-        "ok_at": "2026-12-31T19:45:43.705197+00:00"
+        "last_try": "2026-12-31T20:00:56.166264+00:00",
+        "ok_at": "2026-12-31T20:00:56.166264+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-31T19:45:43.705197+00:00",
-        "ok_at": "2026-12-31T19:45:43.705197+00:00"
+        "last_try": "2026-12-31T20:00:56.166264+00:00",
+        "ok_at": "2026-12-31T20:00:56.166264+00:00"
       }
     },
     "last": {
       "state": "warn",
-      "at": "2026-12-31T19:45:43.705197+00:00"
+      "at": "2026-12-31T20:00:56.166264+00:00"
     },
     "notified": {
       "sig": "dax: آخر بيان قبل 6 أيام (قديم). استُبعد المدخل.",
@@ -433,49 +433,24 @@
     }
   },
   "week_news": {
-    "at": "2026-12-31T18:45:57.736761+00:00",
+    "at": "2026-12-31T20:00:56.166264+00:00",
     "asset": "es",
     "data": {
-      "fed": {
-        "label": "الفدرالي والفائدة",
-        "items": [
-          {
-            "t": "2026-12-31T18:23:45+00:00",
-            "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
-            "src": "Reuters"
-          },
-          {
-            "t": "2026-12-31T18:01:00+00:00",
-            "title": "Fed Rate Cuts Could be the Big Surprise of 2027",
-            "src": "Barron's"
-          },
-          {
-            "t": "2026-12-31T15:38:12+00:00",
-            "title": "Fed could hike rates again in January before giving the stock market a break",
-            "src": "Yahoo Finance"
-          },
-          {
-            "t": "2026-12-31T14:36:00+00:00",
-            "title": "The Fed Is Preparing To Shatter Trump’s Interest Rate Dream",
-            "src": "Newsweek"
-          },
-          {
-            "t": "2026-12-31T13:45:03+00:00",
-            "title": "Fed rate hike fears drag gold towards worst annual loss since 2013",
-            "src": "Reuters"
-          }
-        ]
-      },
       "stocks": {
         "label": "الأسهم الأمريكية و S&P 500",
         "items": [
+          {
+            "t": "2026-12-31T18:02:00+00:00",
+            "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
+            "src": "24/7 Wall St."
+          },
           {
             "t": "2026-12-31T17:00:02+00:00",
             "title": "This Overlooked Corner of the Stock Market Beat the S&P 500 Over 35 Years. Is It Time to Buy Again?",
             "src": "The Motley Fool"
           },
           {
-            "t": "2026-12-31T16:43:17+00:00",
+            "t": "2026-12-31T16:42:00+00:00",
             "title": "AppLovin Is on Track to Be the S&P 500’s Top Stock in the Fourth Quarter. It May Not Be a Fluke.",
             "src": "Barron's"
           },
@@ -487,12 +462,7 @@
           {
             "t": "2026-12-31T15:57:01+00:00",
             "title": "S&P 500 Sinks Toward Key Options Level as Expiration Approaches",
-            "src": "Bloomberg.com"
-          },
-          {
-            "t": "2026-12-31T15:45:27+00:00",
-            "title": "Wall Street sees S&P 500 rising in 2027 — but it's split on how high it can go",
-            "src": "Yahoo Finance"
+            "src": "Bloomberg"
           }
         ]
       },
@@ -500,7 +470,7 @@
         "label": "الشركات الكبرى والأرباح",
         "items": [
           {
-            "t": "2026-12-31T18:24:58+00:00",
+            "t": "2026-12-31T18:45:54+00:00",
             "title": "Tom Lee Has a New Favorite Magnificent 7 Stock for 2027 and It’s Not Tesla",
             "src": "The Globe and Mail"
           },
@@ -508,11 +478,6 @@
             "t": "2026-12-31T15:56:37+00:00",
             "title": "TSLA Stock Alert: What Investors Need to Know Amid a Probe That Could Force Tesla to Recall Millions of Vehicles",
             "src": "Barchart.com"
-          },
-          {
-            "t": "2026-12-31T14:55:00+00:00",
-            "title": "NVIDIA Is Down 27% in 2026 as the Megaspeed Chip Probe Hangs Over the Stock. What Will It Take to Get NVDA Stock Back to $175?",
-            "src": "24/7 Wall St."
           },
           {
             "t": "2026-12-31T14:05:00+00:00",
@@ -523,6 +488,11 @@
             "t": "2026-12-31T09:06:01+00:00",
             "title": "Where Will Nvidia Stock Be in 2028?",
             "src": "The Motley Fool"
+          },
+          {
+            "t": "2026-12-31T08:00:00+00:00",
+            "title": "Key facts: Tesla probe expands; EU backs FSD, China deployment begins; Cybercab delivered",
+            "src": "TradingView"
           }
         ]
       },
@@ -530,29 +500,29 @@
         "label": "الاقتصاد والبيانات",
         "items": [
           {
-            "t": "2026-12-31T17:15:32+00:00",
-            "title": "Diversity Jurisdiction Inflation Act Doubles Federal Threshold",
-            "src": "Legis1"
+            "t": "2026-12-31T18:55:34+00:00",
+            "title": "Fed officials signal support for future interest rate hikes to curb inflation",
+            "src": "cbs19.tv"
           },
           {
-            "t": "2026-12-31T15:47:35+00:00",
-            "title": "Inflation-Protected Treasuries Now Yield More Than IBM and Qualcomm Before Inflation Is Even Factored In",
-            "src": "Yahoo Finance"
+            "t": "2026-12-31T18:23:00+00:00",
+            "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
+            "src": "Macon Telegraph"
           },
           {
-            "t": "2026-12-31T15:35:40+00:00",
+            "t": "2026-12-31T18:20:29+00:00",
             "title": "US Futures Slump as Surging Copper, Oil Reignite Inflation Fears",
-            "src": "Bloomberg.com"
+            "src": "Bloomberg"
           },
           {
-            "t": "2026-12-31T13:41:27+00:00",
-            "title": "Fed Minutes Signal More Rate Hikes as Inflation Fight Stalls",
-            "src": "Ag Bull Trading"
+            "t": "2026-12-31T18:19:38+00:00",
+            "title": "2026's economic takeaways: sticky inflation, Fed hikes, declining egg prices",
+            "src": "Seeking Alpha"
           },
           {
-            "t": "2026-12-31T13:00:10+00:00",
-            "title": "The Week Ahead: December Jobs Report Kicks Off 2027",
-            "src": "Schaeffer's Investment Research"
+            "t": "2026-12-31T18:00:02+00:00",
+            "title": "Warren Buffett's \"Down Escalator\" Warning Is Back at 3.8% Inflation",
+            "src": "The Motley Fool"
           }
         ]
       },
@@ -560,24 +530,24 @@
         "label": "السياسة التجارية والمالية",
         "items": [
           {
-            "t": "2026-12-31T17:20:19+00:00",
-            "title": "Trump shocks markets with copper tariffs, weighing on last trading day of 2026",
-            "src": "NBC News"
+            "t": "2026-12-31T19:49:12+00:00",
+            "title": "Trump's 50% tariffs on Canadian auto and steel goods set to take effect Jan. 1",
+            "src": "CBS News"
           },
           {
-            "t": "2026-12-31T17:17:47+00:00",
-            "title": "Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech",
-            "src": "AP News"
+            "t": "2026-12-31T19:41:15+00:00",
+            "title": "U.S. Tariffs Reshape Global Textile Trade Patterns",
+            "src": "RFD-TV"
           },
           {
-            "t": "2026-12-31T17:17:00+00:00",
-            "title": "U.S. tariffs on Canadian vehicles, auto parts could double to 50% Jan. 1",
-            "src": "Spectrum News"
+            "t": "2026-12-31T19:28:03+00:00",
+            "title": "Markets volatile at year’s end with new tariffs, fears of U.S. strikes on Iran",
+            "src": "The Washington Post"
           },
           {
-            "t": "2026-12-31T17:15:21+00:00",
-            "title": "Despite Trump's Tariffs, America's Trade Deficit Hit a Record High",
-            "src": "Reason Magazine"
+            "t": "2026-12-31T19:22:49+00:00",
+            "title": "Markets slides, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
+            "src": "Idaho State Journal"
           }
         ]
       },
@@ -585,14 +555,14 @@
         "label": "الجيوسياسة والنفط",
         "items": [
           {
-            "t": "2026-12-31T15:45:00+00:00",
-            "title": "Palestinian-American detained by Israel on hunger strike, says family",
-            "src": "Al Jazeera"
+            "t": "2026-12-31T18:27:32+00:00",
+            "title": "Ukraine War, Day 1,771: New Year’s Ceasefire Begins",
+            "src": "EA WorldView"
           },
           {
-            "t": "2026-12-31T15:19:11+00:00",
-            "title": "New Year ceasefire between Russia and Ukraine takes effect - after two sides exchange hundreds of prisoners of war",
-            "src": "Sky News"
+            "t": "2026-12-31T16:08:32+00:00",
+            "title": "Russia and Ukraine enter 2-day New Year ceasefire and swap hundreds more prisoners",
+            "src": "Los Angeles Times"
           },
           {
             "t": "2026-12-31T15:10:11+00:00",
@@ -600,17 +570,19 @@
             "src": "Fresno Bee"
           },
           {
-            "t": "2026-12-31T13:14:45+00:00",
-            "title": "Ukraine War, Day 1,771: New Year’s Ceasefire Begins",
-            "src": "EA WorldView"
+            "t": "2026-12-31T13:53:51+00:00",
+            "title": "Ukraine's strike distance inside Russia expanded to 2,518 km: USF commander",
+            "src": "Janes Defence Intelligence"
           }
         ]
       }
     },
-    "failed": []
+    "failed": [
+      "الفدرالي والفائدة"
+    ]
   },
   "cal_cache": {
-    "at": "2026-12-31T19:45:43.705197+00:00",
+    "at": "2026-12-31T20:00:56.166264+00:00",
     "events": [
       {
         "title": "Goods Trade Balance",
@@ -889,29 +861,6 @@
     "kept": 0
   },
   "actuals_log": [
-    {
-      "id": "US|claims|claims_k|w2026-12-13|-|2026-12-17",
-      "title": "Unemployment Claims",
-      "release_time": "2026-12-17T13:30:00+00:00",
-      "fetched_at": "2026-12-17T19:45:53.239867+00:00",
-      "source": "FRED",
-      "tier": "secondary",
-      "value": "181K",
-      "period": "2026-12-12",
-      "series": "ICSA",
-      "method": "القيمة المنشورة مقسومة على 1000",
-      "raw": 181.0,
-      "stage": "",
-      "stage_ok": null,
-      "prev_revised": "",
-      "basis": "محسوب من سلسلة ثانوية",
-      "forecast": "195K",
-      "previous": "193K",
-      "period_check": "مطابقة فترة التقرير",
-      "bulletin_check": "لم تُقارَن بنشرة الإصدار",
-      "match": "مطابقة فترة التقرير",
-      "note": "المصدر: FRED (ICSA، فترة 2026-12-12) — طلبات إعانة البطالة الأولية؛ محسوب من سلسلة FRED ولم يُقارَن بنشرة الإصدار، وقد يختلف عنها بكسر عشري"
-    },
     {
       "id": "US|retail|mm|2026-11|-|2026-12-16",
       "title": "Retail Sales m/m",
@@ -7813,10 +7762,10 @@
       "note": "المصدر: EIA (واجهة رسمية)"
     }
   ],
-  "last_publish_ok": "2026-12-31T19:45:43.705197+00:00",
+  "last_publish_ok": "2026-12-31T20:00:56.166264+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-31T19:46:07.545426+00:00"
+    "at": "2026-12-31T20:01:31.911578+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -8029,18 +7978,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-31T19:45:43.705197+00:00",
-    "ok_at": "2026-12-31T19:45:43.705197+00:00",
-    "change": {
-      "changed": true,
-      "text": "التقييم السابق لم يعد صالحاً — تغيّر الانحياز من ضاغط إلى مختلط",
-      "from": "ضاغط",
-      "to": "مختلط",
-      "at": "2026-12-31T13:45:51.239413+00:00"
-    }
+    "at": "2026-12-31T20:00:56.166264+00:00",
+    "ok_at": "2026-12-31T20:00:56.166264+00:00",
+    "change": null
   },
   "last_watch": {
-    "at": "2026-12-31T19:45:43.705197+00:00",
+    "at": "2026-12-31T20:00:56.166264+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
@@ -8235,10 +8178,10 @@
     "net_pct": -15.249442859455705
   },
   "es_pos": {
-    "run": "2026-12-31T19:45:43.705197+00:00",
+    "run": "2026-12-31T20:00:56.166264+00:00",
     "key": "down",
-    "price": 7295.09550134892,
-    "at": "2026-12-31T19:45:00+00:00"
+    "price": 7308.046868845769,
+    "at": "2026-12-31T20:00:00+00:00"
   },
   "daylog": {
     "2026-12-31": {
