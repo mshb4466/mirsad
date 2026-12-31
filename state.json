@@ -152,80 +152,80 @@
       "name": "الدولار DXY",
       "short": "دولار",
       "w": 60,
-      "v": 0.04,
+      "v": 0.05,
       "th": 0.28,
-      "ratio": 0.14,
-      "val": "+0.04%",
+      "ratio": 0.18,
+      "val": "+0.05%",
       "thr": "±0.28%",
-      "c15": "+0.01%",
-      "c60": "+0.04%",
+      "c15": "-0.01%",
+      "c60": "+0.05%",
       "c180": "+0.03%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.26,
-      "z": 0.7,
+      "eff": 0.36,
+      "z": 0.8,
       "volx": null
     },
     {
       "key": "jpy",
       "name": "الدولار/الين",
       "short": "ين",
-      "w": 15,
+      "w": 60,
       "v": 0.03,
-      "th": 0.25,
-      "ratio": 0.11,
+      "th": 0.4,
+      "ratio": 0.07,
       "val": "+0.03%",
-      "thr": "±0.25%",
-      "c15": "+0.03%",
-      "c60": "+0.00%",
-      "c180": "-0.03%",
+      "thr": "±0.4%",
+      "c15": "-0.00%",
+      "c60": "+0.03%",
+      "c180": "-0.02%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.01,
-      "z": 0.0,
+      "eff": 0.11,
+      "z": 0.3,
       "volx": null
     }
   ],
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-31T02:00:58.625300+00:00",
-        "ok_at": "2026-12-31T02:00:58.625300+00:00"
+        "last_try": "2026-12-31T02:15:51.013246+00:00",
+        "ok_at": "2026-12-31T02:15:51.013246+00:00"
       },
       "fred": {
-        "last_try": "2026-12-31T02:00:58.625300+00:00",
-        "ok_at": "2026-12-31T02:00:58.625300+00:00"
+        "last_try": "2026-12-31T02:15:51.013246+00:00",
+        "ok_at": "2026-12-31T02:15:51.013246+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-31T02:00:58.625300+00:00",
-        "ok_at": "2026-12-31T02:00:58.625300+00:00"
+        "last_try": "2026-12-31T02:15:51.013246+00:00",
+        "ok_at": "2026-12-31T02:15:51.013246+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-31T02:00:58.625300+00:00",
-        "ok_at": "2026-12-31T02:00:58.625300+00:00"
+        "last_try": "2026-12-31T02:15:51.013246+00:00",
+        "ok_at": "2026-12-31T02:15:51.013246+00:00"
       },
       "oil": {
-        "last_try": "2026-12-31T02:00:58.625300+00:00",
+        "last_try": "2026-12-31T02:15:51.013246+00:00",
         "ok_at": "2026-12-30T15:15:49.488495+00:00"
       },
       "news": {
-        "last_try": "2026-12-31T02:00:58.625300+00:00",
-        "ok_at": "2026-12-31T02:00:58.625300+00:00"
+        "last_try": "2026-12-31T02:15:51.013246+00:00",
+        "ok_at": "2026-12-31T02:15:51.013246+00:00"
       },
       "cot": {
-        "last_try": "2026-12-31T02:00:58.625300+00:00",
-        "ok_at": "2026-12-31T02:00:58.625300+00:00"
+        "last_try": "2026-12-31T02:15:51.013246+00:00",
+        "ok_at": "2026-12-31T02:15:51.013246+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-31T02:00:58.625300+00:00",
-        "ok_at": "2026-12-31T02:00:58.625300+00:00"
+        "last_try": "2026-12-31T02:15:51.013246+00:00",
+        "ok_at": "2026-12-31T02:15:51.013246+00:00"
       }
     },
     "last": {
       "state": "warn",
-      "at": "2026-12-31T02:00:58.625300+00:00"
+      "at": "2026-12-31T02:15:51.013246+00:00"
     },
     "notified": {
       "sig": "dax: آخر بيان قبل 6 أيام (قديم). استُبعد المدخل.",
@@ -233,7 +233,7 @@
     }
   },
   "week_news": {
-    "at": "2026-12-31T01:15:49.496238+00:00",
+    "at": "2026-12-31T02:15:51.013246+00:00",
     "asset": "es",
     "data": {
       "fed": {
@@ -300,6 +300,11 @@
         "label": "الشركات الكبرى والأرباح",
         "items": [
           {
+            "t": "2026-12-31T02:05:27+00:00",
+            "title": "Tesla Door Handle Probe: 3.7M Cars Under Federal Scrutiny",
+            "src": "shattered.io"
+          },
+          {
             "t": "2026-12-30T23:12:16+00:00",
             "title": "What Tesla (TSLA)'s Door Handle Safety Probe Means For Shareholders",
             "src": "Yahoo Finance"
@@ -318,11 +323,6 @@
             "t": "2026-12-30T17:41:53+00:00",
             "title": "NHTSA Widens Tesla Door Handle Probe To Include 3.7 Million Model S, 3, X, Y, and Cybertruck EVs",
             "src": "autoevolution"
-          },
-          {
-            "t": "2026-12-30T16:03:00+00:00",
-            "title": "Amazon Stock Looks Set to Soar in 2027. How Anthropic’s Earnings Could Be an Issue.",
-            "src": "Barron's"
           }
         ]
       },
@@ -345,14 +345,14 @@
             "src": "CIO"
           },
           {
-            "t": "2026-12-30T21:21:06+00:00",
-            "title": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation",
-            "src": "WBFF"
-          },
-          {
             "t": "2026-12-30T21:20:00+00:00",
             "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
             "src": "The Guardian"
+          },
+          {
+            "t": "2026-12-30T20:14:31+00:00",
+            "title": "Fed Foresees Path to 2% Goal by 2029, Despite Persistent Inflation",
+            "src": "RISMedia"
           }
         ]
       },
@@ -360,9 +360,14 @@
         "label": "السياسة التجارية والمالية",
         "items": [
           {
-            "t": "2026-12-31T00:27:09+00:00",
+            "t": "2026-12-31T00:33:08+00:00",
             "title": "US airlines urge Trump not to impose 10% tariffs on imports of Brazilian airplanes",
-            "src": "Reuters"
+            "src": "Merced Sun-Star"
+          },
+          {
+            "t": "2026-12-30T23:30:44+00:00",
+            "title": "Column: From Wealth Taxes to Tariffs, We’re Doomed to Repeat Bad Policy",
+            "src": "CPA Practice Advisor"
           },
           {
             "t": "2026-12-30T22:18:04+00:00",
@@ -373,17 +378,22 @@
             "t": "2026-12-30T22:00:00+00:00",
             "title": "Treasury Yields Inch Lower as Fed Minutes Point to More Tightening",
             "src": "Briefs Finance"
-          },
-          {
-            "t": "2026-12-30T21:34:55+00:00",
-            "title": "U.S. tariffs on Canadian cars, parts could double on January 1, 2027",
-            "src": "Driving"
           }
         ]
       },
       "geo": {
         "label": "الجيوسياسة والنفط",
         "items": [
+          {
+            "t": "2026-12-31T01:24:00+00:00",
+            "title": "Trump holds Cabinet meeting at Mar-a-Lago weighing Iran strike",
+            "src": "New York Post"
+          },
+          {
+            "t": "2026-12-31T00:22:10+00:00",
+            "title": "Russia-Ukraine ceasefire begins after deadly attacks, prisoner swap",
+            "src": "Al Jazeera"
+          },
           {
             "t": "2026-12-30T22:35:02+00:00",
             "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
@@ -393,16 +403,6 @@
             "t": "2026-12-30T21:47:42+00:00",
             "title": "Russia and Ukraine begin 48-hour New Year ceasefire",
             "src": "Euronews.com"
-          },
-          {
-            "t": "2026-12-30T21:21:00+00:00",
-            "title": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief truce begins",
-            "src": "Los Angeles Times"
-          },
-          {
-            "t": "2026-12-30T21:00:56+00:00",
-            "title": "Massive prisoner swap begins as Russia batters Ukraine ahead of holiday truce",
-            "src": "NBC News"
           }
         ]
       }
@@ -410,7 +410,7 @@
     "failed": []
   },
   "cal_cache": {
-    "at": "2026-12-31T02:00:58.625300+00:00",
+    "at": "2026-12-31T02:15:51.013246+00:00",
     "events": [
       {
         "title": "Goods Trade Balance",
@@ -663,7 +663,7 @@
       "previous": "0.8M",
       "country": "USD",
       "last_attempt": "2026-12-31T02:00:58.625300+00:00",
-      "note": "لم يصل الرقم من FRED بعد"
+      "note": ""
     }
   },
   "stats": {
@@ -8201,10 +8201,10 @@
       "note": "لم يصل الرقم من FRED بعد"
     }
   ],
-  "last_publish_ok": "2026-12-31T02:00:58.625300+00:00",
+  "last_publish_ok": "2026-12-31T02:15:51.013246+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-31T02:01:43.070584+00:00"
+    "at": "2026-12-31T02:16:26.189103+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -8417,12 +8417,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-31T02:00:58.625300+00:00",
-    "ok_at": "2026-12-31T02:00:58.625300+00:00",
+    "at": "2026-12-31T02:15:51.013246+00:00",
+    "ok_at": "2026-12-31T02:15:51.013246+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2026-12-31T02:00:58.625300+00:00",
+    "at": "2026-12-31T02:15:51.013246+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
@@ -8617,10 +8617,10 @@
     "net_pct": -15.249442859455705
   },
   "es_pos": {
-    "run": "2026-12-31T02:00:58.625300+00:00",
+    "run": "2026-12-31T02:15:51.013246+00:00",
     "key": "in",
-    "price": 7386.5,
-    "at": "2026-12-31T01:00:00+00:00"
+    "price": 7381.25,
+    "at": "2026-12-31T02:00:00+00:00"
   },
   "daylog": {}
 }
