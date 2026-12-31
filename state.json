@@ -151,20 +151,20 @@
       "key": "dxy",
       "name": "الدولار DXY",
       "short": "دولار",
-      "w": 15,
-      "v": 0.01,
-      "th": 0.18,
-      "ratio": 0.08,
-      "val": "+0.01%",
-      "thr": "±0.18%",
-      "c15": "+0.01%",
+      "w": 180,
+      "v": -0.04,
+      "th": 0.5,
+      "ratio": 0.09,
+      "val": "-0.04%",
+      "thr": "±0.5%",
+      "c15": "+0.00%",
       "c60": "+0.01%",
-      "c180": "-0.03%",
+      "c180": "-0.04%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
       "eff": null,
-      "z": 0.6,
+      "z": 0.2,
       "volx": null
     },
     {
@@ -172,60 +172,60 @@
       "name": "الدولار/الين",
       "short": "ين",
       "w": 180,
-      "v": 0.02,
+      "v": 0.06,
       "th": 0.7,
-      "ratio": 0.03,
-      "val": "+0.02%",
+      "ratio": 0.08,
+      "val": "+0.06%",
       "thr": "±0.7%",
-      "c15": "+0.00%",
-      "c60": "+0.00%",
-      "c180": "+0.02%",
+      "c15": "+0.02%",
+      "c60": "+0.03%",
+      "c180": "+0.06%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.07,
-      "z": 0.1,
+      "eff": 0.38,
+      "z": 0.4,
       "volx": null
     }
   ],
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-31T05:15:58.127531+00:00",
-        "ok_at": "2026-12-31T05:15:58.127531+00:00"
+        "last_try": "2026-12-31T05:30:52.783795+00:00",
+        "ok_at": "2026-12-31T05:30:52.783795+00:00"
       },
       "fred": {
-        "last_try": "2026-12-31T05:15:58.127531+00:00",
-        "ok_at": "2026-12-31T05:15:58.127531+00:00"
+        "last_try": "2026-12-31T05:30:52.783795+00:00",
+        "ok_at": "2026-12-31T05:30:52.783795+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-31T05:15:58.127531+00:00",
-        "ok_at": "2026-12-31T05:15:58.127531+00:00"
+        "last_try": "2026-12-31T05:30:52.783795+00:00",
+        "ok_at": "2026-12-31T05:30:52.783795+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-31T05:15:58.127531+00:00",
-        "ok_at": "2026-12-31T05:15:58.127531+00:00"
+        "last_try": "2026-12-31T05:30:52.783795+00:00",
+        "ok_at": "2026-12-31T05:30:52.783795+00:00"
       },
       "oil": {
-        "last_try": "2026-12-31T05:15:58.127531+00:00",
+        "last_try": "2026-12-31T05:30:52.783795+00:00",
         "ok_at": "2026-12-30T15:15:49.488495+00:00"
       },
       "news": {
-        "last_try": "2026-12-31T05:15:58.127531+00:00",
-        "ok_at": "2026-12-31T05:15:58.127531+00:00"
+        "last_try": "2026-12-31T05:30:52.783795+00:00",
+        "ok_at": "2026-12-31T05:30:52.783795+00:00"
       },
       "cot": {
-        "last_try": "2026-12-31T05:15:58.127531+00:00",
-        "ok_at": "2026-12-31T05:15:58.127531+00:00"
+        "last_try": "2026-12-31T05:30:52.783795+00:00",
+        "ok_at": "2026-12-31T05:30:52.783795+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-31T05:15:58.127531+00:00",
-        "ok_at": "2026-12-31T05:15:58.127531+00:00"
+        "last_try": "2026-12-31T05:30:52.783795+00:00",
+        "ok_at": "2026-12-31T05:30:52.783795+00:00"
       }
     },
     "last": {
       "state": "warn",
-      "at": "2026-12-31T05:15:58.127531+00:00"
+      "at": "2026-12-31T05:30:52.783795+00:00"
     },
     "notified": {
       "sig": "dax: آخر بيان قبل 6 أيام (قديم). استُبعد المدخل.",
@@ -233,14 +233,14 @@
     }
   },
   "week_news": {
-    "at": "2026-12-31T04:16:06.911235+00:00",
+    "at": "2026-12-31T05:30:52.783795+00:00",
     "asset": "es",
     "data": {
       "fed": {
         "label": "الفدرالي والفائدة",
         "items": [
           {
-            "t": "2026-12-31T03:36:46+00:00",
+            "t": "2026-12-31T04:41:29+00:00",
             "title": "Fed officials worry cyberattacks could hurt the U.S. economy",
             "src": "The Washington Post"
           },
@@ -255,50 +255,25 @@
             "src": "Reuters"
           },
           {
-            "t": "2026-12-31T01:08:11+00:00",
-            "title": "FOMC minutes: Despite unanimous December decision, a jumbo Fed rate hike was discussed",
-            "src": "Scotsman Guide"
+            "t": "2026-12-31T02:26:15+00:00",
+            "title": "'Almost all' US Fed officials see more interest rate increases needed, minutes show",
+            "src": "The National"
           },
           {
-            "t": "2026-12-31T00:05:00+00:00",
-            "title": "Gold Drops as Fed Minutes Boost Rate Hike Expectations",
-            "src": "WSJ"
-          }
-        ]
-      },
-      "stocks": {
-        "label": "الأسهم الأمريكية و S&P 500",
-        "items": [
-          {
-            "t": "2026-12-31T03:05:00+00:00",
-            "title": "Here's How Fast You Could Get $100,000 With the S&P 500 vs. Cash Savings Accounts",
-            "src": "Nasdaq"
-          },
-          {
-            "t": "2026-12-31T01:11:42+00:00",
-            "title": "U.S. stock futures steady after Wall Street’s third straight decline",
-            "src": "Yahoo Finance"
-          },
-          {
-            "t": "2026-12-30T22:01:00+00:00",
-            "title": "U.S. Stocks Extend Losses as Hopes of Year-End Rally Fade",
-            "src": "WSJ"
-          },
-          {
-            "t": "2026-12-30T21:59:37+00:00",
-            "title": "US stocks fall sharply as Fed signals further rate hikes",
-            "src": "Anadolu Ajansı"
-          },
-          {
-            "t": "2026-12-30T21:05:44+00:00",
-            "title": "US Stocks Fall for Third Day as Tech Drops on Mounting AI Worry",
-            "src": "Bloomberg.com"
+            "t": "2026-12-31T01:47:58+00:00",
+            "title": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation",
+            "src": "KBAK"
           }
         ]
       },
       "companies": {
         "label": "الشركات الكبرى والأرباح",
         "items": [
+          {
+            "t": "2026-12-31T04:50:43+00:00",
+            "title": "Chip Earnings Overstated: Nvidia's 72% EPS Test",
+            "src": "shattered.io"
+          },
           {
             "t": "2026-12-31T02:05:27+00:00",
             "title": "Tesla Door Handle Probe: 3.7M Cars Under Federal Scrutiny",
@@ -318,11 +293,6 @@
             "t": "2026-12-30T19:10:00+00:00",
             "title": "Federal probe expands into possible defective Tesla door handles",
             "src": "WAND"
-          },
-          {
-            "t": "2026-12-30T17:41:53+00:00",
-            "title": "NHTSA Widens Tesla Door Handle Probe To Include 3.7 Million Model S, 3, X, Y, and Cybertruck EVs",
-            "src": "autoevolution"
           }
         ]
       },
@@ -330,35 +300,45 @@
         "label": "الاقتصاد والبيانات",
         "items": [
           {
+            "t": "2026-12-31T03:56:15+00:00",
+            "title": "Data center buildout fuels Fed’s inflation worries, minutes show",
+            "src": "WSET"
+          },
+          {
             "t": "2026-12-31T03:21:29+00:00",
             "title": "Data for Afghanistan: Afghanistan Consumer Price Index (CPI) Report — November 2026",
             "src": "ReliefWeb"
           },
           {
-            "t": "2026-12-31T03:10:13+00:00",
-            "title": "Data center buildout fuels Fed’s inflation worries, minutes show",
-            "src": "WCYB"
-          },
-          {
-            "t": "2026-12-31T00:31:51+00:00",
+            "t": "2026-12-30T23:00:05+00:00",
             "title": "Fed officials said progress on taming inflation had ‘stalled’",
-            "src": "The Boston Globe"
-          },
-          {
-            "t": "2026-12-30T22:17:43+00:00",
-            "title": "FCC Increases Amateur Application Fees for Inflation",
-            "src": "ARRL"
+            "src": "The Seattle Times"
           },
           {
             "t": "2026-12-30T22:04:10+00:00",
             "title": "IT jobs report: AI and ML skills still calling the shots",
             "src": "CIO"
+          },
+          {
+            "t": "2026-12-30T21:20:00+00:00",
+            "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+            "src": "The Guardian"
           }
         ]
       },
       "policy": {
         "label": "السياسة التجارية والمالية",
         "items": [
+          {
+            "t": "2026-12-31T04:22:00+00:00",
+            "title": "3 Dividend Stocks That Could Look Better Than Bonds If Treasury Yields Stay High",
+            "src": "Yahoo Finance"
+          },
+          {
+            "t": "2026-12-31T03:39:01+00:00",
+            "title": "Trump imposes 15% tariff on refined copper imports from January 1",
+            "src": "Reuters"
+          },
           {
             "t": "2026-12-31T03:10:00+00:00",
             "title": "Copper Spikes After US Announces Tariffs on Imports of the Metal",
@@ -368,22 +348,17 @@
             "t": "2026-12-31T01:11:12+00:00",
             "title": "US airlines urge Trump not to impose 10% tariffs on imports of Brazilian airplanes",
             "src": "Reuters"
-          },
-          {
-            "t": "2026-12-30T23:30:44+00:00",
-            "title": "Column: From Wealth Taxes to Tariffs, We’re Doomed to Repeat Bad Policy",
-            "src": "CPA Practice Advisor"
-          },
-          {
-            "t": "2026-12-30T22:18:04+00:00",
-            "title": "Cabinet Suppliers Warn Against Delay on Imposing Tariffs",
-            "src": "Kitchen & Bath Design News"
           }
         ]
       },
       "geo": {
         "label": "الجيوسياسة والنفط",
         "items": [
+          {
+            "t": "2026-12-31T04:49:02+00:00",
+            "title": "Oil rises on fears of fresh Iran attack",
+            "src": "Financial Times"
+          },
           {
             "t": "2026-12-31T01:26:00+00:00",
             "title": "New Year ceasefire between Russia and Ukraine begins after deadly strikes",
@@ -395,22 +370,19 @@
             "src": "New York Post"
           },
           {
-            "t": "2026-12-30T22:35:02+00:00",
-            "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
-            "src": "The Guardian"
-          },
-          {
-            "t": "2026-12-30T21:47:42+00:00",
-            "title": "Russia and Ukraine begin 48-hour New Year ceasefire",
-            "src": "Euronews.com"
+            "t": "2026-12-31T00:13:19+00:00",
+            "title": "Trump Weighs New Round of Major Strikes Against Iran",
+            "src": "The New York Times"
           }
         ]
       }
     },
-    "failed": []
+    "failed": [
+      "الأسهم الأمريكية و S&P 500"
+    ]
   },
   "cal_cache": {
-    "at": "2026-12-31T05:15:58.127531+00:00",
+    "at": "2026-12-31T05:30:52.783795+00:00",
     "events": [
       {
         "title": "Goods Trade Balance",
@@ -8086,10 +8058,10 @@
       "note": "لم يصل الرقم من FRED بعد"
     }
   ],
-  "last_publish_ok": "2026-12-31T05:15:58.127531+00:00",
+  "last_publish_ok": "2026-12-31T05:30:52.783795+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-31T05:16:26.508440+00:00"
+    "at": "2026-12-31T05:31:21.791847+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -8299,21 +8271,21 @@
     "2026-12-12": 5
   },
   "verdict_sig": {
-    "bias": "pressure",
-    "bias_label": "ضاغط",
+    "bias": "neutral",
+    "bias_label": "مختلط",
     "lean": "na",
-    "at": "2026-12-31T05:15:58.127531+00:00",
-    "ok_at": "2026-12-31T05:15:58.127531+00:00",
+    "at": "2026-12-31T05:30:52.783795+00:00",
+    "ok_at": "2026-12-31T05:30:52.783795+00:00",
     "change": {
       "changed": true,
-      "text": "التقييم السابق لم يعد صالحاً — تغيّر الانحياز من مختلط إلى ضاغط",
-      "from": "مختلط",
-      "to": "ضاغط",
-      "at": "2026-12-31T05:15:58.127531+00:00"
+      "text": "التقييم السابق لم يعد صالحاً — تغيّر الانحياز من ضاغط إلى مختلط",
+      "from": "ضاغط",
+      "to": "مختلط",
+      "at": "2026-12-31T05:30:52.783795+00:00"
     }
   },
   "last_watch": {
-    "at": "2026-12-31T05:15:58.127531+00:00",
+    "at": "2026-12-31T05:30:52.783795+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
@@ -8508,7 +8480,7 @@
     "net_pct": -15.249442859455705
   },
   "es_pos": {
-    "run": "2026-12-31T05:15:58.127531+00:00",
+    "run": "2026-12-31T05:30:52.783795+00:00",
     "key": "in",
     "price": 7377.5,
     "at": "2026-12-31T05:00:00+00:00"
