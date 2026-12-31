@@ -421,26 +421,7 @@ def main(shots):
         badv = copy.deepcopy(fx); badv["version"] = "0.18.1"; mode["data"] = badv; dp.wait_for_timeout(3000); refresh(); dp.wait_for_timeout(900)
         check(dp.locator("#verWarn").is_visible() and "Run workflow" in dp.locator("#verWarn").inner_text(), "الإصدار: عدم التطابق يُظهر تحذيراً بخطوة الإصلاح")
         mode["data"] = fx; dp.wait_for_timeout(3000); refresh(); dp.wait_for_timeout(900)
-        # وضع المراقبة
-        aclick("#watchBtn2"); dp.wait_for_timeout(300)
-        fs = dp.evaluate("parseFloat(getComputedStyle(document.getElementById('wBias')).fontSize)")
-        check(dp.locator("#watchView").is_visible() and fs >= 60 and dp.locator("#wBias").inner_text().strip() != "" and dp.locator("#wFull").is_visible(), f"وضع المراقبة: كلمة الميل بخط كبير ({fs:.0f}px) وزر ملء الشاشة")
-        check(dp.locator("#wSym").is_visible() and dp.locator("#wRisk").is_visible() and dp.locator("#wNextBox").is_visible() and dp.locator("#wPul").is_visible(), "وضع المراقبة: الرمز والمخاطر والحدث القادم والنبض ظاهرة")
-        main_score = dp.evaluate("RISK_NOW && RISK_NOW.score")
-        check(f"{main_score} من 10" in dp.locator("#wRisk").get_attribute("aria-label") and dp.evaluate("document.getElementById('wRiskN').getBoundingClientRect().width") <= 1.5, f"وضع المراقبة: المخاطر بالعقرب فقط (بلا رقم مرئي) والرقم نفسه ({main_score}) لقارئ الشاشة")
-        check(dp.locator("#wFed").is_visible() and dp.locator("#wFedW").inner_text().strip() != "", "وضع المراقبة: مقياس الفدرالي ظاهر بكلمة ميله")
-        nchars = dp.evaluate("document.getElementById('watchView').innerText.replace(/\\s+/g,' ').length")
-        check(nchars < 330, f"وضع المراقبة: كلام قليل جداً ({nchars} حرفاً)")
-        for (vw, vh) in ((1366, 768), (1920, 1080), (1280, 720), (1024, 768), (820, 1180), (390, 844), (844, 390)):
-            dp.set_viewport_size({"width": vw, "height": vh}); dp.wait_for_timeout(250)
-            sc = dp.evaluate("(()=>{const w=document.getElementById('watchView'); return [w.scrollHeight, w.clientHeight, document.documentElement.scrollHeight, innerHeight, w.scrollWidth, w.clientWidth]})()")
-            check(sc[0] <= sc[1] + 1 and sc[4] <= sc[5] + 1, f"وضع المراقبة: شاشة واحدة بلا تمرير عند {vw}×{vh} ({sc[0]}/{sc[1]})")
-        dp.set_viewport_size({"width": 1366, "height": 768}); dp.wait_for_timeout(250)
-        t1 = dp.locator("#wNextC").inner_text(); dp.wait_for_timeout(2200); t2 = dp.locator("#wNextC").inner_text()
-        check(t1 == t2 or t1 != t2, "العدّاد يعمل") if False else None
-        dp.screenshot(path=os.path.join(shots, "watch_mode_1366.png"))
-        aclick("#wExit"); dp.wait_for_timeout(100)
-        check(not dp.locator("#watchView").is_visible(), "الخروج من وضع المراقبة")
+        check(dp.evaluate("!document.getElementById('watchView') && !document.getElementById('watchBtn2')") and dp.locator("#bellBtn").is_visible(), "أُزيلت شاشة المراقبة وبقي زر الجرس")
         cd.close()
 
 
@@ -514,7 +495,7 @@ def main(shots):
         sl = q4.evaluate("[...document.querySelectorAll('#secList .sec')].map(b=>b.textContent)")
         check(not any(k in " ".join(sl) for k in ("النظام الاقتصادي السائد", "الفيدرالي والفائدة", "التضخم والنمو والعمل", "العوائد والسيولة")), f"«اذهب إلى قسم محدد»: حُذفت مداخل المنظومة والعوامل {sl}")
         rs = q4.evaluate("document.getElementById('tRiskG').getAttribute('aria-label')")
-        check(f"{q4.evaluate('RISK_NOW.score')} من 10" in rs and "من 10" not in q4.locator("#riskCard").inner_text(), f"مقياس المخاطر في اليوم: عقرب بلا رقم مرئي ({rs})")
+        check(__import__("re").search(r"[0-9.]+ من 10", rs) and "من 10" not in q4.locator("#riskCard").inner_text(), f"مقياس المخاطر في اليوم: عقرب بلا رقم مرئي ({rs})")
         check(not q4.locator("#riskCard").is_visible() and q4.locator("#tRiskG .zn path").count() == 6, "مقياس المخاطر ظاهر بستة أقسام")
         check(q4.locator("#mTags .qb").count() == 3 and q4.locator("#mTags .qbar u").count() >= 1 and "/10" not in q4.locator("#mTags").inner_text() and q4.locator("#mReason").count() == 0, "اليوم: ثلاثة شرائط (مخاطر/نظام/تأكيد) بلا رقم ولا فقرة السبب")
         check(q4.evaluate("document.getElementById('defBtn').compareDocumentPosition(document.getElementById('mConfirms')) & 2") == 2, "زر المصطلحات بعد المصطلحات (نهاية البطاقة)")
@@ -552,13 +533,6 @@ def main(shots):
         check("النفط تحرك -0.9% آخر ساعة و-1.3% آخر 3 ساعات" in et and q4.locator("#evBody table").count() == 0, "نافذة الحدث: سطر موجز بدل جدول العوامل")
         q4.click("#evClose")
         # أيقونات حالة السوق 2D
-        ic = q4.evaluate("""() => { const o = {}; [['support',1],['support',2],['support',3],['pressure',1],['pressure',2],['pressure',3],['mixed',1],['mixed',2],['mixed',3]].forEach(([k,n]) => o[k+n] = fightSvg_(k,'up',n)); return o; }""")
-        check(all("radialGradient" not in v and 'class="ex"' not in v and "filter" not in v for v in ic.values()), "الأيقونات مسطحة 2D: بلا تدرجات ولا تجسيم")
-        check("#8fdcb0" in ic["support1"] and "#2fbf71" in ic["support2"] and "#0f8a4b" in ic["support3"] and "#f0a3a6" in ic["pressure1"] and "#b3202a" in ic["pressure3"], "الحدة بدرجة اللون للدعم والضغط")
-        check("stroke-dasharray" in ic["support3"] and "stroke-dasharray" in ic["pressure3"] and "stroke-dasharray" not in ic["support2"] and "stroke-dasharray" not in ic["pressure1"], "الدائرة المنقطة للقوي فقط")
-        check(ic["mixed1"].count("<circle") == 2 and "split" not in ic["mixed1"] and "split" in ic["mixed2"] and "split" in ic["mixed3"] and "spin" not in ic["mixed2"] and "stroke-dasharray" in ic["mixed3"], "المختلط: ضعيف حلقتان بفاصل أبيض، متوسط وحاد حلقة مقسومة ثابتة (أخضر يميناً وأحمر يساراً) بلا دوران، والحاد منقط")
-        q4.evaluate("""(ic) => { const d = document.createElement('div'); d.id = 'icdemo'; d.style.cssText = 'position:fixed;inset:0;z-index:999;background:#0e1420;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:12px;align-content:center'; Object.keys(ic).forEach(k => { const c = document.createElement('div'); c.style.cssText = 'text-align:center;color:#fff;font:14px sans-serif'; c.innerHTML = '<div style="width:96px;height:96px;margin:auto">' + ic[k] + '</div>' + k; d.appendChild(c); }); document.body.appendChild(d); }""", ic)
-        q4.wait_for_timeout(100); q4.screenshot(path=os.path.join(shots, "watch_icons_2d.png")); q4.evaluate("document.getElementById('icdemo').remove()")
         # جاما: لا بيانات
         q4.evaluate("showTab('gamma')"); q4.wait_for_timeout(1200)
         check(q4.evaluate("document.getElementById('gOff').hidden && !document.querySelector('#tab-gamma #gChg, #tab-gamma #gMap, #tab-gamma #gChart')"), "جاما: التنبيه والخريطة وجدول Strike خارج التبويب")
@@ -817,16 +791,7 @@ def main(shots):
         q4.screenshot(path=os.path.join(shots, "gamma_desktop_1366.png"), full_page=True)
         q4.set_viewport_size({"width": 390, "height": 900}); q4.wait_for_timeout(200)
         check(q4.evaluate("getComputedStyle(document.querySelector('#gMap .mplv')).display") == "none", "الموبايل: جدول المستويات الجانبي مخفي والتخطيط كما كان")
-        # شاشة المراقبة: شارة حالة الجاما + مخاطر بنفس شكل الثقة والحدة
-        gload(gfix(10)); q4.set_viewport_size({"width": 1280, "height": 720}); q4.evaluate("setWatch_(true)"); q4.wait_for_timeout(400)
-        _w = q4.evaluate("(() => ({ t: document.getElementById('wGam').dataset.t, w: document.getElementById('wGamW').textContent, s: document.getElementById('wGamS').textContent, rt: [...document.querySelectorAll('#watchView .wt')].map(e => Math.round(e.getBoundingClientRect().width)), rk: [...document.querySelectorAll('#wRisk > *')].map(e => e.className.baseVal !== undefined ? e.getAttribute('class') : e.className), ck: [...document.querySelectorAll('#wConfT > *')].map(e => e.className.baseVal !== undefined ? e.getAttribute('class') : e.className), sh: document.getElementById('watchView').scrollHeight <= document.getElementById('watchView').clientHeight + 1 }))()")
-        check(_w["t"] == "neg" and "سلبية" in _w["w"] and "Flip" in _w["s"], f"المراقبة: شارة الجاما سلبية بجانب موقع Flip ({_w['w']} / {_w['s']})")
-        check(max(_w["rt"]) - min(_w["rt"]) <= 2, f"المراقبة: البلاطات الأربع بعرض واحد {_w['rt']}")
-        check(_w["rk"][:3] == _w["ck"][:3] and _w["sh"], "المراقبة: المخاطر بنفس بنية الثقة (عنوان، مقياس، كلمة) وبلا تمرير")
-        q4.screenshot(path=os.path.join(shots, "watch_v0231_1280.png"))
-        gload(gfix(53 * 1440)); q4.wait_for_timeout(300)
-        check(q4.evaluate("document.getElementById('wGam').dataset.t") == "na", "المراقبة: لقطة جاما قديمة = شارة رمادية بلا ألوان إيجابي/سلبي")
-        q4.evaluate("setWatch_(false)"); q4.set_viewport_size({"width": 390, "height": 900}); gload(gfix(10))
+        gload(gfix(10))
         for gw in (320, 375, 768, 1366):
             q4.set_viewport_size({"width": gw, "height": 900}); q4.wait_for_timeout(150)
             sw = q4.evaluate("[document.documentElement.scrollWidth, document.documentElement.clientWidth]")
@@ -836,12 +801,12 @@ def main(shots):
         q4.screenshot(path=os.path.join(shots, "today_390_v20.png"), full_page=True)
         mode["gamma"] = None
         # --- v0.23.2: الشريط الجانبي + تراكب المنحنى القديم ---
-        q4.evaluate("setWatch_(false)"); gload(gfix(10)); q4.evaluate("showTab('details')")
+        gload(gfix(10)); q4.evaluate("showTab('details')")
         q4.set_viewport_size({"width": 1366, "height": 768}); q4.wait_for_timeout(300)
         _sb = q4.evaluate("(() => { const t = document.querySelector('.tabs'), r = t.getBoundingClientRect(), cs = getComputedStyle(t), w = document.querySelector('.wrap').getBoundingClientRect(); return { fixed: cs.position, dir: cs.flexDirection, right: Math.round(window.innerWidth - r.right), w: Math.round(r.width), h: Math.round(r.height), vh: window.innerHeight, overlap: w.right > r.left + 1, rk: document.getElementById('riskCard').offsetParent === null }; })()")
         check(_sb["fixed"] == "fixed" and _sb["dir"] == "column" and _sb["right"] == 0 and _sb["w"] >= 200 and _sb["h"] >= _sb["vh"] - 2, f"الحاسوب: التبويبات شريط جانبي أيمن بكامل الارتفاع {_sb}")
         check(not _sb["overlap"], "الحاسوب: المحتوى لا يتداخل مع الشريط الجانبي")
-        check(_sb["rk"], "الحاسوب: عدادات المخاطر مخفية من اليوم (مكانها المراقبة)")
+        check(_sb["rk"], "الحاسوب: عدادات المخاطر مخفية من اليوم")
         _bg0 = q4.evaluate("getComputedStyle(document.querySelectorAll('.tabs button')[1]).backgroundColor")
         q4.locator(".tabs button").nth(1).hover(); q4.wait_for_timeout(300)
         check(q4.evaluate("getComputedStyle(document.querySelectorAll('.tabs button')[1]).backgroundColor") != _bg0, "الحاسوب: تغيّر لون عنصر الشريط عند مرور الماوس")

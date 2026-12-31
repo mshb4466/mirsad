@@ -32,6 +32,7 @@ import cot as cot_mod
 import dashboard
 import earnings
 import events_ctx
+import indicators
 import gamma as gm
 import geo as geo_mod
 import holidays
@@ -725,6 +726,8 @@ def events_for(key, cal, main_state, now, hourly=None):
                 r["actual"] = a["actual"]
                 vd, why = market_answer(hourly, kind, reaction(key, kind, a["actual"], e["forecast"]), key, t, now)
                 r["verdict"] = {"es": vd, "why": why}
+            elif e["c"] != "USD" or indicators.no_source_reason(e["title"]):   # بلا مصدر للرقم الفعلي: لا «بانتظار الرقم»
+                r["unavailable"] = True
             past.append(r)
     return past, up, later
 

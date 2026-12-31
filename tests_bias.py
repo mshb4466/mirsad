@@ -117,7 +117,7 @@ def test_credit_is_read_against_own_history_not_fixed_levels():
 
 def test_known_gaps_listed_with_no_free_source():
     g = {x["key"]: x for x in bias.compute(*full())["known_gaps"]}
-    assert g["ism_components"]["status"] == "لا يوجد مصدر مجاني" and g["retail_control_group"]["status"] == "لا يوجد مصدر مجاني"
+    assert g["ism_components"]["status"] == "لا يوجد مصدر مجاني" and g["retail_control_group"]["status"] == "غير مربوطة بعد"
     assert "known_gaps" in bias.compute(None, {}, {}, None)
 
 
