@@ -57,3 +57,19 @@ except Exception:
     r = r[:500]
 print("EIA", hide(r))
 print("EIA-CSV", get("https://ir.eia.gov/wpsr/table1.csv")[:700].replace("\n", " / "))
+print("=== UMICH")
+import re, html
+for u in ("https://www.sca.isr.umich.edu/", "http://www.sca.isr.umich.edu/", "https://data.sca.isr.umich.edu/"):
+    p = get(u)
+    t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"(?s)<(script|style).*?</\1>", " ", p))))
+    i = t.find("Index of Consumer Sentiment")
+    print("UMICH", u, len(p), "|", t[max(0, i - 700):i + 500])
+UAS = {"mirsad": "Mirsad/1.0 (+https://github.com/mshb4466/mirsad)"}
+for n, ua in UAS.items():
+    for u in ("https://ir.eia.gov/wpsr/table1.csv", "https://www.eia.gov/petroleum/supply/weekly/csv/table1.csv", "https://www.eia.gov/rss/press_rss.xml"):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": ua}), timeout=25) as r: print("EIAX", n, u, r.status, r.read()[:200])
+        except Exception as x: print("EIAX", n, u, type(x).__name__, getattr(x, "code", ""))
+    try:
+        with urllib.request.urlopen(urllib.request.Request("https://api.eia.gov/v2/petroleum/stoc/wstk/data/?" + urllib.parse.urlencode({"api_key": E, "frequency": "weekly", "data[0]": "value", "facets[series][]": "WCESTUS1", "sort[0][column]": "period", "sort[0][direction]": "desc", "length": "4"}), headers={"User-Agent": ua}), timeout=25) as r: print("EIAX api", n, [(x["period"], x["value"]) for x in json.loads(r.read())["response"]["data"]])
+    except Exception as x: print("EIAX api", n, type(x).__name__, getattr(x, "code", ""), hide(x.read().decode("utf-8", "replace")[:300]) if hasattr(x, "read") else "")
