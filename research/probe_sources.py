@@ -1,19 +1,18 @@
-import yfinance as yf, logging, sys, json, urllib.request
-logging.basicConfig(level=logging.ERROR, stream=sys.stdout, format="OUT log %(message)s")
-v = yf.__version__
-def t(s, per, iv, **k):
+import json, urllib.request, time, datetime as d
+U = {"User-Agent": "Mozilla/5.0 (mirsad-collector)"}
+def get(u):
+    return urllib.request.urlopen(urllib.request.Request(u, headers=U), timeout=20).read()
+def y(s, iv, rg, host="query1"):
     try:
-        h = yf.Ticker(s).history(period=per, interval=iv, auto_adjust=False, **k)["Close"]
-        n = len(h); h = h.dropna(); print("OUT", v, s, per, iv, k or "", n, len(h), str(h.index[-1]) if len(h) else "", float(h.iloc[-1]) if len(h) else "")
-    except Exception as x: print("OUT", v, s, per, iv, type(x).__name__, str(x)[:160])
-for iv, per in (("1m", "5d"), ("2m", "5d"), ("5m", "5d"), ("15m", "5d"), ("60m", "5d"), ("1d", "5d")): t("ES=F", per, iv)
-t("ES=F", "5d", "1m", prepost=True)
-for s in ("ESH27.CME", "ESH27.CME", "MES=F", "NQ=F", "GC=F", "CL=F", "NQH27.CME", "GCG27.CMX", "CLG27.NYM"): t(s, "5d", "1m"); t(s, "5d", "5m")
-if len(sys.argv) > 1:
-    for s in ("ES=F", "NQ=F"):
-        for iv in ("1m", "5m"):
-            try:
-                r = json.load(urllib.request.urlopen(urllib.request.Request("https://query1.finance.yahoo.com/v8/finance/chart/%s?interval=%s&range=1d" % (s, iv), headers={"User-Agent": "Mozilla/5.0 (mirsad-collector)"}), timeout=20))["chart"]["result"][0]
-                m = r["meta"]; c = r["indicators"]["quote"][0].get("close") or []
-                print("OUT raw", s, iv, len(r.get("timestamp") or []), sum(x is not None for x in c), {k: m.get(k) for k in ("regularMarketPrice", "regularMarketTime", "underlyingSymbol", "currentTradingPeriod")})
-            except Exception as x: print("OUT raw", s, iv, type(x).__name__, str(x)[:200])
+        r = json.loads(get("https://%s.finance.yahoo.com/v8/finance/chart/%s?interval=%s&range=%s" % (host, s, iv, rg)))["chart"]["result"][0]
+        m = r["meta"]; c = [x for x in (r["indicators"]["quote"][0].get("close") or []) if x is not None]; ts = r.get("timestamp") or []
+        f = lambda x: d.datetime.fromtimestamp(x, d.timezone.utc).strftime("%d %H:%M:%S")
+        print("OUT", host, s, iv, rg, len(c), f(ts[-1]) if ts else "", c[-1] if c else "", "meta", m.get("regularMarketPrice"), f(m["regularMarketTime"]), m.get("previousClose"), m.get("chartPreviousClose"), m.get("dataGranularity"))
+    except Exception as x: print("OUT", host, s, iv, rg, type(x).__name__, str(x)[:120])
+print("OUT now", d.datetime.now(d.timezone.utc))
+for s in ("ES=F", "NQ=F", "GC=F", "CL=F", "HG=F", "TTF=F"):
+    y(s, "1d", "1mo"); y(s, "1d", "1y")
+y("ES=F", "1h", "1mo"); y("ES=F", "1m", "1d", "query2"); y("ES=F", "1d", "1mo", "query2"); y("SPY", "1m", "1d")
+time.sleep(100)
+print("OUT now", d.datetime.now(d.timezone.utc))
+for s in ("ES=F", "NQ=F", "GC=F", "CL=F"): y(s, "1m", "1d")
