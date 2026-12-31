@@ -715,12 +715,12 @@ def events_for(key, cal, main_state, now, hourly=None):
             ar = "مزاد الألبان GDT"
         name = (ar if ar and ar != "حدث اقتصادي" else e["title"]) + ("" if len(ASSETS[key]["ccy"]) == 1 else f" ({CCY[e['c']]})")
         d = (loc.date() - today).days
-        day = "اليوم" if d == 0 else "غداً" if d == 1 else ["الاثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة", "السبت", "الأحد"][loc.weekday()]
+        day = "اليوم" if d == 0 else "أمس" if d == -1 else "غداً" if d == 1 else ["الاثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة", "السبت", "الأحد"][loc.weekday()]
         r = {"at": e["t"], "time": loc.strftime("%H:%M"), "day": day, "name": name, "title": e["title"], "importance": "High" if inv and key == "oil" else e["impact"],
              "forecast": e["forecast"], "previous": e["previous"]}
         if t > now:
             (up if d <= 1 else later).append(r)
-        elif d == 0:
+        elif d >= -1:
             a = acts.get((e["title"], e["t"])) if e["c"] == "USD" else None
             if a and a.get("actual") and str(a.get("status", "")).startswith("verified"):
                 r["actual"] = a["actual"]

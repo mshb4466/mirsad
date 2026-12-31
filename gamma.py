@@ -296,6 +296,9 @@ def _pair(a, b):
     sb = yf.Ticker(b).history(period="5d", interval="1m", auto_adjust=False)["Close"].dropna()
     idx = sa.index.intersection(sb.index)
     if len(idx) == 0:
+        if a.endswith("=F"):                       # لا شموع دقائق للعقد: زوج متزامن من السعر الساعي
+            import futq
+            return futq.pair(a, b)
         return None
     t = idx[-1]
     return t, float(sa[t]), float(sb[t])
@@ -305,7 +308,7 @@ def ref_mode(ref_utc, now=None):
     """live: السعران من الجلسة الجارية وحديثان؛ close: مرجع آخر إغلاق (SPX مغلق) فيُحسب الفرق من سعري الإغلاق المتزامنين."""
     now = now or now_utc()
     gap = (now - ref_utc).total_seconds() / 60.0
-    return "live" if (in_session(to_ny(now)) and gap <= 30) else "close"
+    return "live" if (in_session(to_ny(now)) and gap <= 95) else "close"     # 95: السعر الساعي البديل قد يتأخر أكثر من ساعة، والواجهة تعرض فرق التوقيت
 
 
 def es_basis(now=None):
@@ -317,7 +320,7 @@ def es_basis(now=None):
         if not p:
             return None
         t, e, s = p
-        tu = t.to_pydatetime().astimezone(timezone.utc)
+        tu = (t.to_pydatetime() if hasattr(t, "to_pydatetime") else t).astimezone(timezone.utc)
         gap = (now_utc() - tu).total_seconds() / 60.0
         return {"basis": round(e - s, 2), "es_ref": round(e, 2), "spx_ref": round(s, 2), "ref_gap_min": round(gap, 1),
                 "ref_time_utc": tu.isoformat(), "mode": ref_mode(tu, now)}

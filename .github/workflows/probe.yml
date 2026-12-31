@@ -7,7 +7,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - run: python3 research/probe_sources.py
+      - run: pip install -q -r requirements.txt && python3 research/probe_sources.py
         env:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
           EIA_API_KEY: ${{ secrets.EIA_API_KEY }}

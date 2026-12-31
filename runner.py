@@ -26,6 +26,7 @@ from email.utils import parsedate_to_datetime
 
 import calibrate
 import auction
+import futq
 import actuals
 import quality
 import values
@@ -453,6 +454,10 @@ def fetch_intraday(now):
             h = yf.Ticker(c.SYMBOLS[key]).history(period="2d", interval="5m").dropna(subset=["Close"])
             sc = 0.1 if key in ("y10", "y5", "y30") and len(h) and float(h["Close"].iloc[-1]) > 20 else 1.0   # بعض الإصدارات تعرض العائد ×10 (كما في الجلب اليومي)
             out[key] = [(ts.to_pydatetime().astimezone(timezone.utc), float(v) * sc) for ts, v in h["Close"].items()]
+            if not out[key]:
+                out[key] = futq.intraday(c.SYMBOLS[key])
+                if out[key]:
+                    print(f"{key}: لا شموع دقائق للعقد، استُعملت حركة الصندوق المقابل")
             if key in VOLUME_KEYS and "Volume" in h:
                 vv = [(ts.to_pydatetime().astimezone(timezone.utc), float(v)) for ts, v in h["Volume"].items()]
                 if sum(v for _, v in vv) > 0:
@@ -524,7 +529,7 @@ def fetch_es5m(now):
     import yfinance as yf
     h = yf.Ticker(c.SYMBOLS["es"]).history(period="7d", interval="5m").dropna(subset=["Close"])
     return [{"t": ts.to_pydatetime().astimezone(timezone.utc), "o": float(r["Open"]), "h": float(r["High"]),
-             "l": float(r["Low"]), "c": float(r["Close"]), "v": float(r["Volume"])} for ts, r in h.iterrows()]
+             "l": float(r["Low"]), "c": float(r["Close"]), "v": float(r["Volume"])} for ts, r in h.iterrows()] or futq.candles(c.SYMBOLS["es"])
 
 
 DEPS = {
