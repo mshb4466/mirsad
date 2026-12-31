@@ -11,6 +11,7 @@ from datetime import date, timedelta
 
 # (نمط العنوان بحروف صغيرة، مفتاح السلسلة، معرّف FRED، التحويل، قاعدة فترة المشاهدة، تسمية)
 SPECS = [
+    (r"^adp non-?farm employment change", "adp", "ADPMNUSNERSA", "diff_p", "month_prev", "وظائف القطاع الخاص ADP"),
     (r"unemployment claims|jobless claims", "claims", "ICSA", "claims_k", "week", "طلبات إعانة البطالة الأولية"),
     (r"unemployment rate", "unrate", "UNRATE", "level_pct", "month_prev", "معدل البطالة"),
     (r"non-?farm employment change|non-?farm payrolls", "payems", "PAYEMS", "diff_k", "month_prev", "الوظائف غير الزراعية"),
@@ -25,6 +26,7 @@ SPECS = [
     (r"core pce price index y/y", "pcelfe", "PCEPILFE", "yy", "month_prev", "PCE الأساسي سنوياً"),
     (r"core ppi m/m", "ppife", "PPIFES", "mm", "month_prev", "PPI الأساسي شهرياً"),
     (r"\bppi m/m", "ppi", "PPIFIS", "mm", "month_prev", "PPI شهرياً"),
+    (r"^core retail sales m/m", "retailx", "RSFSXMV", "mm", "month_prev", "مبيعات التجزئة من دون السيارات شهرياً"),
     (r"^retail sales m/m", "retail", "RSAFS", "mm", "month_prev", "مبيعات التجزئة شهرياً"),
     (r"industrial production m/m", "indpro", "INDPRO", "mm", "month_prev", "الإنتاج الصناعي شهرياً"),
     (r"jolts job openings", "jolts", "JTSJOL", "jolts_m", "month_prev2", "الوظائف الشاغرة JOLTS"),
@@ -35,7 +37,7 @@ SPECS = [
 NO_FREE_SOURCE = [
     (r"cb consumer confidence|conference board", "Conference Board: غير مدعوم حالياً في مرصاد (بياناته ملكية خاصة ولا يحملها FRED، ولا مصدر مرخّص مربوط بعد)"),
     (r"\bism\b|pmi", "ISM/PMI: غير مدعوم حالياً في مرصاد (ملكية خاصة ولا يحملها FRED، ولا مصدر مرخّص مربوط بعد)"),
-    (r"adp", "ADP: غير مدعوم حالياً في مرصاد (ملكية خاصة ولا يحملها FRED، ولا مصدر مرخّص مربوط بعد)"),
+    (r"adp weekly", "ADP الأسبوعي: غير مدعوم حالياً في مرصاد"),
 ]
 
 # معرّفات BLS الرسمية (SA = معدّلة موسمياً، NS = غير معدّلة تُستعمل للتغير السنوي). غير المذكور لا مصدر BLS له هنا (يبقى FRED).
@@ -216,7 +218,7 @@ def _row_at(rows, d):
 
 METHOD_AR = {
     "claims_k": "القيمة المنشورة مقسومة على 1000", "level": "القيمة المنشورة كما هي", "level_pct": "القيمة المنشورة كما هي (نسبة)",
-    "jolts_m": "القيمة المنشورة (ألف) مقسومة على 1000", "diff_k": "فرق المستوى عن الشهر السابق في السلسلة نفسها",
+    "jolts_m": "القيمة المنشورة (ألف) مقسومة على 1000", "diff_k": "فرق المستوى عن الشهر السابق في السلسلة نفسها", "diff_p": "فرق المستوى عن الشهر السابق مقسوماً على 1000",
     "mm": "(مؤشر الشهر ÷ مؤشر الشهر السابق − 1) × 100", "yy": "(مؤشر الشهر ÷ مؤشر الشهر نفسه قبل سنة − 1) × 100",
 }
 
@@ -237,11 +239,13 @@ def compute_full(tr, rows, i):
         return f"{v:.1f}%", v, ""
     if tr == "jolts_m":
         return f"{v / 1000.0:.2f}M", v / 1000.0, ""
-    if tr in ("diff_k", "mm", "yy"):
+    if tr in ("diff_k", "diff_p", "mm", "yy"):
         ref = shift_months(d, -12 if tr == "yy" else -1)
         rv = _row_at(rows, ref)
         if rv is None:
             return None, None, f"الشهر المرجعي {ref.isoformat()[:7]} غير موجود في السلسلة: رُفض الحساب"
+        if tr == "diff_p":                              # السلسلة بالأشخاص لا بالآلاف
+            return f"{(v - rv) / 1000.0:.0f}K", (v - rv) / 1000.0, ""
         if tr == "diff_k":
             return f"{v - rv:.0f}K", v - rv, ""
         if not rv:
@@ -371,6 +375,66 @@ HEAD_SPECS = [
     (r"uom inflation expectations", "University of Michigan year-ahead inflation expectations when:2d", _expect, "توقعات التضخم (ميشيغان)"),
     (r"unemployment claims|jobless claims", "initial jobless claims when:2d", _claims, "إعانات البطالة"),
 ]
+
+
+# ───────── ثقة المستهلك (ميشيغان) من الموقع الرسمي للجامعة (data.sca.isr.umich.edu) ─────────
+# الصفحة تعرض «Results for <Month> <Year>» وجدولاً فيه «The Index of Consumer Sentiment | <قيمة>»، وفوقها قائمة تقارير بتاريخ كل إصدار.
+# لا تُوسَم مرحلة الإصدار (أولي/نهائي) في الجدول؛ لذلك يُقبل الرقم فقط إذا: شهر النتائج = شهر الحدث، وأحدث تقرير في القائمة بتاريخ يوم
+# الإصدار نفسه (دليل أن الصفحة تعرض هذا الإصدار لا غيره). غير ذلك: لا رقم مع سبب. لم يُجرَّب حياً من بيئة التطوير.
+UMICH_URL = "https://www.sca.isr.umich.edu/"
+_MONTHS_EN = {m: i for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"], 1)}
+
+
+def _plain_text(html):
+    import html as _h
+    t = re.sub(r"(?is)<(script|style)\b.*?</\1>", " ", html or "")
+    t = re.sub(r"(?s)<[^>]+>", " ", t)
+    return " ".join(_h.unescape(t).split())
+
+
+def _umich_value(tail, m, d):
+    v = re.search(r"Index of Consumer Sentiment\s*\|?\s*(\d{2,3}(?:\.\d)?)\b", tail)
+    if not v:
+        return None, "الموقع الرسمي (ميشيغان): لم أجد قيمة The Index of Consumer Sentiment"
+    x = float(v.group(1))
+    if not 30 <= x <= 120:
+        return None, f"الموقع الرسمي (ميشيغان): القيمة {x} خارج النطاق المعقول، لم تُعتمد"
+    return f"{x:.1f}", f"المصدر: الموقع الرسمي لمسوح المستهلكين (جامعة ميشيغان)، نتائج {m.group(1)} {m.group(2)}، إصدار {d.isoformat()}"
+
+
+def umich_official(html, ev_time, et, title=""):
+    """(قيمة نصية مثل '48.0' أو None، ملاحظة). ev_time وقت الحدث (aware)."""
+    txt = _plain_text(html)
+    if not txt:
+        return None, "الموقع الرسمي (ميشيغان): صفحة فارغة"
+    m = re.search(r"Results for ([A-Za-z]+) (20\d\d)", txt)
+    if not m or m.group(1).lower() not in _MONTHS_EN:
+        return None, "الموقع الرسمي (ميشيغان): لم أجد عنوان «Results for …» (تغيّر شكل الصفحة؟)"
+    ref = (int(m.group(2)), _MONTHS_EN[m.group(1).lower()])
+    d = ev_time.astimezone(et).date()
+    if ref != (d.year, d.month):
+        return None, f"الموقع الرسمي (ميشيغان): يعرض نتائج {m.group(1)} {m.group(2)} وليس شهر هذا الإصدار"
+    st = re.search(r"(Final|Preliminary)\s*$", txt[:m.start()])
+    if st:                                           # الصفحة الرئيسية تسمّي المرحلة: الشهر + المرحلة يحددان الإصدار بلا لبس
+        want = "Preliminary" if "prelim" in (title or "").lower() else "Final"
+        if st.group(1) != want:
+            return None, f"الموقع الرسمي (ميشيغان): يعرض القراءة {st.group(1)} وليس مرحلة هذا الإصدار"
+        return _umich_value(txt[m.end():], m, d)
+    head = txt[:m.start()]
+    ri = head.find("Reports")
+    dates = []
+    for mm in re.finditer(r"([A-Za-z]+) (\d{1,2}), (20\d\d)", head[ri:] if ri >= 0 else head):
+        mon = _MONTHS_EN.get(mm.group(1).lower())
+        if mon:
+            try:
+                dates.append(date(int(mm.group(3)), mon, int(mm.group(2))))
+            except ValueError:
+                pass
+    if not dates:
+        return None, "الموقع الرسمي (ميشيغان): لا تواريخ تقارير في الصفحة، فلا دليل أن الرقم يخص هذا الإصدار"
+    if max(dates) != d:
+        return None, f"الموقع الرسمي (ميشيغان): أحدث تقرير على الصفحة بتاريخ {max(dates).isoformat()} لا يطابق تاريخ الإصدار {d.isoformat()}، فقد يخص إصداراً آخر"
+    return _umich_value(txt[m.end():], m, d)
 
 
 def from_headlines(title, fetch_q):
