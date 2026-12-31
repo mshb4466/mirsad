@@ -402,6 +402,17 @@ def _umich_value(tail, m, d):
     return f"{x:.1f}", f"المصدر: الموقع الرسمي لمسوح المستهلكين (جامعة ميشيغان)، نتائج {m.group(1)} {m.group(2)}، إصدار {d.isoformat()}"
 
 
+def umich_expectations(html, ev_time, et, title=""):
+    """توقعات التضخم لسنة من نص الصفحة الرسمية، بشرط أن تكون الصفحة لهذا الإصدار نفسه (الشهر والمرحلة عبر umich_official)."""
+    v, why = umich_official(html, ev_time, et, title)
+    if not v:
+        return None, why
+    m = re.search(r"Year-ahead inflation expectations (?:(?!\. [A-Z]).){0,160}?\b(?:to|at) (\d{1,2}(?:\.\d)?)%", _plain_text(html))
+    if not m or not 0 < float(m.group(1)) < 15:
+        return None, "الموقع الرسمي (ميشيغان): لم أجد توقعات التضخم لسنة في نص الصفحة"
+    return f"{float(m.group(1)):.1f}%", why
+
+
 def umich_official(html, ev_time, et, title=""):
     """(قيمة نصية مثل '48.0' أو None، ملاحظة). ev_time وقت الحدث (aware)."""
     txt = _plain_text(html)

@@ -13,3 +13,11 @@ p = c._http_get(indicators.UMICH_URL, 25).decode("utf-8", "replace")
 t = indicators._plain_text(p)
 for m in re.finditer(r"(?i)year-ahead|inflation", t): print("OUT txt", t[max(0, m.start()-120):m.start()+260])
 print("OUT links", [l for l in re.findall(r'href="([^"]+)"', p)][:60])
+import os, json, urllib.parse
+def q(path, **k): 
+    try: return json.loads(c._http_get("https://api.stlouisfed.org/fred/" + path + "?" + urllib.parse.urlencode(dict(k, api_key=os.environ["FRED_API_KEY"], file_type="json")), 20))
+    except Exception as x: return type(x).__name__
+print("OUT gdpmeta", str(q("series", series_id="A191RL1Q225SBEA"))[:700])
+print("OUT gdpc1", str(q("series", series_id="GDPC1"))[:500])
+print("OUT gdprel", str(q("release/dates", release_id=53, sort_order="desc", limit=4))[:500])
+print("OUT gdpc1obs", str(q("series/observations", series_id="GDPC1", observation_start="2026-04-01", realtime_start="2026-11-20", realtime_end="9999-12-31"))[-700:])

@@ -339,9 +339,9 @@ def apply_actuals(events, now, collector, fetch_oil_fn=None, fetch_auctions_fn=N
                     why = ind_err or note or "لا رقم فعلي متاح"
                     if bnote:
                         why = bnote + " | FRED: " + why
-                    if fetch_umich_fn and re.search(r"uom consumer sentiment", e.get("title", "").lower()):
+                    if fetch_umich_fn and re.search(r"uom (?:consumer sentiment|inflation expectations)", e.get("title", "").lower()):
                         try:
-                            uv, un = indicators.umich_official(fetch_umich_fn(), e["time"], ET, e.get("title", ""))
+                            uv, un = (indicators.umich_expectations if "inflation" in e["title"].lower() else indicators.umich_official)(fetch_umich_fn(), e["time"], ET, e.get("title", ""))
                         except Exception as ex:  # noqa: BLE001
                             uv, un = None, f"الموقع الرسمي (ميشيغان): تعذّر الاتصال ({type(ex).__name__})"
                         if uv:
