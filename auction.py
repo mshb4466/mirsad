@@ -111,8 +111,6 @@ def context(bars, now, vix=None):
     b = max((b for b in bars if b["t"] <= now), key=lambda b: b["t"], default=None)
     if b and now - b["t"] <= timedelta(hours=96):
         out["position"] = {"key": "up" if b["c"] > prof["vah"] else "down" if b["c"] < prof["val"] else "in", "price": b["c"], "at": b["t"].isoformat()}
-    if bars and bars[-1].get("proxy"):
-        out["proxy"] = bars[-1]["proxy"]
     out["outside_prior_range"] = last > ph or last < pl
     if vix:
         sigma = last * (vix / 100.0) / math.sqrt(252.0)

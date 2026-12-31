@@ -51,8 +51,6 @@ def _auction(report):
               f"فجوة {'صاعدة' if g['points'] >= 0 else 'هابطة'} {abs(g['points']):.1f} نقطة ({g['pct']:+.2f}%)"]]
     if o:
         chips.append(["t-hi" if o["inventory"] >= 0.7 or o["inventory"] <= 0.3 else "t-neutral", o["inventory_label"]])
-    if a.get("proxy"):
-        chips.append(["t-hi", f"محسوب من {a['proxy']} مؤقتاً: أسعار العقد الآجل غير متاحة"])
     vix = (report.get("data") or {}).get("vix", {}).get("last")
     if vix:
         chips.append(["t-neutral", f"VIX {vix:.1f}"])

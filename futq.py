@@ -1,68 +1,36 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-مِرصاد — بديل أسعار العقود الآجلة حين تنقطع شموع الدقائق من Yahoo (حدث في 30/12/2026 لكل العقود: ES وNQ والذهب والنفط).
-الشموع الساعية ومعها آخر سعر مختوم بوقته تبقى متاحة؛ منها:
-1) زوج متزامن (العقد مع المؤشر أو الصندوق) لحساب الفرق والنسبة.
-2) سلسلة دقائق بديلة: حركة الصندوق المقابل (SPY وQQQ وGLD وUSO، مع ما قبل الافتتاح وما بعد الإغلاق) مضروبة بآخر نسبة متزامنة.
+مِرصاد — إكمال أسعار العقود الآجلة حين يتأخر Yahoo.
+منذ 30/12/2026: طلب شموع العقود بنطاق 1–5 أيام يعود فارغاً، ونطاق 7 أيام يعمل لكن آخره متأخر أكثر من ساعة أحياناً.
+extend يكمل الذيل الناقص فقط بحركة الصندوق المقابل (SPY وQQQ وGLD وUSO) موصولةً بآخر سعر فعلي للعقد في الدقيقة نفسها. الأسعار الفعلية لا تُمس.
 """
-from datetime import timedelta, timezone
+from datetime import datetime, timedelta, timezone
 
 PROXY = {"ES=F": "SPY", "NQ=F": "QQQ", "GC=F": "GLD", "CL=F": "USO"}
+LATE = timedelta(minutes=20)
 
 
-def _hist(sym, period, interval, **k):
+def _candles(sym):
     import yfinance as yf
-    h = yf.Ticker(sym).history(period=period, interval=interval, auto_adjust=False, **k).dropna(subset=["Close"])
-    return [(t.to_pydatetime().astimezone(timezone.utc), float(v)) for t, v in h["Close"].items()]
+    h = yf.Ticker(sym).history(period="2d", interval="5m", auto_adjust=False, prepost=True).dropna(subset=["Close"])
+    return [{"t": t.to_pydatetime().astimezone(timezone.utc), "o": float(x["Open"]), "h": float(x["High"]), "l": float(x["Low"]),
+             "c": float(x["Close"]), "v": float(x["Volume"])} for t, x in h.iterrows()]
 
 
-def stamped(bars):
-    """[(بداية الساعة، إغلاق)] ⇒ [(الدقيقة التي يخصها السعر، السعر)].
-    إغلاق ساعة مكتملة = سعر دقيقتها الأخيرة. آخر صف: إن حمل دقائق أو ثواني فهو سعر مختوم بوقته، وإلا فساعته لم تكتمل ولا يُعرف وقت سعره فيُترك."""
-    out = []
-    for i, (t, v) in enumerate(bars):
-        if i == len(bars) - 1:
-            if t.minute or t.second:
-                out.append((t.replace(second=0, microsecond=0), v))
-        elif not (t.minute or t.second):
-            m = t + timedelta(minutes=59)
-            if bars[i + 1][0] > m:
-                out.append((m, v))
-    return out
-
-
-def match(fut, cash):
-    """آخر دقيقة مشتركة: (t, سعر العقد، سعر المقابل) أو None."""
-    c = {t.replace(second=0, microsecond=0): v for t, v in cash}
-    for t, v in reversed(fut):
-        if t in c:
-            return t, v, c[t]
-    return None
-
-
-def pair(sym, other, hist=_hist):
-    return match(stamped(hist(sym, "1mo", "1h")), hist(other, "5d", "1m"))
-
-
-def intraday(sym, period="2d", interval="5m", hist=_hist):
-    """سلسلة بديلة لعقد بلا شموع دقائق، أو [] إن لم يتوفر مقابل."""
-    other = PROXY.get(sym)
-    p = pair(sym, other, hist) if other else None
-    if not p or not p[2]:
-        return []
-    r = p[1] / p[2]
-    return [(t, v * r) for t, v in hist(other, period, interval, prepost=True)]
-
-
-def candles(sym, period="7d", interval="5m", hist=_hist):
-    """شموع كاملة بديلة (فتح وأعلى وأدنى وإغلاق وحجم) من الصندوق المقابل بمقياس العقد، بوسم proxy. الحجم حجم الصندوق."""
-    import yfinance as yf
-    other = PROXY.get(sym)
-    p = pair(sym, other, hist) if other else None
-    if not p or not p[2]:
-        return []
-    r = p[1] / p[2]
-    h = yf.Ticker(other).history(period=period, interval=interval, auto_adjust=False, prepost=True).dropna(subset=["Close"])
-    return [{"t": t.to_pydatetime().astimezone(timezone.utc), "o": float(x["Open"]) * r, "h": float(x["High"]) * r, "l": float(x["Low"]) * r,
-             "c": float(x["Close"]) * r, "v": float(x["Volume"]), "proxy": other} for t, x in h.iterrows()]
+def extend(bars, sym, now=None, fetch=_candles):
+    """bars: شموع 5 دقائق للعقد [{"t","o","h","l","c","v"}]. يعيدها كما هي إن كانت حديثة أو لا مقابل أو لا شمعة مشتركة للوصل."""
+    now = now or datetime.now(timezone.utc)
+    if not bars or sym not in PROXY or now - bars[-1]["t"] <= LATE:
+        return bars
+    try:
+        px = {b["t"]: b for b in fetch(PROXY[sym])}
+    except Exception:  # noqa: BLE001
+        return bars
+    last = bars[-1]
+    join = px.get(last["t"])
+    if not join or not join["c"]:
+        return bars
+    r = last["c"] / join["c"]
+    tail = [px[t] for t in sorted(px) if last["t"] < t <= now]
+    return bars + [dict({k: b[k] * r for k in "ohlc"}, t=b["t"], v=0.0, proxy=PROXY[sym]) for b in tail]

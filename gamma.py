@@ -291,14 +291,11 @@ def validate(res, spot, contracts, prev=None):
 def _pair(a, b):
     """آخر دقيقة مشتركة بين رمزين (yfinance 1m). يعيد (t, قيمة_a, قيمة_b) أو None."""
     import yfinance as yf
-    # 5 أيام لا يوماً واحداً: ES=F يتداول ليلاً فيكون «اليوم» عنده جلسة جديدة بينما ^GSPC ما زال على جلسة الأمس ولا تقاطع بينهما
-    sa = yf.Ticker(a).history(period="5d", interval="1m", auto_adjust=False)["Close"].dropna()
-    sb = yf.Ticker(b).history(period="5d", interval="1m", auto_adjust=False)["Close"].dropna()
+    # 7 أيام: منذ 30/12/2026 يعود طلب 5 أيام فارغاً للعقود الآجلة. وليس يوماً واحداً: ES=F يتداول ليلاً فيكون «اليوم» عنده جلسة جديدة بينما ^GSPC ما زال على جلسة الأمس ولا تقاطع بينهما
+    sa = yf.Ticker(a).history(period="7d", interval="1m", auto_adjust=False)["Close"].dropna()
+    sb = yf.Ticker(b).history(period="7d", interval="1m", auto_adjust=False)["Close"].dropna()
     idx = sa.index.intersection(sb.index)
     if len(idx) == 0:
-        if a.endswith("=F"):                       # لا شموع دقائق للعقد: زوج متزامن من السعر الساعي
-            import futq
-            return futq.pair(a, b)
         return None
     t = idx[-1]
     return t, float(sa[t]), float(sb[t])
@@ -308,7 +305,7 @@ def ref_mode(ref_utc, now=None):
     """live: السعران من الجلسة الجارية وحديثان؛ close: مرجع آخر إغلاق (SPX مغلق) فيُحسب الفرق من سعري الإغلاق المتزامنين."""
     now = now or now_utc()
     gap = (now - ref_utc).total_seconds() / 60.0
-    return "live" if (in_session(to_ny(now)) and gap <= 95) else "close"     # 95: السعر الساعي البديل قد يتأخر أكثر من ساعة، والواجهة تعرض فرق التوقيت
+    return "live" if (in_session(to_ny(now)) and gap <= 95) else "close"     # 95: أسعار العقود من Yahoo قد تتأخر أكثر من ساعة؛ الواجهة تعرض فرق التوقيت
 
 
 def es_basis(now=None):
@@ -320,7 +317,7 @@ def es_basis(now=None):
         if not p:
             return None
         t, e, s = p
-        tu = (t.to_pydatetime() if hasattr(t, "to_pydatetime") else t).astimezone(timezone.utc)
+        tu = t.to_pydatetime().astimezone(timezone.utc)
         gap = (now_utc() - tu).total_seconds() / 60.0
         return {"basis": round(e - s, 2), "es_ref": round(e, 2), "spx_ref": round(s, 2), "ref_gap_min": round(gap, 1),
                 "ref_time_utc": tu.isoformat(), "mode": ref_mode(tu, now)}
