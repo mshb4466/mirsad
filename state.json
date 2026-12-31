@@ -152,80 +152,80 @@
       "name": "الدولار DXY",
       "short": "دولار",
       "w": 180,
-      "v": 0.04,
+      "v": 0.05,
       "th": 0.5,
-      "ratio": 0.08,
-      "val": "+0.04%",
+      "ratio": 0.1,
+      "val": "+0.05%",
       "thr": "±0.5%",
-      "c15": "-0.01%",
-      "c60": "+0.01%",
-      "c180": "+0.04%",
+      "c15": "+0.01%",
+      "c60": "+0.02%",
+      "c180": "+0.05%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
       "eff": 0.11,
-      "z": 0.2,
+      "z": 0.3,
       "volx": null
     },
     {
       "key": "jpy",
       "name": "الدولار/الين",
       "short": "ين",
-      "w": 15,
-      "v": -0.02,
-      "th": 0.25,
-      "ratio": 0.08,
-      "val": "-0.02%",
-      "thr": "±0.25%",
-      "c15": "-0.02%",
-      "c60": "-0.02%",
-      "c180": "+0.01%",
+      "w": 180,
+      "v": 0.07,
+      "th": 0.7,
+      "ratio": 0.1,
+      "val": "+0.07%",
+      "thr": "±0.7%",
+      "c15": "+0.02%",
+      "c60": "-0.00%",
+      "c180": "+0.07%",
       "confirmed": false,
       "why": "لم يتجاوز الحد",
       "tone": "flat",
-      "eff": 0.19,
-      "z": 0.2,
+      "eff": 0.03,
+      "z": 0.0,
       "volx": null
     }
   ],
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2026-12-31T06:15:44.845537+00:00",
-        "ok_at": "2026-12-31T06:15:44.845537+00:00"
+        "last_try": "2026-12-31T06:30:55.964547+00:00",
+        "ok_at": "2026-12-31T06:30:55.964547+00:00"
       },
       "fred": {
-        "last_try": "2026-12-31T06:15:44.845537+00:00",
-        "ok_at": "2026-12-31T06:15:44.845537+00:00"
+        "last_try": "2026-12-31T06:30:55.964547+00:00",
+        "ok_at": "2026-12-31T06:30:55.964547+00:00"
       },
       "calendar": {
-        "last_try": "2026-12-31T06:15:44.845537+00:00",
-        "ok_at": "2026-12-31T06:15:44.845537+00:00"
+        "last_try": "2026-12-31T06:30:55.964547+00:00",
+        "ok_at": "2026-12-31T06:30:55.964547+00:00"
       },
       "auctions": {
-        "last_try": "2026-12-31T06:15:44.845537+00:00",
-        "ok_at": "2026-12-31T06:15:44.845537+00:00"
+        "last_try": "2026-12-31T06:30:55.964547+00:00",
+        "ok_at": "2026-12-31T06:30:55.964547+00:00"
       },
       "oil": {
-        "last_try": "2026-12-31T06:15:44.845537+00:00",
+        "last_try": "2026-12-31T06:30:55.964547+00:00",
         "ok_at": "2026-12-30T15:15:49.488495+00:00"
       },
       "news": {
-        "last_try": "2026-12-31T06:15:44.845537+00:00",
-        "ok_at": "2026-12-31T06:15:44.845537+00:00"
+        "last_try": "2026-12-31T06:30:55.964547+00:00",
+        "ok_at": "2026-12-31T06:30:55.964547+00:00"
       },
       "cot": {
-        "last_try": "2026-12-31T06:15:44.845537+00:00",
-        "ok_at": "2026-12-31T06:15:44.845537+00:00"
+        "last_try": "2026-12-31T06:30:55.964547+00:00",
+        "ok_at": "2026-12-31T06:30:55.964547+00:00"
       },
       "indicators": {
-        "last_try": "2026-12-31T06:15:44.845537+00:00",
-        "ok_at": "2026-12-31T06:15:44.845537+00:00"
+        "last_try": "2026-12-31T06:30:55.964547+00:00",
+        "ok_at": "2026-12-31T06:30:55.964547+00:00"
       }
     },
     "last": {
       "state": "warn",
-      "at": "2026-12-31T06:15:44.845537+00:00"
+      "at": "2026-12-31T06:30:55.964547+00:00"
     },
     "notified": {
       "sig": "dax: آخر بيان قبل 6 أيام (قديم). استُبعد المدخل.",
@@ -233,16 +233,21 @@
     }
   },
   "week_news": {
-    "at": "2026-12-31T05:30:52.783795+00:00",
+    "at": "2026-12-31T06:30:55.964547+00:00",
     "asset": "es",
     "data": {
       "fed": {
         "label": "الفدرالي والفائدة",
         "items": [
           {
-            "t": "2026-12-31T04:41:29+00:00",
+            "t": "2026-12-31T06:11:29+00:00",
             "title": "Fed officials worry cyberattacks could hurt the U.S. economy",
             "src": "The Washington Post"
+          },
+          {
+            "t": "2026-12-31T05:16:42+00:00",
+            "title": "Discussing What’s Ahead for the Federal Reserve in 2027: Strain on CNBC’s ‘Squawk Box’",
+            "src": "American Enterprise Institute - AEI"
           },
           {
             "t": "2026-12-31T03:16:40+00:00",
@@ -258,11 +263,36 @@
             "t": "2026-12-31T02:26:15+00:00",
             "title": "'Almost all' US Fed officials see more interest rate increases needed, minutes show",
             "src": "The National"
+          }
+        ]
+      },
+      "stocks": {
+        "label": "الأسهم الأمريكية و S&P 500",
+        "items": [
+          {
+            "t": "2026-12-31T05:24:00+00:00",
+            "title": "Schwab's Dividend ETF Is Beating the S&P 500 by Its Widest Annual Margin Ever. Here's Which One I Expect to Win in 2027.",
+            "src": "Nasdaq"
           },
           {
-            "t": "2026-12-31T01:47:58+00:00",
-            "title": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation",
-            "src": "KBAK"
+            "t": "2026-12-31T03:05:00+00:00",
+            "title": "Here's How Fast You Could Get $100,000 With the S&P 500 vs. Cash Savings Accounts",
+            "src": "Nasdaq"
+          },
+          {
+            "t": "2026-12-31T01:11:42+00:00",
+            "title": "U.S. stock futures steady after Wall Street’s third straight decline",
+            "src": "Yahoo Finance"
+          },
+          {
+            "t": "2026-12-30T22:01:00+00:00",
+            "title": "U.S. Stocks Extend Losses as Hopes of Year-End Rally Fade",
+            "src": "WSJ"
+          },
+          {
+            "t": "2026-12-30T21:59:37+00:00",
+            "title": "US stocks fall sharply as Fed signals further rate hikes",
+            "src": "Anadolu Ajansı"
           }
         ]
       },
@@ -300,9 +330,9 @@
         "label": "الاقتصاد والبيانات",
         "items": [
           {
-            "t": "2026-12-31T03:56:15+00:00",
+            "t": "2026-12-31T04:03:32+00:00",
             "title": "Data center buildout fuels Fed’s inflation worries, minutes show",
-            "src": "WSET"
+            "src": "KATV"
           },
           {
             "t": "2026-12-31T03:21:29+00:00",
@@ -330,24 +360,24 @@
         "label": "السياسة التجارية والمالية",
         "items": [
           {
-            "t": "2026-12-31T04:22:00+00:00",
-            "title": "3 Dividend Stocks That Could Look Better Than Bonds If Treasury Yields Stay High",
-            "src": "Yahoo Finance"
+            "t": "2026-12-31T06:04:01+00:00",
+            "title": "Reaction to US imposing import tariffs on refined copper",
+            "src": "Yahoo! Finance Canada"
           },
           {
-            "t": "2026-12-31T03:39:01+00:00",
+            "t": "2026-12-31T06:00:53+00:00",
             "title": "Trump imposes 15% tariff on refined copper imports from January 1",
             "src": "Reuters"
           },
           {
-            "t": "2026-12-31T03:10:00+00:00",
-            "title": "Copper Spikes After US Announces Tariffs on Imports of the Metal",
-            "src": "Bloomberg.com"
+            "t": "2026-12-31T05:47:21+00:00",
+            "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
+            "src": "The New York Times"
           },
           {
-            "t": "2026-12-31T01:11:12+00:00",
-            "title": "US airlines urge Trump not to impose 10% tariffs on imports of Brazilian airplanes",
-            "src": "Reuters"
+            "t": "2026-12-31T04:22:00+00:00",
+            "title": "3 Dividend Stocks That Could Look Better Than Bonds If Treasury Yields Stay High",
+            "src": "Yahoo Finance"
           }
         ]
       },
@@ -355,7 +385,7 @@
         "label": "الجيوسياسة والنفط",
         "items": [
           {
-            "t": "2026-12-31T04:49:02+00:00",
+            "t": "2026-12-31T04:47:44+00:00",
             "title": "Oil rises on fears of fresh Iran attack",
             "src": "Financial Times"
           },
@@ -370,19 +400,17 @@
             "src": "New York Post"
           },
           {
-            "t": "2026-12-31T00:13:19+00:00",
-            "title": "Trump Weighs New Round of Major Strikes Against Iran",
-            "src": "The New York Times"
+            "t": "2026-12-30T22:35:02+00:00",
+            "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+            "src": "The Guardian"
           }
         ]
       }
     },
-    "failed": [
-      "الأسهم الأمريكية و S&P 500"
-    ]
+    "failed": []
   },
   "cal_cache": {
-    "at": "2026-12-31T06:15:44.845537+00:00",
+    "at": "2026-12-31T06:30:55.964547+00:00",
     "events": [
       {
         "title": "Goods Trade Balance",
@@ -651,52 +679,6 @@
     "kept": 0
   },
   "actuals_log": [
-    {
-      "id": "US|indpro|mm|2026-11|-|2026-12-16",
-      "title": "Industrial Production m/m",
-      "release_time": "2026-12-16T14:15:00+00:00",
-      "fetched_at": "2026-12-17T06:15:45.294767+00:00",
-      "source": "FRED",
-      "tier": "secondary",
-      "value": "-0.1%",
-      "period": "2026-11-01",
-      "series": "INDPRO",
-      "method": "(مؤشر الشهر ÷ مؤشر الشهر السابق − 1) × 100",
-      "raw": -0.12205219537725354,
-      "stage": "",
-      "stage_ok": null,
-      "prev_revised": "",
-      "basis": "محسوب من سلسلة ثانوية",
-      "forecast": "0.1%",
-      "previous": "-0.4%",
-      "period_check": "مطابقة فترة التقرير",
-      "bulletin_check": "لم تُقارَن بنشرة الإصدار",
-      "match": "مطابقة فترة التقرير",
-      "note": "المصدر: FRED (INDPRO، فترة 2026-11-01) — الإنتاج الصناعي شهرياً؛ محسوب من سلسلة FRED ولم يُقارَن بنشرة الإصدار، وقد يختلف عنها بكسر عشري"
-    },
-    {
-      "id": "US|oil:crude-oil-inventories|2026-12-16|1530",
-      "title": "Crude Oil Inventories",
-      "release_time": "2026-12-16T15:30:00+00:00",
-      "fetched_at": "2026-12-17T06:15:45.294767+00:00",
-      "source": "EIA (API)",
-      "tier": "official",
-      "value": "-2.1M",
-      "period": "2026-12-11",
-      "series": "",
-      "method": "",
-      "raw": null,
-      "stage": "",
-      "stage_ok": null,
-      "prev_revised": "",
-      "basis": "محسوب من سلسلة رسمية",
-      "forecast": "2.1M",
-      "previous": "2.4M",
-      "period_check": "مطابقة فترة التقرير",
-      "bulletin_check": "لم تُقارَن بنشرة الإصدار",
-      "match": "مطابقة فترة التقرير",
-      "note": "المصدر: EIA (واجهة رسمية)"
-    },
     {
       "id": "US|growth:core-retail-sales-m-m|2026-12-16|1330",
       "title": "Core Retail Sales m/m",
@@ -8035,10 +8017,10 @@
       "note": "لم يصل الرقم من FRED بعد"
     }
   ],
-  "last_publish_ok": "2026-12-31T06:15:44.845537+00:00",
+  "last_publish_ok": "2026-12-31T06:30:55.964547+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2026-12-31T06:16:11.588353+00:00"
+    "at": "2026-12-31T06:31:22.144606+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -8251,8 +8233,8 @@
     "bias": "pressure",
     "bias_label": "ضاغط",
     "lean": "na",
-    "at": "2026-12-31T06:15:44.845537+00:00",
-    "ok_at": "2026-12-31T06:15:44.845537+00:00",
+    "at": "2026-12-31T06:30:55.964547+00:00",
+    "ok_at": "2026-12-31T06:30:55.964547+00:00",
     "change": {
       "changed": true,
       "text": "التقييم السابق لم يعد صالحاً — تغيّر الانحياز من مختلط إلى ضاغط",
@@ -8262,7 +8244,7 @@
     }
   },
   "last_watch": {
-    "at": "2026-12-31T06:15:44.845537+00:00",
+    "at": "2026-12-31T06:30:55.964547+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
@@ -8457,7 +8439,7 @@
     "net_pct": -15.249442859455705
   },
   "es_pos": {
-    "run": "2026-12-31T06:15:44.845537+00:00",
+    "run": "2026-12-31T06:30:55.964547+00:00",
     "key": "in",
     "price": 7374.75,
     "at": "2026-12-31T06:00:00+00:00"
