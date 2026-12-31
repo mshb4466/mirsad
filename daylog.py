@@ -42,8 +42,8 @@ def note(state, now, verdict, bias=None):
 def judge(said, chg):
     """صح/غلط لليوم ذي الاتجاه؛ flat = المرصاد أعطى اتجاهاً والسوق لم يتحرك (لا يُحتسب)."""
     move = 0 if abs(chg) < MOVE else 1 if chg > 0 else -1
-    if said == "neutral":
-        return "ok" if move == 0 else "miss"
+    if said == "neutral":                    # لم يعطِ اتجاهاً: لا يُحسب له ولا عليه (طلب صاحب المشروع 31/12/2026)
+        return "none"
     want = 1 if said == "support" else -1
     return "flat" if move == 0 else "ok" if move == want else "wrong"
 
@@ -64,10 +64,8 @@ def message(r, hist):
     d, chg = date.fromisoformat(r["date"]), float(r["chg_pct"])
     said, res = r["said"], r["result"]
     did = f"{'صعد' if chg > 0 else 'هبط' if chg < 0 else 'بقي مكانه'} {abs(chg):.2f}%"
-    head = {"ok": "✅ نعم، أفادك", "wrong": "❌ لا، كان عكس السوق", "miss": "⚠️ لم يفدك: قال مختلط، والسوق أخذ اتجاهاً",
+    head = {"ok": "✅ نعم، أفادك", "wrong": "❌ لا، كان عكس السوق", "none": "➖ لم يعطِ اتجاهاً اليوم، فلا يُحسب صحاً ولا غلطاً",
             "flat": "➖ لا حكم: السوق لم يأخذ اتجاهاً"}[res]
-    if said == "neutral" and res == "ok":
-        head = "✅ نعم: قال لا اتجاه، والسوق بقي بلا اتجاه"
     out = [f"🌙 حصاد المرصاد — {DAYS[d.weekday()]} {d.day}/{d.month}", "", f"هل أفادك باتجاهه اليوم؟ {head}", "",
            f"• قال قبل الافتتاح: {AR[said]}" + (f"، الثقة {r['confidence']}" if r.get("confidence") else ""),
            f"• ما حدث: ES {did} من الافتتاح إلى الإغلاق ({float(r['open']):.2f} ← {float(r['close']):.2f})",
@@ -81,7 +79,7 @@ def message(r, hist):
     if di:
         tally.append(f"أيام الاتجاه: {sum(x['result'] == 'ok' for x in di)} صح من {len(di)}")
     if ne:
-        tally.append(f"أيام «مختلط»: {sum(x['result'] == 'ok' for x in ne)} صح من {len(ne)}")
+        tally.append(f"أيام «مختلط» (بلا حكم): {len(ne)}، تحرّك السوق بوضوح في {sum(abs(float(x['chg_pct'])) >= MOVE for x in ne)} منها")
     tp = [x for x in hist if x.get("top_result") in ("ok", "wrong")]
     if tp:                                  # المقارنة العادلة: عامل يقول «هابط» كل يوم يصيب بعدد أيام الهبوط لا أكثر
         tally.append(f"العامل رقم 1: {sum(x['top_result'] == 'ok' for x in tp)} صح من {len(tp)} (أيام الهبوط منها {sum(float(x['chg_pct']) < 0 for x in tp)})")
