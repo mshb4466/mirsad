@@ -363,7 +363,7 @@ def test_oil_eia_first_then_fred():
     import extras
     class Col:
         def __init__(s, eia_ok=True): s.eia_ok = eia_ok
-        def _http_get(s, url, timeout, tries=2):
+        def _http_get(s, url, timeout, tries=2, ua=None):
             assert "api.eia.gov" in url and "api_key=K" in url and "WCESTUS1" in url
             if not s.eia_ok: raise RuntimeError("down")
             return json.dumps({"response": {"data": [{"period": "2026-10-16", "series": "WCESTUS1", "value": "423500"}, {"period": "2026-10-09", "series": "WCESTUS1", "value": "421000"}]}}).encode()

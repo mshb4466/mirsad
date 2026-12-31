@@ -25,6 +25,13 @@ chk(len(c.urls)==1 and "realtime_end=9999-12-31" in c.urls[0] and "vintagedates"
 obs2={"observations":[{"realtime_start":"2026-10-29","realtime_end":"2026-11-25","value":"3.4"},{"realtime_start":"2026-11-26","realtime_end":"9999-12-31","value":"3.1"}]}
 v=extras.fetch_gdp_vintage(now,C(lambda u: obs2),"S",date(2026,7,1),date(2026,11,26),key="K")
 chk(v["vdate"]=="2026-11-26" and v["value"]==3.1 and v["first_seen"]=="2026-10-29","second estimate picks its own vintage, first_seen stays advance")
+# التقدير الثالث بلا تغيّر في النسبة: الدليل نسخة GDPC1 الجديدة
+g=lambda d,a,b,v: {"realtime_start":a,"realtime_end":b,"date":d,"value":v}
+pc={"observations":[g("2026-07-01","2026-10-29","2026-11-24","3.4"),g("2026-07-01","2026-11-25","9999-12-31","4.3")]}
+def lvl(new): return {"observations":[g("2026-04-01","2026-09-30","9999-12-31","24408.011"),g("2026-07-01","2026-11-25","2026-12-22","24665.201")]+([g("2026-07-01","2026-12-23","9999-12-31","24663.36")] if new else [])}
+f=lambda new: extras.fetch_gdp_vintage(now,C(lambda u: lvl(new) if "GDPC1" in u else pc),"S",date(2026,7,1),date(2026,12,23),key="K")
+v=f(True); chk(v["vdate"]=="2026-12-23" and v["value"]==4.3 and "2026-12-23" in v["dates"],"unchanged third estimate proven by GDPC1 vintage")
+chk(f(False)["value"] is None,"unchanged value without a new GDPC1 vintage -> no number")
 # not yet in ALFRED -> no vdate (no number, honest)
 v=extras.fetch_gdp_vintage(now,C(lambda u: {"observations":[]}),"S",date(2026,7,1),date(2026,10,29),key="K")
 chk(v["vdate"] is None and v["value"] is None,"no vintage yet -> no value")

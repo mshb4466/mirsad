@@ -32,11 +32,11 @@ import values
 from verification import is_verified
 
 # وحدة قياسية لكل سلسلة: (نوع، المقسوم عليه من الوحدة الأساسية، لاحقة العرض). الباقي كله نقاط مئوية (pct).
-CANON = {"claims": ("count", 1000, "K"), "payems": ("count", 1000, "K"), "jolts": ("count", 1000000, "M"), "umcsent": ("level", 1, "")}
+CANON = {"claims": ("count", 1000, "K"), "payems": ("count", 1000, "K"), "adp": ("count", 1000, "K"), "jolts": ("count", 1000000, "M"), "umcsent": ("level", 1, "")}
 MAX_RATIO = 200          # فرق مقدار أكبر من هذا بين رقمين من نوع «عدد» = وحدتان غير متطابقتين (150 مقابل 150K) فيُسقَط الإصدار
 # مفاجأة معتادة (SD) بالوحدة القياسية أعلاه: نقطة مئوية، أو K للمطالبات والوظائف، أو M للوظائف الشاغرة، أو نقطة للمستوى
 SD = {"claims": 12.0, "unrate": 0.1, "payems": 75.0, "ahe": 0.1, "cpi": 0.1, "cpilfe": 0.1, "cpi_ny": 0.1, "cpilfe_ny": 0.1,
-      "pcelfe": 0.1, "ppi": 0.2, "ppife": 0.2, "retail": 0.4, "indpro": 0.2, "jolts": 0.3, "gdp": 0.4, "umcsent": 2.5, "mich": 0.3}
+      "pcelfe": 0.1, "ppi": 0.2, "ppife": 0.2, "retail": 0.4, "retailx": 0.4, "adp": 50.0, "indpro": 0.2, "jolts": 0.3, "gdp": 0.4, "umcsent": 2.5, "mich": 0.3}
 SD_KIND = {"rate": 0.25}                 # قرار الفائدة: فرق عن المتوقع بالنقطة المئوية
 IMPORTANCE = {"rate": 1.0, "infl": 0.9, "labor": 0.85, "unemp": 0.5, "growth": 0.6, "sent": 0.35}
 CORE_BOOST = {"cpilfe": 1.0, "cpilfe_ny": 1.0, "pcelfe": 1.0, "ppife": 0.9, "payems": 1.0}

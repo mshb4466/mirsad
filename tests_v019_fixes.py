@@ -84,7 +84,7 @@ def test_workflow_commits_backups_dir_so_it_survives_actions_end():
 
 # ───────── د) الانتظار لا يحجب ولا ينتظر غير المدعوم ─────────
 def test_unsupported_events_are_never_fast_waited():
-    evs = c.parse_events([raw("ISM Manufacturing PMI", 0.1), raw("ADP Non-Farm Employment Change", 0.1), raw("CB Consumer Confidence", 0.1),
+    evs = c.parse_events([raw("ISM Manufacturing PMI", 0.1), raw("ADP Weekly Employment Change", 0.1), raw("CB Consumer Confidence", 0.1),
                           raw("FOMC Member Speaks", 0.1)])
     assert r.fast_waiting(evs, NOW) == []
     sup = c.parse_events([raw("Unemployment Rate", 0.1)])

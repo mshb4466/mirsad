@@ -478,54 +478,6 @@
   }
   @media (max-width: 899px) { .newsT { display: none !important; } }
   @media (max-width: 360px) { .pcards, .duo, .gs, .ci { grid-template-columns: minmax(0, 1fr); } .unums { grid-template-columns: minmax(0, 1fr); } .madv { font-size: 17.5px; } }
-  /* وضع المراقبة من بعيد: رموز كبيرة وألوان حسب الأولوية، نص شبه معدوم، شاشة واحدة بلا تمرير */
-  #watchView { position: fixed; inset: 0; z-index: 60; height: 100vh; height: 100dvh; background: var(--bg); color: var(--fg); overflow: hidden; padding: 1.6vmin 2vmin; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; gap: 1.6vmin; --mc: #7d8896; }
-  #watchView[hidden] { display: none; }
-  #watchView[data-key="support"] { --mc: var(--ok); background: color-mix(in srgb, var(--ok) 13%, var(--bg)); } #watchView[data-key="pressure"] { --mc: var(--crit); background: color-mix(in srgb, var(--crit) 13%, var(--bg)); } #watchView[data-key="mixed"] { --mc: var(--warn); background: color-mix(in srgb, var(--warn) 15%, var(--bg)); } #watchView[data-key="na"] { background: color-mix(in srgb, #7d8896 22%, var(--bg)); }
-  #watchView .wtop { display: flex; justify-content: space-between; align-items: center; gap: 1vmin; font-size: clamp(11px, 1.9vmin, 20px); color: var(--muted); min-height: 0; }
-  #watchView .wbtns { display: flex; gap: 1vmin; } #watchView .wbtns button { font-size: clamp(11px, 1.9vmin, 20px); padding: .6vmin 1.4vmin; min-height: 0; }
-  #watchView .wmain { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 1.6vmin; min-height: 0; }
-  #watchView .wbias { border-radius: 3vmin; border: .8vmin solid var(--mc); background: color-mix(in srgb, var(--mc) 16%, var(--card)); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1vmin; min-height: 0; min-width: 0; overflow: hidden; color: var(--mc); text-align: center; }
-  #watchView .wbias .sym { font-size: clamp(56px, 30vmin, 480px); line-height: .95; font-weight: 900; }
-  #watchView .wbias .wd { font-size: clamp(26px, 10vmin, 170px); font-weight: 900; line-height: 1; }
-  #watchView .wbias .wln { display: flex; gap: 2vmin; font-size: clamp(14px, 4vmin, 64px); font-weight: 800; color: var(--fg); }
-  #watchView .wbias .wtag { font-size: clamp(12px, 3vmin, 48px); font-weight: 700; color: var(--fg); opacity: .85; max-width: 92%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  #watchView .wright { display: grid; grid-template-rows: auto auto minmax(0, 1fr); gap: 1.6vmin; min-height: 0; min-width: 0; }
-  #watchView .wtiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.6vmin; }
-  #watchView .wt { --tc: var(--ok); border-radius: 2.2vmin; border: .6vmin solid var(--tc); background: color-mix(in srgb, var(--tc) 12%, var(--card)); padding: 1.2vmin; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .5vmin; min-width: 0; overflow: hidden; }
-  #watchView .wt[data-t="warn"] { --tc: var(--warn); } #watchView .wt[data-t="hi"] { --tc: var(--hi); } #watchView .wt[data-t="crit"] { --tc: var(--crit); } #watchView .wt[data-t="na"] { --tc: #7d8896; }
-  #watchView .wt .k { font-size: clamp(10px, 2vmin, 26px); color: var(--muted); font-weight: 700; }
-  #watchView .wt .ic { font-size: clamp(18px, 5vmin, 72px); line-height: 1; color: var(--tc); font-weight: 900; }
-  #watchView .wt .v { font-size: clamp(20px, 6.5vmin, 100px); font-weight: 900; color: var(--tc); line-height: 1; font-family: var(--font-mono); direction: ltr; unicode-bidi: isolate; }
-  #watchView .wt .w { font-size: clamp(11px, 2.4vmin, 34px); font-weight: 800; color: var(--fg); }
-  #watchView .wt .gg { width: 92%; max-height: 17vmin; flex: 1 1 auto; min-height: 0; overflow: visible; }
-  #watchView .wt .gg .zn path { fill: none; stroke-width: 20; opacity: .9; } #watchView .wt .gg .nd { transform-origin: 100px 100px; transform: rotate(-90deg); } #watchView .wt .gg .nd line { stroke: var(--fg); stroke-width: 7; stroke-linecap: round; } #watchView .wt .gg .nd circle { fill: var(--fg); }
-  #watchView .wgam { --tc: #7d8896; margin-top: 2.4vmin; display: flex; align-items: center; justify-content: center; gap: 1.6vmin; border: .6vmin solid var(--tc); background: color-mix(in srgb, var(--tc) 14%, var(--card)); border-radius: 2.6vmin; padding: 1.2vmin 3vmin; max-width: 92%; color: var(--fg); }
-  #watchView .wgam[data-t="neg"] { --tc: var(--crit); } #watchView .wgam[data-t="pos"] { --tc: var(--ok); } #watchView .wgam[data-t="late"] { --tc: var(--warn); }
-  #watchView .wgam .gk { font-size: clamp(11px, 2.6vmin, 36px); font-weight: 700; color: var(--muted); } #watchView .wgam b { font-size: clamp(18px, 6vmin, 90px); font-weight: 900; color: var(--tc); line-height: 1; } #watchView .wgam .gs { font-size: clamp(10px, 2.2vmin, 30px); font-weight: 700; color: var(--muted); border-inline-start: .3vmin solid color-mix(in srgb, var(--tc) 40%, transparent); padding-inline-start: 1.6vmin; line-height: 1.35; text-align: start; } #watchView .wgam .gs:empty { display: none; }
-  #watchView #wRiskN { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-  @media (prefers-reduced-motion: no-preference) { #watchView .wt .gg .nd { transition: transform 1.1s cubic-bezier(.3,1.5,.5,1); } #watchView .wbias .sym { animation: wBreath 3.2s ease-in-out infinite; } #watchView[data-int="3"] .wbias .sym { animation-duration: 1.2s; } @keyframes wBreath { 0%, 100% { transform: scale(1); filter: drop-shadow(0 0 0 transparent); } 50% { transform: scale(1.05); filter: drop-shadow(0 0 2.4vmin var(--mc)); } } }
-  #watchView .wt .segs { display: flex; gap: .6vmin; width: 80%; height: 1.4vmin; } #watchView .wt .segs i { flex: 1; border-radius: 99px; background: color-mix(in srgb, var(--fg) 16%, transparent); } #watchView .wt .segs i.f { background: var(--tc); }
-  #watchView .wnext { --tc: var(--neutral); border-radius: 2.2vmin; border: .6vmin solid var(--tc); background: color-mix(in srgb, var(--tc) 11%, var(--card)); padding: 1.2vmin 2vmin; display: flex; align-items: center; justify-content: space-between; gap: 2vmin; min-width: 0; overflow: hidden; }
-  #watchView .wnext[data-t="warn"] { --tc: var(--warn); } #watchView .wnext[data-t="hi"] { --tc: var(--hi); } #watchView .wnext[data-t="crit"] { --tc: var(--crit); } #watchView .wnext[data-t="na"] { --tc: #7d8896; }
-  #watchView .wnext .ic { font-size: clamp(20px, 6vmin, 90px); line-height: 1; } #watchView .wnext .nm { flex: 1; min-width: 0; font-size: clamp(13px, 3.2vmin, 50px); font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  #watchView .wnext .cd { font-size: clamp(22px, 8vmin, 130px); font-weight: 900; color: var(--tc); font-family: var(--font-mono); direction: ltr; unicode-bidi: isolate; line-height: 1; }
-  #watchView .wupd { --tc: #7d8896; border-radius: 2.2vmin; border: .6vmin solid var(--tc); background: color-mix(in srgb, var(--tc) 10%, var(--card)); padding: 1.2vmin 2vmin; display: flex; align-items: center; gap: 2vmin; min-height: 0; min-width: 0; overflow: hidden; }
-  #watchView .wupd[data-t="on"] { --tc: var(--hi); } #watchView .wupd .ic { font-size: clamp(20px, 6vmin, 90px); line-height: 1; } #watchView .wupd .n { font-size: clamp(22px, 8vmin, 130px); font-weight: 900; color: var(--tc); font-family: var(--font-mono); line-height: 1; }
-  #watchView .wupd .nm { flex: 1; min-width: 0; font-size: clamp(12px, 2.8vmin, 44px); font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  #watchView .wpul { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 1.2vmin; }
-  #watchView .wp { --tc: #7d8896; border-radius: 1.8vmin; border: .5vmin solid var(--tc); background: color-mix(in srgb, var(--tc) 11%, var(--card)); padding: 1vmin .6vmin; display: flex; flex-direction: column; align-items: center; gap: .3vmin; min-width: 0; overflow: hidden; }
-  #watchView .wp.support { --tc: var(--ok); } #watchView .wp.pressure { --tc: var(--crit); } #watchView .wp.mixed { --tc: var(--warn); } #watchView .wp.calm { --tc: #7d8896; } #watchView .wp.isnew { border-width: .9vmin; }
-  #watchView .wp .s { font-size: clamp(10px, 2vmin, 26px); font-weight: 800; color: var(--muted); } #watchView .wp .a { font-size: clamp(16px, 4.4vmin, 64px); font-weight: 900; color: var(--tc); line-height: 1; } #watchView .wp .c { font-size: clamp(10px, 2.1vmin, 28px); font-weight: 800; font-family: var(--font-mono); direction: ltr; unicode-bidi: isolate; }
-  #watchView .wtiles { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.2vmin; }
-  #watchView .wt .chip { --cc: #7d8896; font-size: clamp(10px, 2vmin, 28px); font-weight: 800; color: var(--cc); border: .4vmin solid var(--cc); border-radius: 99px; padding: .1vmin 1.2vmin; white-space: nowrap; background: color-mix(in srgb, var(--cc) 12%, transparent); } #watchView .wt .chip[data-t="ok"] { --cc: var(--ok); } #watchView .wt .chip[data-t="crit"] { --cc: var(--crit); } #watchView .wt .chip:empty { display: none; }
-  #watchView .wbias { background: radial-gradient(ellipse at 50% 28%, color-mix(in srgb, var(--mc) 34%, var(--card)), color-mix(in srgb, var(--mc) 9%, var(--card)) 72%); box-shadow: inset 0 0 6vmin color-mix(in srgb, var(--mc) 22%, transparent), 0 .6vmin 2.4vmin color-mix(in srgb, var(--mc) 28%, transparent); }
-  #watchView .wbias .wd { background: linear-gradient(180deg, color-mix(in srgb, var(--mc) 70%, #fff), var(--mc) 55%, color-mix(in srgb, var(--mc) 80%, #000)); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; padding-bottom: .6vmin; }
-  #watchView .wbias .sym { font-size: inherit; line-height: 0; width: 100%; animation: none !important; } #watchView .wbias .sym svg { width: 88%; height: 30vmin; display: block; margin: 0 auto; overflow: visible; }
-  #watchView .fight { overflow: visible; }
-  @media (max-aspect-ratio: 1/1) { #watchView .wbias .sym svg { height: 19vmin; } #watchView .wtiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  @media (max-aspect-ratio: 1/1) { #watchView .wmain { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) minmax(0, 1.2fr); } #watchView .wbias .sym { font-size: clamp(50px, 20vmin, 300px); } #watchView .wpul { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-  @media (max-height: 380px) { #watchView .wpul { display: none; } #watchView { grid-template-rows: auto minmax(0, 1fr); } }
   /* تنبيه قوي: طبقة بملء الشاشة حتى الاطلاع (بلا وميض لمن يفضّل تقليل الحركة) */
   #alarm { position: fixed; inset: 0; z-index: 200; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3vmin; padding: 4vmin; text-align: center; background: color-mix(in srgb, var(--crit) 88%, #000); color: #fff; }
   #alarm[hidden] { display: none; } #alarm[data-k="change"] { background: color-mix(in srgb, var(--hi) 90%, #000); } #alarm[data-k="outage"] { background: color-mix(in srgb, #5a6573 94%, #000); } #alarm[data-k="test"] { background: color-mix(in srgb, var(--neutral) 90%, #000); }
@@ -571,11 +523,6 @@
   .hero .gauge { grid-area: g; max-width: 132px; } .hero .gauge .tick { display: none; } .hero .gauge-center { grid-area: c; margin: 0; text-align: start; } .hero .score { font-size: 44px; } .hero .lvl-badge { margin-top: 6px; padding: 4px 14px; font-size: 18px; }
   .hero .why { grid-area: w; } .hero .advice { grid-area: a; } .hero .scale { grid-area: s; }
   /* v0.23: مقياس المخاطر أصغر بكلمة بجانبه، وعدّاد الخبر ساعة:دقيقة:ثانية بشريط تقدّم */
-  #watchView .wnext { position: relative; padding-bottom: 2.6vmin; } #watchView .wnext .nmw { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: .3vmin; } #watchView .wnext .nl { font-size: clamp(10px, 1.9vmin, 24px); color: var(--muted); font-weight: 700; } #watchView .wnext .nmw .nm { flex: none; }
-  #watchView .wnext .cdw { display: flex; flex-direction: column; align-items: center; } #watchView .wnext .cu { font-size: clamp(9px, 1.6vmin, 20px); color: var(--muted); font-weight: 700; }
-  #watchView .wnext .cd { font-size: clamp(26px, 10vmin, 150px); letter-spacing: .04em; }
-  #watchView .wnext .wbar { position: absolute; inset-inline: 2vmin; bottom: .9vmin; height: 1vmin; border-radius: 1vmin; background: color-mix(in srgb, var(--tc) 22%, transparent); overflow: hidden; } #watchView .wnext .wbar u { display: block; height: 100%; width: 0; background: var(--tc); border-radius: 1vmin; transition: width 1s linear; text-decoration: none; }
-  @media (prefers-reduced-motion: no-preference) { #watchView .wnext[data-t="crit"] { animation: wNextPulse 1s ease-in-out infinite; } @keyframes wNextPulse { 50% { background: color-mix(in srgb, var(--crit) 26%, var(--card)); } } }
   /* ---- جاما على الحاسوب: شبكة 12 عموداً، خريطة بعمودين، خلفية التبويب بلون حالة الجاما ---- */
   .mplv { display: none; }
   body[data-gtint="neg"] { background-color: var(--bg); background-image: linear-gradient(180deg, rgba(255,92,122,.26) 0, rgba(255,92,122,.10) 520px, transparent 1200px); background-attachment: fixed; }
@@ -601,8 +548,8 @@
   :is(#gTime, #xTime) svg { width: 100%; height: auto; display: block; direction: ltr; } :is(#gTime, #xTime) .tl-ax { font: 700 11px var(--font-mono); fill: var(--muted); } :is(#gTime, #xTime) .tl-tr { stroke-width: 1.2; stroke-dasharray: 3 3; } :is(#gTime, #xTime) .tl-times { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: 8px 0; font-size: 13px; } :is(#gTime, #xTime) .tl-chip { font: 800 13px var(--font-mono); padding: 3px 10px; border-radius: 999px; border: 1px solid var(--line); direction: ltr; } :is(#gTime, #xTime) .tl-chip.on { background: var(--fg); color: var(--bg); } :is(#gTime, #xTime) .tl-ct { font: 800 11px var(--font-mono); fill: var(--fg); } :is(#gTime, #xTime) .tl-tag { font: 800 11px var(--font-mono); fill: #0b1220; } :is(#gTime, #xTime) .tl-ev { font: 700 11px var(--font-body); fill: var(--fg); } :is(#gTime, #xTime) .tl-tt { font: 800 11px var(--font-mono); }
   :is(#gTime, #xTime) .tl-lg { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 6px 0; font-size: 12.5px; color: var(--muted); } :is(#gTime, #xTime) .tl-lg i { display: inline-block; width: 18px; height: 0; border-top: 3px solid; margin-inline-end: 5px; vertical-align: middle; }
   /* الشريط الجانبي (الحاسب) */
-  @media (min-width: 900px) { .statusrow.deskonly { position: fixed; right: 12px; bottom: 14px; width: 216px; margin: 0; z-index: 21; display: grid; grid-template-columns: 1fr 1fr; gap: 6px; } .statusrow.deskonly .chip { justify-content: center; min-height: 40px; } }
-  @media (min-width: 900px) and (max-width: 1099px) { .statusrow.deskonly { width: 56px; grid-template-columns: 1fr; right: 8px; } .statusrow.deskonly #watchBtn2 { font-size: 0; } .statusrow.deskonly #watchBtn2::before { content: '🖥'; font-size: 16px; } }
+  @media (min-width: 900px) { .statusrow.deskonly { position: fixed; right: 12px; bottom: 14px; width: 216px; margin: 0; z-index: 21; display: grid; grid-template-columns: 1fr; gap: 6px; } .statusrow.deskonly .chip { justify-content: center; min-height: 40px; } }
+  @media (min-width: 900px) and (max-width: 1099px) { .statusrow.deskonly { width: 56px; grid-template-columns: 1fr; right: 8px; } }
 
   @media (min-width: 900px) {
     body { padding-bottom: 28px; padding-inline-start: 268px; }
@@ -677,23 +624,6 @@
 <div><dt>تأكيد الأسواق</dt><dd>هل تتحرك الأسواق (الدولار، العوائد، النفط، VIX) في اتجاه يؤيد الخبر أو الانحياز؟ نعم، لا، مختلط (بعضها يؤكد وبعضها لا)، أو غير متاح. «غير حاسم» تعني أنها لا تحسم الأمر بعد.</dd></div>
 </dl></div><div class="dbtns"><button type="button" class="btn-main" id="defClose">إغلاق</button></div></dialog>
 <dialog id="evDlg" aria-label="تفاصيل الحدث"><div class="evbody" id="evBody"></div><div class="dbtns"><button type="button" class="btn-main" id="evClose">إغلاق</button></div></dialog>
-<div id="watchView" hidden role="dialog" aria-label="وضع المراقبة" data-key="na">
-  <div class="wtop"><div class="wbtns"><button type="button" class="btn-main" id="wExit">✕ خروج</button><button type="button" class="btn-ghost" id="wFull">⛶</button></div><small id="wStamp"></small></div>
-  <div class="wmain">
-    <div class="wbias" id="wBiasBox"><div class="sym" id="wSym">◆</div><div class="wd" id="wBias">—</div><div class="wln"><span id="wLean"></span></div><div class="wtag" id="wTag"></div><div class="wgam" id="wGam" data-t="na"><span class="gk">الجاما</span><b id="wGamW">—</b><span class="gs" id="wGamS"></span></div></div>
-    <div class="wright">
-      <div class="wtiles">
-        <div class="wt" id="wRisk" data-t="warn" role="img" aria-label="المخاطر"><span class="k">المخاطر</span><svg class="gg" id="wRiskG" viewBox="0 0 200 118" aria-hidden="true"><g class="zn"></g><g class="nd"><line x1="100" y1="100" x2="100" y2="36"/><circle cx="100" cy="100" r="9"/></g></svg><span class="w" id="wRiskW"></span><b class="v" id="wRiskN">—</b></div>
-        <div class="wt" id="wConfT" data-t="warn"><span class="k">الثقة</span><svg class="gg" id="wConfG" viewBox="0 0 200 118" aria-hidden="true"><g class="zn"></g><g class="nd"><line x1="100" y1="100" x2="100" y2="36"/><circle cx="100" cy="100" r="9"/></g></svg><span class="w" id="wConf"></span></div>
-        <div class="wt" id="wIntT" data-t="warn"><span class="k">الشدة</span><svg class="gg" id="wIntG" viewBox="0 0 200 118" aria-hidden="true"><g class="zn"></g><g class="nd"><line x1="100" y1="100" x2="100" y2="36"/><circle cx="100" cy="100" r="9"/></g></svg><span class="w" id="wInt"></span></div>
-        <div class="wt" id="wFed" data-t="na" role="img" aria-label="الفدرالي"><span class="k">الفدرالي</span><svg class="gg" id="wFedG" viewBox="0 0 200 118" aria-hidden="true"><g class="zn"></g><g class="nd"><line x1="100" y1="100" x2="100" y2="36"/><circle cx="100" cy="100" r="9"/></g></svg><span class="w" id="wFedW"></span><span class="chip" id="wLiq" data-t="na"></span><span class="chip" id="wExp" data-t="na"></span></div>
-      </div>
-      <div class="wnext" id="wNextBox" data-t="na"><span class="ic">⏰</span><span class="nmw"><small class="nl" id="wNextL">الخبر المهم القادم</small><span class="nm" id="wNextN">—</span></span><span class="cdw"><b class="cd" id="wNextC">--:--:--</b><small class="cu">ساعة : دقيقة : ثانية</small></span><i class="wbar" aria-hidden="true"><u id="wNextB"></u></i></div>
-      <div class="wupd" id="wUpdBox" data-t="off"><span class="ic" id="wUpdI">✓</span><b class="n" id="wUpdN"></b><span class="nm" id="wUpd"></span></div>
-    </div>
-  </div>
-  <div class="wpul" id="wPul"></div>
-</div>
 <div id="alarm" hidden role="alertdialog" aria-live="assertive" aria-labelledby="alarmT" data-k="alert"><div class="aic" id="alarmI">🚨</div><div class="att" id="alarmT"></div><div class="ast" id="alarmS"></div><button type="button" id="alarmOk">اطّلعت</button></div>
 
 <div class="wrap">
@@ -702,7 +632,7 @@
     <div class="amenu" id="aMenu" role="listbox" aria-label="الأصل" hidden></div>
   </div>
 
-  <div class="statusrow deskonly"><button class="chip lang deskonly inl" id="bellBtn" type="button" aria-pressed="false">🔕</button><button class="chip lang deskonly inl" id="watchBtn2" type="button">🖥 مراقبة</button></div>
+  <div class="statusrow deskonly"><button class="chip lang deskonly inl" id="bellBtn" type="button" aria-pressed="false">🔕</button></div>
 
   <p class="mchange inv" id="verWarn" hidden></p>
   <div class="tabs" role="tablist">
@@ -844,6 +774,8 @@ svg.hov .pk-l, svg.hov .pk-c { opacity: .15; }
         <section class="card gstrip" id="gStrip">
           <div class="gcell na" id="gCot"><div class="gk">تقرير COT (أسبوعي)</div><div class="gvv" id="gCotV">—</div></div>
           <div class="gcell na" id="gPos"><div class="gk">موضع السعر</div><div class="gvv" id="gPosV">—</div></div>
+          <button type="button" class="gcell na gbtn" id="gFed"><span class="gk">الفدرالي</span><span class="gvv" id="gFedV">—</span></button>
+          <button type="button" class="gcell na gbtn" id="gLiq"><span class="gk">السيولة (4 أسابيع)</span><span class="gvv" id="gLiqV">—</span></button>
           <details class="gf" id="gCotF"><summary>تفاصيل تقرير COT</summary><div class="gfb"><section class="card cotc" id="cotCard" hidden aria-labelledby="cotH">
       <h2 id="cotH">ميل المؤسسات الأسبوعي</h2>
       <div class="cverd" id="cotVerd"><span class="ci2" id="cotVI" aria-hidden="true"></span><div><b id="cotVT">—</b><small id="cotVS"></small></div></div>
@@ -855,7 +787,7 @@ svg.hov .pk-l, svg.hov .pk-c { opacity: .15; }
       </div>
       <div class="gcol">
         <section class="card gdrv"><h2>أهم ما يحرّك السوق</h2><ol id="gDrv"></ol></section>
-        <section class="card gev"><h2>أحداث اليوم</h2><div class="gl2" id="gEv"></div><p class="gnote">الشارة = أثر الإصدار على ES، من مقارنة الفعلي بالمتوقع بسياق الفدرالي. قراءة بقواعد صريحة وليست حكماً نهائياً. الخطابات والمحاضر تظهر بالحدث فقط.</p><details class="gf" id="gEvF"><summary>القادم بعد اليوم، وما زال أثره مستمراً</summary><div class="gfb"><section class="card" id="evCard">
+        <section class="card gev"><h2>أحداث اليوم</h2><div class="gl2" id="gEv"></div><details class="gf" id="gEvF"><summary>القادم بعد اليوم، وما زال أثره مستمراً</summary><div class="gfb"><section class="card" id="evCard">
       <h2>الأحداث القادمة وسيناريوهاتها (توقيت بغداد)</h2>
       <div id="evList"></div>
     </section><section class="card" id="recentCard">
@@ -1133,7 +1065,6 @@ svg.hov .pk-l, svg.hov .pk-c { opacity: .15; }
       <div class="optrow"><span>قوة التنبيه:</span><select id="bellLvl" class="sel" aria-label="قوة التنبيه"><option value="strong">قوي: صفارة عالية وشاشة تنبيه حتى «اطّلعت»</option><option value="soft">عادي: نغمة قصيرة</option></select></div>
       <div class="optrow"><span>تهدئة تغيّر التقييم:</span><select id="bellCd" class="sel" aria-label="مهلة تهدئة جرس تغيّر التقييم"><option value="0">بلا تهدئة</option><option value="15">15 دقيقة</option><option value="30">30 دقيقة</option><option value="60">ساعة</option><option value="120">ساعتان</option></select><small>تغيّر التقييم يظهر في التطبيق فوراً دائماً؛ التهدئة تخص الصوت فقط. خبر اقتصادي جديد مهم يرنّ ولو داخل المهلة.</small></div>
       <p class="src" id="bellLimits">يُنبّه الجرس عند تغيّر مهم في التقييم أو صدور خبر مؤثر أو تعطل البيانات، مرة واحدة لكل حدث لا مع كل تحديث. التنبيه القوي: صفارة عالية تتكرر حتى 3 مرات، وشاشة حمراء بملء الشاشة تبقى حتى تضغط «اطّلعت»، وعنوان التبويب، وإشعار نظام (إن سمحتَ به) حين تكون في نافذة أخرى. لا صوت عند فتح الصفحة لأول مرة، والتحديثات غير المقروءة تبقى ظاهرة. حدود: يعمل فقط والصفحة مفتوحة في المتصفح؛ لا يعمل إذا أُغلق المتصفح أو نام الحاسوب أو جُمّد التبويب (قد يُوقف المتصفح التبويبات الخاملة)، وبعض المتصفحات تمنع الصوت قبل أول نقرة منك. التنبيه الخارجي المضمون يبقى عبر تيليجرام.</p>
-      <div class="optrow"><button type="button" class="btn-main" id="watchBtn">وضع المراقبة من بعيد</button></div>
     </section>
     <section class="card about" id="aboutCard">
       <h2>ما هو مرصاد؟</h2>
@@ -1163,7 +1094,7 @@ svg.hov .pk-l, svg.hov .pk-c { opacity: .15; }
       <details class="gd"><summary>ابدأ من هنا: كيف تقرأ الصفحة في دقيقة</summary><ul class="play"><li><b>تبويب اليوم:</b> مقياس المخاطرة العام، ثم أحداث اليوم، ثم سياق المزاد لـ ES. هذا ما تنظر إليه قبل الافتتاح.</li><li><b>تبويب المنظومة:</b> الصورة الكبرى: ماذا يميل الفدرالي أن يفعل، وما الضغوط الداعمة والضاغطة على السوق.</li><li><b>تبويب التفاصيل:</b> أهم ما يحرّك المخاطرة، والسياق والعناوين، وتنبيهات جودة البيانات. للرجوع عند الحاجة وليس لقراءته كله كل يوم.</li><li><b>الفكرة العامة:</b> البرنامج يعطيك <b>سياقاً ومخاطرة</b> وليس إشارة دخول. قرار الدخول والخروج من تحليلك أنت.</li><li><b>زر ↻ تحديث:</b> يجلب آخر لقطة منشورة. تتجدد اللقطة نحو كل 15 دقيقة في أيام العمل، والبيانات المجانية نفسها متأخرة عن السوق.</li></ul></details>
       <details class="gd"><summary>مقياس المخاطرة (من صفر إلى عشرة)</summary><ul class="play"><li><b>ما هو:</b> درجة حذر تجمع 17 مكوّناً (تقلب وأحداث وجيوسياسة وعوائد ودولار وائتمان وسيولة ومنظومة الفدرالي...). ليس توقعاً بأن السوق سيهبط، بل مستوى الحذر المناسب.</li><li><b>الألوان:</b> منخفضة (ظروف طبيعية) ← متوسطة (انتبه) ← عالية (قلّل الحجم أو انتظر) ← قصوى (تقلب غير معتاد).</li><li><b>كيف تُحسب:</b> لكل مكوّن درجة ووزن، والمجموع المرجّح هو الدرجة العامة. الأوزان تتكيّف: إذا اقترب حدث كبير ارتفع وزن الأحداث، وإذا غاب مصدر بيانات سقط مكوّنه وأُعيد توزيع الأوزان وظهر تنبيه ⚠.</li><li><b>«أبرز ما يُتابَع»:</b> المكوّنان الأعلى مساهمة. عندما تكون المخاطرة منخفضة فهو ليس سبباً للقلق بل أكثر ما يستحق النظر.</li><li><b>تنبيه:</b> الأوزان تقديرية وتُعايَر لاحقاً من سجل الأداء. استخدم الدرجة للمقارنة بين يوم وآخر أكثر من الاعتماد على رقمها المطلق.</li></ul></details>
       <details class="gd"><summary>المكوّنات السبعة عشر ومعناها</summary><ul class="play"><li><b>قرب الأحداث الكبرى:</b> كلما اقترب حدث عالي التأثير (CPI أو الفائدة أو الوظائف) ارتفعت الدرجة.</li><li><b>التقلب (VIX):</b> مؤشر الخوف. مستواه المرتفع يعني حركات أكبر وتوقعات أوسع.</li><li><b>هيكل VIX:</b> نسبة VIX إلى VIX3M. إن زادت عن 1 (مقلوب) فالضغط قصير الأجل أشد من الطويل.</li><li><b>التسعير المسبق:</b> هل تحرك ES كثيراً قبل الحدث؟ إن تحرك فجزء من الخبر مسعَّر.</li><li><b>التوتر الجيوسياسي من السوق:</b> ارتفاع الذهب والنفط معاً قد يدل على قلق جيوسياسي.</li><li><b>الأخبار الجيوسياسية:</b> عناوين مصنّفة بقواعد ثابتة (انظر قسم الأخبار).</li><li><b>تعارض الإشارات:</b> حين تتحرك أصول مترابطة عادة في اتجاهات متضادة، فهذا يعني ارتباكاً.</li><li><b>السيولة:</b> هل حجم التداول طبيعي أم ضعيف؟</li><li><b>العوائد والفائدة:</b> مستوى وحركة عائد 10 و30 سنة وعلاوة الأجل. الطرف الطويل يعكس التضخم والدين، وليس توقعات الفائدة فقط.</li><li><b>تنبيهات الحركة ونبض السوق (في تبويب اليوم):</b> كل تنبيه يصلك على تيليجرام يظهر هنا بتفاصيله، وجدول النبض يعرض تغير كل عامل الآن ومدى تأكيده بالزخم والحجم.</li><li><b>الطرف القصير من العوائد:</b> عوائد 13 أسبوعاً وسنتين و5 سنوات، وهي الأقرب لتوقعات الفائدة.</li><li><b>الدولار DXY:</b> الدولار القوي السريع يضغط عادةً على الأسهم.</li><li><b>الائتمان والبنوك:</b> إجهاد الشركات والبنوك علامة مبكرة للخطر.</li><li><b>اتساع السوق:</b> هل يقود الصعود عدد قليل من الأسهم الكبرى أم السوق كله؟</li><li><b>الأسواق العالمية والين:</b> هزة في آسيا/أوروبا أو قفزة الين قد تنتقل إلى ES.</li><li><b>التقويم:</b> انتهاء الخيارات ونهاية الفصل والعطل (سيولة أقل وتقلب أعلى).</li><li><b>منظومة الفدرالي:</b> مدى ميل الفدرالي للتشدد، ويرتفع الخطر عند الفجوة الكبيرة مع التسعير.</li><li><b>السيولة الصافية:</b> تجفيف السيولة من النظام المالي يضغط على الأصول الخطرة.</li></ul></details>
-      <details class="gd"><summary>أحداث اليوم: السابق والمتوقع والفعلي والسيناريوهات</summary><ul class="play"><li><b>السابق:</b> قراءة الفترة الماضية. <b>المتوقع:</b> متوسط تقديرات المحللين. <b>الفعلي:</b> الرقم الصادر.</li><li><b>المفاجأة:</b> الفرق بين الفعلي والمتوقع، وهي ما يحرّك السوق أكثر من الرقم نفسه. الرقم المطابق للمتوقع غالباً مسعَّر مسبقاً.</li><li><b>خط الأرقام:</b> يضع السابق والمتوقع والفعلي على خط واحد؛ يمين المتوقع «أعلى منه» ويساره «أقل منه»، والتلوين هو أثر الجهة على ES.</li><li><b>بطاقات السيناريوهات:</b> أعلى من المتوقع / مطابق / أقل من المتوقع. الأحمر ضغط على ES والأخضر دعم والرمادي أثر محدود. «الأرجح» هو المطابق لأن المتوقع هو أفضل تقدير، و«الأخطر» هو الأسوأ على ES حسب نوع الحدث وميل الفدرالي الآن.</li><li><b>لماذا يختلف الأثر؟</b> في زمن التشدد، الأرقام القوية للوظائف أو النمو تُقرأ سلبية للأسهم لأنها ترفع العوائد وتؤخر خفض الفائدة. في زمن التيسير قد يكون العكس.</li><li><b>القراءة المشتركة:</b> تجمع مقارنة الفعلي بالمتوقع وبالسابق. فوق المتوقع وفوق السابق = مفاجأة مع اتجاه متصاعد، فالأثر أقوى. فوق المتوقع لكن دون السابق = الأثر أخف.</li><li><b>السلسلة:</b> الحدث ← الركيزة المعنية ← ميل الفدرالي ← الأثر على ES، لتفهم لماذا هذا الحدث مهم الآن.</li><li><b>حدود:</b> السيناريوهات قواعد عامة تقريبية لا تتوقع حجم الحركة، وردّ الفعل الفعلي يتأثر بالمفاجأة والسياق والتفاصيل داخل التقرير.</li></ul></details>
+      <details class="gd"><summary>أحداث اليوم: السابق والمتوقع والفعلي والسيناريوهات</summary><ul class="play"><li><b>الشارة بجانب الحدث:</b> أثر الإصدار على الأصل المعروض، من مقارنة الفعلي بالمتوقع. قراءة بقواعد صريحة وليست حكماً نهائياً. الخطابات والمحاضر يظهر موعدها فقط. الأرقام الفعلية تصل للبيانات الأمريكية فقط، وبقية الدول يظهر موعدها.</li><li><b>السابق:</b> قراءة الفترة الماضية. <b>المتوقع:</b> متوسط تقديرات المحللين. <b>الفعلي:</b> الرقم الصادر.</li><li><b>المفاجأة:</b> الفرق بين الفعلي والمتوقع، وهي ما يحرّك السوق أكثر من الرقم نفسه. الرقم المطابق للمتوقع غالباً مسعَّر مسبقاً.</li><li><b>خط الأرقام:</b> يضع السابق والمتوقع والفعلي على خط واحد؛ يمين المتوقع «أعلى منه» ويساره «أقل منه»، والتلوين هو أثر الجهة على ES.</li><li><b>بطاقات السيناريوهات:</b> أعلى من المتوقع / مطابق / أقل من المتوقع. الأحمر ضغط على ES والأخضر دعم والرمادي أثر محدود. «الأرجح» هو المطابق لأن المتوقع هو أفضل تقدير، و«الأخطر» هو الأسوأ على ES حسب نوع الحدث وميل الفدرالي الآن.</li><li><b>لماذا يختلف الأثر؟</b> في زمن التشدد، الأرقام القوية للوظائف أو النمو تُقرأ سلبية للأسهم لأنها ترفع العوائد وتؤخر خفض الفائدة. في زمن التيسير قد يكون العكس.</li><li><b>القراءة المشتركة:</b> تجمع مقارنة الفعلي بالمتوقع وبالسابق. فوق المتوقع وفوق السابق = مفاجأة مع اتجاه متصاعد، فالأثر أقوى. فوق المتوقع لكن دون السابق = الأثر أخف.</li><li><b>السلسلة:</b> الحدث ← الركيزة المعنية ← ميل الفدرالي ← الأثر على ES، لتفهم لماذا هذا الحدث مهم الآن.</li><li><b>حدود:</b> السيناريوهات قواعد عامة تقريبية لا تتوقع حجم الحركة، وردّ الفعل الفعلي يتأثر بالمفاجأة والسياق والتفاصيل داخل التقرير.</li></ul></details>
       <details class="gd"><summary>منظومة الفدرالي: ميل التشدد أو التيسير</summary><ul class="play"><li><b>الفكرة:</b> الفدرالي يقرر الفائدة اعتماداً على التضخم والعمل والنمو. البرنامج يقرأ هذه البيانات معاً ليستنتج ميله، بدل النظر لكل رقم وحده.</li><li><b>المتشدد 🦅:</b> يميل لإبقاء الفائدة مرتفعة أو رفعها (عادةً ضاغط على الأسهم). <b>المتساهل 🕊:</b> يميل لخفضها (عادةً داعم). <b>المتوازن ⚖:</b> لا اتجاه واضح. الحدّ: أكثر من +0.25 متشدد وأقل من -0.25 متساهل.</li><li><b>الركائز الثمانية:</b> التضخم (الأثقل) وسوق العمل ثم الظروف المالية والدوت بلوت وقاعدة تايلور والنمو والمالية العامة والطاقة. لكل ركيزة سهم ▲ (يدفع للتشدد) أو ▼ (للتيسير) أو ◆ (محايد).</li><li><b>الثقة:</b> تعتمد على اتفاق الركائز مع بعضها وتغطية البيانات. ثقة عالية تعني اتفاقاً.</li><li><b>التعارض:</b> إذا ضغط التضخم نحو التشدد وضعف العمل نحو التيسير فالفدرالي في وضع صعب وقراراته أقل قابلية للتوقع.</li></ul></details>
       <details class="gd"><summary>قاعدة تايلور</summary><ul class="play"><li><b>ما هي:</b> معادلة اقترحها الاقتصادي جون تايلور تقدّر الفائدة «المناسبة» حسب التضخم والبطالة.</li><li><b>المعادلة في البرنامج:</b> الفائدة المقترحة = r* + التضخم + 0.5 × (التضخم − 2) − 1.0 × (البطالة − u*).</li><li><b>التعريفات:</b> r* الفائدة الحقيقية المحايدة (افتراض 1% أو من الدوت بلوت)، و2 هدف التضخم، وu* البطالة الطبيعية (افتراض 4.2%).</li><li><b>مثال:</b> إذا اقترحت القاعدة 4.71% والفائدة الفعلية 3.88% فالفدرالي «أقل تشدداً» مما تقتضيه البيانات (فرق نحو 0.8 نقطة)، فتميل الركيزة نحو التشدد.</li><li><b>كيف تقرؤها:</b> المقترحة أعلى من الفعلية ▲ تشدد، وأدنى ▼ تيسير. الفرق الصغير ◆ لا يعني شيئاً.</li><li><b>حدود مهمة:</b> r* وu* تقديرات، ومعدل التضخم المستخدم من بيانات مجمّعة، والفدرالي لا يتبع القاعدة حرفياً. هي <b>مؤشر اتجاه</b> وليست توقعاً لقرار.</li></ul></details>
       <details class="gd"><summary>الدوت بلوت وتسعير السوق والفجوة</summary><ul class="play"><li><b>الدوت بلوت:</b> رسم يعرض توقع كل عضو في الفدرالي لمستوى الفائدة نهاية العام والسنوات القادمة. يصدر أربع مرات سنوياً مع ملخص التوقعات الاقتصادية.</li><li><b>تسعير السوق:</b> يُستخرج من عوائد الطرف القصير (13 أسبوعاً وسنتين) مقارنةً بالفائدة الفعلية. مثلاً «+22bp» أي السوق يتوقع ربع نقطة مئوية تقريباً أعلى (bp = نقطة أساس = 0.01%).</li><li><b>الفجوة:</b> الفرق بين ما تقوله البيانات وما يسعّره السوق. <b>كبيرة</b> تعني خطر مفاجأة: السوق يسعّر تيسيراً أكثر مما تبرره البيانات → خطر مفاجأة متشددة، أو العكس.</li><li><b>لماذا تهم؟</b> الأحداث تحرّك السوق أكثر عندما تُخالف ما هو مسعَّر. فجوة كبيرة + حدث كبير = تقلب محتمل.</li></ul></details>
@@ -1188,21 +1119,25 @@ svg.hov .pk-l, svg.hov .pk-c { opacity: .15; }
         <li>بيانات مجانية، بعضها متأخر، وفحص كل 15 دقيقة تقريباً</li>
       </ul></div>
       <div class="plan paid"><h3>الاشتراك (مخطَّط)</h3><ul>
-        <li>تجربة مجانية 3 أسابيع قبل الاشتراك</li>
         <li>أرقام المؤشرات لحظة صدورها: التضخم والوظائف والناتج المحلي ومبيعات التجزئة</li>
         <li>وكيل ذكاء اصطناعي يفسّر الأخبار الجيوسياسية ويجلب الرقم المتوقع، ولا يغيّر حساب المرصاد</li>
         <li>إشعارات من التطبيق نفسه للأصول التي تختارها</li>
+      </ul><h3 class="plan-later" id="paidNums">أرقام للمشتركين (لا مصدر مجاني لها)</h3><ul>
+        <li>مؤشر ISM الصناعي والخدمي مع مكوّناته: الطلبات الجديدة والتوظيف والأسعار المدفوعة</li>
+        <li>ثقة المستهلك من Conference Board</li>
+        <li>الذهب: مشتريات البنوك المركزية وتدفقات الصناديق</li>
+        <li>النفط: طاقة أوبك الفائضة</li>
+        <li>البيتكوين: تدفقات الصناديق</li>
+        <li>ناسداك: توقعات أرباح شركات التقنية الكبرى</li>
+        <li>الين والدولار النيوزيلندي: توقيت تدخل اليابان وعوائد نيوزيلندا اليومية</li>
       </ul><h3 class="plan-later">تحديثات مستقبلية</h3><ul>
         <li>خدمة أخبار عاجلة: عناوين الأخبار المفاجئة والجيوسياسية خلال ثوانٍ من حدوثها</li>
         <li>تحميل الشارت بوك الجاهز لمنصة Sierra Chart للمشتركين، مع الدراسات وشرح التركيب</li>
-        <li>تدفقات صناديق البيتكوين</li>
-        <li>مشتريات البنوك المركزية من الذهب وطاقة أوبك الفائضة وتوقعات أرباح التقنية</li>
-        <li>مكوّنات ISM الداخلية ومجموعة الرقابة في مبيعات التجزئة</li>
         <li>نبرة خطابات الفدرالي</li>
         <li>ضغط التحوط بالخيارات وتدفق الأوامر</li>
         <li>تطبيق في متاجر الهواتف</li>
       </ul></div>
-      <div class="plan-note">الاشتراك قيد التخطيط وغير متاح الآن، ويُفتح بعد إثبات فائدة المرصاد في التداول. والتحديثات المستقبلية تُضاف بعد أن يكثر المشتركون.</div>
+      <div class="plan-note">الاشتراك قيد التخطيط وغير متاح الآن، ويُفتح بعد إثبات فائدة المرصاد في التداول. وأرقام المشتركين تُضاف عند ربط مصدر مرخّص لها، والتحديثات المستقبلية بعد أن يكثر المشتركون.</div>
     </div>
   </details>
 
@@ -1271,7 +1206,6 @@ const DEMO_EN = {"auction":{"prior":{"high":5918,"low":5872,"close":5898,"val":5
 "detailed_summary":"Illustrative example: the nearby major event and high volatility lift risk, while geopolitical tension adds pressure. Figures here are sample data only.",
 "scenarios":[{"name":"Sell-off into the event","probability":"45%","description":"A rates surprise pushes yields higher."},{"name":"Choppy range","probability":"35%","description":"Waiting for the decision."},{"name":"Rebound","probability":"20%","description":"A calmer decision than feared."}]};
 const levelOf = s => LEVELS[s <= 3 ? 0 : s <= 6 ? 1 : s <= 8 ? 2 : 3];
-let RISK_NOW = null;                       /* الرقم نفسه المعروض في «اليوم» يُعاد عرضه في المراقبة (مصدر واحد) */
 
 /* مقياس نصف دائري */
 function drawGauge(score) {
@@ -1514,7 +1448,6 @@ function render(data) {
   renderAuction(data.auction);
   /* v0.19: المسارات الجوهرية بلا try/catch: أي خطأ هنا يعني أن الاستجابة معيبة فتبقى آخر لقطة صالحة (انظر loadData) */
   seedRead_(alertsOf(data));
-  RISK_NOW = { score, lvl };
   riskCard_(data, score, lvl);
   renderMain_(data, score, lvl);
   renderUpdate_(data); renderLog_(data); renderNext_(data); renderPulse_(data); renderNewsTable_(data); try { renderRecent_(data); } catch (e) { console.error(e); } try { renderGeo_(data); } catch (e) { console.error(e); } try { axChips_(); } catch (e) { console.error(e); } try { renderCot_(data); } catch (e) { console.error(e); } try { renderGlance_(data); } catch (e) { console.error(e); }
@@ -1790,7 +1723,7 @@ function render(data) {
   $('detailSummary').textContent = data.detailed_summary || '';
   try { renderExtras(data); } catch (e) { console.error(e); }
   output.hidden = false;
-  applyTint_(); renderWatch_(); bellUi_(); checkBell_(data); versionCheck_(data);
+  applyTint_(); bellUi_(); checkBell_(data); versionCheck_(data);
 }
 
 $('copyNotif').addEventListener('click', async () => {
@@ -1846,7 +1779,7 @@ function enOff_() {
 }
 const AR_TITLE = document.title;
 const statics = [];
-document.querySelectorAll('.wrap *').forEach(n => { if (!n.children.length && n.textContent.trim() && !n.id.match(/^(lvlIc|lvlName|banner|refreshBtn|bellBtn|bellState|bellToggle|bellTest|watchBtn2|watchBtn|updCount|healthBtn)$/)) statics.push([n, n.textContent]); });
+document.querySelectorAll('.wrap *').forEach(n => { if (!n.children.length && n.textContent.trim() && !n.id.match(/^(lvlIc|lvlName|banner|refreshBtn|bellBtn|bellState|bellToggle|bellTest|updCount|healthBtn)$/)) statics.push([n, n.textContent]); });
 let LIVE = null; let SHOWALL = false;
 const DEMO_OK = /[?&]demo=1/.test(location.search);   /* التجريبي لا يظهر إلا بطلب صريح */
 function render0_() {
@@ -1870,7 +1803,7 @@ function setLang(l) {
 
 
 const REG_AR = { stagflation: 'ركود تضخمي', overheating: 'تسخّن', slowdown: 'تباطؤ', goldilocks: 'معتدل داعم', mixed: 'مختلط', transition: 'انتقالي' };
-/* ===== v0.19: التقرير الرئيسي، التحديث المهم، سجل الأحداث، النبض الموحّد، الجرس ووضع المراقبة ===== */
+/* ===== v0.19: التقرير الرئيسي، التحديث المهم، سجل الأحداث، النبض الموحّد، الجرس ===== */
 const store_ = {
   get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : v; } catch (e) { return d; } },
   set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
@@ -2743,7 +2676,7 @@ function loadGamma_() {
     const t = g => (g && g.ok && g.snapshot_utc ? new Date(g.snapshot_utc).getTime() : -1);
     const ok = a.filter(g => g && g.ok), best = ok.length ? ok.reduce((x, y) => (t(y) > t(x) ? y : x)) : (a.find(g => g) || null);
     GAMMA = best;
-  }).then(() => { try { renderGamma_(); } catch (e) { console.error(e); } try { renderWatch_(); } catch (e) { /* لا شيء */ } });
+  }).then(() => { try { renderGamma_(); } catch (e) { console.error(e); } });
 }
 /* ---- صحة مرصاد: الأيقونة والنافذة ---- */
 function healthWhy_() {
@@ -2893,7 +2826,7 @@ function bellOutage_(why) {
 }
 function bellRecovered_() { let ch = false; Array.from(BELLED).forEach(k => { if (k.startsWith('o|fail')) { BELLED.delete(k); ch = true; } }); if (ch) saveBelled_(); }
 
-/* ---- تلوين الخلفية ووضع المراقبة ---- */
+/* ---- تلوين الخلفية ---- */
 function applyTint_() {
   const on = store_.get('mirsad-tint', '1') === '1', d = LIVE; const cl = document.body.classList;
   ['tint-support', 'tint-pressure', 'tint-mixed', 'tint-invalid'].forEach(c => cl.remove(c));
@@ -2902,87 +2835,11 @@ function applyTint_() {
   const inv = invalidReason_(d), v = d.verdict;
   cl.add(inv ? 'tint-invalid' : 'tint-' + (v && v.bias ? (BCLS[v.bias.key] || 'mixed') : 'invalid'));
 }
-let WATCH = false;
 const shortTxt_ = (t, n) => { t = String(t || '').trim(); return t.length > n ? t.slice(0, n - 1) + '…' : t; };
-const cdText_ = ms => { if (ms <= 0) return 'صدر الآن'; const t = Math.floor(ms / 1000), h = Math.floor(t / 3600), m = Math.floor(t % 3600 / 60), sc = t % 60, p2 = n => String(n).padStart(2, '0'); return p2(h) + ':' + p2(m) + ':' + p2(sc); };
-function tickWatch_() {
-  if (!WATCH) return;
-  const box = $('wNextBox'); if (!NE_AT) { $('wNextC').textContent = '—'; box.dataset.t = 'na'; const b0 = $('wNextB'); if (b0) b0.style.width = '0'; return; }
-  const ms = NE_AT - Date.now(), m = ms / 60000;
-  $('wNextC').textContent = cdText_(ms); box.dataset.t = ms <= 0 ? 'crit' : m <= 5 ? 'crit' : m <= 15 ? 'hi' : m <= 60 ? 'warn' : 'neutral';
-  const bar = $('wNextB'); if (bar) bar.style.width = Math.round(Math.max(0, Math.min(1, 1 - ms / (3 * 3600000))) * 100) + '%';   /* شريط التقدّم: آخر 3 ساعات قبل الخبر */
-}
 const ZC = { ok: 'var(--ok)', warn: 'var(--warn)', hi: 'var(--hi)', crit: 'var(--crit)' };
-function fightSvg_(key, lean, inn) {
-  const lv = inn === 1 ? 1 : inn === 3 ? 3 : 2, G = ['#8fdcb0', '#2fbf71', '#0f8a4b'], R = ['#f0a3a6', '#e5484d', '#b3202a'];
-  const UP = 'M0-17L16 3H7V17H-7V3H-16Z', DN = 'M0 17L16-3H7V-17H-7V-3H-16Z';
-  const ring = '<circle r="46" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="3" stroke-dasharray="6 6"/>';
-  let inner;
-  if (key === 'support' || key === 'pressure') inner = '<circle r="39" fill="' + (key === 'support' ? G : R)[lv - 1] + '"/><path transform="scale(1.15)" d="' + (key === 'support' ? UP : DN) + '" fill="#fff"/>' + (lv === 3 ? ring : '');
-  else if (lv === 1) inner = '<circle r="42" fill="#fff" fill-opacity=".9" stroke="#fff" stroke-width="3"/><circle r="22" fill="var(--bg)" stroke="#fff" stroke-width="3"/>';
-  else inner = '<g class="split"><path d="M0-40A40 40 0 0 1 0 40Z" style="fill:color-mix(in srgb,var(--ok) 52%,var(--bg))"/><path d="M0-40A40 40 0 0 0 0 40Z" style="fill:color-mix(in srgb,var(--crit) 52%,var(--bg))"/><circle r="18" fill="var(--bg)"/></g>' + (lv === 3 ? ring : '');
-  return '<svg viewBox="-50 -50 100 100" class="fight l' + lv + '" aria-hidden="true">' + inner + '</svg>';
-}
 function gaugeZones_(id, cols) { const g = $(id).querySelector('.zn'); if (g.dataset.k === cols.join()) return; g.dataset.k = cols.join(); g.innerHTML = ''; const n = cols.length, gap = 0.035, R = 80, pt = f => { const a = Math.PI * (1 - f); return (100 + R * Math.cos(a)).toFixed(2) + ' ' + (100 - R * Math.sin(a)).toFixed(2); };
   cols.forEach((c, i) => { const f0 = i / n + (i ? gap / 2 : 0), f1 = (i + 1) / n - (i < n - 1 ? gap / 2 : 0), p = document.createElementNS('http://www.w3.org/2000/svg', 'path'); p.setAttribute('d', 'M' + pt(f0) + ' A' + R + ' ' + R + ' 0 0 1 ' + pt(f1)); p.setAttribute('stroke', ZC[c]); g.appendChild(p); }); }
 function gaugeSet_(id, f) { const nd = $(id).querySelector('.nd'); nd.style.transform = 'rotate(' + (f == null ? -90 : Math.round(-90 + 180 * Math.max(0, Math.min(1, f)))) + 'deg)'; nd.style.opacity = f == null ? '.25' : '1'; }
-function renderWatch_() {
-  if (!WATCH || !LIVE) return;
-  const d = LIVE, v = d.verdict || {}, inv = invalidReason_(d), w = $('watchView');
-  w.dataset.key = inv ? 'na' : (v.bias ? (BCLS[v.bias.key] || 'mixed') : 'na');
-  const sym = $('wSym'), lk = v.lean && v.lean.key, ik = { 'خفيفة': 1, 'ضعيفة': 1, 'متوسطة': 2, 'قوية': 3 }[v.intensity ? v.intensity.word : ''] || 2, dk = w.dataset.key;
-  if (!inv && (dk === 'mixed' || dk === 'support' || dk === 'pressure')) sym.innerHTML = fightSvg_(dk, lk, ik); else sym.textContent = inv ? '✕' : (v.bias && v.bias.arrow) || '◆';
-  $('wBias').textContent = inv ? 'غير صالح' : (v.bias && v.bias.label) || '—';
-  $('wLean').textContent = (v.lean && v.lean.key !== 'na' ? 'الميل ' + (LAR[v.lean.key] || '') + ' ' + v.lean.label : 'الميل —');
-  $('wTag').textContent = inv ? shortTxt_(inv, 34) : (v.short || '');
-  gaugeZones_('wFedG', ['ok', 'ok', 'warn', 'hi', 'crit']);
-  gaugeZones_('wRiskG', ['ok', 'ok', 'warn', 'warn', 'hi', 'crit']); gaugeZones_('wConfG', ['hi', 'warn', 'ok']); gaugeZones_('wIntG', ['ok', 'warn', 'hi']);
-  /* الفدرالي: ميل السياسة (متساهل=داعم للأسهم ← متشدد=ضاغط) + اتجاه السيولة */
-  const mc = d.macro, fe = $('wFed'), lq = $('wLiq');
-  if (mc && typeof mc.lean === 'number') { const L = mc.lean; fe.dataset.t = L >= .6 ? 'crit' : L > .25 ? 'hi' : L <= -.25 ? 'ok' : 'warn'; gaugeSet_('wFedG', (Math.max(-1, Math.min(1, L)) + 1) / 2); $('wFedW').textContent = mc.label || ''; fe.setAttribute('aria-label', 'الفدرالي ' + (mc.label || '')); }
-  else { fe.dataset.t = 'na'; gaugeSet_('wFedG', null); $('wFedW').textContent = '—'; }
-  const lv = mc && mc.liqView; if (lv) { lq.dataset.t = lv.tone === 'bull' ? 'ok' : lv.tone === 'bear' ? 'crit' : 'na'; lq.textContent = (lv.tone === 'bull' ? '💧 ' : lv.tone === 'bear' ? '🔻 ' : '') + 'سيولة ' + lv.word; } else { lq.dataset.t = 'na'; lq.textContent = ''; }
-  { const ex = $('wExp'); if (mc && mc.exp) { ex.dataset.t = 'na'; ex.textContent = mc.exp; } else { ex.textContent = ''; } }
-  /* حالة الجاما (إيجابية/سلبية) كشارة مستقلة: لا تدخل في تحيّز الماكرو */
-  try {
-    const gb = $('wGam'), gs_ = gammaStatus_(GAMMA);
-    if (gs_ === 'fresh' || gs_ === 'late') { const neg = Number(GAMMA.net_gex) < 0, flip = Number(GAMMA.gamma_flip), sp_ = Number(GAMMA.spot), es_ = GAMMA.es && isFinite(Number(GAMMA.es.basis)) ? Number(GAMMA.es.basis) : null; gb.dataset.t = gs_ === 'late' ? 'late' : neg ? 'neg' : 'pos';
-      $('wGamW').textContent = (neg ? 'سلبية' : 'إيجابية') + (gs_ === 'late' ? ' · متأخرة' : '') + (GAMMA.changes && GAMMA.changes.n ? ' ⚠' : '');
-      $('wGamS').innerHTML = ''; if (isFinite(flip) && isFinite(sp_)) { $('wGamS').appendChild(document.createTextNode((sp_ < flip ? 'السعر تحت Flip' : 'السعر فوق Flip') + ' ')); const fb = document.createElement('b'); fb.style.cssText = 'font-family:var(--font-mono);direction:ltr;unicode-bidi:isolate;color:var(--fg);font-size:inherit'; fb.textContent = (es_ != null ? Math.round((flip + es_) * 4) / 4 : flip).toFixed(2); $('wGamS').appendChild(fb); } }
-    else { gb.dataset.t = 'na'; $('wGamW').textContent = 'لا بيانات حديثة'; $('wGamS').textContent = ''; }
-  } catch (e) { console.error(e); }
-  /* المخاطر */
-  const wr = $('wRisk'), inc = d.risk && d.risk.incomplete;
-  if (RISK_NOW && !inc) { const L = RISK_NOW.lvl; wr.dataset.t = ['ok', 'warn', 'hi', 'crit'][L.i]; gaugeSet_('wRiskG', RISK_NOW.score / 10); $('wRiskN').textContent = RISK_NOW.score + '/10'; $('wRiskW').textContent = tr_(L.name).replace(/^مخاطرة\s*/, ''); wr.setAttribute('aria-label', 'المخاطر ' + RISK_NOW.score + ' من 10'); }
-  else { wr.dataset.t = 'na'; gaugeSet_('wRiskG', null); $('wRiskN').textContent = '—'; $('wRiskW').textContent = 'غير مكتمل'; }
-  /* الثقة والحدة: أشرطة ثلاثية بلا جمل */
-  const cn = CONF_N[v.confidence] || 0, ct = $('wConfT');
-  ct.dataset.t = !cn ? 'na' : cn === 3 ? 'ok' : cn === 2 ? 'warn' : 'hi'; gaugeSet_('wConfG', cn ? (cn - .5) / 3 : null); $('wConf').textContent = v.confidence || '—';
-  const iw = v.intensity ? v.intensity.word : '', inn = { 'خفيفة': 1, 'ضعيفة': 1, 'متوسطة': 2, 'قوية': 3 }[iw] || 0, it = $('wIntT');
-  it.dataset.t = !inn ? 'na' : inn === 1 ? 'ok' : inn === 2 ? 'warn' : 'hi'; $('wInt').textContent = iw || '—';
-  gaugeSet_('wIntG', inn ? (inn - .5) / 3 : null); w.dataset.int = inn;
-  /* الخبر القادم والتحديث غير المقروء */
-  $('wNextN').textContent = d.next_event ? shortTxt_(d.next_event.name, 40) : 'لا حدث قادم'; $('wNextL').textContent = d.next_event && d.next_event.at ? 'الخبر المهم القادم · ' + HM(d.next_event.at) + ' بغداد' : 'الخبر المهم القادم'; tickWatch_();
-  const un = unread_(d), ub = $('wUpdBox'); ub.dataset.t = un.length ? 'on' : 'off';
-  $('wUpdI').textContent = un.length ? '📥' : '✓'; $('wUpdN').textContent = un.length ? String(un.length) : ''; $('wUpd').textContent = un.length ? shortTxt_(un[0].title || un[0].what, 30) : 'لا جديد';
-  /* النبض: رمز وسهم ولون فقط */
-  const pl = $('wPul'); pl.innerHTML = '';
-  (d.pulse8 || []).slice(0, 8).forEach(x => {
-    const c = el('div', 'wp ' + (x.available ? (x.color || 'calm') : 'na') + (x.new ? ' isnew' : ''));
-    c.appendChild(el('span', 's', x.sym || x.name)); c.appendChild(el('span', 'a', x.available ? (x.arrow || '◆') : '—'));
-    c.appendChild(el('span', 'c', x.available ? (x.chg > 0 ? '+' : '') + x.chg + (x.unit === 'bp' ? 'bp' : '%') : ''));
-    pl.appendChild(c);
-  });
-  $('wStamp').textContent = (FAIL ? '⚠ ' : '● ') + (v.last_ok_at_ar || '—');
-}
-function setWatch_(on) {
-  WATCH = on; $('watchView').hidden = !on; document.body.style.overflow = on ? 'hidden' : '';
-  if (on) renderWatch_(); else if (document.fullscreenElement) { try { document.exitFullscreen(); } catch (e) {} }
-}
-$('watchBtn').onclick = () => setWatch_(true);
-$('wExit').onclick = () => setWatch_(false);
-$('wFull').onclick = () => { try { if (document.fullscreenElement) document.exitFullscreen(); else $('watchView').requestFullscreen(); } catch (e) {} };
-document.addEventListener('keydown', e => { if (e.key === 'Escape' && WATCH && !document.fullscreenElement) setWatch_(false); });
 $('tintOpt').onchange = () => { store_.set('mirsad-tint', $('tintOpt').checked ? '1' : '0'); applyTint_(); };
 $('bellCd').value = String(bellCd_());
 $('bellCd').onchange = () => store_.set('mirsad-bell-cd', $('bellCd').value);
@@ -2990,14 +2847,12 @@ $('bellToggle').onclick = () => { BELL = !BELL; store_.set('mirsad-bell', BELL ?
 $('bellLvl').value = bellLvl_(); $('bellLvl').onchange = () => store_.set('mirsad-bell-lvl', $('bellLvl').value);
 $('bellBtn').onclick = () => $('bellToggle').click();
 $('bellTest').onclick = () => { const ok = bellLvl_() === 'strong' ? (ring_('alert', '🚨 هكذا يبدو التنبيه القوي', true), siren_('urgent')) : beep_('ok'); $('bellTest').textContent = ok ? '♪ سُمع الصوت؟' : 'الصوت غير مدعوم في هذا المتصفح'; setTimeout(() => { $('bellTest').textContent = 'اختبار الصوت'; }, 2500); };
-$('watchBtn2').onclick = () => setWatch_(true);
 $('evClose').onclick = closeEvent_;
 $('evDlg').addEventListener('cancel', () => { closeEvent_(); });
-$('updRead').onclick = () => { if (!UPD_CUR) return; markRead_(UPD_CUR); renderUpdate_(LIVE); renderLog_(LIVE); renderWatch_(); };
+$('updRead').onclick = () => { if (!UPD_CUR) return; markRead_(UPD_CUR); renderUpdate_(LIVE); renderLog_(LIVE); };
 $('updOpen').onclick = () => { if (UPD_CUR) openEvent_(UPD_CUR.id); };
 window.addEventListener('hashchange', handleHash_);
-setInterval(() => { tickNext_(); renderWatch_(); }, 30000);
-setInterval(tickWatch_, 1000);
+setInterval(tickNext_, 30000);
 bellUi_();
 
 function renderWeek_(data) {
@@ -3087,6 +2942,17 @@ function notif_(d, lvl) {
   box.innerHTML = ''; L.forEach((t, i) => { if (i) box.appendChild(document.createTextNode('\n')); box.appendChild(el('span', i ? '' : 'nl1' + (ok ? ' ' + b.key : ''), t)); });
   const lg = document.querySelector('.logoimg'); if (lg) $('notifIc').src = lg.src;
 }
+/* الفدرالي والسيولة: خلفية السوق كلها. اللون = الأثر على الأسهم، فلا يُلوَّن لبقية الأصول */
+function glanceFed_() {
+  const m = (LIVE || {}).macro, ax = !!axOf_(), L = m && typeof m.lean === 'number' ? m.lean : null, q = m && m.liqView;
+  const set = (id, k, t) => { $(id).className = 'gcell gbtn ' + (t && ax ? 'flat' : k) + (id === 'gLiq' && $('gFed').hidden ? ' wide' : ''); $(id + 'V').textContent = t || 'غير متاح'; };
+  set('gFed', L == null ? 'na' : L >= .25 ? 'down' : L <= -.25 ? 'up' : 'flat', L == null ? '' : m.label);
+  /* لا تكرار: إن كان الفدرالي ضمن «أهم ما يحرّك السوق» فترتيبه وقراءته هناك، وخانته هنا تظهر فقط حين يخرج منها */
+  const inTop = [...document.querySelectorAll('#gDrv .t b')].some(b => /^(ميل الفدرالي|Fed lean)/.test(b.textContent.trim()));
+  $('gFed').hidden = inTop;
+  set('gLiq', !q ? 'na' : q.tone === 'bull' ? 'up' : q.tone === 'bear' ? 'down' : 'flat', q && ({ bull: '▲ تزيد', bear: '▼ تنقص' }[q.tone] || '◆ ثابتة'));
+}
+['gFed', 'gLiq'].forEach(i => { $(i).onclick = () => { showTab('macro'); scrollTo(0, 0); }; });
 function glanceEvents_(d) {
   const flat = e => (e.items && e.items.length) ? e.items.map(i => Object.assign({ day: e.day, scenarios: e.scenarios, what: e.what, expect: e.expect, likely: e.likely, likely_note: e.likely_note, worst: e.worst, system: e.system, system_effect: e.system_effect, note: e.note }, i)) : [e];
   const today = e => !e.day || e.day === 'اليوم';
@@ -3102,7 +2968,8 @@ function glanceChip_(e) {
   if (e.st === 'up') return e.nx ? ['gch cd', '', 'cd'] : ['gch', 'قادم'];
   if (sp) return ['gch', 'صدر ✓'];
   const vd = e.verdict;
-  if (!e.actual || !vd) return ['gch', 'لم يُدمج بعد'];
+  if (!e.actual) return ['gch', e.unavailable ? 'بلا مصدر' : 'بانتظار الرقم'];
+  if (!vd) return ['gch', 'صدر ✓'];
   return vd.es === 'bear' ? ['gch bd', 'ضغط ▼'] : vd.es === 'bull' ? ['gch gd', 'داعم ▲'] : ['gch md', 'مختلط ◆'];
 }
 function glanceNews_(d) {
@@ -3135,7 +3002,7 @@ function glanceFolds_() {
   $('evCard').hidden = ![...$('evList').children].some(n => !n.hidden && n.matches('details')); $('recentCard').hidden = !$('recentList').children.length;
   $('gEvF').hidden = ax || ($('evCard').hidden && $('recentCard').hidden);
 }
-function renderGlance_(d) { try { renderHol_(); } catch (e) { console.error(e); } if (axOf_()) axGlance_(); else glanceBase_(d); setTimeout(() => { try { glanceFolds_(); if (LIVE) dzEsSum_(LIVE); } catch (e) { console.error(e); } }); }
+function renderGlance_(d) { try { renderHol_(); } catch (e) { console.error(e); } if (axOf_()) axGlance_(); else glanceBase_(d); setTimeout(() => { try { glanceFed_(); glanceFolds_(); if (LIVE) dzEsSum_(LIVE); } catch (e) { console.error(e); } }); }
 function glanceBase_(d) {
   const v = d.verdict || {}, b = d.bias || {}, hero = $('gHero');
   const inv = invalidReason_(d), key = inv ? 'na' : (BCLS[(v.bias || {}).key] || 'mixed');
@@ -3323,12 +3190,11 @@ function axView_(a) {
   return a;
 }
 function axGlance_() {
-  const a = axOf_(), on = document.querySelector('#tab-glance .gon'), nt = document.querySelector('#tab-glance .gev .gnote');
-  if (AX_NOTE == null) { AX_NOTE = nt.textContent; AX_ON = on.textContent; }
-  if (!a) { nt.textContent = AX_NOTE; on.textContent = AX_ON; if (LIVE) glanceBase_(LIVE); return; }
+  const a = axOf_(), on = document.querySelector('#tab-glance .gon');
+  if (AX_ON == null) AX_ON = on.textContent;
+  if (!a) { on.textContent = AX_ON; if (LIVE) glanceBase_(LIVE); return; }
   glanceBase_(axView_(a));
   on.textContent = 'على ' + a.unit + (a.price != null ? ' · السعر \u2066' + a.price + '\u2069' : '') + (a.change ? ' · ' + a.change : '');
-  nt.textContent = 'الشارة = أثر الإصدار على ' + a.name + '. الأرقام الفعلية تصل للبيانات الأمريكية فقط، وبقية الدول يظهر موعدها. قراءة تجريبية بأوزان تقديرية.';
   if (a.pos_text) $('gPosV').textContent = a.pos_text;
   if (a.cot && !a.cot.verdict) $('gCotV').textContent = 'يتجمّع';
   if (a.quiet && a.bias && a.bias.available) $('gLeadS').textContent += ' · يوم هادئ: وزن الماكرو قليل اليوم';
@@ -3490,7 +3356,7 @@ function axMacro_() {
 }
 function axApply_() {
   axChips_(); try { renderHol_(); } catch (e) { console.error(e); } try { renderEarn_(); } catch (e) { console.error(e); } const a = axOf_();
-  try { axGlance_(); } catch (e) { console.error(e); }
+  try { axGlance_(); glanceFed_(); } catch (e) { console.error(e); }
   if (a) { try { axGamma_(a); axDetails_(a); } catch (e) { console.error(e); } }
   axMacro_();
   const t = document.querySelector('.tabs button[aria-selected="true"]'); showTab(t ? t.dataset.tab : 'today');
@@ -3501,10 +3367,12 @@ function loadAssets_() {
 function tickGlance_() {
   const c = document.getElementById('gCd'); if (!c) return;
   if (!G_NEXT) { c.textContent = 'قادم'; c.className = 'gch'; return; }
-  const m = Math.round((G_NEXT - Date.now()) / 60000);
-  c.textContent = m <= 0 ? 'الآن' : (m >= 60 ? String(Math.floor(m / 60)).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0') + ' س' : m + ' د');
+  const ms = G_NEXT - Date.now(), m = Math.round(ms / 60000), sec = Math.ceil(ms / 1000), hot = sec > 0 && sec <= 600;
+  c.classList.toggle('hot', hot); const rw = c.closest('.gr'); if (rw) rw.classList.toggle('blink', sec > 0 && sec <= 180);   /* آخر 10 دقائق: العد بالثواني */
+  const tx = hot ? '\u2066' + String(Math.floor(sec / 60)).padStart(2, '0') + ':' + String(sec % 60).padStart(2, '0') + '\u2069' : m <= 0 ? 'الآن' : (m >= 60 ? String(Math.floor(m / 60)).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0') + ' س' : m + ' د');
+  if (c.textContent !== tx) c.textContent = tx;
 }
-setInterval(tickGlance_, 30000); setInterval(() => { try { renderEarn_(); } catch (e) {} }, 60000);
+setInterval(tickGlance_, 1000); setInterval(() => { try { renderEarn_(); } catch (e) {} }, 60000);
 let NEWS_LONG = false;                                       // الضغط المطوّل يوقف الخبر، والرفع يكمل، واللمسة القصيرة للتالي
 $('gTicker').addEventListener('pointerdown', () => { NEWS_LONG = false; NEWS_HOLD = Date.now(); clearTimeout(NEWS_T); });
 ['pointerup', 'pointercancel'].forEach(n => window.addEventListener(n, () => { if (!NEWS_HOLD) return; NEWS_LONG = Date.now() - NEWS_HOLD > 450; NEWS_HOLD = 0; NEWS_ARM(); }));
@@ -3647,4 +3515,5 @@ void (['today', 'gamma', 'macro', 'details', 'settings'].includes(tab0) ? tab0 :
 .ntc { min-width: 24px; padding: 1px 8px; border-radius: 99px; background: color-mix(in srgb, var(--brand) 18%, transparent); color: var(--brand); font-weight: 800; font-size: 13px; text-align: center; } .ntg { display: inline-block; font-size: 12px; font-weight: 700; color: var(--brand); margin-bottom: 2px; }
 #tab-xdetails { display: grid; gap: 10px; } #tab-xdetails[hidden] { display: none; }
 </style>
+<style>#tab-glance .gbtn { display: block; width: 100%; text-align: start; font: inherit; color: inherit; cursor: pointer; min-height: 0; } #tab-glance .gbtn .gk { display: block; } #tab-glance .gbtn[hidden] { display: none; } #tab-glance .gbtn.wide { grid-column: 1 / -1; } #tab-glance .gch.cd.hot { background: var(--crit); border-color: var(--crit); color: var(--bg); font-size: 16px; font-variant-numeric: tabular-nums; } @keyframes grBlink { 0%, 100% { background: var(--crit-bg); border-color: var(--crit); box-shadow: 0 0 0 1px var(--crit), 0 0 16px var(--crit); } 50% { background: var(--card-2); border-color: var(--line); box-shadow: none; } } #tab-glance .gr.blink { border-color: var(--crit); background: var(--crit-bg); animation: grBlink 1.2s ease-in-out infinite; } @media (prefers-reduced-motion: reduce) { #tab-glance .gr.blink { animation: none; } }</style>
 </body></html>

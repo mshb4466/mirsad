@@ -207,12 +207,12 @@ def fetch_calendar():
         return json.loads(r.read().decode("utf-8"))
 
 
-def _http_get(url, timeout, tries=2):
+def _http_get(url, timeout, tries=2, ua=None):
     """طلب GET مع إعادة محاولة قصيرة. يرفع آخر خطأ إن فشلت كل المحاولات."""
     last = None
     for i in range(tries):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": ua} if ua else UA), timeout=timeout) as r:
                 raw = r.read()
             return gzip.decompress(raw) if raw[:2] == b"\x1f\x8b" else raw
         except Exception as e:  # noqa: BLE001
