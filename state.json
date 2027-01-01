@@ -171,41 +171,41 @@
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2027-01-01T08:45:47.872309+00:00",
-        "ok_at": "2027-01-01T08:45:47.872309+00:00"
+        "last_try": "2027-01-01T09:00:54.341998+00:00",
+        "ok_at": "2027-01-01T09:00:54.341998+00:00"
       },
       "fred": {
-        "last_try": "2027-01-01T08:45:47.872309+00:00",
-        "ok_at": "2027-01-01T08:45:47.872309+00:00"
+        "last_try": "2027-01-01T09:00:54.341998+00:00",
+        "ok_at": "2027-01-01T09:00:54.341998+00:00"
       },
       "calendar": {
-        "last_try": "2027-01-01T08:45:47.872309+00:00",
-        "ok_at": "2027-01-01T08:45:47.872309+00:00"
+        "last_try": "2027-01-01T09:00:54.341998+00:00",
+        "ok_at": "2027-01-01T09:00:54.341998+00:00"
       },
       "auctions": {
-        "last_try": "2027-01-01T08:45:47.872309+00:00",
-        "ok_at": "2027-01-01T08:45:47.872309+00:00"
+        "last_try": "2027-01-01T09:00:54.341998+00:00",
+        "ok_at": "2027-01-01T09:00:54.341998+00:00"
       },
       "oil": {
-        "last_try": "2027-01-01T08:45:47.872309+00:00",
-        "ok_at": "2027-01-01T08:45:47.872309+00:00"
+        "last_try": "2027-01-01T09:00:54.341998+00:00",
+        "ok_at": "2027-01-01T09:00:54.341998+00:00"
       },
       "news": {
-        "last_try": "2027-01-01T08:45:47.872309+00:00",
-        "ok_at": "2027-01-01T08:45:47.872309+00:00"
+        "last_try": "2027-01-01T09:00:54.341998+00:00",
+        "ok_at": "2027-01-01T09:00:54.341998+00:00"
       },
       "cot": {
-        "last_try": "2027-01-01T08:45:47.872309+00:00",
-        "ok_at": "2027-01-01T08:45:47.872309+00:00"
+        "last_try": "2027-01-01T09:00:54.341998+00:00",
+        "ok_at": "2027-01-01T09:00:54.341998+00:00"
       },
       "indicators": {
-        "last_try": "2027-01-01T08:45:47.872309+00:00",
-        "ok_at": "2027-01-01T08:45:47.872309+00:00"
+        "last_try": "2027-01-01T09:00:54.341998+00:00",
+        "ok_at": "2027-01-01T09:00:54.341998+00:00"
       }
     },
     "last": {
       "state": "warn",
-      "at": "2027-01-01T08:45:47.872309+00:00"
+      "at": "2027-01-01T09:00:54.341998+00:00"
     },
     "notified": {
       "sig": "dax: آخر بيان قبل 6 أيام (قديم). استُبعد المدخل.",
@@ -213,7 +213,7 @@
     }
   },
   "week_news": {
-    "at": "2027-01-01T08:00:54.211452+00:00",
+    "at": "2027-01-01T09:00:54.341998+00:00",
     "asset": "es",
     "data": {
       "fed": {
@@ -250,6 +250,11 @@
         "label": "الأسهم الأمريكية و S&P 500",
         "items": [
           {
+            "t": "2027-01-01T08:07:02+00:00",
+            "title": "Most U.S. Stocks Have Lost to Treasury Bills Since 1926. Here's Whether I Think Picking 25 of Them Beats 1 Index Fund.",
+            "src": "The Motley Fool"
+          },
+          {
             "t": "2027-01-01T01:06:07+00:00",
             "title": "US stocks stumble to end 2026, down for fourth straight day",
             "src": "Bellingham Herald"
@@ -268,11 +273,6 @@
             "t": "2026-12-31T22:53:00+00:00",
             "title": "Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000.",
             "src": "Nasdaq"
-          },
-          {
-            "t": "2026-12-31T22:01:32+00:00",
-            "title": "Wall Street stocks strive to rebound, again",
-            "src": "AFP.com"
           }
         ]
       },
@@ -312,7 +312,7 @@
           {
             "t": "2027-01-01T06:00:00+00:00",
             "title": "Lagarde Enters 2027 With Inflation Still Far From ECB’s 2% Goal",
-            "src": "Bloomberg.com"
+            "src": "Bloomberg"
           },
           {
             "t": "2027-01-01T04:27:56+00:00",
@@ -322,7 +322,7 @@
           {
             "t": "2026-12-31T21:31:26+00:00",
             "title": "US Futures Slump as Surging Copper, Oil Reignite Inflation Fears",
-            "src": "Bloomberg.com"
+            "src": "Bloomberg"
           },
           {
             "t": "2026-12-31T19:20:48+00:00",
@@ -335,15 +335,62 @@
             "src": "cbs19.tv"
           }
         ]
+      },
+      "policy": {
+        "label": "السياسة التجارية والمالية",
+        "items": [
+          {
+            "t": "2027-01-01T08:41:17+00:00",
+            "title": "US raises tariffs on Canadian vehicles, auto parts",
+            "src": "DW.com"
+          },
+          {
+            "t": "2027-01-01T05:04:00+00:00",
+            "title": "Trump Set to Double Kitchen Cabinet and Vanity Tariffs to 50%",
+            "src": "Bloomberg"
+          },
+          {
+            "t": "2027-01-01T04:10:27+00:00",
+            "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+            "src": "BBC"
+          },
+          {
+            "t": "2027-01-01T03:24:49+00:00",
+            "title": "Markets volatile at year’s end with new tariffs, fears of U.S. strikes on Iran",
+            "src": "The Washington Post"
+          }
+        ]
+      },
+      "geo": {
+        "label": "الجيوسياسة والنفط",
+        "items": [
+          {
+            "t": "2027-01-01T08:13:13+00:00",
+            "title": "Senate overwhelmingly advances Russia sanctions bill named after Sen. Lindsey Graham",
+            "src": "ABC News - Breaking News, Latest News and Videos"
+          },
+          {
+            "t": "2027-01-01T07:47:45+00:00",
+            "title": "Russia kills six in violation of ceasefire, Ukraine says",
+            "src": "Reuters"
+          },
+          {
+            "t": "2027-01-01T05:01:01+00:00",
+            "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+            "src": "CNBC"
+          },
+          {
+            "t": "2027-01-01T04:14:02+00:00",
+            "title": "Trump Says No New Iran Strike Is ‘Imminent’",
+            "src": "The Defense Post"
+          }
+        ]
       }
     },
-    "failed": [
-      "السياسة التجارية والمالية",
-      "الجيوسياسة والنفط"
-    ]
+    "failed": []
   },
   "cal_cache": {
-    "at": "2027-01-01T08:45:47.872309+00:00",
+    "at": "2027-01-01T09:00:54.341998+00:00",
     "events": [
       {
         "title": "Goods Trade Balance",
@@ -7362,10 +7409,10 @@
       "note": "المصدر: FRED (ICSA، فترة 2026-12-26) — طلبات إعانة البطالة الأولية؛ محسوب من سلسلة FRED ولم يُقارَن بنشرة الإصدار، وقد يختلف عنها بكسر عشري"
     }
   ],
-  "last_publish_ok": "2027-01-01T08:45:47.872309+00:00",
+  "last_publish_ok": "2027-01-01T09:00:54.341998+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2027-01-01T08:46:11.982002+00:00"
+    "at": "2027-01-01T09:01:27.077462+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -7578,8 +7625,8 @@
     "bias": "pressure",
     "bias_label": "ضاغط",
     "lean": "na",
-    "at": "2027-01-01T08:45:47.872309+00:00",
-    "ok_at": "2027-01-01T08:45:47.872309+00:00",
+    "at": "2027-01-01T09:00:54.341998+00:00",
+    "ok_at": "2027-01-01T09:00:54.341998+00:00",
     "change": {
       "changed": true,
       "text": "التقييم السابق لم يعد صالحاً — تغيّر الانحياز من مختلط إلى ضاغط",
@@ -7589,7 +7636,7 @@
     }
   },
   "last_watch": {
-    "at": "2027-01-01T08:45:47.872309+00:00",
+    "at": "2027-01-01T09:00:54.341998+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
@@ -7784,7 +7831,7 @@
     "net_pct": -15.249442859455705
   },
   "es_pos": {
-    "run": "2027-01-01T08:45:47.872309+00:00",
+    "run": "2027-01-01T09:00:54.341998+00:00",
     "key": "in",
     "price": 7308.2254344063695,
     "at": "2027-01-01T00:55:00+00:00"
