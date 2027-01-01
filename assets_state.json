@@ -2,7 +2,7 @@
  "sources": {
   "prices": {
    "ok": true,
-   "at": "2027-01-01T11:31:15.783797+00:00",
+   "at": "2027-01-01T11:46:08.150877+00:00",
    "why": ""
   },
   "ez2": {
@@ -63,40 +63,40 @@
   },
   "gamma_eurusd": {
    "ok": false,
-   "at": "2027-01-01T11:31:15.783797+00:00",
+   "at": "2027-01-01T11:46:08.150877+00:00",
    "why": "بيانات قديمة منذ 2026-11-23"
   },
   "news_nq": {
    "ok": true,
-   "at": "2027-01-01T10:01:40.893123+00:00"
+   "at": "2027-01-01T11:46:08.150877+00:00"
   },
   "news_gold": {
    "ok": true,
-   "at": "2027-01-01T10:01:40.893123+00:00"
+   "at": "2027-01-01T11:46:08.150877+00:00"
   },
   "news_oil": {
    "ok": true,
-   "at": "2027-01-01T10:01:40.893123+00:00"
+   "at": "2027-01-01T11:46:08.150877+00:00"
   },
   "news_btc": {
    "ok": true,
-   "at": "2027-01-01T10:01:40.893123+00:00"
+   "at": "2027-01-01T11:46:08.150877+00:00"
   },
   "news_eurusd": {
    "ok": true,
-   "at": "2027-01-01T10:01:40.893123+00:00"
+   "at": "2027-01-01T11:46:08.150877+00:00"
   },
   "news_eurjpy": {
    "ok": true,
-   "at": "2027-01-01T10:01:40.893123+00:00"
+   "at": "2027-01-01T11:46:08.150877+00:00"
   },
   "news_eurgbp": {
    "ok": true,
-   "at": "2027-01-01T10:01:40.893123+00:00"
+   "at": "2027-01-01T11:46:08.150877+00:00"
   },
   "news_eurnzd": {
    "ok": true,
-   "at": "2027-01-01T10:01:40.893123+00:00"
+   "at": "2027-01-01T11:46:08.150877+00:00"
   },
   "earnings": {
    "ok": true,
@@ -104,7 +104,7 @@
   },
   "hourly": {
    "ok": true,
-   "at": "2027-01-01T11:31:15.783797+00:00"
+   "at": "2027-01-01T11:46:08.150877+00:00"
   }
  },
  "cache": {
@@ -2201,9 +2201,39 @@
    ]
   },
   "news_nq": {
-   "at": "2027-01-01T10:01:40.893123+00:00",
+   "at": "2027-01-01T11:46:08.150877+00:00",
    "v": {
     "data": {
+     "main": {
+      "label": "ناسداك والتقنية",
+      "items": [
+       {
+        "t": "2027-01-01T00:05:00+00:00",
+        "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
+        "src": "Nasdaq"
+       },
+       {
+        "t": "2026-12-31T18:55:00+00:00",
+        "title": "Is Nvidia Still the Best AI Stock to Own?",
+        "src": "Nasdaq"
+       },
+       {
+        "t": "2026-12-31T17:30:00+00:00",
+        "title": "Not Nvidia. Not Alphabet. This Stock Is My Top Holding for the AI Era",
+        "src": "Nasdaq"
+       },
+       {
+        "t": "2026-12-31T17:05:00+00:00",
+        "title": "2 Things Nvidia Has to Do in 2027 to Hit Wall Street's $217 Price Target",
+        "src": "Nasdaq"
+       },
+       {
+        "t": "2026-12-31T15:30:02+00:00",
+        "title": "Is Nvidia Stock a Buy Below $145?",
+        "src": "The Motley Fool"
+       }
+      ]
+     },
      "fed": {
       "label": "الفدرالي",
       "items": [
@@ -2230,19 +2260,27 @@
       ]
      }
     },
-    "at": "2027-01-01T10:01:40.893123+00:00",
-    "failed": [
-     "ناسداك والتقنية"
-    ]
+    "at": "2027-01-01T11:46:08.150877+00:00",
+    "failed": []
    }
   },
   "news_gold": {
-   "at": "2027-01-01T10:01:40.893123+00:00",
+   "at": "2027-01-01T11:46:08.150877+00:00",
    "v": {
     "data": {
      "main": {
       "label": "الذهب",
       "items": [
+       {
+        "t": "2027-01-01T09:42:35+00:00",
+        "title": "Gold heads for worst year since 2013 as rate hikes dim shine",
+        "src": "bfsi.economictimes.indiatimes.com"
+       },
+       {
+        "t": "2027-01-01T02:30:00+00:00",
+        "title": "Central banks sensitive to gold prices, but 2027 buying may beat 10-year average: WGC’s Kavita Chacko",
+        "src": "Livemint"
+       },
        {
         "t": "2027-01-01T00:49:50+00:00",
         "title": "Gold price dip spurs buying in India and China",
@@ -2257,22 +2295,17 @@
         "t": "2026-12-31T21:13:11+00:00",
         "title": "Spot gold up tracking rebound in global prices; weak rupee aids",
         "src": "Informist"
-       },
-       {
-        "t": "2026-12-31T18:37:09+00:00",
-        "title": "Spot Gold Could Fall More Than 16% in 2026, Its Worst Annual Performance Since 2013",
-        "src": "TradingView"
-       },
-       {
-        "t": "2026-12-31T17:49:00+00:00",
-        "title": "Fed rate hike fears drag gold towards worst annual loss since 2013",
-        "src": "The Korea Times"
        }
       ]
      },
      "cb": {
       "label": "مشتريات البنوك المركزية",
       "items": [
+       {
+        "t": "2027-01-01T11:13:02+00:00",
+        "title": "Gold Price Prediction: Central Bank Demand and $5,000 Target",
+        "src": "Coinpaper"
+       },
        {
         "t": "2027-01-01T05:59:41+00:00",
         "title": "Gold 2027 outlook: can XAU/USD regain its shine?",
@@ -2282,21 +2315,16 @@
         "t": "2027-01-01T02:33:52+00:00",
         "title": "Gold faces worst annual fall since 2013 despite central banks buying more",
         "src": "CNBC TV18"
-       },
-       {
-        "t": "2027-01-01T00:40:20+00:00",
-        "title": "Gold vs silver in 2027: Why experts favour staggered buying",
-        "src": "The Economic Times"
        }
       ]
      }
     },
-    "at": "2027-01-01T10:01:40.893123+00:00",
+    "at": "2027-01-01T11:46:08.150877+00:00",
     "failed": []
    }
   },
   "news_oil": {
-   "at": "2027-01-01T10:01:40.893123+00:00",
+   "at": "2027-01-01T11:46:08.150877+00:00",
    "v": {
     "data": {
      "main": {
@@ -2313,6 +2341,11 @@
         "src": "Rigzone"
        },
        {
+        "t": "2027-01-01T06:17:00+00:00",
+        "title": "WTI Price Forecast: Year-End Bounce Tests Bulls’ Resolve at Key Resistance",
+        "src": "FXEmpire"
+       },
+       {
         "t": "2027-01-01T06:05:06+00:00",
         "title": "Case Study: Unlocking the Potential of Highly Paraffinic Crude Through Molecular Transformation",
         "src": "JPT Homepage"
@@ -2321,11 +2354,6 @@
         "t": "2027-01-01T04:48:00+00:00",
         "title": "Stocks Settle Lower as Crude Oil Surges on Iran War Fears",
         "src": "Nasdaq"
-       },
-       {
-        "t": "2027-01-01T04:21:27+00:00",
-        "title": "WTI Price Forecast: Year-End Bounce Tests Bulls’ Resolve at Key Resistance",
-        "src": "FXEmpire"
        }
       ]
      },
@@ -2355,12 +2383,12 @@
       ]
      }
     },
-    "at": "2027-01-01T10:01:40.893123+00:00",
+    "at": "2027-01-01T11:46:08.150877+00:00",
     "failed": []
    }
   },
   "news_btc": {
-   "at": "2027-01-01T10:01:40.893123+00:00",
+   "at": "2027-01-01T11:46:08.150877+00:00",
    "v": {
     "data": {
      "main": {
@@ -2382,14 +2410,14 @@
         "src": "TradingView"
        },
        {
-        "t": "2026-12-31T21:20:02+00:00",
-        "title": "Bitcoin Fell Below $50,000. I Still Think It Will Top $100K by the End of 2027.",
-        "src": "Yahoo Finance"
-       },
-       {
         "t": "2026-12-31T20:16:00+00:00",
         "title": "Want to Invest in 2026’s Losers? Consider Gold, Bitcoin, Bonds, Natural Gas.",
         "src": "Barron's"
+       },
+       {
+        "t": "2026-12-31T19:57:24+00:00",
+        "title": "Bitcoin Price Forecast: BTC briefly claims $50,000 as developers advance quantum upgrade",
+        "src": "FXStreet"
        }
       ]
      },
@@ -2414,17 +2442,22 @@
       ]
      }
     },
-    "at": "2027-01-01T10:01:40.893123+00:00",
+    "at": "2027-01-01T11:46:08.150877+00:00",
     "failed": []
    }
   },
   "news_eurusd": {
-   "at": "2027-01-01T10:01:40.893123+00:00",
+   "at": "2027-01-01T11:46:08.150877+00:00",
    "v": {
     "data": {
      "main": {
       "label": "اليورو والدولار",
       "items": [
+       {
+        "t": "2027-01-01T10:25:17+00:00",
+        "title": "This chart shows Europe is (still) in trouble",
+        "src": "investingLive"
+       },
        {
         "t": "2027-01-01T09:01:52+00:00",
         "title": "Forex Forecast 2027: DXY Eyes 110.15 as EUR/USD Breaks Trendline, USD/JPY Tests 164.12",
@@ -2439,11 +2472,6 @@
         "t": "2026-12-31T22:45:00+00:00",
         "title": "Copper jumps 10.84% as Treasury yields rise and dollar gains on Dec. 31",
         "src": "CEO Economy"
-       },
-       {
-        "t": "2026-12-31T20:58:00+00:00",
-        "title": "Chart EUR/USD Update: Prices remain under pressure",
-        "src": "Continuum Economics"
        }
       ]
      },
@@ -2473,12 +2501,12 @@
       ]
      }
     },
-    "at": "2027-01-01T10:01:40.893123+00:00",
+    "at": "2027-01-01T11:46:08.150877+00:00",
     "failed": []
    }
   },
   "news_eurjpy": {
-   "at": "2027-01-01T10:01:40.893123+00:00",
+   "at": "2027-01-01T11:46:08.150877+00:00",
    "v": {
     "data": {
      "main": {
@@ -2537,14 +2565,44 @@
       ]
      }
     },
-    "at": "2027-01-01T10:01:40.893123+00:00",
+    "at": "2027-01-01T11:46:08.150877+00:00",
     "failed": []
    }
   },
   "news_eurgbp": {
-   "at": "2027-01-01T10:01:40.893123+00:00",
+   "at": "2027-01-01T11:46:08.150877+00:00",
    "v": {
     "data": {
+     "main": {
+      "label": "الباوند وبنك إنكلترا",
+      "items": [
+       {
+        "t": "2027-01-01T09:27:00+00:00",
+        "title": "Lloyds shares: could a Bank of England interest rate rise send the share price soaring in 2027?",
+        "src": "Yahoo Finance UK"
+       },
+       {
+        "t": "2027-01-01T00:12:24+00:00",
+        "title": "BOE Preview: How a Hold or Even a 5-4 Vote Could Sink the GBP/USD After Softer UK CPI?",
+        "src": "Forex.com"
+       },
+       {
+        "t": "2026-12-31T23:49:56+00:00",
+        "title": "USD/JPY Eyes Resistance, GBP/USD Eyes Support",
+        "src": "Forex.com"
+       },
+       {
+        "t": "2026-12-31T23:41:02+00:00",
+        "title": "GBP/USD, Oil Forecast: Two trades to watch",
+        "src": "Forex.com"
+       },
+       {
+        "t": "2026-12-31T22:01:02+00:00",
+        "title": "Brunei Dollar - Pound Sterling (BND - GBP) Exchange Rate",
+        "src": "Business Insider"
+       }
+      ]
+     },
      "central": {
       "label": "البنك المركزي الأوروبي",
       "items": [
@@ -2571,14 +2629,12 @@
       ]
      }
     },
-    "at": "2027-01-01T10:01:40.893123+00:00",
-    "failed": [
-     "الباوند وبنك إنكلترا"
-    ]
+    "at": "2027-01-01T11:46:08.150877+00:00",
+    "failed": []
    }
   },
   "news_eurnzd": {
-   "at": "2027-01-01T10:01:40.893123+00:00",
+   "at": "2027-01-01T11:46:08.150877+00:00",
    "v": {
     "data": {
      "main": {
@@ -2590,7 +2646,7 @@
         "src": "FXEmpire"
        },
        {
-        "t": "2026-12-31T21:16:01+00:00",
+        "t": "2026-12-31T23:09:40+00:00",
         "title": "Why is NZD/USD down 0.5% today?",
         "src": "Traders Union"
        },
@@ -2637,7 +2693,7 @@
       ]
      }
     },
-    "at": "2027-01-01T10:01:40.893123+00:00",
+    "at": "2027-01-01T11:46:08.150877+00:00",
     "failed": []
    }
   },
@@ -4463,11 +4519,11 @@
  "leads": {
   "gold": {
    "k": "geo",
-   "at": "2027-01-01T11:31:15.783797+00:00"
+   "at": "2027-01-01T11:46:08.150877+00:00"
   },
   "oil": {
    "k": "geo",
-   "at": "2027-01-01T09:46:15.784594+00:00"
+   "at": "2027-01-01T11:46:08.150877+00:00"
   }
  },
  "cot_hist": {
@@ -4657,8 +4713,8 @@
    },
    {
     "d": "2027-01-01",
-    "k": "neutral",
-    "s": 0.24
+    "k": "support",
+    "s": 0.54
    }
   ],
   "btc": [
