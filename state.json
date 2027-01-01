@@ -171,41 +171,41 @@
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2027-01-01T07:45:43.981700+00:00",
-        "ok_at": "2027-01-01T07:45:43.981700+00:00"
+        "last_try": "2027-01-01T08:00:54.211452+00:00",
+        "ok_at": "2027-01-01T08:00:54.211452+00:00"
       },
       "fred": {
-        "last_try": "2027-01-01T07:45:43.981700+00:00",
-        "ok_at": "2027-01-01T07:45:43.981700+00:00"
+        "last_try": "2027-01-01T08:00:54.211452+00:00",
+        "ok_at": "2027-01-01T08:00:54.211452+00:00"
       },
       "calendar": {
-        "last_try": "2027-01-01T07:45:43.981700+00:00",
-        "ok_at": "2027-01-01T07:45:43.981700+00:00"
+        "last_try": "2027-01-01T08:00:54.211452+00:00",
+        "ok_at": "2027-01-01T08:00:54.211452+00:00"
       },
       "auctions": {
-        "last_try": "2027-01-01T07:45:43.981700+00:00",
-        "ok_at": "2027-01-01T07:45:43.981700+00:00"
+        "last_try": "2027-01-01T08:00:54.211452+00:00",
+        "ok_at": "2027-01-01T08:00:54.211452+00:00"
       },
       "oil": {
-        "last_try": "2027-01-01T07:45:43.981700+00:00",
-        "ok_at": "2027-01-01T07:45:43.981700+00:00"
+        "last_try": "2027-01-01T08:00:54.211452+00:00",
+        "ok_at": "2027-01-01T08:00:54.211452+00:00"
       },
       "news": {
-        "last_try": "2027-01-01T07:45:43.981700+00:00",
-        "ok_at": "2027-01-01T07:45:43.981700+00:00"
+        "last_try": "2027-01-01T08:00:54.211452+00:00",
+        "ok_at": "2027-01-01T08:00:54.211452+00:00"
       },
       "cot": {
-        "last_try": "2027-01-01T07:45:43.981700+00:00",
-        "ok_at": "2027-01-01T07:45:43.981700+00:00"
+        "last_try": "2027-01-01T08:00:54.211452+00:00",
+        "ok_at": "2027-01-01T08:00:54.211452+00:00"
       },
       "indicators": {
-        "last_try": "2027-01-01T07:45:43.981700+00:00",
-        "ok_at": "2027-01-01T07:45:43.981700+00:00"
+        "last_try": "2027-01-01T08:00:54.211452+00:00",
+        "ok_at": "2027-01-01T08:00:54.211452+00:00"
       }
     },
     "last": {
       "state": "warn",
-      "at": "2027-01-01T07:45:43.981700+00:00"
+      "at": "2027-01-01T08:00:54.211452+00:00"
     },
     "notified": {
       "sig": "dax: آخر بيان قبل 6 أيام (قديم). استُبعد المدخل.",
@@ -213,12 +213,17 @@
     }
   },
   "week_news": {
-    "at": "2027-01-01T06:45:45.120176+00:00",
+    "at": "2027-01-01T08:00:54.211452+00:00",
     "asset": "es",
     "data": {
       "fed": {
         "label": "الفدرالي والفائدة",
         "items": [
+          {
+            "t": "2026-12-31T18:10:00+00:00",
+            "title": "Hassett calls Trump’s economic opinions ‘interesting’ after president labels Fed a US enemy",
+            "src": "The Hill"
+          },
           {
             "t": "2026-12-31T18:01:00+00:00",
             "title": "Fed Rate Cuts Could be the Big Surprise of 2027",
@@ -238,11 +243,6 @@
             "t": "2026-12-31T15:38:12+00:00",
             "title": "Fed could hike rates again in January before giving the stock market a break",
             "src": "Yahoo Finance"
-          },
-          {
-            "t": "2026-12-31T14:36:00+00:00",
-            "title": "The Fed Is Preparing To Shatter Trump’s Interest Rate Dream",
-            "src": "Newsweek"
           }
         ]
       },
@@ -295,14 +295,14 @@
             "src": "The Globe and Mail"
           },
           {
+            "t": "2026-12-31T16:19:20+00:00",
+            "title": "Chip Stocks Trade as if Earnings Will “Actually Go Negative,” per Cameron Dawson. Nvidia’s Estimates Say They’ll More Than Double",
+            "src": "TIKR.com"
+          },
+          {
             "t": "2026-12-31T15:56:37+00:00",
             "title": "TSLA Stock Alert: What Investors Need to Know Amid a Probe That Could Force Tesla to Recall Millions of Vehicles",
             "src": "Barchart.com"
-          },
-          {
-            "t": "2026-12-31T14:05:00+00:00",
-            "title": "Tesla Enters 2027 at 194 Times Forecast Earnings as Momentum Builds, Valuation Still Stretched",
-            "src": "BigGo Finance"
           }
         ]
       },
@@ -325,72 +325,25 @@
             "src": "Bloomberg.com"
           },
           {
-            "t": "2026-12-31T20:46:29+00:00",
-            "title": "We still have an inflation problem and therefore a Fed problem in '27, says Ed Yardeni",
-            "src": "CNBC"
-          },
-          {
             "t": "2026-12-31T19:20:48+00:00",
             "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
             "src": "Reuters"
-          }
-        ]
-      },
-      "policy": {
-        "label": "السياسة التجارية والمالية",
-        "items": [
-          {
-            "t": "2027-01-01T05:28:36+00:00",
-            "title": "World in Brief: America’s new tariffs on Canadian cars; Trump walks back threats against Iran",
-            "src": "The Economist"
           },
           {
-            "t": "2027-01-01T05:04:00+00:00",
-            "title": "Trump Set to Double Kitchen Cabinet and Vanity Tariffs to 50%",
-            "src": "Bloomberg.com"
-          },
-          {
-            "t": "2027-01-01T04:10:27+00:00",
-            "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-            "src": "BBC"
-          },
-          {
-            "t": "2027-01-01T03:24:49+00:00",
-            "title": "Markets volatile at year’s end with new tariffs, fears of U.S. strikes on Iran",
-            "src": "The Washington Post"
-          }
-        ]
-      },
-      "geo": {
-        "label": "الجيوسياسة والنفط",
-        "items": [
-          {
-            "t": "2027-01-01T05:01:01+00:00",
-            "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
-            "src": "CNBC"
-          },
-          {
-            "t": "2027-01-01T04:14:02+00:00",
-            "title": "Trump Says No New Iran Strike Is ‘Imminent’",
-            "src": "The Defense Post"
-          },
-          {
-            "t": "2027-01-01T02:45:08+00:00",
-            "title": "Russia, Ukraine mark the New Year after trading accusations of breaking their truce",
-            "src": "Reuters"
-          },
-          {
-            "t": "2027-01-01T00:22:07+00:00",
-            "title": "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners",
-            "src": "PBS"
+            "t": "2026-12-31T18:55:34+00:00",
+            "title": "Fed officials signal support for future interest rate hikes to curb inflation",
+            "src": "cbs19.tv"
           }
         ]
       }
     },
-    "failed": []
+    "failed": [
+      "السياسة التجارية والمالية",
+      "الجيوسياسة والنفط"
+    ]
   },
   "cal_cache": {
-    "at": "2027-01-01T07:45:43.981700+00:00",
+    "at": "2027-01-01T08:00:54.211452+00:00",
     "events": [
       {
         "title": "Goods Trade Balance",
@@ -7409,10 +7362,10 @@
       "note": "المصدر: EIA (واجهة رسمية)"
     }
   ],
-  "last_publish_ok": "2027-01-01T07:45:43.981700+00:00",
+  "last_publish_ok": "2027-01-01T08:00:54.211452+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2027-01-01T07:46:06.244831+00:00"
+    "at": "2027-01-01T08:01:26.988348+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -7625,8 +7578,8 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2027-01-01T07:45:43.981700+00:00",
-    "ok_at": "2027-01-01T07:45:43.981700+00:00",
+    "at": "2027-01-01T08:00:54.211452+00:00",
+    "ok_at": "2027-01-01T08:00:54.211452+00:00",
     "change": {
       "changed": true,
       "text": "التقييم السابق لم يعد صالحاً — تغيّر الانحياز من ضاغط إلى مختلط",
@@ -7636,7 +7589,7 @@
     }
   },
   "last_watch": {
-    "at": "2027-01-01T07:45:43.981700+00:00",
+    "at": "2027-01-01T08:00:54.211452+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
@@ -7831,7 +7784,7 @@
     "net_pct": -15.249442859455705
   },
   "es_pos": {
-    "run": "2027-01-01T07:45:43.981700+00:00",
+    "run": "2027-01-01T08:00:54.211452+00:00",
     "key": "in",
     "price": 7308.2254344063695,
     "at": "2027-01-01T00:55:00+00:00"
