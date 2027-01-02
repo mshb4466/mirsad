@@ -1,8 +1,8 @@
 import sys, json; sys.path.insert(0, ".")
 from datetime import datetime, timezone
-import outlook, collector as c, macro, translate
-now = datetime.now(timezone.utc); st = {}
-p, _ = c.fetch_prices(now)
-J = {"sent": outlook.sentiment(p, "pressure", 3), "fed": outlook.fed(st, now, translate.translate_many), "hor": outlook.horizon(st, now, macro.FOMC_DATES, sorted(c.HOLIDAYS))}
-print("OUT H", sorted((x[0],x[1]) for x in st.get("horizon",{}).get("rows",[]))[:30])
-print("OUT J", json.dumps(J, ensure_ascii=False))
+import deep, inside, collector as c
+now = datetime.now(timezone.utc); st = json.load(open("state.json")); st.pop("deep", None)
+r = deep.get(st, now, st["inside"]["v"], c.fetch_fred)
+print("OUT J", json.dumps(r, ensure_ascii=False))
+print("OUT D", deep.drains(now.date(), now.date().replace(month=2, day=28)), len(st["deep"].get("coth") or {}))
+print("OUT W", [(d, deep.why(st, d, x)) for d, x in (("2026-12-29", -.18), ("2026-12-30", -.93), ("2026-12-31", -.73))])

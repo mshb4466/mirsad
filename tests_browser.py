@@ -536,7 +536,7 @@ def main(shots):
         # جاما: لا بيانات
         q4.evaluate("showTab('gamma')"); q4.wait_for_timeout(1200)
         check(q4.evaluate("document.getElementById('gOff').hidden && !document.querySelector('#tab-gamma #gChg, #tab-gamma #gMap, #tab-gamma #gChart')"), "جاما: التنبيه والخريطة وجدول Strike خارج التبويب")
-        check(q4.evaluate("[...document.getElementById('tab-gamma').children].map(e=>e.id).filter(Boolean).join()") == "gLevels,gCmp,gLine,gLine2,gTime,gCtl,gFresh,gEsNote,gSpy,gammaHead", "جاما: المستويات أولاً ثم المنحنى ثم تغيّر اليوم، والعنوان آخراً")
+        check(q4.evaluate("[...document.getElementById('tab-gamma').children].map(e=>e.id).filter(Boolean).join()") == "wSrcG,gLevels,gCmp,gLine,gLine2,gTime,gCtl,gFresh,gEsNote,gSpy,gammaHead", "جاما: المستويات أولاً ثم المنحنى ثم تغيّر اليوم، والعنوان آخراً")
         kd = q4.evaluate("[[5,7450,7400],[-5,7300,7400],[5,7300,7400],[-5,7401,7400],[5,7450,null]].map(a=>{const x=gKind_(a[0],a[1],a[2],v=>v.toFixed(1)); return x&&x.className.split(' ')[1]})")
         check(kd == ["calm", "wide", "mx", "mx", None], f"نوع الحركة: القاعدة {kd}")
         q4.evaluate("document.getElementById('gOff').hidden=false")      # حساب هذه البطاقات يبقى مفحوصاً

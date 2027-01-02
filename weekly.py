@@ -16,7 +16,7 @@ import daylog
 from auction import et
 from watch import close_of, trading_day
 
-ASK, LAST = time(7, 30), time(9, 50)                # السؤال 15:30 بغداد شتاءً؛ ويُقبل الجواب حتى أول فحص بعد الافتتاح
+ASK, LAST = time(9, 0), time(10, 0)                 # نصف ساعة قبل الافتتاح: 17:00 بغداد شتاءً (طلب صاحب المشروع) و16:00 صيفاً لأن الافتتاح يتقدم ساعة؛ ويُقبل الجواب حتى أول فحص بعد الافتتاح
 AR = {"pressure": "▼ هابط", "support": "▲ صاعد", "neutral": "◆ محايد"}
 WORDS = {"هابط": "pressure", "هبوط": "pressure", "صاعد": "support", "صعود": "support", "محايد": "neutral", "مختلط": "neutral"}
 MIN = 10

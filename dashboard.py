@@ -526,6 +526,8 @@ def build_view(report, events, now, news_labels=None, alerts=None, pulse=None, e
         "geo": [{"title": t["title"], "title_ar": t.get("title_ar"), "severity": t["severity"], "sources": t["sources"],
                  "regions": t["regions"], "deesc": t["deesc"]} for t in (geo.get("top") or [])[:3]],
         "geo_confirmed": bool(geo.get("confirmed")),
+        "inside": report.get("inside") or [],
+        "outlook": report.get("outlook") or {},
         "news": {(news_labels or {}).get(k, k): v for k, v in (report.get("news") or {}).items() if v},
         "data_age": info.get("data_age", ""),
         "problems": report.get("problems", []),

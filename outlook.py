@@ -42,7 +42,7 @@ def life(state, bias, now):
     if p["k"] != bias["key"]:
         return {"key": "over", "text": "الرأي السابق انتهى" if p["k"] != "neutral" else "تكوّن ميل جديد", "days": 0}
     x = abs(bias["score"]) - abs(p["s"])
-    k = "up" if x >= .1 else "down" if x <= -.1 else "same"
+    k = "same" if bias["key"] == "neutral" else "up" if x >= .1 else "down" if x <= -.1 else "same"      # المختلط لا يقوى ولا يضعف
     return {"key": k, "text": {"up": "الرأي أقوى من أمس", "down": "الرأي أضعف من أمس", "same": "الرأي ثابت"}[k], "days": n + 1}
 
 
@@ -59,6 +59,11 @@ def alternative(bias):
     if not pro:
         return None
     return f"ينقلب {'هبوطاً' if k == 'support' else 'صعوداً'} إذا تراجع أثر {short(pro[0])}" + (f" وقاد {short(con[0])}" if con else "")
+
+
+def view(state, now, bias):
+    """ما يُنشر الآن: عمر الرأي والبديل. المعنويات والبيان والأفق جاهزة هنا وتُضاف بعد موافقة صاحب المشروع على صورها."""
+    return {k: v for k, v in (("life", life(state, bias, now)), ("alternative", alternative(bias))) if v}
 
 
 # ───────── المعنويات العامة ─────────
