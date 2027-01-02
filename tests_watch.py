@@ -174,8 +174,10 @@ def test_context():
     def tg(m, b, t):
         sent.append((m, b))
         return {"result": ups}
-    at = datetime(2027, 1, 5, 13, 0, tzinfo=U)
+    at = datetime(2027, 1, 5, 14, 0, tzinfo=U)               # 17:00 بغداد
     go = lambda t: weekly.context(st, t, tg, "tok", "7")
+    go(at - timedelta(minutes=5))
+    assert not sent, "لا سؤال قبل الخامسة"
     go(at)
     assert sent[0][0] == "sendMessage" and len(sent[0][1]["reply_markup"]["inline_keyboard"][0]) == 3
     ups[:] = [{"update_id": 5, "callback_query": {"data": "ctx|2027-01-05|support", "message": {"chat": {"id": 99}}}}]
