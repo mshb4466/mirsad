@@ -753,7 +753,7 @@ svg.hov .pk-l, svg.hov .pk-c { opacity: .15; }
 @media (min-width: 600px) and (max-width: 899px) { #tab-glance .gticker { position: sticky; bottom: calc(76px + env(safe-area-inset-bottom, 0px)); z-index: 5; box-shadow: 0 14px 0 var(--bg), 0 -4px 14px rgba(0,0,0,.10); } }
 @media (min-width: 600px) and (prefers-reduced-motion: reduce) { #tab-glance .gtt.mv { animation: none; } #tab-glance .gtv { overflow-x: auto; } }
 </style>
-<div class="tab" id="tab-glance">
+<div class="tab" id="tab-glance"><div class="wsrc" id="wSrc" role="alert" hidden></div>
     <section class="card hol" id="gHol" hidden role="status"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 19 24 7l18 12v3H6zM10 25h6v11h-6zM21 25h6v11h-6zM32 25h6v11h-6zM6 39h36v4H6z" fill="currentColor"/></svg><div><b></b><span></span></div></section>
     <section class="card hol" id="gHol2" hidden role="status"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 19 24 7l18 12v3H6zM10 25h6v11h-6zM21 25h6v11h-6zM32 25h6v11h-6zM6 39h36v4H6z" fill="currentColor"/></svg><div><b></b><span></span></div></section>
     <section class="card gsafe" id="gSafe" hidden role="alert"><b id="gSafeT"></b> <span id="gSafeS"></span></section>
@@ -876,7 +876,7 @@ svg.hov .pk-l, svg.hov .pk-c { opacity: .15; }
 
    <div class="tab" id="tab-xgamma" hidden></div>
    <div class="tab" id="tab-xdetails" hidden></div>
-   <div class="tab" id="tab-gamma" hidden>
+   <div class="tab" id="tab-gamma" hidden><div class="wsrc" id="wSrcG" role="alert" hidden></div>
     <section class="card" id="gLevels" hidden></section>
     <section class="card" id="gCmp" hidden></section>
     <section class="card" id="gLine" hidden></section>
@@ -922,6 +922,7 @@ svg.hov .pk-l, svg.hov .pk-c { opacity: .15; }
       </div>
     </section>
 
+   <section class="card" id="insCard" hidden><h2>داخل الأرقام</h2><div class="insl" id="insList"></div></section>
    </div>
 
    <div class="tab" id="tab-details" hidden>
@@ -1402,7 +1403,24 @@ function renderExtras(data) {
   const td = h.todo || []; if (td.length) { hb.appendChild(el('h4', '', 'تتطلب مراجعة')); const ul = el('ul', 'play'); td.forEach(t => ul.appendChild(el('li', '', t))); hb.appendChild(ul); }
 }
 
+/* مصدر توقف (health.watch) وداخل الأرقام (inside): عرض فقط */
+function renderWatch_(d) {          /* الغاما لا تُذكر في «اليوم». قِدم اللقطة له سطر أحمر أصلاً في تبويبها، فلا يُكرر؛ المربع هناك لتوقف مستويات ES وحدها */
+  const all = ((d.health || {}).watch) || [], isG = x => ['gamma', 'levels', 'a_gamma'].includes(x.key);
+  [['wSrc', all.filter(x => !isG(x))], ['wSrcG', all.some(x => x.key === 'gamma') ? [] : all.filter(isG)]].forEach(([id, w]) => {
+    const b = $(id); b.hidden = !w.length; b.innerHTML = ''; if (!w.length) return;
+    b.appendChild(el('b', '', w.length === 1 ? 'مصدر متوقف الآن' : 'مصادر متوقفة الآن'));
+    w.forEach(x => { const p = el('p'); p.appendChild(el('b', '', x.name + ': ')); p.appendChild(el('span', '', x.why + '. ')); p.appendChild(el('span', '', x.backup ? 'البديل يعمل.' : x.effect ? x.effect + '.' : '')); b.appendChild(p); });
+  });
+}
+function renderInside_(d) {
+  const a = d.inside || [], L = $('insList'); $('insCard').hidden = !a.length; const open = new Set([...L.querySelectorAll('details[open]')].map(x => x.dataset.k)); L.innerHTML = '';
+  a.forEach(x => {
+    const t = el('details'); t.dataset.k = x.key; t.open = open.has(x.key); const s = el('summary'); s.append(el('b', '', x.title), el('small', '', x.when), el('span', '', x.read)); t.appendChild(s);
+    const l = el('dl'); x.rows.forEach(q => { const v = el('div'); v.append(el('dt', '', q.n), el('dd', q.t > 0 ? 'u' : q.t < 0 ? 'd' : '', q.v.replace(/[+-]?[\d.,]+%?( \([+-][\d.]+%?\))?/g, m => '⁦' + m + '⁩'))); l.appendChild(v); }); t.appendChild(l); L.appendChild(t);
+  });
+}
 function render(data) {
+  try { renderWatch_(data); renderInside_(data); } catch (e) { console.error(e); }
   const comps = data.risk.components || [];
   const real = !!data.risk.real;
   let adapted, rows, score;
@@ -3516,4 +3534,32 @@ void (['today', 'gamma', 'macro', 'details', 'settings'].includes(tab0) ? tab0 :
 #tab-xdetails { display: grid; gap: 10px; } #tab-xdetails[hidden] { display: none; }
 </style>
 <style>#tab-glance .gbtn { display: block; width: 100%; text-align: start; font: inherit; color: inherit; cursor: pointer; min-height: 0; } #tab-glance .gbtn .gk { display: block; } #tab-glance .gbtn[hidden] { display: none; } #tab-glance .gbtn.wide { grid-column: 1 / -1; } #tab-glance .gch.cd.hot { background: var(--crit); border-color: var(--crit); color: var(--bg); font-size: 16px; font-variant-numeric: tabular-nums; } @keyframes grBlink { 0%, 100% { background: var(--crit-bg); border-color: var(--crit); box-shadow: 0 0 0 1px var(--crit), 0 0 16px var(--crit); } 50% { background: var(--card-2); border-color: var(--line); box-shadow: none; } } #tab-glance .gr.blink { border-color: var(--crit); background: var(--crit-bg); animation: grBlink 1.2s ease-in-out infinite; } @media (prefers-reduced-motion: reduce) { #tab-glance .gr.blink { animation: none; } }</style>
+<style>/* الحاسوب: «اليوم» في شاشة واحدة بلا فراغات */
+@media (min-width: 900px) {
+  #tab-glance .gl, #tab-glance .gcol { gap: 10px; }
+  #tab-glance .gstrip { display: flex; flex-wrap: wrap; gap: 6px 8px; padding: 8px 10px 4px; } #tab-glance .gstrip .gcell { flex: 1 1 0; min-width: 0; width: auto; }
+  #tab-glance .gstrip .gf { flex: 0 0 100%; }
+  #tab-glance .gcell { padding: 6px 10px; } #tab-glance .gcell .gvv { font-size: 15.5px; } #tab-glance .gcell .gk { font-size: 12px; white-space: nowrap; }
+  #tab-glance .gf { margin-top: 4px; } #tab-glance .gf > summary { min-height: 34px; font-size: 13.5px; }
+  #tab-glance .ghero { padding: 12px 20px 8px; gap: 6px; justify-content: space-between; } #tab-glance .gword { font-size: 44px; } #tab-glance .garrow { font-size: 38px; }
+  #tab-glance .gmain { padding: 7px 14px; } #tab-glance .gv { font-size: 20px; } #tab-glance .gs { font-size: 14px; margin-top: 0; } #tab-glance .g1 svg { max-width: 118px; }
+  #tab-glance .gdrv, #tab-glance .gev { padding: 10px 14px; } #tab-glance h2 { margin-bottom: 6px; }
+  #tab-glance .gdrv { flex: none; } #tab-glance .gdrv ol { justify-content: flex-start; gap: 6px; flex: none; } #tab-glance .gdi { padding: 4px 12px 6px; } #tab-glance .gdi .bar { height: 5px; } #tab-glance .gdi .t b { font-size: 15px; }
+  #tab-glance .gev { flex: 1; } #tab-glance .gr { padding: 4px 10px; } #tab-glance .gev .gl2 { gap: 5px; }
+  #tab-glance .hol.soon { padding: 6px 14px; margin-bottom: 0; } #tab-glance .hol.soon svg { width: 22px; height: 22px; } #tab-glance .hol.soon > div { display: flex; align-items: baseline; gap: 12px; } #tab-glance .hol.soon b { font-size: 15px; }
+  #tab-glance .gl { flex: none; }
+}
+@media (min-width: 900px) and (min-height: 850px) {
+  #tab-glance .ghero { padding: 18px 24px 10px; gap: 12px; } #tab-glance .gword { font-size: 62px; } #tab-glance .garrow { font-size: 52px; } #tab-glance .gv { font-size: 24px; } #tab-glance .g1 svg { max-width: 160px; } #tab-glance .gmain { padding: 12px 16px; }
+  #tab-glance .gdrv ol { gap: 9px; } #tab-glance .gdi { padding: 11px 14px; } #tab-glance .gdi .t b { font-size: 16.5px; } #tab-glance .gr { padding: 9px 12px; } #tab-glance .gev .gl2 { gap: 8px; } #tab-glance .gcell { padding: 10px 12px; } #tab-glance .gcell .gvv { font-size: 18px; }
+}
+/* مصدر توقف */
+.wsrc { border: 1.5px solid var(--crit); background: var(--crit-bg); border-radius: 14px; padding: 10px 14px; margin-bottom: 10px; }
+.wsrc > b { display: block; color: var(--crit); font-size: 16px; } .wsrc p { margin: 4px 0 0; font-size: 14px; line-height: 1.55; } .wsrc p b { font-weight: 800; }
+/* داخل الأرقام */
+.insl details { margin-bottom: 8px; break-inside: avoid; } @media (min-width: 900px) { .insl { columns: 2; column-gap: 8px; } }
+.insl details { background: var(--card-2); border: 1px solid var(--line); border-radius: 12px; padding: 0 14px; } .insl summary { min-height: 44px; padding: 10px 0; cursor: pointer; }
+.insl summary b { font-size: 16px; } .insl summary small { color: var(--muted); font-size: 12.5px; margin-inline-start: 8px; } .insl summary span { display: block; font-size: 14.5px; line-height: 1.6; margin-top: 3px; }
+.insl dl { margin: 0 0 10px; } .insl dl div { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; border-top: 1px solid var(--line); font-size: 14.5px; } .insl dd { margin: 0; font-weight: 800; unicode-bidi: isolate; } .insl dd.u { color: var(--ok); } .insl dd.d { color: var(--crit); }
+</style>
 </body></html>
