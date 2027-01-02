@@ -179,13 +179,17 @@ def horizon(state, now, fomc, closed, key=None, get=_get, weeks=8):
     a, z = now.date(), now.date() + timedelta(weeks=weeks)
     if not c.get("at") or now - datetime.fromisoformat(c["at"]) > timedelta(hours=20):
         rows, key = [], key or os.environ.get("FRED_API_KEY", "")
-        for rid, name in REL:
-            try:
-                q = urllib.parse.urlencode({"release_id": rid, "api_key": key, "file_type": "json", "include_release_dates_with_no_data": "true",
-                                            "realtime_start": a.isoformat(), "realtime_end": "9999-12-31", "sort_order": "asc", "limit": 40})
-                rows += [[x["date"], name, 0] for x in json.loads(get("https://api.stlouisfed.org/fred/release/dates?" + q))["release_dates"]]
-            except Exception as e:  # noqa: BLE001
-                print("أفق الأسابيع:", rid, type(e).__name__)
+        want = dict(REL)
+        try:                                  # تقويم كل الإصدارات: طلب الإصدار الواحد لا يعيد المواعيد القادمة
+            for page in range(8):
+                q = urllib.parse.urlencode({"api_key": key, "file_type": "json", "include_release_dates_with_no_data": "true", "realtime_start": a.isoformat(),
+                                            "realtime_end": "9999-12-31", "sort_order": "asc", "order_by": "release_date", "limit": 1000, "offset": page * 1000})
+                got = json.loads(get("https://api.stlouisfed.org/fred/releases/dates?" + q))["release_dates"]
+                rows += [[x["date"], want[x["release_id"]], 0] for x in got if x["release_id"] in want]
+                if not got or got[-1]["date"] > z.isoformat():
+                    break
+        except Exception as e:  # noqa: BLE001
+            print("أفق الأسابيع:", type(e).__name__)
         if rows:
             c = state["horizon"] = {"at": now.isoformat(), "rows": rows}
     rows = [x for x in c.get("rows") or []]
