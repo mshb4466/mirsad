@@ -23,7 +23,7 @@ FRED_ALT = {"DGS2": ("nominal", "BC_2YEAR", None), "DGS10": ("nominal", "BC_10YE
             "T10Y2Y": ("nominal", "BC_10YEAR", "BC_2YEAR"), "T10Y3M": ("nominal", "BC_10YEAR", "BC_3MONTH"),
             "DFII10": ("real", "TC_10YEAR", None), "T10YIE": ("be", "BC_10YEAR", "TC_10YEAR")}
 DXY = {"EUR": .576, "JPY": .136, "GBP": .119, "CAD": .091, "SEK": .042, "CHF": .036}
-KEEP, WRITE_H, MAX_GAP, BUDGET_S = 70, 6, 5, 75
+KEEP, WRITE_H, MAX_GAP, BUDGET_S = 70, 2, 5, 75
 NAME = {"cboe": "CBOE", "ust": "الخزانة الأمريكية", "ecb": "البنك المركزي الأوروبي"}
 
 
@@ -97,7 +97,7 @@ def dxy_of(x):
 # ───────── الأسعار اليومية ─────────
 
 def remember(state, prices, now):
-    """آخر إغلاقات ناجحة لكل رمز، تُكتب كل 6 ساعات (وفوراً إن جاء السعر من بديل حتى لا تنقطع السلسلة)."""
+    """آخر إغلاقات ناجحة لكل رمز، تُكتب كل ساعتين (وفوراً إن جاء السعر من بديل حتى لا تنقطع السلسلة)."""
     cache = state.setdefault("price_cache", {})
     for k, it in prices.items():
         cl, e = it.get("closes"), cache.get(k)

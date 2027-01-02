@@ -29,6 +29,7 @@ import auction
 import futq
 import inside
 import outlook
+import translate
 import actuals
 import quality
 import values
@@ -37,6 +38,7 @@ import dashboard
 import news_filter
 import backup
 import daylog
+import deep
 import watch
 import weekly
 import events_ctx
@@ -557,8 +559,8 @@ DEPS = {
     "backup": _backup_prices,
     "fred_alt": backup.fill_fred,
     "watch_root": ".",
-    "inside": lambda state, now: inside.get(state, now, c.fetch_fred),
-    "outlook": lambda state, now, bias: outlook.view(state, now, bias),
+    "inside": lambda state, now: deep.get(state, now, inside.get(state, now, c.fetch_fred), c.fetch_fred),
+    "outlook": lambda state, now, report: outlook.view(state, now, report, translate.translate_many, macro.FOMC_DATES, sorted(c.HOLIDAYS)),
     "context": weekly.context,
     "intraday": fetch_intraday,
     "headlines": fetch_headlines,
@@ -1225,6 +1227,11 @@ def full_report(now, events, deps, want_prices=False, series=None, state=None):
     if series:
         extras["series"] = series
     report = c.build_report(prices, events, now, problems + p2, extras)
+    try:
+        geo = next((x["score"] for x in (report.get("risk") or {}).get("components") or [] if x.get("key") == "geo_news"), None)
+        report["sentiment"] = outlook.sentiment(prices, (report.get("bias") or {}).get("key"), geo)
+    except Exception as e:  # noqa: BLE001
+        print("تعذّرت المعنويات:", e)
     return (report, prices) if want_prices else report
 
 
@@ -1480,7 +1487,7 @@ def _publish(report, events, now, state, deps, **kw):
             print("تعذّر داخل الأرقام:", e)
     if deps.get("outlook") and isinstance(report, dict):
         try:
-            report["outlook"] = deps["outlook"](state, now, report.get("bias"))
+            report["outlook"] = deps["outlook"](state, now, report)
         except Exception as e:  # noqa: BLE001
             print("تعذّر عمر الرأي والبديل:", e)
     view = dashboard.publish(report, events, now, NEWS_LABELS, docs_dir=deps.get("docs_dir"),

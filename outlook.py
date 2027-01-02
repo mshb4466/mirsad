@@ -61,9 +61,10 @@ def alternative(bias):
     return f"ينقلب {'هبوطاً' if k == 'support' else 'صعوداً'} إذا تراجع أثر {short(pro[0])}" + (f" وقاد {short(con[0])}" if con else "")
 
 
-def view(state, now, bias):
-    """ما يُنشر الآن: عمر الرأي والبديل. المعنويات والبيان والأفق جاهزة هنا وتُضاف بعد موافقة صاحب المشروع على صورها."""
-    return {k: v for k, v in (("life", life(state, bias, now)), ("alternative", alternative(bias))) if v}
+def view(state, now, report, tr, fomc, closed):
+    b = report.get("bias")
+    v = {"life": life(state, b, now), "alternative": alternative(b), "sentiment": report.get("sentiment"), "fed": fed(state, now, tr), "horizon": horizon(state, now, fomc, closed)}
+    return {k: x for k, x in v.items() if x}
 
 
 # ───────── المعنويات العامة ─────────
@@ -217,6 +218,8 @@ def horizon(state, now, fomc, closed, get=_get, weeks=8):
         if len({n for _, n, _ in rows}) == 3 or not c.get("at") or now - datetime.fromisoformat(c["at"]) > timedelta(days=7):
             c = state["horizon"] = {"at": now.isoformat(), "rows": rows}
     rows = [x for x in c.get("rows") or []] + [[d, n, 0] for n, ds in BLS.items() for d in ds]
+    import deep
+    rows += deep.drains(a, z)
     rows += [[d, "قرار الفدرالي", 1] for d in fomc] + [[d, "عطلة السوق الأمريكي", 2] for d in closed]
     out = {}
     for d, n, k in sorted(rows):

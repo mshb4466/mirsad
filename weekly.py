@@ -13,6 +13,7 @@ import urllib.request
 from datetime import date, datetime, time, timedelta
 
 import daylog
+import deep
 from auction import et
 from watch import close_of, trading_day
 
@@ -91,7 +92,7 @@ def nearer(mine, top):
     return None if a == b else "me" if a > b else "top"
 
 
-def report(rows, ctx, end):
+def report(rows, ctx, end, why=None):
     """rows من direction_log.csv، ctx = {يوم: اتجاه}. يعيد نص الرسالة أو None إن لم يكن في الأسبوع يوم مسجل."""
     start = end - timedelta(days=end.weekday())
     allr = [dict(r, ctx=ctx.get(r["date"]), ctx_res=daylog.judge(ctx[r["date"]], float(r["chg_pct"])) if ctx.get(r["date"]) else "") for r in rows]
@@ -105,6 +106,10 @@ def report(rows, ctx, end):
         L.append(f"{daylog.DAYS[d.weekday()]}: ES {'صعد' if chg > 0 else 'هبط'} {abs(chg):.2f}%" + (" (بلا اتجاه)" if abs(chg) < daylog.MOVE else ""))
         if r.get("top_said"):
             L.append(f"  العامل الأول: {r['top_name']} {daylog.TOP[r['top_said']].split()[0]} {mark.get(r['top_result'], '➖')}")
+        y = why(r["date"], chg) if why and abs(chg) >= daylog.MOVE else None
+        if y:
+            L.append(f"  السبب الأرجح: {y[0]}")
+            r["why"] = y
         L.append(f"  سياقك: {AR[r['ctx']]} {mark.get(r['ctx_res'], '➖')}" if r["ctx"] else "  سياقك: لم يُسجَّل")
 
     def totals(rs):
@@ -121,6 +126,10 @@ def report(rows, ctx, end):
     L += ["", "هذا الأسبوع"] + totals(wk)
     if len(allr) > len(wk):
         L += ["", f"منذ بداية السجل ({len(allr)} يوم)"] + totals(allr)
+    if why:
+        t = deep.lesson([(r.get("top_result"), r.get("top_name"), r.get("why")) for r in wk if r.get("top_result") in ("ok", "wrong")])
+        if t:
+            L += ["", "💡 الدرس", t]
     if len(allr) < MIN:
         L += ["", "السجل قصير، لا تبنِ عليه حكماً بعد."]
     return "\n".join(L)
@@ -146,7 +155,7 @@ def run(state, now, send, path=daylog.FILE, token=None):
         return False
     token = token or os.environ.get("TELEGRAM_TOKEN") or ""
     ctx = {k: unseal(k, v, token) for k, v in ((state.get("ctx") or {}).get("days") or {}).items()}
-    msg = report(rows, {k: v for k, v in ctx.items() if v}, end)
+    msg = report(rows, {k: v for k, v in ctx.items() if v}, end, lambda d, x: deep.why(state, d, x))
     state["weekly_sent"] = end.isoformat()
     if msg:
         send(msg)

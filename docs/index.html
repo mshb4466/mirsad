@@ -1435,10 +1435,11 @@ function renderBook_(d) {
 }
 function renderInside_(d) {
   const a = d.inside || [], L = $('insList'); $('insCard').hidden = !a.length; const open = new Set([...L.querySelectorAll('details[open]')].map(x => x.dataset.k)); L.innerHTML = '';
-  a.forEach(x => {
+  const MK = ['sect', 'net', 'yields', 'credit', 'res', 'cotx'];
+  [['السوق والسيولة', a.filter(x => MK.includes(x.key))], ['الاقتصاد من الداخل', a.filter(x => !MK.includes(x.key))]].forEach(([h, xs]) => { if (!xs.length) return; L.appendChild(el('h3', 'inh', h)); const G = el('div', 'insg'); L.appendChild(G); xs.forEach(x => {
     const t = el('details'); t.dataset.k = x.key; t.open = open.has(x.key); const s = el('summary'); s.append(el('b', '', x.title), el('small', '', x.when), el('span', '', x.read)); t.appendChild(s);
-    const l = el('dl'); x.rows.forEach(q => { const v = el('div'); v.append(el('dt', '', q.n), el('dd', q.t > 0 ? 'u' : q.t < 0 ? 'd' : '', q.v.replace(/[+-]?[\d.,]+%?( \([+-][\d.]+%?\))?/g, m => '⁦' + m + '⁩'))); l.appendChild(v); }); t.appendChild(l); L.appendChild(t);
-  });
+    const l = el('dl'); x.rows.forEach(q => { const v = el('div'); v.append(el('dt', '', q.n), el('dd', q.t > 0 ? 'u' : q.t < 0 ? 'd' : '', q.v.replace(/[+-]?[\d.,]+%?( \([+-][\d.]+%?\))?/g, m => '⁦' + m + '⁩'))); l.appendChild(v); }); t.appendChild(l); G.appendChild(t);
+  }); });
 }
 function render(data) {
   try { renderWatch_(data); renderInside_(data); renderBook_(data); } catch (e) { console.error(e); }
@@ -3587,9 +3588,10 @@ void (['today', 'gamma', 'macro', 'details', 'settings'].includes(tab0) ? tab0 :
 .sen li { background: var(--card-2); border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; font-size: 14px; } .sen li b { display: block; font-size: 15px; } .sen li.u b { color: var(--ok); } .sen li.d b { color: var(--crit); }
 .sttop { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; } .sttop > div { background: var(--card-2); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; } .sttop small { color: var(--muted); display: block; } .sttop b { font-size: 17px; display: block; margin: 2px 0; } .sttop > div:first-child { border-color: var(--brand); }
 .std { margin-top: 8px; } .std summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 700; } .std p { margin: 0 0 8px; padding: 9px 12px; border-radius: 10px; line-height: 1.65; font-size: 14.5px; } .std p.a { background: var(--ok-bg); } .std p.x { background: var(--crit-bg); } .std h3 { font-size: 14px; margin: 6px 0; } .std .src { background: none; padding: 0; }
-.hor { display: grid; gap: 8px; } @media (min-width: 900px) { .hor { grid-template-columns: repeat(4, 1fr); } } .hor > div { background: var(--card-2); border: 1px solid var(--line); border-radius: 12px; padding: 8px 12px; } .hor h3 { margin: 0 0 4px; font-size: 13px; color: var(--muted); } .hor p { margin: 0; padding: 5px 0; font-size: 14.5px; display: flex; gap: 10px; } .hor p span { color: var(--muted); flex: 0 0 92px; white-space: nowrap; } .hor p.k1 b { color: var(--brand); } .hor p.k2 b { color: var(--warn); }
+.hor { display: grid; gap: 8px; } @media (min-width: 900px) { .hor { grid-template-columns: repeat(4, 1fr); } } .hor > div { background: var(--card-2); border: 1px solid var(--line); border-radius: 12px; padding: 8px 12px; } .hor h3 { margin: 0 0 4px; font-size: 13px; color: var(--muted); } .hor p { margin: 0; padding: 5px 0; font-size: 14.5px; display: flex; gap: 10px; } .hor p span { color: var(--muted); flex: 0 0 92px; white-space: nowrap; } .hor p.k1 b { color: var(--brand); } .hor p.k2 b { color: var(--warn); } .hor p.k3 b { color: var(--muted); font-weight: 600; }
 /* داخل الأرقام */
-.insl details { margin-bottom: 8px; break-inside: avoid; } @media (min-width: 900px) { .insl { columns: 2; column-gap: 8px; } }
+.inh { margin: 12px 0 8px; font-size: 15px; color: var(--brand); }
+.insl details { margin-bottom: 8px; break-inside: avoid; } @media (min-width: 900px) { .insg { columns: 2; column-gap: 8px; } .inh { margin-top: 10px; } }
 .insl details { background: var(--card-2); border: 1px solid var(--line); border-radius: 12px; padding: 0 14px; } .insl summary { min-height: 44px; padding: 10px 0; cursor: pointer; }
 .insl summary b { font-size: 16px; } .insl summary small { color: var(--muted); font-size: 12.5px; margin-inline-start: 8px; } .insl summary span { display: block; font-size: 14.5px; line-height: 1.6; margin-top: 3px; }
 .insl dl { margin: 0 0 10px; } .insl dl div { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; border-top: 1px solid var(--line); font-size: 14.5px; } .insl dd { margin: 0; font-weight: 800; unicode-bidi: isolate; } .insl dd.u { color: var(--ok); } .insl dd.d { color: var(--crit); }
