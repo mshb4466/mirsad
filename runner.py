@@ -33,7 +33,10 @@ import values
 import bls
 import dashboard
 import news_filter
+import backup
 import daylog
+import watch
+import weekly
 import events_ctx
 import extras
 import health
@@ -470,12 +473,16 @@ def fetch_intraday(now):
     return out
 
 
+def _read(req):
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return r.read()
+
+
 def fetch_headlines(now, query=NEWS_QUERY, hours=3, limit=4, topic=None):
     url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
         {"q": query, "hl": "en-US", "gl": "US", "ceid": "US:en"})
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (mirsad)"})
-    with urllib.request.urlopen(req, timeout=20) as r:
-        root = ET.fromstring(r.read())
+    root = backup.news_root(query, lambda: ET.fromstring(_read(req)))
     items = []
     for it in root.iter("item"):
         title = (it.findtext("title") or "").strip()
@@ -505,8 +512,7 @@ def fetch_geo(now):
             url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
                 {"q": q, "hl": "en-US", "gl": "US", "ceid": "US:en"})
             req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (mirsad)"})
-            with urllib.request.urlopen(req, timeout=20) as resp:
-                root = ET.fromstring(resp.read())
+            root = backup.news_root(q, lambda: ET.fromstring(_read(req)))
             ok += 1
         except Exception:  # noqa: BLE001
             continue
@@ -535,12 +541,21 @@ def fetch_es5m(now):
     return futq.extend(bars, c.SYMBOLS["es"], now)
 
 
+def _backup_prices(prices, problems, now, state):
+    backup.remember_proxies(state, now)
+    backup.fill_prices(prices, problems, now, state, c.SYMBOLS)
+
+
 DEPS = {
     "es5m": fetch_es5m,
     "geo": fetch_geo,
     "macro": lambda now: c.fetch_fred(now, 800, macro.SERIES),
     "calendar": lambda now: c.parse_events(c.fetch_calendar()),
     "prices": c.fetch_prices,
+    "backup": _backup_prices,
+    "fred_alt": backup.fill_fred,
+    "watch_root": ".",
+    "context": weekly.context,
     "intraday": fetch_intraday,
     "headlines": fetch_headlines,
     "headlines_market": lambda now: fetch_headlines(now, query=MARKET_QUERY, hours=3, limit=4),
@@ -572,8 +587,7 @@ def fetch_rss_items(now, query, days=7):
     """[(وقت UTC، عنوان نظيف، مصدر)] من أخبار Google RSS."""
     url = "https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": query, "hl": "en-US", "gl": "US", "ceid": "US:en"})
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (mirsad)"})
-    with urllib.request.urlopen(req, timeout=20) as r:
-        root = ET.fromstring(r.read())
+    root = backup.news_root(query, lambda: ET.fromstring(_read(req)))
     out = []
     for it in root.iter("item"):
         title = (it.findtext("title") or "").strip()
@@ -1081,6 +1095,17 @@ def _fred_dec(s):
     return out
 
 
+def _fred_saved(state, name, got):
+    out = {}
+    for k, e in (((state or {}).get("fred_cache") or {}).get(name) or {}).items():
+        try:
+            if k not in got:
+                out[k] = _fred_dec(e["d"])
+        except Exception:  # noqa: BLE001
+            continue
+    return out
+
+
 def _fred_cached(name, got, state, now, problems):
     """يحفظ آخر بيانات FRED الناجحة لكل سلسلة، ويكمل بها السلاسل التي تعذّر جلبها (حتى 5 أيام) مع تنبيه صريح.
     لا يغيّر أي حساب: الأرقام المكمَّلة حقيقية سابقة وتاريخ آخر رصد فيها يبيّن عمرها لمحرك الماكرو."""
@@ -1132,6 +1157,8 @@ def gather_extras(now, deps, state=None):
         except Exception as e:  # noqa: BLE001
             problems.append(f"تعذّر FRED: {e}")
             extras["fred"] = {}
+        if deps.get("fred_alt") and isinstance(extras.get("fred"), dict):
+            deps["fred_alt"](extras["fred"], c.FRED_SERIES, now, problems, old=_fred_saved(state, "fred", extras["fred"]))
         extras["fred"] = _fred_cached("fred", extras.get("fred") or {}, state, now, problems) or None
     if deps.get("macro"):
         try:
@@ -1140,6 +1167,8 @@ def gather_extras(now, deps, state=None):
         except Exception as e:  # noqa: BLE001
             problems.append(f"تعذّر جلب بيانات المنظومة الكلية: {e}")
             extras["macro"] = {}
+        if deps.get("fred_alt") and isinstance(extras.get("macro"), dict):
+            deps["fred_alt"](extras["macro"], macro.SERIES, now, problems, old=_fred_saved(state, "macro", extras["macro"]))
         extras["macro"] = _fred_cached("macro", extras.get("macro") or {}, state, now, problems) or None
     for name in ("cot", "earnings", "geo"):
         if deps.get(name):
@@ -1183,6 +1212,11 @@ def gather_extras(now, deps, state=None):
 def full_report(now, events, deps, want_prices=False, series=None, state=None):
     """series: {es,y10,dxy,oil: [(وقت, سعر)]} لقياس تأكيد السوق للإصدارات (إن غابت: «تأكيد السوق غير متاح بعد»)."""
     prices, problems = deps["prices"](now)
+    if state is not None and deps.get("backup"):
+        try:
+            deps["backup"](prices, problems, now, state)
+        except Exception as e:  # noqa: BLE001
+            print("تعذّر المصدر البديل:", e)
     extras, p2 = gather_extras(now, deps, state)
     if series:
         extras["series"] = series
@@ -1495,6 +1529,12 @@ def _snapshot(now, events, deps, state, send, fresh, vols, intr):
     except Exception as e:  # noqa: BLE001
         print("تعذّر حصاد اليوم:", e)
     try:
+        if deps.get("context"):
+            deps["context"](state, now)
+            weekly.run(state, now, send, deps.get("daylog_path", daylog.FILE))
+    except Exception as e:  # noqa: BLE001
+        print("تعذّر السياق أو تقرير الأسبوع:", e)
+    try:
         pulse = market_pulse(fresh, vols) if fresh else []
     except Exception:  # noqa: BLE001
         pulse = []
@@ -1502,6 +1542,13 @@ def _snapshot(now, events, deps, state, send, fresh, vols, intr):
         state["pulse"] = pulse
     heads, series = enrich_for_ui(events, now, deps, intr, state)
     hv = health.build(snap, events, now, state)
+    if deps.get("watch_root"):
+        try:                                 # المرصاد يراقب نفسه: رسالة فورية عند توقف مصدر وعند رجوعه
+            hv["watch"], msgs = watch.update(state, watch.checks(now, snap, events, intr, state, deps["watch_root"]), now)
+            for m in msgs:
+                send(m)
+        except Exception as e:  # noqa: BLE001
+            print("تعذّرت مراقبة المصادر:", e)
     _publish(snap, events, now, state, deps, pulse=pulse or state.get("pulse") or [], series=series, fed_heads=heads, health=hv,
              week_news=get_week_news(now, deps, state), quality=quality.build(events, state, now))
     if health.should_notify(hv, state, now):

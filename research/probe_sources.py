@@ -1,17 +1,18 @@
-import urllib.request, json
-U="Mozilla/5.0 (mirsad-collector)"
-def g(u, ua=U):
-    try:
-        with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": ua}), timeout=40) as r: return r.read().decode("utf-8", "replace")
-    except Exception as x: return "ERR %s %s" % (type(x).__name__, getattr(x, "code", ""))
-B="https://cdn.cboe.com/api/global/delayed_quotes/"
-for s in "SPY QQQ GLD USO HYG IEF KRE RSP AAPL JPM _SPX _VIX _VIX3M _TNX _MOVE UUP".split():
-    for p in ("quotes","charts/historical","charts/intraday"):
-        t=g(B+"%s/%s.json"%(p,s))
-        try:
-            d=json.loads(t); x=d["data"]; x=x if isinstance(x,dict) else [len(x),x[-1]]
-            print("OUT",p,s,d.get("timestamp"),json.dumps(x)[:330])
-        except Exception as e: print("OUT",p,s,"BAD",t[:80].replace("\n"," "))
-print("OUT FX",g("https://api.frankfurter.dev/v1/2026-12-20..?base=USD&symbols=EUR,JPY,GBP,CAD,SEK,CHF")[-330:])
-for n,u in (("bing","https://www.bing.com/news/search?q=Federal+Reserve+OR+inflation&format=rss&setlang=en-us"),("cnbc","https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"),("mw","https://feeds.content.dowjones.io/public/rss/mw_topstories"),("gdelt","https://api.gdeltproject.org/api/v2/doc/doc?query=(%22federal%20reserve%22%20OR%20inflation)%20sourcelang:english&mode=artlist&format=json&maxrecords=5"),("yahoo","https://feeds.finance.yahoo.com/rss/2.0/headline?s=%5EGSPC&region=US&lang=en-US")):
-    t=g(u); i=max(t.find("<item>"),0); print("OUT N",n,len(t),t.count("<item>"),t[i:i+420].replace("\n"," "))
+import sys, io, contextlib; sys.path.insert(0, ".")
+from datetime import datetime, timezone
+import backup, collector as c, macro, runner, watch, json
+now = datetime.now(timezone.utc); st = {}
+ok, pr = c.fetch_prices(now); print("OUT yahoo", len(ok), pr[:3])
+backup.remember(st, ok, now); backup.remember_proxies(st, now)
+import time; t=time.time(); px, probs = {}, []
+backup.BUDGET_S = 400
+with contextlib.redirect_stdout(io.StringIO()) as f: u = backup.fill_prices(px, probs, now, st, c.SYMBOLS)
+print("OUT used", u, round(time.time()-t), "s"); print("OUT err", f.getvalue().replace("\n"," | ")[:900]); print("OUT", probs)
+for k in c.SYMBOLS:
+    a, b = ok.get(k), px.get(k)
+    print("OUT", k, a and (round(a["last"],3), round(a["chg1"],2), a["closes"][-1][0]), b and (round(b["last"],3), round(b["chg1"],2), b["closes"][-1][0], b["backup"]))
+S = {**c.FRED_SERIES, **macro.SERIES}; r, p = c.fetch_fred(now, 800, S); g = {}
+print("OUT fred alt", backup.fill_fred(g, S, now, []))
+for k, v in g.items(): print("OUT", k, r.get(k, [None])[-1], v[-1], len(v))
+def dead(): raise OSError("x")
+for q in (runner.NEWS_QUERY, runner.MARKET_QUERY, runner.FED_QUERY): print("OUT N", [i.findtext("title")[:60] for i in backup.news_root(q, dead).iter("item")][:5])

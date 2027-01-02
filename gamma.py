@@ -325,6 +325,24 @@ def es_basis(now=None):
         return None
 
 
+def saved_basis(prev, now=None):
+    """آخر فرق ES−SPX محفوظ حين يتعذر الحساب: يتغير ببطء (أقل من نقطة يومياً). لا يُستعمل بعد 4 أيام ولا عبر أسبوع انتقال العقد."""
+    es, now = (prev or {}).get("es") or {}, now or now_utc()
+    try:
+        ref = datetime.fromisoformat(es["ref_time_utc"])
+        float(es["basis"])
+    except (KeyError, TypeError, ValueError):
+        return None
+    if not timedelta(0) <= now - ref <= timedelta(days=4):
+        return None
+    d = ref.date()
+    while d <= now.date():
+        if d.month % 3 == 0 and 8 <= d.day <= 21:      # Yahoo ينتقل للعقد التالي قرب الجمعة الثالثة: الفرق يقفز عشرات النقاط
+            return None
+        d += timedelta(days=1)
+    return dict(es, ref_gap_min=round((now - ref).total_seconds() / 60.0, 1), mode="close", saved=True)
+
+
 def spy_ref():
     """نسبة SPX/SPY من سعرين متزامنين (نفس الدقيقة). يعيد dict أو None."""
     try:
@@ -871,6 +889,10 @@ def collect(root=OUT_DIR):
             _wjson(os.path.join(root, "latest.json"), fail)
         print("فشل:", e)
         return None
+    if snap.get("ok") and not snap.get("es"):        # أسعار العقد غير متاحة: آخر فرق محفوظ بدل توقف ملف المستويات
+        snap["es"] = saved_basis(_rjson(os.path.join(root, "latest.json")))
+        if snap["es"]:
+            print("فرق ES من آخر قيمة محفوظة:", snap["es"]["basis"], snap["es"]["ref_time_utc"])
     if snap.get("ok"):
         attach_changes(snap, root)
     wrote = archive(snap, root)
@@ -989,6 +1011,13 @@ def main(argv=None):
             print("تيليجرام:", telegram_photo(info["chart"], cap))
         return 0
     snap = collect(a.root)
+    try:                                 # عمل مستقل عن المرصاد: إن توقف المرصاد نفسه فمن هنا تصل الرسالة
+        import watch
+        m = watch.runner_alive(now_utc())
+        if m:
+            telegram_text(m)
+    except Exception as e:  # noqa: BLE001
+        print("تعذّر فحص حياة المرصاد:", e)
     return 0 if snap is not None else 1
 
 
