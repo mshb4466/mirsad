@@ -34,10 +34,19 @@ def _get(url, timeout=40):
 
 # ───────── المصادر ─────────
 
+def _chain(url):
+    """ملفات خيارات CBOE بنفس عميل خريطة الغاما المستعمل أصلاً."""
+    import gamma
+    return json.dumps(gamma.fetch(url, tries=1)[0]).encode("utf-8")
+
+
 def cboe_quote(sym, get=_get):
     """(تاريخ الجلسة، السعر) من ترويسة ملف خيارات CBOE. الملف كبير: لا يُطلب إلا عند الحاجة."""
-    d = json.loads(get(f"https://cdn.cboe.com/api/global/delayed_quotes/options/{sym}.json").decode("utf-8"))["data"]
-    px, at = d.get("current_price") or d.get("close"), str(d.get("last_trade_time") or "")[:10]
+    url = f"https://cdn.cboe.com/api/global/delayed_quotes/options/{sym}.json"
+    d = json.loads((_chain if get is _get else get)(url).decode("utf-8"))["data"]
+    tm = str(d.get("last_trade_time") or "")
+    at, closed = tm[:10], tm[11:16] >= "16:00"
+    px = (d.get("close") if closed else None) or d.get("current_price") or d.get("close")      # بعد الإغلاق: سعر الإغلاق لا سعر ما بعد الجلسة
     if not px or float(px) <= 0 or not re.fullmatch(r"\d{4}-\d\d-\d\d", at):
         raise ValueError("لا سعر صالح")
     return at, float(px)
@@ -152,7 +161,11 @@ def fill_prices(prices, problems, now, state, symbols, get=_get, clock=time.mono
             elif k == "vix3m":
                 src, new = "cboe", cboe_csv("VIX3M", get)
             elif k == "vix":
-                src, new = "cboe", merge(cboe_csv("VIX", get), [cboe_quote("_VIX", get)])
+                src, new = "cboe", cboe_csv("VIX", get)
+                try:
+                    new = merge(new, [cboe_quote("_VIX", get)])
+                except Exception as e:  # noqa: BLE001
+                    print("VIX من الملف اليومي وحده:", e)
             elif k in ("dxy", "jpy"):
                 src = "ecb"
                 new = [(d, dxy_of(x) if k == "dxy" else x["JPY"]) for d, x in once("ecb", lambda: ecb(now, get=get)).items() if set(DXY) <= set(x)]
