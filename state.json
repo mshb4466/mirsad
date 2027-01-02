@@ -171,41 +171,41 @@
   "health": {
     "sources": {
       "yahoo": {
-        "last_try": "2027-01-02T05:15:37.223028+00:00",
-        "ok_at": "2027-01-02T05:15:37.223028+00:00"
+        "last_try": "2027-01-02T05:30:49.638791+00:00",
+        "ok_at": "2027-01-02T05:30:49.638791+00:00"
       },
       "fred": {
-        "last_try": "2027-01-02T05:15:37.223028+00:00",
-        "ok_at": "2027-01-02T05:15:37.223028+00:00"
+        "last_try": "2027-01-02T05:30:49.638791+00:00",
+        "ok_at": "2027-01-02T05:30:49.638791+00:00"
       },
       "calendar": {
-        "last_try": "2027-01-02T05:15:37.223028+00:00",
-        "ok_at": "2027-01-02T05:15:37.223028+00:00"
+        "last_try": "2027-01-02T05:30:49.638791+00:00",
+        "ok_at": "2027-01-02T05:30:49.638791+00:00"
       },
       "auctions": {
-        "last_try": "2027-01-02T05:15:37.223028+00:00",
-        "ok_at": "2027-01-02T05:15:37.223028+00:00"
+        "last_try": "2027-01-02T05:30:49.638791+00:00",
+        "ok_at": "2027-01-02T05:30:49.638791+00:00"
       },
       "oil": {
-        "last_try": "2027-01-02T05:15:37.223028+00:00",
-        "ok_at": "2027-01-02T05:15:37.223028+00:00"
+        "last_try": "2027-01-02T05:30:49.638791+00:00",
+        "ok_at": "2027-01-02T05:30:49.638791+00:00"
       },
       "news": {
-        "last_try": "2027-01-02T05:15:37.223028+00:00",
-        "ok_at": "2027-01-02T05:15:37.223028+00:00"
+        "last_try": "2027-01-02T05:30:49.638791+00:00",
+        "ok_at": "2027-01-02T05:30:49.638791+00:00"
       },
       "cot": {
-        "last_try": "2027-01-02T05:15:37.223028+00:00",
-        "ok_at": "2027-01-02T05:15:37.223028+00:00"
+        "last_try": "2027-01-02T05:30:49.638791+00:00",
+        "ok_at": "2027-01-02T05:30:49.638791+00:00"
       },
       "indicators": {
-        "last_try": "2027-01-02T05:15:37.223028+00:00",
-        "ok_at": "2027-01-02T05:15:37.223028+00:00"
+        "last_try": "2027-01-02T05:30:49.638791+00:00",
+        "ok_at": "2027-01-02T05:30:49.638791+00:00"
       }
     },
     "last": {
       "state": "warn",
-      "at": "2027-01-02T05:15:37.223028+00:00"
+      "at": "2027-01-02T05:30:49.638791+00:00"
     },
     "notified": {
       "sig": "dax: آخر بيان قبل 6 أيام (قديم). استُبعد المدخل.",
@@ -213,7 +213,7 @@
     }
   },
   "week_news": {
-    "at": "2027-01-02T04:30:49.543405+00:00",
+    "at": "2027-01-02T05:30:49.638791+00:00",
     "asset": "es",
     "data": {
       "fed": {
@@ -230,11 +230,6 @@
             "src": "ABC News - Breaking News, Latest News and Videos"
           },
           {
-            "t": "2026-12-31T18:23:00+00:00",
-            "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
-            "src": "Durham Herald Sun"
-          },
-          {
             "t": "2026-12-31T18:10:00+00:00",
             "title": "Hassett calls Trump’s economic opinions ‘interesting’ after president labels Fed a US enemy",
             "src": "The Hill"
@@ -243,6 +238,11 @@
             "t": "2026-12-31T18:01:00+00:00",
             "title": "Fed Rate Cuts Could be the Big Surprise of 2027",
             "src": "Barron's"
+          },
+          {
+            "t": "2026-12-31T16:27:00+00:00",
+            "title": "Worried about cyberattacks, data centers, and AI? So is the Fed.",
+            "src": "Business Insider"
           }
         ]
       },
@@ -276,39 +276,14 @@
           }
         ]
       },
-      "companies": {
-        "label": "الشركات الكبرى والأرباح",
-        "items": [
-          {
-            "t": "2027-01-01T21:07:55+00:00",
-            "title": "Meta (META) Stock Looks Like A Bargain On Earnings",
-            "src": "Yahoo Finance"
-          },
-          {
-            "t": "2027-01-01T18:22:59+00:00",
-            "title": "SpaceX Says Grok 5.0 Saturated Its Rocket Guidance Test Suite After Training On 220,000 NVIDIA GPUs In Just 11 Days",
-            "src": "Wccftech"
-          },
-          {
-            "t": "2027-01-01T15:15:06+00:00",
-            "title": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest",
-            "src": "The Globe and Mail"
-          },
-          {
-            "t": "2027-01-01T14:12:37+00:00",
-            "title": "Amazon Was the Only Hyperscaler Stock to Beat the Nasdaq-100 in 2026",
-            "src": "Yahoo Finance"
-          },
-          {
-            "t": "2026-12-31T22:19:21+00:00",
-            "title": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
-            "src": "The Motley Fool"
-          }
-        ]
-      },
       "macro": {
         "label": "الاقتصاد والبيانات",
         "items": [
+          {
+            "t": "2027-01-02T05:09:03+00:00",
+            "title": "Morici: Fed’s misplaced optimism on inflation",
+            "src": "Toledo Blade"
+          },
           {
             "t": "2027-01-02T02:21:29+00:00",
             "title": "Trump attacks Iran: What now for mortgage rates, inflation and oil?",
@@ -328,11 +303,6 @@
             "t": "2027-01-01T18:00:11+00:00",
             "title": "Economic Update – Inflation and Labor Shortage (REPEAT 2021.07.08)",
             "src": "KPFA"
-          },
-          {
-            "t": "2027-01-01T16:13:16+00:00",
-            "title": "A strong dollar turns the American war into European inflation",
-            "src": "Tomorrow's Affairs"
           }
         ]
       },
@@ -365,32 +335,34 @@
         "label": "الجيوسياسة والنفط",
         "items": [
           {
-            "t": "2027-01-02T04:11:06+00:00",
-            "title": "Eyewitness captures moment US-Israel strike hits Iran",
+            "t": "2027-01-02T05:24:40+00:00",
+            "title": "Iranian Americans in Seattle react as U.S. and Israel strike Iran, reigniting conflict",
+            "src": "KOMO"
+          },
+          {
+            "t": "2027-01-02T04:59:35+00:00",
+            "title": "Trump believes Iran attack is ‘his closing act’ of the war analyst says",
+            "src": "CNN"
+          },
+          {
+            "t": "2027-01-02T04:50:29+00:00",
+            "title": "Here’s where things stand as U.S. and Israel attack Iran and Tehran responds",
+            "src": "The Seattle Times"
+          },
+          {
+            "t": "2027-01-02T04:47:57+00:00",
+            "title": "US and Israel attack Iran again: What we know so far",
             "src": "Al Jazeera"
-          },
-          {
-            "t": "2027-01-02T03:58:05+00:00",
-            "title": "U.S. and Israel launch major strikes against Iran",
-            "src": "Axios"
-          },
-          {
-            "t": "2027-01-02T03:56:15+00:00",
-            "title": "US-Israel strikes target Iran’s supreme leader and other officials: Reports",
-            "src": "Al Jazeera"
-          },
-          {
-            "t": "2027-01-02T03:50:02+00:00",
-            "title": "Update | US and Israel strike Iran, targeting nuclear site and supreme leader",
-            "src": "South China Morning Post"
           }
         ]
       }
     },
-    "failed": []
+    "failed": [
+      "الشركات الكبرى والأرباح"
+    ]
   },
   "cal_cache": {
-    "at": "2027-01-02T05:15:37.223028+00:00",
+    "at": "2027-01-02T05:30:49.638791+00:00",
     "events": [
       {
         "title": "Goods Trade Balance",
@@ -651,52 +623,6 @@
     "kept": 0
   },
   "actuals_log": [
-    {
-      "id": "US|umcsent|level|2026-12|-|2026-12-18",
-      "title": "Revised UoM Consumer Sentiment",
-      "release_time": "2026-12-18T15:00:00+00:00",
-      "fetched_at": "2026-12-19T05:15:48.642228+00:00",
-      "source": "",
-      "tier": "",
-      "value": "",
-      "period": "",
-      "series": "",
-      "method": "",
-      "raw": null,
-      "stage": "",
-      "stage_ok": null,
-      "prev_revised": "",
-      "basis": "",
-      "forecast": "55.8",
-      "previous": "55.7",
-      "period_check": "لا رقم",
-      "bulletin_check": "",
-      "match": "لا رقم",
-      "note": "FRED لم يُحدَّث بعد (UMCSENT: آخر قراءة 2026-11-01) | لم يُنشر الرقم في عناوين الأخبار بعد"
-    },
-    {
-      "id": "US|mich|level_pct|2026-12|-|2026-12-18",
-      "title": "Revised UoM Inflation Expectations",
-      "release_time": "2026-12-18T15:00:00+00:00",
-      "fetched_at": "2026-12-19T05:15:48.642228+00:00",
-      "source": "",
-      "tier": "",
-      "value": "",
-      "period": "",
-      "series": "",
-      "method": "",
-      "raw": null,
-      "stage": "",
-      "stage_ok": null,
-      "prev_revised": "",
-      "basis": "",
-      "forecast": "",
-      "previous": "3.5%",
-      "period_check": "لا رقم",
-      "bulletin_check": "",
-      "match": "لا رقم",
-      "note": "FRED لم يُحدَّث بعد (MICH: آخر قراءة 2026-11-01) | لم يُنشر الرقم في عناوين الأخبار بعد"
-    },
     {
       "id": "US|umcsent|level|2026-12|-|2026-12-18",
       "title": "Revised UoM Consumer Sentiment",
@@ -6448,10 +6374,10 @@
       "note": "المصدر: FRED (ICSA، فترة 2026-12-26) — طلبات إعانة البطالة الأولية؛ محسوب من سلسلة FRED ولم يُقارَن بنشرة الإصدار، وقد يختلف عنها بكسر عشري"
     }
   ],
-  "last_publish_ok": "2027-01-02T05:15:37.223028+00:00",
+  "last_publish_ok": "2027-01-02T05:30:49.638791+00:00",
   "last_run_ok": {
     "mode": "auto",
-    "at": "2027-01-02T05:15:59.571372+00:00"
+    "at": "2027-01-02T05:31:14.752877+00:00"
   },
   "alerted": {
     "US|cpilfe|mm|2026-09|-|2026-10-14": {
@@ -6664,12 +6590,12 @@
     "bias": "neutral",
     "bias_label": "مختلط",
     "lean": "na",
-    "at": "2027-01-02T05:15:37.223028+00:00",
-    "ok_at": "2027-01-02T05:15:37.223028+00:00",
+    "at": "2027-01-02T05:30:49.638791+00:00",
+    "ok_at": "2027-01-02T05:30:49.638791+00:00",
     "change": null
   },
   "last_watch": {
-    "at": "2027-01-02T05:15:37.223028+00:00",
+    "at": "2027-01-02T05:30:49.638791+00:00",
     "limit_s": 330,
     "polls": 0,
     "budget": 0,
@@ -6864,7 +6790,7 @@
     "net_pct": -15.249442859455705
   },
   "es_pos": {
-    "run": "2027-01-02T05:15:37.223028+00:00",
+    "run": "2027-01-02T05:30:49.638791+00:00",
     "key": "in",
     "price": 7308.2254344063695,
     "at": "2027-01-01T00:55:00+00:00"
