@@ -2,7 +2,7 @@
  "sources": {
   "prices": {
    "ok": true,
-   "at": "2027-01-02T12:31:14.803584+00:00",
+   "at": "2027-01-02T12:46:29.862072+00:00",
    "why": ""
   },
   "ez2": {
@@ -35,7 +35,7 @@
   },
   "funding": {
    "ok": true,
-   "at": "2027-01-02T10:31:20.925164+00:00"
+   "at": "2027-01-02T12:46:29.862072+00:00"
   },
   "calendar": {
    "ok": true,
@@ -63,40 +63,40 @@
   },
   "gamma_eurusd": {
    "ok": false,
-   "at": "2027-01-02T12:31:14.803584+00:00",
+   "at": "2027-01-02T12:46:29.862072+00:00",
    "why": "بيانات قديمة منذ 2026-11-23"
   },
   "news_nq": {
    "ok": true,
-   "at": "2027-01-02T11:01:25.877266+00:00"
+   "at": "2027-01-02T12:46:29.862072+00:00"
   },
   "news_gold": {
    "ok": true,
-   "at": "2027-01-02T11:01:25.877266+00:00"
+   "at": "2027-01-02T12:46:29.862072+00:00"
   },
   "news_oil": {
    "ok": true,
-   "at": "2027-01-02T11:01:25.877266+00:00"
+   "at": "2027-01-02T12:46:29.862072+00:00"
   },
   "news_btc": {
    "ok": true,
-   "at": "2027-01-02T11:01:25.877266+00:00"
+   "at": "2027-01-02T12:46:29.862072+00:00"
   },
   "news_eurusd": {
    "ok": true,
-   "at": "2027-01-02T11:01:25.877266+00:00"
+   "at": "2027-01-02T12:46:29.862072+00:00"
   },
   "news_eurjpy": {
    "ok": true,
-   "at": "2027-01-02T11:01:25.877266+00:00"
+   "at": "2027-01-02T12:46:29.862072+00:00"
   },
   "news_eurgbp": {
    "ok": true,
-   "at": "2027-01-02T11:01:25.877266+00:00"
+   "at": "2027-01-02T12:46:29.862072+00:00"
   },
   "news_eurnzd": {
    "ok": true,
-   "at": "2027-01-02T11:01:25.877266+00:00"
+   "at": "2027-01-02T12:46:29.862072+00:00"
   },
   "earnings": {
    "ok": true,
@@ -104,7 +104,7 @@
   },
   "hourly": {
    "ok": true,
-   "at": "2027-01-02T12:31:14.803584+00:00"
+   "at": "2027-01-02T12:46:29.862072+00:00"
   }
  },
  "cache": {
@@ -1952,8 +1952,8 @@
    ]
   },
   "funding": {
-   "at": "2027-01-02T10:31:20.925164+00:00",
-   "v": 4.6773760350002064e-05
+   "at": "2027-01-02T12:46:29.862072+00:00",
+   "v": 4.657533996715074e-05
   },
   "calendar": {
    "at": "2027-01-02T09:46:08.350474+00:00",
@@ -2201,22 +2201,12 @@
    ]
   },
   "news_nq": {
-   "at": "2027-01-02T11:01:25.877266+00:00",
+   "at": "2027-01-02T12:46:29.862072+00:00",
    "v": {
     "data": {
      "main": {
       "label": "ناسداك والتقنية",
       "items": [
-       {
-        "t": "2027-01-02T10:08:00+00:00",
-        "title": "Nvidia Stock Investors Just Got Great News From Wall Street (Hint: Analysts Expect the Stock to Soar)",
-        "src": "Nasdaq"
-       },
-       {
-        "t": "2027-01-02T08:50:00+00:00",
-        "title": "Will Nvidia Stock Get Back to $240 in 2027? This Wall Street Analyst Says: Think Bigger.",
-        "src": "Nasdaq"
-       },
        {
         "t": "2027-01-02T03:20:00+00:00",
         "title": "Nvidia Is Down 28% for 2026. Here's What History Says About the Year After a Down Year. (Hint: It's a Smart Time to Buy)",
@@ -2231,6 +2221,16 @@
         "t": "2027-01-01T15:00:02+00:00",
         "title": "These 3 AI Stocks Could Be 2027's Biggest Winners If Nvidia's Woes Continue",
         "src": "The Motley Fool"
+       },
+       {
+        "t": "2027-01-01T14:37:14+00:00",
+        "title": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest",
+        "src": "Yahoo Finance"
+       },
+       {
+        "t": "2027-01-01T12:51:00+00:00",
+        "title": "Meet the Unstoppable Vanguard ETF With 44.8% of Its Portfolio Parked in Apple, Nvidia, and Microsoft",
+        "src": "Nasdaq"
        }
       ]
      },
@@ -2260,16 +2260,16 @@
       ]
      }
     },
-    "at": "2027-01-02T11:01:25.877266+00:00",
+    "at": "2027-01-02T12:46:29.862072+00:00",
     "failed": []
    }
   },
   "news_gold": {
-   "at": "2027-01-02T11:01:25.877266+00:00",
+   "at": "2027-01-02T12:46:29.862072+00:00",
    "v": {
     "data": {
-     "cb": {
-      "label": "مشتريات البنوك المركزية",
+     "main": {
+      "label": "الذهب",
       "items": [
        {
         "t": "2027-01-02T10:16:12+00:00",
@@ -2277,26 +2277,54 @@
         "src": "ET Retail"
        },
        {
+        "t": "2027-01-02T06:34:10+00:00",
+        "title": "Gold prices gain",
+        "src": "VnExpress International"
+       },
+       {
+        "t": "2027-01-02T06:26:47+00:00",
+        "title": "Where to Buy Silver, Palladium and Gold Bullion With Crypto (Bitcoin, ETH, USDT and XMR)",
+        "src": "The Hype Magazine"
+       },
+       {
+        "t": "2027-01-02T03:54:14+00:00",
+        "title": "Planning to buy gold? Prices could face more pressure in first week of 2027",
+        "src": "The Sun Malaysia"
+       },
+       {
+        "t": "2027-01-02T03:14:29+00:00",
+        "title": "Buy Gold Now Or Wait? What The Latest Iran Strikes Could Mean For Your Wallet",
+        "src": "NDTV Profit"
+       }
+      ]
+     },
+     "cb": {
+      "label": "مشتريات البنوك المركزية",
+      "items": [
+       {
         "t": "2027-01-02T05:20:49+00:00",
         "title": "India’s foreign exchange reserves top $702 billion as gold holdings fall in value",
         "src": "CEO Magazyn"
        },
        {
-        "t": "2027-01-02T00:33:00+00:00",
-        "title": "Top bank resets gold price target for 2027",
-        "src": "TheStreet"
+        "t": "2027-01-01T19:36:57+00:00",
+        "title": "Gold Had a Terrible 2026. Can It Rebound in the New Year?",
+        "src": "The Globe and Mail"
+       },
+       {
+        "t": "2027-01-01T15:50:00+00:00",
+        "title": "Interest Rates, the Dollar, and Fear Drive Gold Prices – Even Pros Can’t Forecast Them",
+        "src": "Money Crashers"
        }
       ]
      }
     },
-    "at": "2027-01-02T11:01:25.877266+00:00",
-    "failed": [
-     "الذهب"
-    ]
+    "at": "2027-01-02T12:46:29.862072+00:00",
+    "failed": []
    }
   },
   "news_oil": {
-   "at": "2027-01-02T11:01:25.877266+00:00",
+   "at": "2027-01-02T12:46:29.862072+00:00",
    "v": {
     "data": {
      "main": {
@@ -2333,34 +2361,34 @@
       "label": "أوبك والإمدادات",
       "items": [
        {
+        "t": "2027-01-02T10:57:00+00:00",
+        "title": "Hormuz shipping halts again as attacks on Iran reignite risk",
+        "src": "The Japan Times"
+       },
+       {
+        "t": "2027-01-02T10:31:07+00:00",
+        "title": "US Suspends Hormuz Transit Support as Iran Conflict Reignites",
+        "src": "Bloomberg.com"
+       },
+       {
         "t": "2027-01-02T09:03:07+00:00",
         "title": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports",
         "src": "Tri-City Herald"
        },
        {
-        "t": "2027-01-02T08:42:33+00:00",
-        "title": "US Suspends Hormuz Transit Support as Iran Conflict Reignites",
-        "src": "Bloomberg.com"
-       },
-       {
         "t": "2027-01-02T08:22:00+00:00",
         "title": "U.S. Suspends Security Support for Ships in Strait of Hormuz",
         "src": "ClashReport"
-       },
-       {
-        "t": "2027-01-02T05:00:05+00:00",
-        "title": "Iran Has Upended How Oil Is Shipped With Attacks on Tankers",
-        "src": "The New York Times"
        }
       ]
      }
     },
-    "at": "2027-01-02T11:01:25.877266+00:00",
+    "at": "2027-01-02T12:46:29.862072+00:00",
     "failed": []
    }
   },
   "news_btc": {
-   "at": "2027-01-02T11:01:25.877266+00:00",
+   "at": "2027-01-02T12:46:29.862072+00:00",
    "v": {
     "data": {
      "main": {
@@ -2414,12 +2442,12 @@
       ]
      }
     },
-    "at": "2027-01-02T11:01:25.877266+00:00",
+    "at": "2027-01-02T12:46:29.862072+00:00",
     "failed": []
    }
   },
   "news_eurusd": {
-   "at": "2027-01-02T11:01:25.877266+00:00",
+   "at": "2027-01-02T12:46:29.862072+00:00",
    "v": {
     "data": {
      "main": {
@@ -2438,18 +2466,23 @@
        {
         "t": "2027-01-01T10:25:17+00:00",
         "title": "This chart shows Europe is (still) in trouble",
-        "src": "investingLive"
+        "src": "TradingView"
        },
        {
-        "t": "2027-01-01T10:12:35+00:00",
-        "title": "Mini US Dollar Index Futures SDX Jun '27 Futures Price History",
-        "src": "Barchart.com"
+        "t": "2027-01-01T09:01:52+00:00",
+        "title": "Forex Forecast 2027: DXY Eyes 110.15 as EUR/USD Breaks Trendline, USD/JPY Tests 164.12",
+        "src": "FXEmpire"
        }
       ]
      },
      "central": {
       "label": "البنك المركزي الأوروبي",
       "items": [
+       {
+        "t": "2027-01-02T11:43:00+00:00",
+        "title": "EUR/USD weekly outlook: ECB hike in focus after eighth straight weekly loss",
+        "src": "Forex.com"
+       },
        {
         "t": "2027-01-02T08:38:19+00:00",
         "title": "EUR/USD Outlook: Euro Closes 2026 at Fresh Lows",
@@ -2461,24 +2494,19 @@
         "src": "Forex.com"
        },
        {
-        "t": "2027-01-02T00:26:11+00:00",
-        "title": "ECB Hiked Rates. Why Did EURUSD Fall 10% in 2026? [TWC] for OANDA:EURUSD by ARGunaSundar",
-        "src": "TradingView"
-       },
-       {
-        "t": "2027-01-01T21:09:21+00:00",
+        "t": "2027-01-02T01:09:53+00:00",
         "title": "EUR/USD forecast: ECB set to keep door open to further hikes in 2027",
         "src": "Forex.com"
        }
       ]
      }
     },
-    "at": "2027-01-02T11:01:25.877266+00:00",
+    "at": "2027-01-02T12:46:29.862072+00:00",
     "failed": []
    }
   },
   "news_eurjpy": {
-   "at": "2027-01-02T11:01:25.877266+00:00",
+   "at": "2027-01-02T12:46:29.862072+00:00",
    "v": {
     "data": {
      "main": {
@@ -2515,6 +2543,11 @@
       "label": "البنك المركزي الأوروبي",
       "items": [
        {
+        "t": "2027-01-02T11:43:00+00:00",
+        "title": "EUR/USD weekly outlook: ECB hike in focus after eighth straight weekly loss",
+        "src": "Forex.com"
+       },
+       {
         "t": "2027-01-02T08:38:19+00:00",
         "title": "EUR/USD Outlook: Euro Closes 2026 at Fresh Lows",
         "src": "www.stonex.com"
@@ -2525,29 +2558,29 @@
         "src": "Forex.com"
        },
        {
-        "t": "2027-01-02T00:26:11+00:00",
-        "title": "ECB Hiked Rates. Why Did EURUSD Fall 10% in 2026? [TWC] for OANDA:EURUSD by ARGunaSundar",
-        "src": "TradingView"
-       },
-       {
-        "t": "2027-01-01T21:09:21+00:00",
+        "t": "2027-01-02T01:09:53+00:00",
         "title": "EUR/USD forecast: ECB set to keep door open to further hikes in 2027",
         "src": "Forex.com"
        }
       ]
      }
     },
-    "at": "2027-01-02T11:01:25.877266+00:00",
+    "at": "2027-01-02T12:46:29.862072+00:00",
     "failed": []
    }
   },
   "news_eurgbp": {
-   "at": "2027-01-02T11:01:25.877266+00:00",
+   "at": "2027-01-02T12:46:29.862072+00:00",
    "v": {
     "data": {
      "main": {
       "label": "الباوند وبنك إنكلترا",
       "items": [
+       {
+        "t": "2027-01-02T10:04:33+00:00",
+        "title": "UK Parliament Treasury Committee's Letter To Bank Of England On Challenger Banks",
+        "src": "Legal 500"
+       },
        {
         "t": "2027-01-02T04:24:35+00:00",
         "title": "BOE Preview: How a Hold or Even a 5-4 Vote Could Sink the GBP/USD After Softer UK CPI?",
@@ -2564,20 +2597,20 @@
         "src": "Business Insider"
        },
        {
-        "t": "2027-01-01T20:46:57+00:00",
-        "title": "GBP/USD, DAX Forecast: Two trades to watch",
+        "t": "2027-01-01T19:29:18+00:00",
+        "title": "GBP/USD, Oil Forecast: Two trades to watch",
         "src": "Forex.com"
-       },
-       {
-        "t": "2027-01-01T18:08:59+00:00",
-        "title": "GBP/USD Price Forecast — GBPUSD (1.2667) 1.2823 Upside Target on 83% BoE Hike Odds and 5.21% Treasury Yield",
-        "src": "TradingNEWS"
        }
       ]
      },
      "central": {
       "label": "البنك المركزي الأوروبي",
       "items": [
+       {
+        "t": "2027-01-02T11:43:00+00:00",
+        "title": "EUR/USD weekly outlook: ECB hike in focus after eighth straight weekly loss",
+        "src": "Forex.com"
+       },
        {
         "t": "2027-01-02T08:38:19+00:00",
         "title": "EUR/USD Outlook: Euro Closes 2026 at Fresh Lows",
@@ -2589,24 +2622,19 @@
         "src": "Forex.com"
        },
        {
-        "t": "2027-01-02T00:26:11+00:00",
-        "title": "ECB Hiked Rates. Why Did EURUSD Fall 10% in 2026? [TWC] for OANDA:EURUSD by ARGunaSundar",
-        "src": "TradingView"
-       },
-       {
-        "t": "2027-01-01T21:09:21+00:00",
+        "t": "2027-01-02T01:09:53+00:00",
         "title": "EUR/USD forecast: ECB set to keep door open to further hikes in 2027",
         "src": "Forex.com"
        }
       ]
      }
     },
-    "at": "2027-01-02T11:01:25.877266+00:00",
+    "at": "2027-01-02T12:46:29.862072+00:00",
     "failed": []
    }
   },
   "news_eurnzd": {
-   "at": "2027-01-02T11:01:25.877266+00:00",
+   "at": "2027-01-02T12:46:29.862072+00:00",
    "v": {
     "data": {
      "main": {
@@ -2643,6 +2671,11 @@
       "label": "البنك المركزي الأوروبي",
       "items": [
        {
+        "t": "2027-01-02T11:43:00+00:00",
+        "title": "EUR/USD weekly outlook: ECB hike in focus after eighth straight weekly loss",
+        "src": "Forex.com"
+       },
+       {
         "t": "2027-01-02T08:38:19+00:00",
         "title": "EUR/USD Outlook: Euro Closes 2026 at Fresh Lows",
         "src": "www.stonex.com"
@@ -2653,19 +2686,14 @@
         "src": "Forex.com"
        },
        {
-        "t": "2027-01-02T00:26:11+00:00",
-        "title": "ECB Hiked Rates. Why Did EURUSD Fall 10% in 2026? [TWC] for OANDA:EURUSD by ARGunaSundar",
-        "src": "TradingView"
-       },
-       {
-        "t": "2027-01-01T21:09:21+00:00",
+        "t": "2027-01-02T01:09:53+00:00",
         "title": "EUR/USD forecast: ECB set to keep door open to further hikes in 2027",
         "src": "Forex.com"
        }
       ]
      }
     },
-    "at": "2027-01-02T11:01:25.877266+00:00",
+    "at": "2027-01-02T12:46:29.862072+00:00",
     "failed": []
    }
   },
@@ -4991,11 +5019,11 @@
  "leads": {
   "gold": {
    "k": "geo",
-   "at": "2027-01-02T12:31:14.803584+00:00"
+   "at": "2027-01-02T12:46:29.862072+00:00"
   },
   "oil": {
    "k": "geo",
-   "at": "2027-01-02T12:31:14.803584+00:00"
+   "at": "2027-01-02T12:46:29.862072+00:00"
   }
  },
  "cot_hist": {
@@ -5164,7 +5192,7 @@
    {
     "d": "2027-01-02",
     "k": "neutral",
-    "s": -0.11
+    "s": -0.03
    }
   ],
   "oil": [
@@ -5201,7 +5229,7 @@
    {
     "d": "2027-01-02",
     "k": "support",
-    "s": 0.54
+    "s": 0.7
    }
   ],
   "btc": [
