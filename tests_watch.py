@@ -93,7 +93,10 @@ def test_backup_news():
     r = backup.news_root(q, lambda: 1 / 0, get=lambda *a: rss)
     assert [i.findtext("title") for i in r.iter("item")] == ["Fed sees inflation"] * 4 and backup.news_used()
     backup._feeds.clear()
-    assert backup.news_root(q, lambda: "أصلي") == "أصلي" and not backup.news_used()
+    assert backup.news_root(q, lambda: "أصلي") == "أصلي" and backup.news_root(q, lambda: "أصلي") and not backup.news_used()
+    backup.news_root(q, lambda: 1 / 0, get=lambda *a: rss)
+    assert not backup.news_used(), "تعثّر طلب من ثلاثة ليس عطلاً"
+    backup._feeds.clear()
     try:
         backup.news_root(q, lambda: 1 / 0, get=lambda *a: 1 / 0)
         raise SystemExit("كان يجب أن يرفع")
