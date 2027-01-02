@@ -27,6 +27,7 @@ from email.utils import parsedate_to_datetime
 import calibrate
 import auction
 import futq
+import inside
 import actuals
 import quality
 import values
@@ -555,6 +556,7 @@ DEPS = {
     "backup": _backup_prices,
     "fred_alt": backup.fill_fred,
     "watch_root": ".",
+    "inside": lambda state, now: inside.get(state, now, c.fetch_fred),
     "context": weekly.context,
     "intraday": fetch_intraday,
     "headlines": fetch_headlines,
@@ -1469,6 +1471,11 @@ def _send_releases(events, now, state, send, deps, fresh, series):
 def _publish(report, events, now, state, deps, **kw):
     """نشر data.json ثم تسجيل نجاح النشر وآخر تقييم صالح (verdict_sig). يرفع استثناءً إن كانت اللقطة معيبة: لا يُعدّ نجاحاً
     وتبقى آخر لقطة صالحة منشورة كما هي (dashboard.publish يتحقق قبل الكتابة)."""
+    if deps.get("inside") and isinstance(report, dict):
+        try:                                   # عرض وشرح فقط: يُضاف بعد اكتمال كل الحسابات
+            report["inside"] = deps["inside"](state, now)
+        except Exception as e:  # noqa: BLE001
+            print("تعذّر داخل الأرقام:", e)
     view = dashboard.publish(report, events, now, NEWS_LABELS, docs_dir=deps.get("docs_dir"),
                              alerts=list(reversed(state.get("alerts") or [])), verdict_prev=state.get("verdict_sig"), **kw)
     if not view.get("error"):                  # حالة «تقييم غير مكتمل» كُتبت للعرض لكنها ليست نجاح نشر

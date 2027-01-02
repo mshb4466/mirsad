@@ -267,10 +267,13 @@ def matches(title, query):
 def news_root(query, primary, get=_get):
     """عناوين Google، فإن فشل الطلب فعناوين القنوات البديلة المطابقة لنفس الكلمات، بالشكل نفسه (item/title/pubDate/source)."""
     try:
-        return primary()
+        r = primary()
+        _feeds["ok"] = _feeds.get("ok", 0) + 1
+        return r
     except Exception as e:  # noqa: BLE001
         err = e
-    if not _feeds:
+        _feeds["bad"] = _feeds.get("bad", 0) + 1
+    if "rows" not in _feeds:
         for src, u in FEEDS:
             try:
                 _feeds.setdefault("rows", []).extend((src, i) for i in ET.fromstring(get(u, 20)).iter("item"))
@@ -279,7 +282,6 @@ def news_root(query, primary, get=_get):
         _feeds.setdefault("rows", [])
     if not _feeds["rows"]:
         raise err
-    _feeds["used"] = True
     root = ET.Element("rss")
     for src, i in _feeds["rows"]:
         t = (i.findtext("title") or "").strip()
@@ -291,4 +293,5 @@ def news_root(query, primary, get=_get):
 
 
 def news_used():
-    return bool(_feeds.get("used"))
+    """المصدر الأصلي متوقف فعلاً: فشل نصف الطلبات فأكثر. تعثّر طلب واحد يكمله البديل بلا رسالة."""
+    return _feeds.get("bad", 0) > 0 and _feeds["bad"] >= _feeds.get("ok", 0)

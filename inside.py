@@ -78,8 +78,8 @@ def inflation(d):
     sticky += "، والطاقة رفعت الرقم العام لكنها متقلبة" if (e or 0) > 1 else "، والطاقة خفّضت الرقم العام لكنها متقلبة" if (e or 0) < -1 else ""
     out = mm(d["cpi"], 11)
     base = "" if out is None else f". الشهر الذي يخرج من الحساب السنوي كان {_p(out)}: إن جاء القادم أعلى منه ارتفع السنوي، وإن جاء أقل نزل"
-    f = lambda k: 1 if (x[k] or 0) >= .25 else -1 if (x[k] or 0) < 0 else 0
-    return _sec("infl", "التضخم من الداخل (CPI)", mon(d["cpi"]),
+    f = lambda k: -1 if (x[k] or 0) >= .25 else 1 if (x[k] or 0) < 0 else 0          # الساخن أحمر
+    return _sec("infl", "التضخم (CPI)", mon(d["cpi"]),
                 [_row("السنوي العام", _p(y))] + [_row(n, _p(x[k]), f(k)) for k, n in (("core", "الأساسي"), ("shelter", "السكن"), ("serv", "الخدمات بلا طاقة"), ("goods", "السلع الأساسية"), ("energy", "الطاقة"), ("food", "الغذاء"))],
                 sticky + base + ".")
 
@@ -102,7 +102,7 @@ def jobs(d):
         r += ". القطاع الخاص شبه متوقف عن التوظيف"
     th = lambda v: None if v is None else f"{v:+.0f} ألف"
     sg = lambda v: 0 if not v else 1 if v > 0 else -1
-    return _sec("jobs", "الوظائف من الداخل", mon(d["nfp"]),
+    return _sec("jobs", "الوظائف", mon(d["nfp"]),
                 [_row("الوظائف الجديدة", th(tot), sg(tot)), _row("القطاع الخاص", th(prv), sg(prv)), _row("الحكومة", th(gov), sg(gov)),
                  _row("البطالة", f"{at(d['un']):.1f}% ({un:+.1f})" if un else f"{at(d['un']):.1f}%", -sg(un)), _row("المشاركة", f"{at(d['part']):.1f}% ({pt:+.1f})" if pt else f"{at(d['part']):.1f}%", sg(pt)),
                  _row("ساعات العمل", None if h is None else f"{at(d['hours']):.1f}" + (f" ({h:+.1f})" if round(h, 1) else ""), sg(round(h or 0, 1)))], r + ".")
@@ -114,12 +114,12 @@ def gdp(d):
         return None
     v = {k: d[k][-1][1] for k, _ in ks}
     g, core = d["g"][-1][1], v["g_c"] + v["g_f"]
-    r = f"الطلب المحلي الخاص (المستهلك والاستثمار) أعطى {core:+.1f} من أصل {g:+.1f}"
+    r = f"الطلب المحلي الخاص (المستهلك والاستثمار) أعطى {core:.1f} نقطة، والنمو كله {g:.1f}"
     r += "، فالنمو له أساس" if core >= g * .6 and core > 1 else "، فالأساس أضعف من العنوان"
     if abs(v["g_i"]) >= 1:
         r += f". المخزون وحده {v['g_i']:+.1f}، وهذا يُعكس غالباً في الربع التالي"
     q = (int(d["g"][-1][0][5:7]) - 1) // 3
-    return _sec("gdp", "النمو من الداخل (GDP)", "الربع " + ("الأول", "الثاني", "الثالث", "الرابع")[q],
+    return _sec("gdp", "النمو (GDP)", "الربع " + ("الأول", "الثاني", "الثالث", "الرابع")[q],
                 [_row("النمو السنوي", _p(g))] + [_row(n, f"{v[k]:+.1f}", 1 if v[k] >= .5 else -1 if v[k] <= -.5 else 0) for k, n in ks], r + ".")
 
 
@@ -132,7 +132,7 @@ def retail(d):
     if t is None or c is None or c != c:
         return None
     r = "المستهلك الفعلي أقوى من العنوان" if c - t >= .15 else "المستهلك الفعلي أضعف من العنوان" if t - c >= .15 else "العنوان والمستهلك الفعلي متقاربان"
-    return _sec("retail", "التجزئة من الداخل", mon(d["rs"]), [_row("الرقم العام", _p(t)), _row("المجموعة الضابطة", _p(c), 1 if c >= .2 else -1 if c < 0 else 0), _row("الضابطة قبل شهر", _p(c1)),
+    return _sec("retail", "التجزئة", mon(d["rs"]), [_row("الرقم العام", _p(t)), _row("المجموعة الضابطة", _p(c), 1 if c >= .2 else -1 if c < 0 else 0), _row("الضابطة قبل شهر", _p(c1)),
                                                      _row("السيارات", _p(mm(d["rs_a"]))), _row("الوقود", _p(mm(d["rs_g"])))], r + ". الضابطة محسوبة بطرح السيارات والوقود ومواد البناء والمطاعم، وهي أقرب رقم للناتج المحلي.")
 
 
@@ -159,7 +159,7 @@ def yields(d):
     c3 = d.get("c3m")
     if c3 and c3[-1][1] < 0:
         t += ". المنحنى مقلوب: سؤال عن الركود، لا إشارة توقيت"
-    return _sec("yields", "عائد 10 سنوات من الداخل", f"{int(j[0][8:])}/{int(j[0][5:7])}، التغيّر خلال 5 أيام بالنقاط",
+    return _sec("yields", "عائد 10 سنوات", f"{int(j[0][8:])}/{int(j[0][5:7])}، التغيّر خلال 5 أيام بالنقاط",
                 [_row("العائد", bp(y, dy)), _row("الحقيقي", bp(r, dr), -1 if dr >= 5 else 1 if dr <= -5 else 0), _row("توقعات التضخم", bp(b, db)),
                  _row("التضخم المتوقع بعد 5 سنوات", f"{d['f5'][-1][1]:.2f}%" if d.get("f5") else None), _row("المنحنى 10س ناقص 3 أشهر", f"{c3[-1][1]:+.2f}" if c3 else None, -1 if c3 and c3[-1][1] < 0 else 0)], t + ".")
 
@@ -172,7 +172,7 @@ def credit(d):
     wide = lambda a, b: a >= 5 and b >= 15
     t = "الفروق تتسع في الشركات القوية والضعيفة معاً: ضغط ائتمان عام" if wide(di, dh) else "الضغط في الشركات الضعيفة وحدها، ولم يصل إلى القوية" if dh >= 15 else \
         "الفروق تضيق: الائتمان يرتاح" if dh <= -15 else "الائتمان هادئ هذا الأسبوع"
-    return _sec("credit", "الائتمان من الداخل", f"{int(j[0][8:])}/{int(j[0][5:7])}، التغيّر خلال 5 أيام بالنقاط",
+    return _sec("credit", "الائتمان", f"{int(j[0][8:])}/{int(j[0][5:7])}، التغيّر خلال 5 أيام بالنقاط",
                 [_row("الشركات القوية", f"{i:.2f}% ({di:+d})", -1 if di >= 5 else 1 if di <= -5 else 0), _row("الشركات الضعيفة", f"{h:.2f}% ({dh:+d})", -1 if dh >= 15 else 1 if dh <= -15 else 0)], t + ".")
 
 
@@ -186,7 +186,7 @@ def reserves(d):
     t = ("احتياطيات البنوك تغيّرت أقل من 1.5% خلال شهر: لا أثر يُذكر" if abs(pc) < 1.5 else "احتياطيات البنوك زادت: سيولة أكثر في النظام" if pc > 0 else "احتياطيات البنوك نقصت: سيولة أقل في النظام")
     if abs(b) >= 50000:
         t += "، وحساب الخزانة " + ("سحب سيولة من السوق" if b > 0 else "ضخ سيولة في السوق")
-    return _sec("res", "السيولة من الداخل", f"{day(r)}، التغيّر خلال 4 أسابيع", [_row("احتياطيات البنوك", f"{r[-1][1] / 1e6:.2f} ترليون ({pc:+.1f}%)", 0 if abs(pc) < 1.5 else 1 if pc > 0 else -1),
+    return _sec("res", "السيولة", f"{day(r)}، التغيّر خلال 4 أسابيع", [_row("احتياطيات البنوك", f"{r[-1][1] / 1e6:.2f} ترليون ({pc:+.1f}%)", 0 if abs(pc) < 1.5 else 1 if pc > 0 else -1),
                                                                          _row("حساب الخزانة", f"{g[-1][1] / 1e3:,.0f} مليار ({bn(b)})", -1 if b >= 50000 else 1 if b <= -50000 else 0)], t + ".")
 
 
@@ -199,7 +199,7 @@ def housing(d):
     t = "التراخيص تسبق البناء، وهي " + ("تنزل: البناء القادم أضعف" if a < -2 else "ترتفع: البناء القادم أقوى" if a > 2 else "شبه ثابتة")
     f = lambda v: 0 if v is None or abs(v) < 2 else 1 if v > 0 else -1
     k = lambda r, v: None if v is None else f"{r[-1][1]:,.0f} ألف ({_p(v)})"
-    return _sec("house", "السكن من الداخل", mon(p), [_row("التراخيص", k(p, a), f(a)), _row("التراخيص عن سنة", _p(ya), f(ya)), _row("بدء البناء", k(s, b), f(b)),
+    return _sec("house", "السكن", mon(p), [_row("التراخيص", k(p, a), f(a)), _row("التراخيص عن سنة", _p(ya), f(ya)), _row("بدء البناء", k(s, b), f(b)),
                                                    _row("مبيعات القائم", None if c is None else f"{e[-1][1] / 1e6:.2f} مليون ({_p(c)})", f(c))], t + ".")
 
 
