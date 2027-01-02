@@ -6,12 +6,9 @@
 """
 import difflib
 import html
-import json
 import math
-import os
 import re
 import statistics
-import urllib.parse
 import urllib.request
 from datetime import date, datetime, timedelta
 
@@ -170,31 +167,51 @@ def fed(state, now, tr, get=_get):
 
 # ───────── أفق ثمانية أسابيع ─────────
 
-REL = ((50, "الوظائف"), (10, "التضخم (CPI)"), (46, "أسعار المنتجين (PPI)"), (9, "مبيعات التجزئة"), (53, "الناتج المحلي والتضخم (GDP وPCE)"), (192, "فرص العمل (JOLTS)"))
+def _d(y, t):
+    return [f"{y}-{x}" for x in t.split()]
 
 
-def horizon(state, now, fomc, closed, key=None, get=_get, weeks=8):
-    """المواعيد الرسمية المنشورة (تقويم إصدارات FRED وقرارات الفدرالي وعطل البورصة). يُجدَّد يومياً؛ موعد لم يُنشر لا يُقدَّر."""
+# مكتب الإحصاء (BLS) يرفض الطلبات الآلية، فمواعيده منقولة من جدوله الرسمي bls.gov/schedule/2027 (قُرئ 2/1/2027)؛ يُضاف جدول 2028 في نهاية السنة
+BLS = {"الوظائف": _d(2027, "01-08 02-05 03-05 04-02 05-07 06-04 07-02 08-06 09-03 10-08 11-05 12-03"),
+       "التضخم (CPI)": _d(2027, "01-13 02-11 03-10 04-13 05-12 06-10 07-14 08-11 09-14 10-14 11-10 12-10"),
+       "أسعار المنتجين (PPI)": _d(2027, "01-14 02-12 03-12 04-14 05-13 06-11 07-15 08-10 09-10 10-15 11-12 12-15"),
+       "فرص العمل (JOLTS)": _d(2027, "01-05 02-02 03-09 03-30 05-04 06-02 06-29 08-03 08-31 10-05 11-02 12-01")}
+MON = "January February March April May June July August September October November December".split()
+
+
+def _text(raw):
+    return " ".join(html.unescape(re.sub("<[^>]+>", " ", raw)).split())
+
+
+def bea(raw, a):
+    """الناتج المحلي وتضخم PCE من جدول مكتب التحليل الاقتصادي. الصفحة بلا سنة: التاريخ الأقرب القادم."""
+    out = []
+    for m, d, n in re.findall(rf"({'|'.join(MON)}) (\d{{1,2}}) \d{{1,2}}:\d\d [AP]M (?:N ?ews|D ?ata|V ?isual)?\s*(GDP \(|Personal Income and Outlays)", _text(raw)):
+        x = date(a.year, MON.index(m) + 1, int(d))
+        x = x if x >= a else date(a.year + 1, x.month, x.day)
+        out.append([x.isoformat(), "الناتج المحلي (GDP)" if n.startswith("GDP") else "التضخم المفضل للفدرالي (PCE)", 0])
+    return out
+
+
+def census(raw):
+    return [[date(int(y), MON.index(m) + 1, int(d)).isoformat(), "مبيعات التجزئة", 0]
+            for m, d, y in re.findall(rf"Advance Monthly Sales for Retail and Food Services ({'|'.join(MON)}) (\d{{1,2}}), (\d{{4}})", _text(raw))]
+
+
+def horizon(state, now, fomc, closed, get=_get, weeks=8):
+    """المواعيد من الجداول الرسمية للجهات الناشرة. يُجدَّد يومياً؛ موعد لم يُنشر لا يُقدَّر، وعند الفشل تبقى آخر نسخة أسبوعاً."""
     c = state.get("horizon") or {}
     a, z = now.date(), now.date() + timedelta(weeks=weeks)
     if not c.get("at") or now - datetime.fromisoformat(c["at"]) > timedelta(hours=20):
-        rows, key = [], key or os.environ.get("FRED_API_KEY", "")
-        want = dict(REL)
-        try:                                  # تقويم كل الإصدارات: طلب الإصدار الواحد لا يعيد المواعيد القادمة
-            for page in range(8):
-                q = urllib.parse.urlencode({"api_key": key, "file_type": "json", "include_release_dates_with_no_data": "true", "realtime_start": a.isoformat(),
-                                            "realtime_end": "9999-12-31", "sort_order": "asc", "order_by": "release_date", "limit": 1000, "offset": page * 1000})
-                got = json.loads(get("https://api.stlouisfed.org/fred/releases/dates?" + q))["release_dates"]
-                rows += [[x["date"], want[x["release_id"]], 0] for x in got if x["release_id"] in want]
-                if not got or got[-1]["date"] > z.isoformat():
-                    break
-        except Exception as e:  # noqa: BLE001
-            print("أفق الأسابيع:", type(e).__name__)
-        if rows:
+        rows = []
+        for u, f in (("https://www.bea.gov/news/schedule", lambda t: bea(t, a)), ("https://www.census.gov/economic-indicators/calendar-listview.html", census)):
+            try:
+                rows += f(get(u))
+            except Exception as e:  # noqa: BLE001
+                print("أفق الأسابيع:", u.split("/")[2], type(e).__name__)
+        if len({n for _, n, _ in rows}) == 3 or not c.get("at") or now - datetime.fromisoformat(c["at"]) > timedelta(days=7):
             c = state["horizon"] = {"at": now.isoformat(), "rows": rows}
-    rows = [x for x in c.get("rows") or []]
-    if not rows:
-        return []
+    rows = [x for x in c.get("rows") or []] + [[d, n, 0] for n, ds in BLS.items() for d in ds]
     rows += [[d, "قرار الفدرالي", 1] for d in fomc] + [[d, "عطلة السوق الأمريكي", 2] for d in closed]
     out = {}
     for d, n, k in sorted(rows):
