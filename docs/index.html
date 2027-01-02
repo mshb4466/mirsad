@@ -737,7 +737,7 @@ svg.hov .pk-l, svg.hov .pk-c { opacity: .15; }
   #tab-glance .gdi { grid-template-columns: 24px minmax(0, 1fr); grid-template-areas: "n t" ". c" ". b"; } #tab-glance .gdi .c { justify-self: start; } #tab-glance .gv { font-size: 17px; }
 }
 @media (min-width: 900px) {
-  #tab-glance:not([hidden]) { min-height: calc(100vh - 110px); }
+  #tab-glance:not([hidden]) { min-height: calc(100vh - 184px); }
   #tab-glance .gticker { position: sticky; bottom: 10px; z-index: 5; box-shadow: 0 14px 0 var(--bg), 0 -4px 14px rgba(0,0,0,.10); } #tab-glance #gMore { display: none; }
   #tab-glance .gr { padding: 6px 10px; } #tab-glance .gdi { padding: 9px 14px; } #tab-glance .gdrv, #tab-glance .gev { padding: 12px 16px; } #tab-glance .gnote { font-size: 11.5px; margin-top: 6px; }
   #tab-glance .gl { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: stretch; }
@@ -769,6 +769,7 @@ svg.hov .pk-l, svg.hov .pk-c { opacity: .15; }
           <details class="gf" id="gWhy"><summary>لماذا هذا الاتجاه؟ ومتى يبطل؟</summary><div class="gfb"><p class="madv" id="mAdvice">…</p><p class="mrel" id="mRel" hidden></p><div class="ci">
         <div class="cy"><h3>يؤكّد السيناريو</h3><ul id="mConfirms"></ul></div>
         <div class="cn"><h3>يُبطله</h3><ul id="mInvalid"></ul></div>
+        <div class="calt" id="mAltB" hidden><h3>السيناريو البديل</h3><p id="mAlt"></p></div>
       </div><div class="mnews" id="mNews"></div><div class="mtags" id="mTags"></div><small class="csub" id="mConfSub"></small><p class="mstamp" id="mStamp"></p><details class="how" id="mHow"><summary>كيف حُسب هذا التقييم؟</summary><div id="mHowBody"></div></details><button type="button" class="info" id="defBtn" aria-label="معنى المصطلحات">ⓘ ما معنى هذه المصطلحات؟</button></div></details>
         </section>
         <section class="card gstrip" id="gStrip">
@@ -922,7 +923,10 @@ svg.hov .pk-l, svg.hov .pk-c { opacity: .15; }
       </div>
     </section>
 
-   <section class="card" id="insCard" hidden><h2>داخل الأرقام</h2><div class="insl" id="insList"></div></section>
+   <section class="card" id="senCard" hidden><h2>المعنويات العامة</h2><div class="sen"><div class="snt" id="senTop"></div><div class="sbar" id="senBar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><p id="senAg"></p><ul id="senWhy"></ul></div></section>
+    <section class="card" id="stCard" hidden><h2>بيان الفدرالي: ماذا تغيّر؟</h2><div id="stTop" class="sttop"></div><details class="std"><summary>الجمل التي تغيّرت</summary><div id="stDif"></div></details></section>
+    <section class="card" id="horCard" hidden><h2>الأسابيع الثمانية القادمة</h2><div class="hor" id="horL"></div></section>
+    <section class="card" id="insCard" hidden><h2>داخل الأرقام</h2><div class="insl" id="insList"></div></section>
    </div>
 
    <div class="tab" id="tab-details" hidden>
@@ -1412,6 +1416,23 @@ function renderWatch_(d) {          /* الغاما لا تُذكر في «ال�
     w.forEach(x => { const p = el('p'); p.appendChild(el('b', '', x.name + ': ')); p.appendChild(el('span', '', x.why + '. ')); p.appendChild(el('span', '', x.backup ? 'البديل يعمل.' : x.effect ? x.effect + '.' : '')); b.appendChild(p); });
   });
 }
+function renderBook_(d) {
+  const o = d.outlook || {}, x = o.sentiment, c = $('senCard'); c.hidden = !x;
+  if (x) {
+    const t = x.level < 2 ? 'u' : x.level > 2 ? 'd' : 'm'; $('senTop').className = 'snt ' + t; $('senTop').textContent = x.label;
+    [...$('senBar').children].forEach((i, n) => { i.className = n === x.level ? 'on ' + t : ''; }); $('senAg').textContent = x.agree + '.'; $('senAg').className = x.clash ? 'cl' : '';
+    const u = $('senWhy'); u.innerHTML = ''; x.why.forEach(w => { const l = el('li', w.t > 0 ? 'u' : w.t < 0 ? 'd' : '', w.n); l.appendChild(el('b', '', w.v)); u.appendChild(l); });
+  }
+  const f = o.fed; $('stCard').hidden = !f;
+  if (f) {
+    const T = $('stTop'); T.innerHTML = ''; [['الأخير ' + f.now, f.act, f.vote], ['السابق ' + f.prev, f.act0, f.vote0]].forEach(q => { const b = el('div'); b.append(el('small', '', q[0]), el('b', '', q[1]), el('small', '', q[2] ? 'التصويت \u2066' + q[2] + '\u2069' : '')); T.appendChild(b); });
+    const D = $('stDif'); D.innerHTML = ''; [['أضيف', f.add, 'a'], ['حُذف', f.rem, 'x']].forEach(q => { if (!q[1].length) return; D.appendChild(el('h3', '', q[0])); q[1].forEach(z => D.appendChild(el('p', q[2], z))); });
+    D.appendChild(el('p', 'src', 'ترجمة آلية للنص الرسمي. بقيت ' + f.same + ' جمل كما هي.'));
+  }
+  const h = o.horizon || [], H = $('horL'); $('horCard').hidden = !h.length; H.innerHTML = '';
+  h.forEach(w => { const b = el('div'); b.appendChild(el('h3', '', 'أسبوع ' + w.w)); w.rows.forEach(q => { const p = el('p', 'k' + q.k); p.append(el('span', '', q.d), el('b', '', q.n)); b.appendChild(p); }); H.appendChild(b); });
+  $('mAltB').hidden = !o.alternative; $('mAlt').textContent = o.alternative || '';
+}
 function renderInside_(d) {
   const a = d.inside || [], L = $('insList'); $('insCard').hidden = !a.length; const open = new Set([...L.querySelectorAll('details[open]')].map(x => x.dataset.k)); L.innerHTML = '';
   a.forEach(x => {
@@ -1420,7 +1441,7 @@ function renderInside_(d) {
   });
 }
 function render(data) {
-  try { renderWatch_(data); renderInside_(data); } catch (e) { console.error(e); }
+  try { renderWatch_(data); renderInside_(data); renderBook_(data); } catch (e) { console.error(e); }
   const comps = data.risk.components || [];
   const real = !!data.risk.real;
   let adapted, rows, score;
@@ -1980,6 +2001,7 @@ function renderMain_(d, score, lvl) {
   const ch = $('mChange');
   if (inv) ch.hidden = true;      // السبب مكتوب في بطاقة الاتجاه نفسها
   else if (v.change && v.change.text) { ch.hidden = false; ch.className = 'mchange'; ch.textContent = v.change.text + ' · ' + HM(v.change.at); }
+  else if ((d.outlook || {}).life) { const L = d.outlook.life; ch.hidden = false; ch.className = 'mlife'; ch.innerHTML = ''; ch.append(el('b', { up: 'u', down: 'd' }[L.key] || '', L.text), el('span', '', L.days > 1 ? ' · منذ ' + L.days + ' أيام تداول' : '')); }
   else ch.hidden = true;
   const lk = v.lean.key; $('mLean').className = 'cell ' + (LCLS[lk] || 'na'); $('mLeanAr').textContent = LAR[lk] || '◆'; $('mLeanW').textContent = v.lean.label; $('mLeanBasis').textContent = v.lean.basis || '';
   const bk = v.available ? (BCLS[v.bias.key] || 'mixed') : 'na';
@@ -3556,6 +3578,16 @@ void (['today', 'gamma', 'macro', 'details', 'settings'].includes(tab0) ? tab0 :
 /* مصدر توقف */
 .wsrc { border: 1.5px solid var(--crit); background: var(--crit-bg); border-radius: 14px; padding: 10px 14px; margin-bottom: 10px; }
 .wsrc > b { display: block; color: var(--crit); font-size: 16px; } .wsrc p { margin: 4px 0 0; font-size: 14px; line-height: 1.55; } .wsrc p b { font-weight: 800; }
+/* المعنويات والبيان والأفق */
+.calt { grid-column: 1 / -1; } .calt p { margin: 4px 0 0; line-height: 1.6; }
+.mlife { font-size: 14px; color: var(--muted); } .mlife b { color: var(--fg); } .mlife .u { color: var(--ok); } .mlife .d { color: var(--crit); }
+.snt { font-size: 24px; font-weight: 800; } .snt.u { color: var(--ok); } .snt.d { color: var(--crit); } .snt.m { color: var(--warn); }
+.sbar { display: flex; gap: 4px; margin: 8px 0; } .sbar i { flex: 1; height: 8px; border-radius: 4px; background: var(--track); } .sbar i.on.u { background: var(--ok); } .sbar i.on.d { background: var(--crit); } .sbar i.on.m { background: var(--warn); }
+.sen p { margin: 4px 0 8px; font-size: 15px; } .sen p.cl { color: var(--crit); font-weight: 800; } .sen ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 6px; } @media (min-width: 900px) { .sen ul { grid-template-columns: repeat(4, 1fr); } }
+.sen li { background: var(--card-2); border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; font-size: 14px; } .sen li b { display: block; font-size: 15px; } .sen li.u b { color: var(--ok); } .sen li.d b { color: var(--crit); }
+.sttop { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; } .sttop > div { background: var(--card-2); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; } .sttop small { color: var(--muted); display: block; } .sttop b { font-size: 17px; display: block; margin: 2px 0; } .sttop > div:first-child { border-color: var(--brand); }
+.std { margin-top: 8px; } .std summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 700; } .std p { margin: 0 0 8px; padding: 9px 12px; border-radius: 10px; line-height: 1.65; font-size: 14.5px; } .std p.a { background: var(--ok-bg); } .std p.x { background: var(--crit-bg); } .std h3 { font-size: 14px; margin: 6px 0; } .std .src { background: none; padding: 0; }
+.hor { display: grid; gap: 8px; } @media (min-width: 900px) { .hor { grid-template-columns: repeat(4, 1fr); } } .hor > div { background: var(--card-2); border: 1px solid var(--line); border-radius: 12px; padding: 8px 12px; } .hor h3 { margin: 0 0 4px; font-size: 13px; color: var(--muted); } .hor p { margin: 0; padding: 5px 0; font-size: 14.5px; display: flex; gap: 10px; } .hor p span { color: var(--muted); flex: 0 0 92px; white-space: nowrap; } .hor p.k1 b { color: var(--brand); } .hor p.k2 b { color: var(--warn); }
 /* داخل الأرقام */
 .insl details { margin-bottom: 8px; break-inside: avoid; } @media (min-width: 900px) { .insl { columns: 2; column-gap: 8px; } }
 .insl details { background: var(--card-2); border: 1px solid var(--line); border-radius: 12px; padding: 0 14px; } .insl summary { min-height: 44px; padding: 10px 0; cursor: pointer; }

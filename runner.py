@@ -28,6 +28,7 @@ import calibrate
 import auction
 import futq
 import inside
+import outlook
 import actuals
 import quality
 import values
@@ -557,6 +558,7 @@ DEPS = {
     "fred_alt": backup.fill_fred,
     "watch_root": ".",
     "inside": lambda state, now: inside.get(state, now, c.fetch_fred),
+    "outlook": lambda state, now, bias: outlook.view(state, now, bias),
     "context": weekly.context,
     "intraday": fetch_intraday,
     "headlines": fetch_headlines,
@@ -1476,6 +1478,11 @@ def _publish(report, events, now, state, deps, **kw):
             report["inside"] = deps["inside"](state, now)
         except Exception as e:  # noqa: BLE001
             print("تعذّر داخل الأرقام:", e)
+    if deps.get("outlook") and isinstance(report, dict):
+        try:
+            report["outlook"] = deps["outlook"](state, now, report.get("bias"))
+        except Exception as e:  # noqa: BLE001
+            print("تعذّر عمر الرأي والبديل:", e)
     view = dashboard.publish(report, events, now, NEWS_LABELS, docs_dir=deps.get("docs_dir"),
                              alerts=list(reversed(state.get("alerts") or [])), verdict_prev=state.get("verdict_sig"), **kw)
     if not view.get("error"):                  # حالة «تقييم غير مكتمل» كُتبت للعرض لكنها ليست نجاح نشر
