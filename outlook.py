@@ -142,7 +142,7 @@ ACT = {"raise": "رفع الفائدة", "lower": "خفض الفائدة", "main
 
 
 def fed(state, now, tr, get=_get):
-    """يُفحص مرة كل 6 ساعات؛ لا يُبنى إلا عند صدور بيان جديد. tr: ترجمة قائمة جمل."""
+    """يُفحص مرة كل 6 ساعات؛ لا يُبنى إلا عند صدور بيان جديد. tr: [جمل] -> {جملة: ترجمة}. بلا ترجمة كاملة لا يُحفظ، فيُعاد في الفحص التالي."""
     c = state.get("fed_st") or {}
     if c.get("at") and now - datetime.fromisoformat(c["at"]) < timedelta(hours=6):
         return c.get("v")
@@ -155,7 +155,10 @@ def fed(state, now, tr, get=_get):
         rem, add = compare(s0, s1)
         day = lambda d: f"{int(d[6:])}/{int(d[4:6])}/{d[:4]}"
         act = [ACT.get((rng(s) or ("",))[0], "") for s in (s0, s1)]
-        ar = tr(rem + add)
+        m = tr(rem + add)
+        if any(x not in m for x in rem + add):
+            raise ValueError("الترجمة لم تكتمل")
+        ar = [m[x] for x in rem + add]
         v = {"d": ds[-1], "now": day(ds[1]), "prev": day(ds[0]), "act": act[1], "act0": act[0], "vote": v1, "vote0": v0,
              "rem": ar[:len(rem)], "add": ar[len(rem):], "same": len(s1) - len(add)}
     except Exception as e:  # noqa: BLE001
@@ -179,7 +182,7 @@ def horizon(state, now, fomc, closed, key=None, get=_get, weeks=8):
         for rid, name in REL:
             try:
                 q = urllib.parse.urlencode({"release_id": rid, "api_key": key, "file_type": "json", "include_release_dates_with_no_data": "true",
-                                            "realtime_start": a.isoformat(), "realtime_end": (z + timedelta(days=3)).isoformat(), "sort_order": "asc", "limit": 40})
+                                            "realtime_start": a.isoformat(), "realtime_end": "9999-12-31", "sort_order": "asc", "limit": 40})
                 rows += [[x["date"], name, 0] for x in json.loads(get("https://api.stlouisfed.org/fred/release/dates?" + q))["release_dates"]]
             except Exception as e:  # noqa: BLE001
                 print("أفق الأسابيع:", rid, type(e).__name__)
